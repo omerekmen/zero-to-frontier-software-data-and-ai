@@ -1,0 +1,16 @@
+pwd
+ls -l /srv/rides
+cd /srv/rides
+head -n 3 rides.log
+
+cd
+mkdir evening
+cp /srv/rides/prices.csv evening/
+cd evening
+ls
+mv prices.csv old-prices.csv
+cat old-prices.csv
+rm old-prices.csv
+ls
+cd ..
+rmdir evening

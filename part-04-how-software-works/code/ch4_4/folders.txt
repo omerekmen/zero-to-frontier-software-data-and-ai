@@ -1,0 +1,21 @@
+# The administrator puts a file into Ada's own folder. Only root may read it.
+sudo install --mode 600 /srv/rides/keys.env /home/ada/of-root
+ls -l of-root
+cat of-root
+rm --force of-root
+ls
+
+# In /tmp, everybody may create files, but delete only their own.
+ls -ld /home/ada /srv/rides /tmp
+sudo -u ben touch /tmp/of-ben
+rm --force /tmp/of-ben
+
+# Reading a folder and passing through it are two different rights.
+mkdir hall
+echo 'found' > hall/room
+chmod u=r hall
+ls hall
+cat hall/room
+chmod u=x hall
+ls hall
+cat hall/room

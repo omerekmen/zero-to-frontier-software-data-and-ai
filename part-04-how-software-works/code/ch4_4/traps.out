@@ -1,0 +1,35 @@
+$ printf 'Porto\nLisbon\nMadrid\n' > cities.txt
+$ sort cities.txt > cities.txt
+$ wc -l cities.txt
+0 cities.txt
+
+$ printf 'Porto\nLisbon\nMadrid\n' > cities.txt
+$ sort --output cities.txt cities.txt
+$ cat cities.txt
+Lisbon
+Madrid
+Porto
+
+$ # Who opens the file?
+$ sudo echo 'blocked' > /etc/rides.conf
+bash: /etc/rides.conf: Permission denied
+$ echo 'blocked' | sudo tee /etc/rides.conf
+blocked
+
+$ # A script that was saved on Windows.
+$ sed 's/$/\r/' /course/evening.sh > windows.sh
+$ chmod +x windows.sh
+$ ./windows.sh /srv/rides/rides.log
+env: $'bash\r': No such file or directory
+env: use -[v]S to pass options in shebang lines
+$ file windows.sh
+windows.sh: Bourne-Again shell script, ASCII text executable, with CRLF line terminators
+$ sed --in-place 's/\r$//' windows.sh
+$ ./windows.sh /srv/rides/rides.log | head -n 1
+requests: 20000
+
+$ # A pipe ends when nobody reads any more.
+$ yes | head -n 1
+y
+$ echo "${PIPESTATUS[@]}"
+141 0

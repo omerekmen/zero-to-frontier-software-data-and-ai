@@ -1,0 +1,25 @@
+alias args='python3 /course/args.py'
+mkdir photos && cd photos
+touch lisbon.jpg porto.jpg 'my dog.jpg'
+file='my dog.jpg'
+args old   photos
+args 'old   photos'
+args *.jpg
+args '*.jpg'
+args *.png
+args $file
+args "$file"
+args '$file'
+args $HOME ~ $(date +%Y)
+args {1..3}.txt
+
+# Who wants to copy one picture must not hand over three names.
+cp $file copy.jpg
+cp "$file" copy.jpg
+ls
+
+# A file can have a name that looks like an option.
+touch -- -l
+ls *
+ls -- *
+rm -- -l

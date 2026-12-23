@@ -1,0 +1,36 @@
+$ cd /srv/rides
+$ ls -l
+total 988
+-rw-r----- 1 ada rides      28 Dec 23  2026 keys.env
+-rw-r--r-- 1 ada rides      42 Dec 23  2026 prices.csv
+-rw-r--r-- 1 ada rides 1002896 Dec 23  2026 rides.log
+$ id
+uid=1001(ada) gid=1002(ada) groups=1002(ada),27(sudo),1001(rides)
+$ sudo -u ben id
+uid=1002(ben) gid=1003(ben) groups=1003(ben)
+$ sudo -u ben cat prices.csv
+Lisbon,325,95
+Madrid,350,110
+Porto,300,90
+$ sudo -u ben cat keys.env
+cat: keys.env: Permission denied
+
+$ # Ben belongs to the team now.
+$ sudo usermod --append --groups rides ben
+$ sudo -u ben cat keys.env
+PAYMENT_KEY=only-an-example
+$ echo 'nothing' | sudo -u ben tee keys.env
+keys.env: Permission denied (os error 13)
+nothing
+
+$ # He leaves the team again, and somebody chooses the fast way.
+$ sudo gpasswd --delete ben rides
+Removing user ben from group rides
+$ chmod 777 keys.env
+$ ls -l keys.env
+-rwxrwxrwx 1 ada rides 28 Dec 23  2026 keys.env
+$ echo 'nothing' | sudo -u ben tee keys.env
+nothing
+$ cat keys.env
+nothing
+$ chmod 640 keys.env

@@ -1,0 +1,24 @@
+# The first visit. Is this really the server?
+ssh server hostname
+<yes
+<let me in
+
+# A key instead of the password.
+ssh-keygen -t ed25519
+<
+<a sentence that only Ada knows
+<a sentence that only Ada knows
+ssh-copy-id server
+<let me in
+eval "$(ssh-agent)"
+ssh-add
+<a sentence that only Ada knows
+ssh server hostname
+
+# From now on, the server does not listen to passwords.
+ssh server 'echo "PasswordAuthentication no" | sudo tee /etc/ssh/sshd_config.d/10-keys.conf'
+ssh server 'sudo pkill --signal HUP --oldest sshd'
+sleep 1
+ssh -o PubkeyAuthentication=no server hostname
+ls -l .ssh
+cat .ssh/id_ed25519.pub

@@ -1,0 +1,9 @@
+cut -d ' ' -f 2 /srv/rides/rides.log | sort | uniq -c | sort -rn | head -n 2
+cut -d ' ' -f 2 /srv/rides/rides.log | tally -n 2
+cut -d ' ' -f 1,2 /srv/rides/rides.log | tally | head -n 1
+cut -d ' ' -f 1,2 /srv/rides/rides.log | naive | head -n 1
+
+tally not-there
+echo $?
+tally -n many
+echo $?

@@ -1,0 +1,22 @@
+$ cp /course/evening.sh .
+$ ls -l evening.sh
+-rwxr-xr-x 1 ada ada 328 Dec 23 16:50 evening.sh
+$ chmod u-x evening.sh
+$ ./evening.sh
+bash: ./evening.sh: Permission denied
+$ echo $?
+126
+$ chmod u+x evening.sh
+$ ./evening.sh /srv/rides/rides.log
+requests: 20000
+errors:   47
+17:00     2626
+18:00     8659
+19:00     6453
+20:00     2262
+$ echo $?
+0
+$ ./evening.sh morning.log
+evening.sh: cannot read 'morning.log'
+$ echo $?
+1

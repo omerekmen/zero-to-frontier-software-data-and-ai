@@ -1,0 +1,7 @@
+Host rides
+    HostName server
+    User ada
+    IdentityFile ~/.ssh/id_ed25519
+    ControlMaster auto
+    ControlPath ~/.ssh/door-%C
+    ControlPersist 10m

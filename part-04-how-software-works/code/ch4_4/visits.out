@@ -1,0 +1,13 @@
+$ eval "$(ssh-agent)"
+Agent pid 236
+$ ssh-add
+Enter passphrase for /home/ada/.ssh/id_ed25519:
+Identity added: /home/ada/.ssh/id_ed25519 (ada@laptop)
+$ TIMEFORMAT='%R seconds'
+$ time for i in {1..20}; do ssh server true; done
+2.175 seconds
+$ ssh -M -S ~/.ssh/door -f -N server
+$ time for i in {1..20}; do ssh -S ~/.ssh/door server true; done
+0.133 seconds
+$ ssh -S ~/.ssh/door -O exit server
+Exit request sent.

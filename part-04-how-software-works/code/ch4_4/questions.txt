@@ -1,0 +1,17 @@
+cd /srv/rides
+wc -l rides.log
+
+# Which answers did the server give, and how often?
+cut -d ' ' -f 5 rides.log | sort | uniq -c
+
+# In which minutes did it answer with an error?
+grep ' 500 ' rides.log | cut -c 12-16 | uniq -c
+
+# Who fails to log in?
+grep ' /login 401 ' rides.log | cut -d ' ' -f 2 | sort | uniq -c | sort -rn | head -n 3
+
+# Did the first one find a password in the end, and what came next?
+grep -F ' 198.51.100.23 ' rides.log | tail -n 5
+
+# Which page is slow?
+awk '{ sum[$4] += $6; n[$4]++ } END { for (p in n) print sum[p] / n[p], n[p], p }' rides.log | sort -rn

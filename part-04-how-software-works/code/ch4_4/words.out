@@ -1,0 +1,42 @@
+$ alias args='python3 /course/args.py'
+$ mkdir photos && cd photos
+$ touch lisbon.jpg porto.jpg 'my dog.jpg'
+$ file='my dog.jpg'
+$ args old   photos
+2 [old] [photos]
+$ args 'old   photos'
+1 [old   photos]
+$ args *.jpg
+3 [lisbon.jpg] [my dog.jpg] [porto.jpg]
+$ args '*.jpg'
+1 [*.jpg]
+$ args *.png
+1 [*.png]
+$ args $file
+2 [my] [dog.jpg]
+$ args "$file"
+1 [my dog.jpg]
+$ args '$file'
+1 [$file]
+$ args $HOME ~ $(date +%Y)
+3 [/home/ada] [/home/ada] [2026]
+$ args {1..3}.txt
+3 [1.txt] [2.txt] [3.txt]
+
+$ # Who wants to copy one picture must not hand over three names.
+$ cp $file copy.jpg
+cp: target 'copy.jpg': No such file or directory
+$ cp "$file" copy.jpg
+$ ls
+ copy.jpg   lisbon.jpg  'my dog.jpg'   porto.jpg
+
+$ # A file can have a name that looks like an option.
+$ touch -- -l
+$ ls *
+-rw-r--r-- 1 ada ada 0 Dec 23 16:50  copy.jpg
+-rw-r--r-- 1 ada ada 0 Dec 23 16:50  lisbon.jpg
+-rw-r--r-- 1 ada ada 0 Dec 23 16:50 'my dog.jpg'
+-rw-r--r-- 1 ada ada 0 Dec 23 16:50  porto.jpg
+$ ls -- *
+ -l   copy.jpg   lisbon.jpg  'my dog.jpg'   porto.jpg
+$ rm -- -l

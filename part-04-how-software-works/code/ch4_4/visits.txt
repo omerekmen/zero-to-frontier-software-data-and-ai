@@ -1,0 +1,8 @@
+eval "$(ssh-agent)"
+ssh-add
+<a sentence that only Ada knows
+TIMEFORMAT='%R seconds'
+time for i in {1..20}; do ssh server true; done
+ssh -M -S ~/.ssh/door -f -N server
+time for i in {1..20}; do ssh -S ~/.ssh/door server true; done
+ssh -S ~/.ssh/door -O exit server

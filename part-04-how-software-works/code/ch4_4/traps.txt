@@ -1,0 +1,23 @@
+printf 'Porto\nLisbon\nMadrid\n' > cities.txt
+sort cities.txt > cities.txt
+wc -l cities.txt
+
+printf 'Porto\nLisbon\nMadrid\n' > cities.txt
+sort --output cities.txt cities.txt
+cat cities.txt
+
+# Who opens the file?
+sudo echo 'blocked' > /etc/rides.conf
+echo 'blocked' | sudo tee /etc/rides.conf
+
+# A script that was saved on Windows.
+sed 's/$/\r/' /course/evening.sh > windows.sh
+chmod +x windows.sh
+./windows.sh /srv/rides/rides.log
+file windows.sh
+sed --in-place 's/\r$//' windows.sh
+./windows.sh /srv/rides/rides.log | head -n 1
+
+# A pipe ends when nobody reads any more.
+yes | head -n 1
+echo "${PIPESTATUS[@]}"

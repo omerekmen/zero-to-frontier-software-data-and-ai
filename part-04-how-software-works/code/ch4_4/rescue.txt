@@ -1,0 +1,11 @@
+mkdir -p rides && touch rides/2026-12-{14..23}.csv
+sudo mkdir /backup && sudo chown ada /backup
+/course/backup.sh ~/rides /backup
+echo $?
+ls /backup
+tar --list --file /backup/rides-*.tar.gz | head -n 3
+
+sudo mv /backup /backup-is-gone
+/course/backup.sh ~/rides /backup
+echo $?
+ls rides | wc -l

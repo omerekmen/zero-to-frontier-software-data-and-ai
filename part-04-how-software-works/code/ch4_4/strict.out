@@ -1,0 +1,28 @@
+$ cd /not-there; echo "goes on"
+/dev/stdin: line 1: cd: /not-there: No such file or directory
+goes on
+  exit status 0
+$ set -e; cd /not-there; echo "goes on"
+/dev/stdin: line 1: cd: /not-there: No such file or directory
+  exit status 1
+$ echo "rm -rf $folder/*"
+rm -rf /*
+  exit status 0
+$ set -u; echo "rm -rf $folder/*"
+/dev/stdin: line 1: folder: unbound variable
+  exit status 1
+$ cat not-there | gzip > /tmp/new.gz
+cat: not-there: No such file or directory
+  exit status 0
+$ set -o pipefail; cat not-there | gzip > /tmp/new.gz
+cat: not-there: No such file or directory
+  exit status 1
+
+$ set -e; copy() { false; echo "goes on"; }; if copy; then echo "all is well"; fi
+goes on
+all is well
+  exit status 0
+$ set -e; export day=$(cat not-there); echo "goes on"
+cat: not-there: No such file or directory
+goes on
+  exit status 0

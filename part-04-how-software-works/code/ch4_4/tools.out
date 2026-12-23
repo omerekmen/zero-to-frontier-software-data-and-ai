@@ -1,0 +1,47 @@
+$ cp /srv/rides/prices.csv .
+
+$ # Three streams: 0 comes in, 1 goes out, 2 is for messages.
+$ ls prices.csv not-there > found.txt
+ls: cannot access 'not-there': No such file or directory
+$ ls prices.csv not-there > found.txt 2> messages.txt
+$ cat messages.txt
+ls: cannot access 'not-there': No such file or directory
+$ ls prices.csv not-there > both.txt 2>&1
+$ echo 'one more line' >> both.txt
+$ wc -l < both.txt
+3
+$ ls prices.csv not-there 2>&1 > found.txt
+ls: cannot access 'not-there': No such file or directory
+
+$ # One example for each of the small programs.
+$ grep -c 'POST /rides 201' /srv/rides/rides.log
+1519
+$ sort -k 6,6 -rn /srv/rides/rides.log | head -n 2
+2026-12-23T18:51:47 192.0.2.92 GET /drivers 200 670
+2026-12-23T18:54:50 192.0.2.62 GET /drivers 200 648
+$ sed 's/Porto/Faro/' prices.csv
+Lisbon,325,95
+Madrid,350,110
+Faro,300,90
+$ tr ',' ' ' < prices.csv
+Lisbon 325 95
+Madrid 350 110
+Porto 300 90
+$ cut -d , -f 2 prices.csv | tee fares.txt | sort -n | tail -n 1
+350
+$ diff prices.csv <(sed 's/Porto/Faro/' prices.csv)
+3c3
+< Porto,300,90
+---
+> Faro,300,90
+$ find /srv /home -size +500k 2> /dev/null
+/srv/rides/rides.log
+$ find . -name '*.csv' -exec wc -l {} +
+3 ./prices.csv
+$ cut -d , -f 1 prices.csv | xargs mkdir
+$ ls
+Lisbon  Madrid  Porto  both.txt  fares.txt  found.txt  messages.txt  prices.csv
+$ echo '{"ride": 17, "city": "Lisbon", "cents": 610}' | jq '.cents / 100'
+6.1
+$ du -sh /srv/rides
+992K    /srv/rides

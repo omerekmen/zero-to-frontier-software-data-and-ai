@@ -1,0 +1,87 @@
+--- src/main.rs
++++ src/main.rs
+@@ -1,25 +1,37 @@
+-//! tally [-n NUMBER] [FILE]...: counts equal lines, and prints the most frequent ones first.
++//! tally [-n NUMBER] [-m NUMBER] [FILE]...: counts equal lines, and prints the most frequent ones
++//! first: at most `n` lines, and only those that come at least `m` times.
+ 
+ use std::fs::File;
+ use std::io::{self, BufReader, BufWriter, ErrorKind, Write};
+ use std::process::ExitCode;
++use std::str::FromStr;
+ use tally::{Counts, count, top};
+ 
+-/// Understands the words behind the name of the program: how many lines, and from which files.
+-fn understand(mut words: impl Iterator<Item = String>) -> Result<(usize, Vec<String>), String> {
+-    let (mut n, mut files) = (usize::MAX, Vec::new());
++struct Order {
++    n: usize,
++    m: u64,
++    files: Vec<String>,
++}
++
++fn number<T: FromStr>(option: &str, word: Option<String>) -> Result<T, String> {
++    let word = word.ok_or(format!("{option} needs a number"))?;
++    word.parse().map_err(|_| format!("'{word}' is not a number"))
++}
++
++/// Understands the words behind the name of the program.
++fn understand(mut words: impl Iterator<Item = String>) -> Result<Order, String> {
++    let (mut n, mut m, mut files) = (usize::MAX, 1, Vec::new());
+     while let Some(word) = words.next() {
+-        if word == "-n" {
+-            let number = words.next().ok_or("-n needs a number")?;
+-            n = number.parse().map_err(|_| format!("'{number}' is not a number"))?;
+-        } else {
+-            files.push(word);
++        match word.as_str() {
++            "-n" => n = number("-n", words.next())?,
++            "-m" => m = number("-m", words.next())?,
++            _ => files.push(word),
+         }
+     }
+     if files.is_empty() {
+         files.push("-".to_owned()); // the standard input
+     }
+-    Ok((n, files))
++    Ok(Order { n, m, files })
+ }
+ 
+ fn show(counts: &Counts, n: usize) -> io::Result<()> {
+@@ -33,10 +45,10 @@
+ }
+ 
+ fn main() -> ExitCode {
+-    let (n, files) = match understand(std::env::args().skip(1)) {
++    let Order { n, m, files } = match understand(std::env::args().skip(1)) {
+         Ok(order) => order,
+         Err(problem) => {
+-            eprintln!("tally: {problem}\nusage: tally [-n NUMBER] [FILE]...");
++            eprintln!("tally: {problem}\nusage: tally [-n NUMBER] [-m NUMBER] [FILE]...");
+             return ExitCode::from(2);
+         }
+     };
+@@ -54,6 +66,7 @@
+         }
+     }
+ 
++    counts.retain(|_, count| *count >= m);
+     match show(&counts, n) {
+         Ok(()) => status,
+         Err(problem) if problem.kind() == ErrorKind::BrokenPipe => status, // nobody reads any more
+--- tests/manners.rs
++++ tests/manners.rs
+@@ -39,6 +39,13 @@
+ }
+ 
+ #[test]
++fn rare_lines_can_be_left_out() {
++    let output = tally(&["-m", "2"], b"Porto\nLisbon\nPorto\n");
++    assert_eq!(output.stdout, b"      2 Porto\n");
++    assert_eq!(tally(&["-m", "-1"], b"").status.code(), Some(2));
++}
++
++#[test]
+ fn stops_quietly_when_nobody_reads_any_more() {
+     let many: String = (0..100_000).map(|number| format!("{number}\n")).collect();
+     let mut child = Command::new(PROGRAM)

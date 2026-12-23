@@ -1,6 +1,6 @@
 # 4.3 Operating systems
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.2 How a computer runs a program](02-how-a-computer-runs-a-program.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.2 How a computer runs a program](02-how-a-computer-runs-a-program.md) · [4.4 Linux and the shell →](04-linux-and-the-shell.md) · [Code](code/)
 
 In chapter [4.2](02-how-a-computer-runs-a-program.md), one program had the whole computer for itself. In reality, hundreds of programs share it. The server of Rides runs next to its database, a backup copies files, somebody is logged in, and each of them behaves as if the processor, the memory and the disk belonged to it alone. Who shares the machine between them? Who makes sure that a mistake in one program does not destroy the data of another? And when is something that you have written really on the disk? The answer to all of this is the operating system. In this chapter you write the smallest shell, watch three programs take turns on one core, see one address lead to two places, let Linux end a program that is too greedy, and learn to replace a file so that nobody ever sees a broken one.
 
@@ -867,6 +867,6 @@ You have now seen the machine from inside. The next chapter is about using it we
 
 ---
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.2 How a computer runs a program](02-how-a-computer-runs-a-program.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.2 How a computer runs a program](02-how-a-computer-runs-a-program.md) · [4.4 Linux and the shell →](04-linux-and-the-shell.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

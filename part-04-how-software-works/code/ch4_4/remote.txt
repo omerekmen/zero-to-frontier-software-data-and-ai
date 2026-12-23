@@ -1,0 +1,30 @@
+eval "$(ssh-agent)"
+ssh-add
+<a sentence that only Ada knows
+
+# Which shell replaces the variable?
+ssh server "echo $HOSTNAME"
+ssh server 'echo $HOSTNAME'
+
+# Where does grep run, and what travels?
+ssh server cat /srv/rides/rides.log | grep -c ' 500 '
+ssh server "grep -c ' 500 ' /srv/rides/rides.log"
+
+# Copy a folder, change a line, and copy it again.
+rsync --archive --stats server:/srv/rides/ copy | grep -E 'transferred:|bytes received'
+ssh server 'echo "one more line" >> /srv/rides/rides.log'
+rsync --archive --stats server:/srv/rides/ copy | grep -E 'transferred:|bytes received'
+
+# A page that only the server itself may see, and a tunnel to it.
+ssh -f server 'cd /srv/rides && exec python3 -m http.server --bind localhost 8000 > /dev/null 2>&1'
+curl server:8000/prices.csv
+ssh -f -N -L 9000:localhost:8000 server
+curl localhost:9000/prices.csv
+
+# Which method protects the connection?
+ssh -v server true 2>&1 | grep -E 'kex: (algorithm|host key)'
+
+# One day, another machine answers under the same name.
+ssh server 'sudo rm /etc/ssh/ssh_host_*; sudo ssh-keygen -A; sudo pkill --signal HUP --oldest sshd'
+sleep 1
+ssh server hostname

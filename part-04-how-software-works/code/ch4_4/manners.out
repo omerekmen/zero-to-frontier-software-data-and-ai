@@ -1,0 +1,24 @@
+$ cut -d ' ' -f 2 /srv/rides/rides.log | sort | uniq -c | sort -rn | head -n 2
+    816 198.51.100.23
+     43 198.51.100.190
+$ cut -d ' ' -f 2 /srv/rides/rides.log | tally -n 2
+    816 198.51.100.23
+     43 198.51.100.190
+$ cut -d ' ' -f 1,2 /srv/rides/rides.log | tally | head -n 1
+      2 2026-12-23T18:06:50 192.0.2.216
+$ cut -d ' ' -f 1,2 /srv/rides/rides.log | naive | head -n 1
+      2 2026-12-23T18:09:47 203.0.113.7
+
+thread 'main' (26) panicked at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std/src/io/stdio.rs:1209:9:
+failed printing to stdout: Broken pipe (os error 32)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+$ tally not-there
+tally: not-there: No such file or directory (os error 2)
+$ echo $?
+1
+$ tally -n many
+tally: 'many' is not a number
+usage: tally [-n NUMBER] [FILE]...
+$ echo $?
+2

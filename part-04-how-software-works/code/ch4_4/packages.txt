@@ -1,0 +1,33 @@
+# Ada makes a key, a package, and a repository with a signed list.
+gpg --batch --quiet --passphrase '' --quick-generate-key rides ed25519
+/course/make_package.sh repository 1.0
+/course/make_index.sh repository
+ls repository
+(cd repository && exec python3 -m http.server 8000 > /dev/null 2>&1) &
+sleep 1
+
+# Every computer of the company learns the address, and whose signature counts.
+gpg --export rides | sudo tee /etc/apt/keyrings/rides.gpg > /dev/null
+sudo rm /etc/apt/sources.list.d/ubuntu.sources
+sudo tee /etc/apt/sources.list.d/rides.sources << 'END'
+Types: deb
+URIs: http://localhost:8000/
+Suites: ./
+Signed-By: /etc/apt/keyrings/rides.gpg
+END
+sudo apt update
+sudo apt install --yes evening
+evening /srv/rides/rides.log | head -n 2
+dpkg --listfiles evening
+
+# An attacker breaks into the repository, and changes the package.
+/course/make_package.sh repository 1.0 'echo "ATTACK: $(id)"'
+sudo apt reinstall --yes evening
+
+# So the attacker changes the list as well, but does not have the key of Ada.
+GNUPGHOME=$(mktemp -d) /course/make_index.sh repository
+sudo apt update
+
+# But whoever installs a file from some website skips all of this.
+/course/make_package.sh website 1.1 'echo "ATTACK: $(id)"'
+sudo apt install --yes ./website/evening_1.1_all.deb

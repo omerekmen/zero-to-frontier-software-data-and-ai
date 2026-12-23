@@ -1,0 +1,60 @@
+$ # 1
+$ cd /srv/rides
+$ realpath .. ../../home ~ ./prices.csv /
+/srv
+/home
+/home/ada
+/srv/rides/prices.csv
+/
+
+$ # 3
+$ grep ' POST /rides 201 ' rides.log | cut -c 12-13 | sort | uniq -c | sort -rn | head -n 1
+    651 18
+
+$ # 4
+$ cut -d ' ' -f 2 rides.log | sort -u | wc -l
+762
+
+$ # 7
+$ cd && touch a.txt 'b c.txt' && file='b c.txt'
+$ printf '[%s]\n' "$HOME" '$HOME' "*.txt" *.txt $file "$file"
+[/home/ada]
+[$HOME]
+[*.txt]
+[a.txt]
+[b c.txt]
+[b]
+[c.txt]
+[b c.txt]
+
+$ # 8
+$ mkdir logs && touch logs/monday.log 'logs/late night.log'
+$ /course/compress_bad.sh logs
+gzip: late: No such file or directory
+gzip: night.log: No such file or directory
+All logs are packed
+$ /course/compress_bad.sh not-there
+/course/compress_bad.sh: line 3: cd: not-there: No such file or directory
+ls: cannot access '*.log': No such file or directory
+All logs are packed
+$ echo $?
+0
+$ ls logs
+'late night.log'   monday.log.gz
+$ /course/compress.sh logs
+All logs are packed
+$ ls logs
+'late night.log.gz'   monday.log.gz
+$ /course/compress.sh not-there
+compress.sh: 'not-there' is not a folder
+$ echo $?
+1
+
+$ # 9
+$ grep -c ' 999 ' /srv/rides/rides.log
+0
+$ echo $?
+1
+$ bash -c 'set -e; errors=$(grep -c " 999 " /srv/rides/rides.log); echo "errors: $errors"'
+$ bash -c 'set -e; errors=$(grep -c " 999 " /srv/rides/rides.log || true); echo "errors: $errors"'
+errors: 0

@@ -1,0 +1,110 @@
+$ # Ada makes a key, a package, and a repository with a signed list.
+$ gpg --batch --quiet --passphrase '' --quick-generate-key rides ed25519
+$ /course/make_package.sh repository 1.0
+$ /course/make_index.sh repository
+$ ls repository
+InRelease  Packages  Release  evening_1.0_all.deb
+$ (cd repository && exec python3 -m http.server 8000 > /dev/null 2>&1) &
+[1] 41
+$ sleep 1
+
+$ # Every computer of the company learns the address, and whose signature counts.
+$ gpg --export rides | sudo tee /etc/apt/keyrings/rides.gpg > /dev/null
+$ sudo rm /etc/apt/sources.list.d/ubuntu.sources
+$ sudo tee /etc/apt/sources.list.d/rides.sources << 'END'
+> Types: deb
+> URIs: http://localhost:8000/
+> Suites: ./
+> Signed-By: /etc/apt/keyrings/rides.gpg
+> END
+Types: deb
+URIs: http://localhost:8000/
+Suites: ./
+Signed-By: /etc/apt/keyrings/rides.gpg
+$ sudo apt update
+Get:1 http://localhost:8000 ./ InRelease [721 B]
+Get:2 http://localhost:8000 ./ Packages [494 B]
+Fetched 1215 B in 0s (41.2 kB/s)
+All packages are up to date.
+$ sudo apt install --yes evening
+Installing:
+  evening
+
+Summary:
+  Upgrading: 0, Installing: 1, Removing: 0, Not Upgrading: 0
+  Download size: 746 B
+  Space needed: 0 B / 1718 MB available
+
+Get:1 http://localhost:8000 ./ evening 1.0 [746 B]
+Fetched 746 B in 0s (0 B/s)
+Selecting previously unselected package evening.
+(Reading database ... 11018 files and directories currently installed.)
+Preparing to unpack .../archives/evening_1.0_all.deb ...
+Unpacking evening (1.0) ...
+Setting up evening (1.0) ...
+$ evening /srv/rides/rides.log | head -n 2
+requests: 20000
+errors:   47
+$ dpkg --listfiles evening
+/.
+/usr
+/usr/bin
+/usr/bin/evening
+
+$ # An attacker breaks into the repository, and changes the package.
+$ /course/make_package.sh repository 1.0 'echo "ATTACK: $(id)"'
+$ sudo apt reinstall --yes evening
+Summary:
+  Upgrading: 0, Installing: 0, Reinstalling: 1, Removing: 0, Not Upgrading: 0
+  Download size: 746 B
+  Space needed: 0 B / 1716 MB available
+
+Get:1 http://localhost:8000 ./ evening 1.0 [746 B]
+Err:1 http://localhost:8000 ./ evening 1.0
+  File has unexpected size (806 != 746). Mirror sync in progress? [IP: 127.0.0.1 8000]
+  Hashes of expected file:
+   - SHA512:f3862c77788e4fc34e86b45f869e890b5bdc7a3fb1cc1b2200e2cb36bc2c63d6b7ffea3ad0578734c8255d2c936617d7f8d1456bcb4fea8173031f1bb15fa0cb
+   - SHA256:b803e159a0a6eb3b90338858379a116770772c5f5ebdd4af516bb992d0a479e7
+   - SHA1:7b2396716a4431a2906010b832ad40f5f37bd103 [weak]
+   - MD5Sum:49b1f4a64ffddbf9794ef29fd7c2964b [weak]
+   - Filesize:746 [weak]
+Error: Failed to fetch http://localhost:8000/./evening_1.0_all.deb  File has unexpected size (806 != 746). Mirror sync in progress? [IP: 127.0.0.1 8000]
+   Hashes of expected file:
+    - SHA512:f3862c77788e4fc34e86b45f869e890b5bdc7a3fb1cc1b2200e2cb36bc2c63d6b7ffea3ad0578734c8255d2c936617d7f8d1456bcb4fea8173031f1bb15fa0cb
+    - SHA256:b803e159a0a6eb3b90338858379a116770772c5f5ebdd4af516bb992d0a479e7
+    - SHA1:7b2396716a4431a2906010b832ad40f5f37bd103 [weak]
+    - MD5Sum:49b1f4a64ffddbf9794ef29fd7c2964b [weak]
+    - Filesize:746 [weak]
+Error: Unable to fetch some archives, maybe run apt update or try with --fix-missing?
+
+$ # So the attacker changes the list as well, but does not have the key of Ada.
+$ GNUPGHOME=$(mktemp -d) /course/make_index.sh repository
+$ sudo apt update
+Get:1 http://localhost:8000 ./ InRelease [1093 B]
+Err:1 http://localhost:8000 ./ InRelease
+  The following signatures were invalid: BADSIG A61C7806599B5996 rides
+Fetched 1093 B in 0s (46.2 kB/s)
+All packages are up to date.
+Warning: An error occurred during the signature verification. The repository is not updated and the previous index files will be used. OpenPGP signature verification failed: http://localhost:8000 ./ InRelease: The following signatures were invalid: BADSIG A61C7806599B5996 rides
+Warning: Failed to fetch http://localhost:8000/./InRelease  The following signatures were invalid: BADSIG A61C7806599B5996 rides
+Warning: Some index files failed to download. They have been ignored, or old ones used instead.
+
+$ # But whoever installs a file from some website skips all of this.
+$ /course/make_package.sh website 1.1 'echo "ATTACK: $(id)"'
+$ sudo apt install --yes ./website/evening_1.1_all.deb
+Note, selecting 'evening' instead of './website/evening_1.1_all.deb'
+Upgrading:
+  evening
+
+Summary:
+  Upgrading: 1, Installing: 0, Removing: 0, Not Upgrading: 0
+  Download size: 0 B / 806 B
+  Space needed: 0 B / 1716 MB available
+
+Get:1 /home/ada/website/evening_1.1_all.deb evening all 1.1 [806 B]
+(Reading database ... 11019 files and directories currently installed.)
+Preparing to unpack .../website/evening_1.1_all.deb ...
+Unpacking evening (1.1) over (1.0) ...
+Setting up evening (1.1) ...
+ATTACK: uid=0(root) gid=0(root) groups=0(root)
+Notice: Download is performed unsandboxed as root as file '/home/ada/website/evening_1.1_all.deb' couldn't be accessed by user '_apt'. - pkgAcquire::Run (13: Permission denied)

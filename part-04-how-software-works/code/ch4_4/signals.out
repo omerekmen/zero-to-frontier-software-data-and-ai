@@ -1,0 +1,44 @@
+$ sleep 300
+^C
+$ echo $?
+130
+
+$ sleep 300
+^Z
+[1]+  Stopped                    sleep 300
+$ jobs
+[1]+  Stopped                    sleep 300
+$ bg
+[1]+ sleep 300 &
+$ ps -o pid,stat,args
+    PID STAT COMMAND
+      8 Ss   bash --noprofile --norc --noediting -i
+     10 S    sleep 300
+     11 R+   ps -o pid,stat,args
+$ kill %1
+$ wait %1
+[1]+  Terminated                 sleep 300
+$ echo $?
+143
+
+$ # A program that cleans up when somebody asks it to end.
+$ /course/worker.sh &
+[1] 12
+$ sleep 0.5
+$ ls work
+notes-p6IS
+$ kill %1
+$ sleep 0.5
+worker: cleaned up
+[1]+  Terminated                 /course/worker.sh
+$ ls work
+
+$ # The same program, killed without a warning.
+$ /course/worker.sh &
+[1] 21
+$ sleep 0.5
+$ kill -KILL %1
+$ sleep 0.5
+[1]+  Killed                     /course/worker.sh
+$ ls work
+notes-Ht3X

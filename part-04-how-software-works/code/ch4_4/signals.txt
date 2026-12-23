@@ -1,0 +1,27 @@
+sleep 300
+^C
+echo $?
+
+sleep 300
+^Z
+jobs
+bg
+ps -o pid,stat,args
+kill %1
+wait %1
+echo $?
+
+# A program that cleans up when somebody asks it to end.
+/course/worker.sh &
+sleep 0.5
+ls work
+kill %1
+sleep 0.5
+ls work
+
+# The same program, killed without a warning.
+/course/worker.sh &
+sleep 0.5
+kill -KILL %1
+sleep 0.5
+ls work

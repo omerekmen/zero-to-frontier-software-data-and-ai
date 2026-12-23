@@ -1,0 +1,4 @@
+  60 bytes, through a buffer    81 of 40000 are broken
+  60 bytes, line by line         0 of 40000 are broken
+4096 bytes, line by line         0 of 40000 are broken
+5000 bytes, line by line      1755 of 40000 are broken

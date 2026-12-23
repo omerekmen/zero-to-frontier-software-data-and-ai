@@ -1,0 +1,31 @@
+$ # The administrator puts a file into Ada's own folder. Only root may read it.
+$ sudo install --mode 600 /srv/rides/keys.env /home/ada/of-root
+$ ls -l of-root
+-rw------- 1 root root 28 Dec 23 16:50 of-root
+$ cat of-root
+cat: of-root: Permission denied
+$ rm --force of-root
+$ ls
+
+$ # In /tmp, everybody may create files, but delete only their own.
+$ ls -ld /home/ada /srv/rides /tmp
+drwxr-x--- 1 ada  ada   4096 Dec 23 16:50 /home/ada
+drwxr-xr-x 2 ada  rides 4096 Dec 23 16:50 /srv/rides
+drwxrwxrwt 1 root root  4096 Dec 23 16:50 /tmp
+$ sudo -u ben touch /tmp/of-ben
+$ rm --force /tmp/of-ben
+rm: cannot remove '/tmp/of-ben': Operation not permitted
+
+$ # Reading a folder and passing through it are two different rights.
+$ mkdir hall
+$ echo 'found' > hall/room
+$ chmod u=r hall
+$ ls hall
+room
+$ cat hall/room
+cat: hall/room: Permission denied
+$ chmod u=x hall
+$ ls hall
+ls: cannot open directory 'hall': Permission denied
+$ cat hall/room
+found

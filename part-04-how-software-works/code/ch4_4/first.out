@@ -1,0 +1,28 @@
+$ pwd
+/home/ada
+$ ls -l /srv/rides
+total 988
+-rw-r----- 1 ada rides      28 Dec 23  2026 keys.env
+-rw-r--r-- 1 ada rides      42 Dec 23  2026 prices.csv
+-rw-r--r-- 1 ada rides 1002896 Dec 23  2026 rides.log
+$ cd /srv/rides
+$ head -n 3 rides.log
+2026-12-23T17:00:59 192.0.2.165 GET /price 200 13
+2026-12-23T17:01:46 198.51.100.15 GET /price 200 8
+2026-12-23T17:01:57 203.0.113.166 GET /price 200 6
+
+$ cd
+$ mkdir evening
+$ cp /srv/rides/prices.csv evening/
+$ cd evening
+$ ls
+prices.csv
+$ mv prices.csv old-prices.csv
+$ cat old-prices.csv
+Lisbon,325,95
+Madrid,350,110
+Porto,300,90
+$ rm old-prices.csv
+$ ls
+$ cd ..
+$ rmdir evening

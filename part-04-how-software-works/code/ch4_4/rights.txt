@@ -1,0 +1,19 @@
+cd /srv/rides
+ls -l
+id
+sudo -u ben id
+sudo -u ben cat prices.csv
+sudo -u ben cat keys.env
+
+# Ben belongs to the team now.
+sudo usermod --append --groups rides ben
+sudo -u ben cat keys.env
+echo 'nothing' | sudo -u ben tee keys.env
+
+# He leaves the team again, and somebody chooses the fast way.
+sudo gpasswd --delete ben rides
+chmod 777 keys.env
+ls -l keys.env
+echo 'nothing' | sudo -u ben tee keys.env
+cat keys.env
+chmod 640 keys.env

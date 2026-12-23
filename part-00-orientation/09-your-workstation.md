@@ -28,7 +28,7 @@ Four tools are enough to start this series: Python, managed by a project tool ca
 
 Install a tool when you reach the part that needs it. A tool that waits on your computer for half a year is out of date when you open it.
 
-On Windows, parts of this series need a Linux command line (chapter 4.4). Windows brings one along: open PowerShell as administrator, run `wsl --install`, and restart the computer.
+On Windows, parts of this series need a Linux command line (chapter [4.4](../part-04-how-software-works/04-linux-and-the-shell.md)). Windows brings one along: open PowerShell as administrator, run `wsl --install`, and restart the computer.
 
 ## [L1] Step 1: Python with uv
 

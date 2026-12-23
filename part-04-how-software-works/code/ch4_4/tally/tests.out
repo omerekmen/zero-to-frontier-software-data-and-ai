@@ -1,0 +1,12 @@
+test tests::counts_and_orders ... ok
+test tests::a_line_need_not_be_good_text ... ok
+test tests::the_last_line_may_have_no_end ... ok
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test reads_what_comes_and_says_nothing_else ... ok
+test a_missing_file_is_reported_and_the_others_are_counted ... ok
+test wrong_words_give_the_status_2 ... ok
+test stops_quietly_when_nobody_reads_any_more ... ok
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

@@ -96,8 +96,59 @@ WSL (chapter 0.9), and not on a server that others use. `bare.rs` is for process
 takes three minutes and needs strace, lsof, vmstat, 6 GB of memory and 1 GB on the disk. The shell reads commands from its input:
 `python3.15 shell.py < shell.txt`.
 
+## 4.4 Linux and the shell: `ch4_4/`
+
+Everything here was typed on a practice machine, an Ubuntu 26.04 in a container. Build it once in this folder, and
+start it as often as you like:
+
+```bash
+docker build --tag linux-box .
+docker run --rm -it --hostname rides linux-box
+```
+
+You are now the user `ada`. The folder `/course` holds the files of this folder, and `/srv/rides` holds the log, the
+prices and the key of Rides. `exit` leaves the machine, and it disappears with everything that you have done in it.
+
+| File | What it is |
+| --- | --- |
+| `Dockerfile`, `compose.yaml`, `start_server.sh` | The practice machine, and two of them in a network of their own |
+| `make_log.py` | Invents the log of one evening, the same every time: `python3 make_log.py > rides.log` |
+| `play.py` | Types a session into a real shell. The `.txt` files are the sessions, and the `.out` files are what appeared on the screen |
+| `first`, `questions`, `tools` | Finding your way; questions to the log; one example for every small program |
+| `rights`, `folders` | Who may read, write and delete what |
+| `signals`, `worker.sh`, `closed.py` | How programs end, and what is left when a window closes |
+| `script`, `evening.sh` | The first script |
+| `words`, `args.py`, `child`, `traps` | What the shell does with a line before a program sees it |
+| `disaster`, `backup_bad.sh`, `shellcheck.out`, `strict.sh` | A backup that destroys, what ShellCheck says about it, and what strict mode changes |
+| `rescue`, `backup.sh`, `test_backup.py` | The same backup, safely, with six tests |
+| `packages`, `make_package.sh`, `make_index.sh` | A package, a signed repository, and three attacks |
+| `doors`, `remote`, `visits`, `ssh_config` | SSH between two machines |
+| `tally/`, `manners`, `count.py`, `speeds.py` | A tool in Rust with seven tests, its manners, and five ways to count three million lines |
+| `mixed.py` | Two programs write into one pipe |
+| `exercises`, `compress_bad.sh`, `compress.sh`, `exercise_12.patch` | The answers of the exercises 1, 3, 4, 7, 8, 9 and 12 |
+| `run_all.sh`, `runs/` | Plays everything, and keeps the four rounds of the measurements; `runs/ranges.txt` holds the ranges of the text |
+
+Inside the machine, `python3 /course/play.py /course/first.txt` plays a session. The three sessions about SSH need two
+machines, and `doors` comes first, because it makes the key:
+
+```bash
+docker compose up --detach
+docker compose exec laptop python3 /course/play.py /course/doors.txt
+docker compose exec laptop bash
+docker compose down
+```
+
+The two machines can reach only each other: no port is open to your computer or to the internet. The password in
+`start_server.sh` and the sentence that protects the key in `doors.txt` are for practice, so never use them elsewhere.
+
+`tally` is built outside of the machine, with `cargo build --release` in its folder. For exercise 12, run
+`patch -p0 < ../exercise_12.patch` there, and then `cargo test`. `bash run_all.sh python3.15 /tmp/out` takes one minute.
+It needs Docker, Rust, pytest, and Linux on a processor of the family x86-64.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.30 GHz).
-No program needs a package; only the tests need pytest, and two measurements need NumPy. The Python files pass
-`ruff format`, `ruff check` and `mypy --strict`, and the Rust files pass `cargo fmt` and `cargo clippy`.
+The practice machine of 4.4 has Ubuntu 26.04.1 with bash 5.3, OpenSSH 10.2, apt 3.2 and Python 3.14. No program needs
+a package; only the tests need pytest, and two measurements need NumPy. The Python files pass `ruff format`,
+`ruff check` and `mypy --strict`, the Rust files pass `cargo fmt` and `cargo clippy`, and the scripts of 4.4 pass
+ShellCheck 0.11. Only `backup_bad.sh` and `compress_bad.sh` do not, and this is their purpose.

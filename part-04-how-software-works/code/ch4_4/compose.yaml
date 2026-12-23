@@ -1,0 +1,14 @@
+# Two Linux machines in a small network of their own.
+services:
+  laptop:
+    image: linux-box
+    build: .
+    hostname: laptop
+    init: true
+    command: sleep infinity
+  server:
+    image: linux-box
+    hostname: server
+    init: true
+    user: root
+    command: /course/start_server.sh

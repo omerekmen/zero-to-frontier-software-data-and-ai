@@ -1,0 +1,10 @@
+cp /course/evening.sh .
+ls -l evening.sh
+chmod u-x evening.sh
+./evening.sh
+echo $?
+chmod u+x evening.sh
+./evening.sh /srv/rides/rides.log
+echo $?
+./evening.sh morning.log
+echo $?

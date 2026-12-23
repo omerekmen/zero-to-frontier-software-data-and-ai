@@ -1,0 +1,6 @@
+sort, uniq, sort      0.94 s
+the same, GNU sort    0.95 s
+awk                   0.51 s
+Python                0.62 s
+cut and tally         0.33 s
+All five say: 4133 192.0.2.187 4120 203.0.113.181 4119 203.0.113.105

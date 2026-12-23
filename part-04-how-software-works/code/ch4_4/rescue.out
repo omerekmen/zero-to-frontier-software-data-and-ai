@@ -1,0 +1,19 @@
+$ mkdir -p rides && touch rides/2026-12-{14..23}.csv
+$ sudo mkdir /backup && sudo chown ada /backup
+$ /course/backup.sh ~/rides /backup
+$ echo $?
+0
+$ ls /backup
+rides-2026-12-23T165052.100874575.tar.gz
+$ tar --list --file /backup/rides-*.tar.gz | head -n 3
+./
+./2026-12-19.csv
+./2026-12-23.csv
+
+$ sudo mv /backup /backup-is-gone
+$ /course/backup.sh ~/rides /backup
+/course/backup.sh: line 12: /backup/.lock: No such file or directory
+$ echo $?
+1
+$ ls rides | wc -l
+10

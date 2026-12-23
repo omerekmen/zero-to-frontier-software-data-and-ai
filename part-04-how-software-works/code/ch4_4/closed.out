@@ -1,0 +1,7 @@
+The window is open
+   sleep 1001
+   sleep 1002
+   sleep 1003
+The window is closed
+   sleep 1002
+   sleep 1003

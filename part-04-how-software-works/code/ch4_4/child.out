@@ -1,0 +1,36 @@
+$ # A new process gets a copy of the exported variables, and nothing comes back.
+$ city=Lisbon
+$ bash -c 'echo "The child sees: $city"'
+The child sees:
+$ export city
+$ bash -c 'echo "The child sees: $city"; city=Porto'
+The child sees: Lisbon
+$ echo "$city"
+Lisbon
+
+$ # For one command only.
+$ city=Madrid bash -c 'echo "The child sees: $city"'
+The child sees: Madrid
+$ echo "$city"
+Lisbon
+
+$ # The parts of a pipe are processes, too.
+$ count=0
+$ cat /srv/rides/prices.csv | while read -r line; do count=$((count + 1)); done
+$ echo "$count"
+0
+$ while read -r line; do count=$((count + 1)); done < /srv/rides/prices.csv
+$ echo "$count"
+3
+
+$ # Where does the shell find a program?
+$ echo "$PATH"
+/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+$ type cd ls python3
+cd is a shell builtin
+ls is /usr/bin/ls
+python3 is /usr/bin/python3
+$ evening
+bash: evening: command not found
+$ echo $?
+127

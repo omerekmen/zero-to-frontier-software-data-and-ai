@@ -1,0 +1,20 @@
+$ # Ten files with the rides of ten days, and a disk for the archives.
+$ mkdir -p rides && touch rides/2026-12-{14..23}.csv
+$ sudo mkdir /backup && sudo chown ada /backup
+$ /course/backup_bad.sh ~/rides /backup
+rm: missing operand
+Try 'rm --help' for more information.
+Backup done
+$ ls rides | wc -l
+10
+
+$ # One day later, the disk for the archives is not there.
+$ sudo mv /backup /backup-is-gone
+$ /course/backup_bad.sh ~/rides /backup
+/course/backup_bad.sh: line 4: /backup/rides-1798044651.tar.gz: No such file or directory
+/course/backup_bad.sh: line 5: cd: /backup: No such file or directory
+Backup done
+$ echo $?
+0
+$ ls rides | wc -l
+7

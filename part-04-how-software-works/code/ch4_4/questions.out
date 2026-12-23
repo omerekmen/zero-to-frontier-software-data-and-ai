@@ -1,0 +1,41 @@
+$ cd /srv/rides
+$ wc -l rides.log
+20000 rides.log
+
+$ # Which answers did the server give, and how often?
+$ cut -d ' ' -f 5 rides.log | sort | uniq -c
+  16987 200
+   1904 201
+    888 401
+    174 404
+     47 500
+
+$ # In which minutes did it answer with an error?
+$ grep ' 500 ' rides.log | cut -c 12-16 | uniq -c
+     14 19:31
+     13 19:32
+     20 19:33
+
+$ # Who fails to log in?
+$ grep ' /login 401 ' rides.log | cut -d ' ' -f 2 | sort | uniq -c | sort -rn | head -n 3
+    812 198.51.100.23
+      3 192.0.2.140
+      2 203.0.113.53
+
+$ # Did the first one find a password in the end, and what came next?
+$ grep -F ' 198.51.100.23 ' rides.log | tail -n 5
+2026-12-23T18:47:08 198.51.100.23 POST /login 401 65
+2026-12-23T18:47:11 198.51.100.23 POST /login 200 63
+2026-12-23T18:47:18 198.51.100.23 GET /rides 200 20
+2026-12-23T18:47:25 198.51.100.23 GET /rides 200 20
+2026-12-23T18:47:32 198.51.100.23 GET /pay 200 20
+
+$ # Which page is slow?
+$ awk '{ sum[$4] += $6; n[$4]++ } END { for (p in n) print sum[p] / n[p], n[p], p }' rides.log | sort -rn
+172.653 3847 /drivers
+98.2755 392 /pay
+62.0981 1580 /login
+30.7961 2531 /rides
+9.63063 5791 /price
+4.35866 5685 /
+1.18391 174 /robots.txt
