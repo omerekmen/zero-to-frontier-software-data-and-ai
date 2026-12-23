@@ -1,0 +1,9 @@
+1. Sum of 10000000 uniform f32 values in [0, 1) (reference computed in f64)
+   method        relative error   time       throughput
+   naive                2.44e-5      9.9 ms     1014 M values/s
+   pairwise             5.63e-8      7.5 ms     1341 M values/s
+   Kahan                4.37e-8     22.7 ms      441 M values/s
+   Neumaier             4.37e-8     14.2 ms      702 M values/s
+
+2. Rounding 1000000 standard normal f32 values to bfloat16
+   largest relative error 3.891e-3 (bound 2^-8 = 3.906e-3), mean 1.410e-3

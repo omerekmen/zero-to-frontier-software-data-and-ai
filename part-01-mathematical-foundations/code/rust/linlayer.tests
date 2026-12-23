@@ -1,0 +1,6 @@
+test tests::backward_matches_finite_differences ... ok
+test tests::shape_errors ... ok
+test tests::softmax_rows_are_distributions_and_stable ... ok
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

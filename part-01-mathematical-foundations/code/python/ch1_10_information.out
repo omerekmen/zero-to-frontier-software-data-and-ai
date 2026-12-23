@@ -1,0 +1,55 @@
+1. Entropy in bits
+   fair coin                    H = 1.0000
+   coin with P(heads) = 0.9     H = 0.4690
+   coin with P(heads) = 0.99    H = 0.0808
+   fair die                     H = 2.5850
+   (1/2, 1/4, 1/8, 1/8)         H = 1.7500
+   uniform over 256 bytes       H = 8.0000
+   Huffman code for (1/2, 1/4, 1/8, 1/8): lengths [1, 2, 3, 3], average 1.7500 bits
+
+2. 200,000 i.i.d. symbols from an 8-symbol Zipf distribution, one symbol per byte
+   entropy H(p)                        2.6197 bits/symbol
+   Huffman code, expected length       2.6816   (lengths [2, 2, 3, 3, 4, 4, 4, 4])
+   Huffman code, measured on the data  2.6806
+   zlib level 9                        3.1386
+   bz2 level 9                         2.9884
+   lzma preset 9                       2.8323
+   (uncompressed: 8 bits/symbol; a fixed-length code needs log2(8) = 3)
+
+3. 200,000 symbols from a 4-state Markov chain
+   marginal entropy H(pi)              1.7545 bits/symbol   (stationary pi = [0.4841, 0.2158, 0.2213, 0.0788])
+   entropy rate sum_i pi_i H(P_i)      0.8309
+   order-0 Huffman (ignores memory)    1.8190
+   order-1 Huffman (one code per previous symbol) 1.2434
+   zlib level 9                        1.1110
+   bz2 level 9                         1.0925
+   lzma preset 9                       1.0453
+
+4. Coding Zipf data with a code designed for the wrong distribution q
+   q = p (the truth)    H(p,q) = 2.6197   KL(p||q) = 0.0000   Huffman code for q on the data: 2.6806 bits/symbol
+   q uniform            H(p,q) = 3.0000   KL(p||q) = 0.3803   Huffman code for q on the data: 3.0000 bits/symbol
+   q = p reversed       H(p,q) = 3.8903   KL(p||q) = 1.2706   Huffman code for q on the data: 3.6691 bits/symbol
+   asymmetry: KL(p||uniform) = 0.3803, KL(uniform||p) = 0.3549
+
+5. Softmax regression, 5 features, 3 classes, 5,000 training and 100,000 test points (nats)
+   training cross-entropy                       0.5420
+   test cross-entropy                           0.5384   (standard error 0.0022)
+   H(Y|X) under the true model (the floor)      0.5382
+   mean KL(true || model) on the test set       0.0010   (floor + KL = 0.5392)
+   true model's cross-entropy on the test labels 0.5372
+   test accuracy 0.7717; in bits the test loss is 0.7767
+
+6. Mutual information of a bivariate Gaussian with correlation rho (nats)
+   rho    true I    samples   histogram (20 bins)   k-NN (scikit-learn, k = 3)
+   0.0    0.0000       200                0.6561       0.0031
+   0.0    0.0000    20,000                0.0081       0.0072
+   0.5    0.1438       200                0.7101       0.1860
+   0.5    0.1438    20,000                0.1487       0.1471
+   0.9    0.8304       200                1.1257       0.8811
+   0.9    0.8304    20,000                0.7844       0.8330
+
+7. Maximum entropy on the faces 1..6 subject to mean 4.5
+   p = [0.0544, 0.0788, 0.1142, 0.1654, 0.2398, 0.3475], lambda = 0.3710, H = 2.3279 bits, mean 4.5000
+   another distribution with mean 4.5, [0, 0, 0, 0.5, 0.5, 0]: H = 1.0000 bits
+   another distribution with mean 4.5, [0, 0, 0.25, 0.25, 0.25, 0.25]: H = 2.0000 bits
+   another distribution with mean 4.5, [0.1, 0.1, 0, 0.1, 0.4, 0.3]: H = 2.0464 bits

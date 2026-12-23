@@ -1,0 +1,36 @@
+identity                                     relative error vs central differences
+  grad a^T x = a                             4.0e-11
+  grad x^T A x = (A + A^T) x                 4.9e-11
+  grad ||x||^2 = 2x                          2.5e-11
+  grad ||Mx - b||^2 = 2 M^T (Mx - b)         2.2e-10
+  grad_X tr(BX) = B^T                        5.7e-11
+  grad_X tr(X^T A X) = (A + A^T) X           1.9e-10
+  grad_X ||X||_F^2 = 2X                      2.0e-10
+  grad_X log det X = X^-T (X SPD)            1.6e-09
+  grad_X tr(B X^-1) = -X^-T B^T X^-T         5.0e-10
+  grad_W ||D W - Y||_F^2 = 2 D^T (D W - Y)   1.0e-10
+
+least squares gradient at solution: 3.5e-15; ridge: 2.9e-15
+
+softmax([2.  1.  0.1]) = [0.659  0.2424 0.0986]
+Jacobian diag(p) - p p^T =
+ [[ 0.2247 -0.1598 -0.065 ]
+ [-0.1598  0.1837 -0.0239]
+ [-0.065  -0.0239  0.0889]] 
+relative error vs numeric 1.2e-10
+cross-entropy gradient p - onehot(y) = [-0.341   0.2424  0.0986], error 1.2e-10
+
+linear layer Y = XW + b, upstream gradient G:
+  dW = X^T G   error 6.7e-11
+  dX = G W^T   error 9.8e-11
+  db = sum(G)  error 3.2e-10
+
+attention O = softmax(Q K^T / sqrt(d)) V:
+  dQ error 2.3e-10
+  dK error 8.2e-10
+  dV error 9.4e-11
+
+Gaussian MLE: |gradient of -log-likelihood| at the sample covariance = 4.1e-06; at 1.1 x sample covariance = 36.3
+implicit derivative dx/dt = -(A + tI)^-1 x: error vs numeric 2.4e-11
+
+linear layer 4096x1024 @ 1024x1024 in float32: forward 46.3 ms, backward (dW and dX) 93.5 ms, ratio 2.02

@@ -1,0 +1,6 @@
+n = 512, one thread, best of 3 runs
+i-j-k order:   356.4 ms  (0.75 GFLOP/s)
+i-k-j order:    35.9 ms  (7.47 GFLOP/s)
+speed-up from loop order alone: 9.9x
+max |difference| between results: 0.0e0
+checksum (sum of entries): 159.554191

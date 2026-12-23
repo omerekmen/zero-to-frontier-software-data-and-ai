@@ -1,0 +1,60 @@
+1. Rosenbrock from (-1.2, 1): updates until f < 1e-10, best setting of a small grid
+   method              best setting                   updates   gradients   time
+   gradient descent    lr 1.5e-3                        17719       17720     0.21 ms
+   heavy-ball momentum lr 2e-4, momentum 0.99            2142        2143     0.03 ms
+   Nesterov momentum   lr 2e-4, momentum 0.99            1543        1544     0.02 ms
+   Adam                lr 0.3                             941         942     0.05 ms
+   L-BFGS              memory 10, Armijo line search       46          56     0.01 ms
+   (L-BFGS ends at f = 5.1e-22, x = (1.0000000000, 1.0000000000))
+
+2. L-BFGS (memory 10) on the extended Rosenbrock function as the dimension grows
+   (n/2 independent 2-D copies, each started near (-1.2, 1) with random jitter; stop at |grad f| < 1e-6)
+   dimension    iterations   gradients   final f     time         memory for the pairs
+         100           177         204   6.6e-14         0.3 ms       0.02 MiB
+       10000           521         583   1.8e-15       108.3 ms       1.53 MiB
+      100000           698         771   2.0e-14      2124.0 ms      15.26 MiB
+1. Rosenbrock from (-1.2, 1): updates until f < 1e-10, best setting of a small grid
+   method              best setting                   updates   gradients   time
+   gradient descent    lr 1.5e-3                        17719       17720     0.23 ms
+   heavy-ball momentum lr 2e-4, momentum 0.99            2142        2143     0.03 ms
+   Nesterov momentum   lr 2e-4, momentum 0.99            1543        1544     0.02 ms
+   Adam                lr 0.3                             941         942     0.06 ms
+   L-BFGS              memory 10, Armijo line search       46          56     0.01 ms
+   (L-BFGS ends at f = 5.1e-22, x = (1.0000000000, 1.0000000000))
+
+2. L-BFGS (memory 10) on the extended Rosenbrock function as the dimension grows
+   (n/2 independent 2-D copies, each started near (-1.2, 1) with random jitter; stop at |grad f| < 1e-6)
+   dimension    iterations   gradients   final f     time         memory for the pairs
+         100           177         204   6.6e-14         0.3 ms       0.02 MiB
+       10000           521         583   1.8e-15       111.9 ms       1.53 MiB
+      100000           698         771   2.0e-14      2068.5 ms      15.26 MiB
+1. Rosenbrock from (-1.2, 1): updates until f < 1e-10, best setting of a small grid
+   method              best setting                   updates   gradients   time
+   gradient descent    lr 1.5e-3                        17719       17720     0.28 ms
+   heavy-ball momentum lr 2e-4, momentum 0.99            2142        2143     0.03 ms
+   Nesterov momentum   lr 2e-4, momentum 0.99            1543        1544     0.02 ms
+   Adam                lr 0.3                             941         942     0.06 ms
+   L-BFGS              memory 10, Armijo line search       46          56     0.02 ms
+   (L-BFGS ends at f = 5.1e-22, x = (1.0000000000, 1.0000000000))
+
+2. L-BFGS (memory 10) on the extended Rosenbrock function as the dimension grows
+   (n/2 independent 2-D copies, each started near (-1.2, 1) with random jitter; stop at |grad f| < 1e-6)
+   dimension    iterations   gradients   final f     time         memory for the pairs
+         100           177         204   6.6e-14         0.3 ms       0.02 MiB
+       10000           521         583   1.8e-15       112.7 ms       1.53 MiB
+      100000           698         771   2.0e-14      1867.3 ms      15.26 MiB
+1. Rosenbrock from (-1.2, 1): updates until f < 1e-10, best setting of a small grid
+   method              best setting                   updates   gradients   time
+   gradient descent    lr 1.5e-3                        17719       17720     0.23 ms
+   heavy-ball momentum lr 2e-4, momentum 0.99            2142        2143     0.03 ms
+   Nesterov momentum   lr 2e-4, momentum 0.99            1543        1544     0.03 ms
+   Adam                lr 0.3                             941         942     0.06 ms
+   L-BFGS              memory 10, Armijo line search       46          56     0.01 ms
+   (L-BFGS ends at f = 5.1e-22, x = (1.0000000000, 1.0000000000))
+
+2. L-BFGS (memory 10) on the extended Rosenbrock function as the dimension grows
+   (n/2 independent 2-D copies, each started near (-1.2, 1) with random jitter; stop at |grad f| < 1e-6)
+   dimension    iterations   gradients   final f     time         memory for the pairs
+         100           177         204   6.6e-14         0.3 ms       0.02 MiB
+       10000           521         583   1.8e-15       111.0 ms       1.53 MiB
+      100000           698         771   2.0e-14      1793.7 ms      15.26 MiB

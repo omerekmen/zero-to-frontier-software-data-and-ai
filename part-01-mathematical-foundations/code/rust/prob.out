@@ -1,0 +1,16 @@
+xoshiro256**: 0.97 ns per 64-bit word
+
+Zipf vocabulary of 100000 words, 10000000 draws each:
+  binary search: setup   0.45 ms,  26.4 ns per draw
+  alias method:  setup   1.58 ms,   8.9 ns per draw
+  rank   exact p    binary search   alias
+      1   0.082712   0.082651        0.082678
+      2   0.041356   0.041257        0.041291
+      3   0.027571   0.027540        0.027554
+    100   0.000827   0.000821        0.000846
+  10000   0.000008   0.000008        0.000008
+
+variance of 1e9 + Uniform(0, 1), 1000000 values (exact 1/12 = 0.083333):
+  naive E[x^2] - E[x]^2:      -61312.000000
+  Welford, one pass:          0.083486
+  Welford, 4 chunks merged:   0.083486

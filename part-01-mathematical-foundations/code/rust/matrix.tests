@@ -1,0 +1,8 @@
+test tests::both_loop_orders_agree_and_multiply_is_associative ... ok
+test tests::dot_and_norm ... ok
+test tests::identity_and_transpose_rules ... ok
+test tests::product_matches_hand_computation ... ok
+test tests::shape_errors_are_reported ... ok
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

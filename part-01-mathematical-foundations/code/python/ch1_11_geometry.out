@@ -1,0 +1,57 @@
+1. Unit ball in d dimensions
+   d      volume of the ball   share of the cube [-1, 1]^d   Monte Carlo (10^6 points)   share of the ball within 1% of its surface
+     2           3.1416e+00                    7.8540e-01                     0.78445       0.0199
+     3           4.1888e+00                    5.2360e-01                     0.52440       0.0297
+     5           5.2638e+00                    1.6449e-01                     0.16387       0.0490
+    10           2.5502e+00                    2.4904e-03                     0.00249       0.0956
+    20           2.5807e-02                    2.4611e-08                                   0.1821
+    50           1.7302e-13                    1.5367e-28                                   0.3950
+   100           2.3682e-40                    1.8682e-70                                   0.6340
+
+2. Norm of a standard Gaussian vector, 10,000 samples per dimension
+   d        sqrt(d)    mean norm    std of norm   relative spread std/mean
+        1      1.00        0.800        0.6089       0.7615
+       10      3.16        3.093        0.7031       0.2273
+      100     10.00        9.980        0.7024       0.0704
+    1,000     31.62       31.615        0.6962       0.0220
+   10,000    100.00      100.005        0.7147       0.0071
+
+3. Cosine between two independent random Gaussian vectors, 20,000 pairs
+   d        mean cos    std of cos   1/sqrt(d)   share with |cos| > 0.1
+       10     -0.0028       0.3163      0.3162       0.7701
+      100      0.0005       0.1005      0.1000       0.3234
+    1,000     -0.0003       0.0317      0.0316       0.0015
+   10,000     -0.0001       0.0100      0.0100       0.0000
+   5,000 random unit vectors in 1,000 dimensions: largest |cos| over all 12,497,500 pairs = 0.1720
+
+4. 1,000 uniform points in [0, 1]^d, 20 random queries: relative contrast (max - min) / min distance
+   d       contrast    nearest / farthest distance
+       1   15951.947        0.001
+       2      77.603        0.019
+       5       7.500        0.125
+      10       3.116        0.253
+      20       1.358        0.426
+      50       0.696        0.591
+     100       0.452        0.690
+     200       0.289        0.776
+     500       0.170        0.855
+   1,000       0.119        0.894
+
+5. 1-nearest-neighbour accuracy, 2 informative coordinates plus irrelevant Gaussian ones
+   irrelevant dims   test accuracy (1,000 training, 1,000 test points)
+                 0   0.973
+                 2   0.974
+                10   0.954
+                50   0.934
+               200   0.815
+             1,000   0.692
+
+6. Random projection of 200 points from 10,000 dimensions (19,900 pairs): relative error of squared distances
+   k       Gaussian: max   mean      sparse (+-1, 2/3 zeros): max   mean    JL bound on k for that max error
+      50            1.0704   0.1544                           0.9798   0.1661            nan
+     100            0.6730   0.1143                           0.6657   0.1116            170
+     200            0.4073   0.0756                           0.3931   0.0849            351
+     500            0.2493   0.0500                           0.3084   0.0536            819
+   1,000            0.1702   0.0365                           0.1809   0.0364          1,652
+   2,000            0.1258   0.0254                           0.1341   0.0252          2,926
+   projecting the 200 points to k = 500 takes 77.1 ms; the bound for max error 0.1 is k >= 4,542

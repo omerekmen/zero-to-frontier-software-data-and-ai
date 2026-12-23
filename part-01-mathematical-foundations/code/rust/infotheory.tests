@@ -1,0 +1,8 @@
+test tests::arithmetic_coding_round_trips_and_meets_the_ideal_length ... ok
+test tests::entropy_cross_entropy_and_kl_agree_with_hand_values ... ok
+test tests::huffman_lengths_are_optimal_for_dyadic_counts_and_satisfy_kraft ... ok
+test tests::huffman_round_trip ... ok
+test tests::single_symbol_and_byte_alphabets_work ... ok
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

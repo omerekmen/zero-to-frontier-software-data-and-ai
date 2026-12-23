@@ -1,0 +1,10 @@
+digits covariance (64, 64): top 3 eigenvalues in 0.7 ms
+  lambda_1 = 179.006930  (234 iterations)
+  lambda_2 = 163.717747  (153 iterations)
+  lambda_3 = 141.788439  (65 iterations)
+built a 1000x1000 Gram matrix in 23 ms
+top 3 eigenvalues of the Gram matrix in 2373 ms:
+  lambda_1 = 142.9061  (2672 iterations)
+  lambda_2 = 142.1283  (272 iterations)
+  lambda_3 = 134.4683  (830 iterations)
+gap ratios: lambda2/lambda1 = 0.9946, lambda3/lambda2 = 0.9461

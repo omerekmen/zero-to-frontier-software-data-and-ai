@@ -1,0 +1,55 @@
+1. 10,000 lognormal 'incomes'
+   mean 49,351, median 36,160, standard deviation 46,399
+   deciles 10/25/50/75/90%: 13,226, 21,100, 36,160, 61,239, 99,534
+   one value multiplied by 100: mean 57,193, median 36,160
+
+2. Estimating sigma^2 = 1 from n = 5 normal draws, 200,000 repetitions
+   divide by n      mean 0.7994 (bias -0.2006, exact -0.2000), MSE 0.3605 (exact 0.3600)
+   divide by n - 1  mean 0.9993 (bias -0.0007, exact +0.0000), MSE 0.5005 (exact 0.5000)
+
+3. Maximum likelihood, 7 heads in 10 flips: argmax over a grid 0.70 (closed form 0.70)
+   95% likelihood-ratio interval [0.40, 0.91]
+   Gaussian, 500 draws: numerical MLE mu 3.0666, sigma 1.9461; closed form mean 3.0666, sqrt(mean squared deviation) 1.9461
+   Laplace, 501 draws: MLE of the location 1.0495 = sample median 1.0495
+
+4. Coverage of the 95% t-interval for the mean, 20,000 repetitions
+   normal data, n = 20        coverage 0.9487
+   exponential data, n = 20   coverage 0.9194
+   exponential data, n = 200  coverage 0.9466
+   100 intervals for the chart: 95 cover the true mean 5; misses at 0, 22, 24, 27, 61
+
+5. A/B test, true rates 10% vs 11%, 5,000 users per arm: observed 0.0962 vs 0.1106, z = 2.365, p = 0.0180
+   users per arm   power (formula)   power (5,000 simulated experiments)
+           2,000             0.177   0.178
+           5,000             0.371   0.367
+          10,000             0.636   0.647
+          15,000             0.807   0.805
+          20,000             0.904   0.897
+          30,000             0.979   0.979
+          40,000             0.996   0.998
+   users per arm for 80% power: 14,751
+
+6. 900 true nulls and 100 real effects, level 0.05
+   no correction        126 discoveries,  43 false, false discovery proportion 0.341, real effects found 83
+   Bonferroni            18 discoveries,   0 false, false discovery proportion 0.000, real effects found 18
+   Benjamini-Hochberg    57 discoveries,   2 false, false discovery proportion 0.035, real effects found 55
+
+7. Two groups of 12 skewed values, true shift 0.8: observed difference 0.445
+   permutation test p = 0.2650; Welch t-test p = 0.2587
+
+8. Bootstrap, median of 200 lognormal values: estimate 38,137, 95% percentile interval [33,267, 47,785], true median 36,316
+   coverage of the bootstrap interval over 500 repetitions: 0.956
+
+9. Bayes: prior Beta(2, 2), data 7/10 -> posterior Beta(9, 5)
+   posterior mean 0.6429, mode 0.6667, 95% credible interval [0.3857, 0.8614]
+   posterior predictive P(next flip is heads) = 0.6429
+
+10. Same A/B data, uniform priors: P(rate B > rate A | data) = 0.9909; expected lift 0.0144
+
+11. Bernoulli(0.3), n = 50: variance of the MLE 0.004216, Cramer-Rao bound p(1 - p)/n = 0.004200
+    Exponential rate 2.0, n = 100: MLE mean 2.0201, sd 0.2029 vs asymptotic lambda/sqrt(n) = 0.2000, skewness of the standardized MLE 0.393
+
+12. MAP with prior N(0, 0.5 I) and noise variance 1.0 vs ridge with lambda = 2.0: max difference 1.4e-07
+
+13. Metropolis-Hastings on Beta(9, 5) known only up to a constant: acceptance 0.666
+    chain mean 0.6411, sd 0.1236; exact 0.6429, 0.1237

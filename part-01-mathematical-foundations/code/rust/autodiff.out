@@ -1,0 +1,13 @@
+log(x1) + x1*x2 - sin(x2) at (2, 5): f = 11.6521, gradient (5.500000, 1.716338), 7 tape entries
+
+Rosenbrock, n = 1000: max |reverse - forward| = 2.8e-14
+  plain evaluation        1.05 us
+  reverse gradient        64.1 us  (61.2 x plain)
+  forward gradient      2007.2 us  (1915 x plain)
+
+gradient descent on 2-D Rosenbrock, learning rate 0.001:
+  step      0: x = (-1.2000, 1.0000), f = 2.42e1
+  step  10000: x = (0.9924, 0.9847), f = 5.85e-5
+  step  20000: x = (0.9999, 0.9997), f = 1.94e-8
+  step  30000: x = (1.0000, 1.0000), f = 6.57e-12
+  step  40000: x = (1.0000, 1.0000), f = 2.23e-15

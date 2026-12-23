@@ -1,0 +1,22 @@
+1. Attention over 128 keys with N(0, 1) query and key entries, 1,000 queries
+   d_k     std of q.k   unscaled: entropy (bits), top weight   scaled by 1/sqrt(d_k): entropy, top weight
+      16         3.95                      2.426        0.518                              6.322        0.066
+      64         8.03                      0.957        0.769                              6.288        0.070
+     256        15.98                      0.413        0.890                              6.301        0.068
+   1,024        32.16                      0.192        0.947                              6.292        0.069
+   (uniform attention over 128 keys: 7.000 bits)
+
+2. SimHash with 256 random hyperplanes in 128 dimensions, 2,000 pairs per angle
+   true angle   mean estimate   std of estimate
+           10            9.93              2.57
+           45           44.97              4.75
+           90           90.14              5.78
+          135          135.22              4.87
+
+3. 100,000 unit vectors in 128 dimensions, 500 queries near known points; 64-bit SimHash codes
+   exact search: 102 ms for all queries (recall 1 by definition)
+   memory: vectors 48.8 MiB, codes 0.76 MiB
+   short list   share of database scored exactly   recall@1   time
+          100                              0.10%      0.592     440 ms
+        1,000                              1.00%      0.846     517 ms
+        5,000                              5.00%      0.964     829 ms

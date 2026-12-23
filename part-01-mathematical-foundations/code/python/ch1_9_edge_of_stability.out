@@ -1,0 +1,5 @@
+network [10, 64, 64, 64, 1], 8,896 parameters, 500 points; full-batch gradient descent for 4,000 steps
+   step size   2/step   sharpness at start   peak (step)    mean over last 1,000 steps   final loss   steps where the loss rose
+        0.02      100                 5.27   25.72 (4,000)                        22.61      0.04580                           0
+        0.05       40                 5.26   44.45 (2,750)                        40.22      0.00901                         358
+        0.10       20                 5.27   24.05 (  750)                        20.08      0.00277                       1,226

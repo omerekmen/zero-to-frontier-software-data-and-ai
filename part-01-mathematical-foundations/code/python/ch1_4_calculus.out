@@ -1,0 +1,69 @@
+slope of x^2 between 3 and 3+h:
+  h = 0.1    -> 6.1000
+  h = 0.01   -> 6.0100
+  h = 0.001  -> 6.0010
+
+d/dz sigmoid  = 1/(4*cosh(z/2)**2) | equals sigma(1 - sigma): True
+d/dz tanh     = cosh(z)**(-2)
+d/dz softplus = exp(z)/(exp(z) + 1) (the sigmoid)
+d/dz log-loss = (-y + (1 - y)*exp(z))/(exp(z) + 1) (that is, sigma(z) - y)
+dL/dw for L = (sigma(wx + b) - y)^2 at w=2, b=-1, x=1, y=1: -0.105754
+
+   h        forward error   central error
+  1e-1    1.41e-01        4.53e-03
+  1e-2    1.36e-02        4.53e-05
+  1e-3    1.36e-03        4.53e-07
+  1e-4    1.36e-04        4.53e-09
+  1e-5    1.36e-05        5.86e-11
+  1e-6    1.36e-06        1.63e-10
+  1e-7    1.40e-07        5.86e-11
+  1e-8    6.60e-09        6.60e-09
+  1e-9    2.15e-07        6.60e-09
+  1e-10   1.55e-06        6.73e-07
+  1e-11   3.26e-05        1.04e-05
+  1e-12   4.32e-04        2.10e-04
+  1e-13   4.56e-04        4.56e-04
+  1e-14   9.34e-03        9.34e-03
+  1e-15   3.90e-01        1.68e-01
+best h: forward 1e-8 (error 6.6e-09), central 1e-5 (error 5.9e-11)
+
+learning rate 0.1: w after each of 6 steps [0.6, 1.08, 1.464, 1.7712, 2.017, 2.2136]
+learning rate 0.9: w after each of 6 steps [5.4, 1.08, 4.536, 1.7712, 3.983, 2.2136]
+learning rate 1.1: w after each of 6 steps [6.6, -1.32, 8.184, -3.2208, 10.465, -5.958]
+
+Newton on x^2 - 2 = 0:
+  step 1: 1.500000000000000  error 8.6e-02
+  step 2: 1.416666666666667  error 2.5e-03
+  step 3: 1.414215686274510  error 2.1e-06
+  step 4: 1.414213562374690  error 1.6e-12
+  step 5: 1.414213562373095  error 0.0e+00
+
+Taylor polynomials of exp at 0, evaluated at 0.5:
+  order 0: 1.000000  error 6.5e-01
+  order 1: 1.500000  error 1.5e-01
+  order 2: 1.625000  error 2.4e-02
+  order 3: 1.645833  error 2.9e-03
+  order 4: 1.648438  error 2.8e-04
+  order 5: 1.648698  error 2.3e-05
+log(1 + 0.1) = 0.095310; x - x^2/2 = 0.095000
+
+integral of x^2 on [0, 1] (exact 1/3):
+  n = 10    left Riemann sum 0.285000   trapezoid 0.335000
+  n = 100   left Riemann sum 0.328350   trapezoid 0.333350
+  n = 1000  left Riemann sum 0.332834   trapezoid 0.333334
+Gaussian integral: quad 1.7724538509, sqrt(pi) 1.7724538509
+Monte Carlo E[X^2] for X ~ N(0,1) with 100,000 samples: 1.0003 (exact 1)
+
+gradient of x^2 + 3y^2 at (1, 1): numeric [2. 6.], exact [2, 6]
+directional derivative along (1,1)/sqrt2: 5.6569; steepest rate = |gradient| = 6.3246
+
+gradient check, logistic loss: relative error 3.0e-11
+
+max of sigmoid'(z) = 0.2500; product over 10 layers <= 9.5e-07
+log sigmoid(-800): naive -inf, stable -800.0
+
+tangent chart: 31 points of x^2 on [-0.5, 2.5]; tangent slope at 1 is 2; secant slopes from 1 to 2 and to 1.5: [3.0, 2.5]
+
+worked example: p = [0.2689 0.7311 0.9526], p - y = [ 0.2689 -0.2689 -0.0474]
+  dL/dw = -0.121264, dL/db = -0.015809; numeric [-0.121264 -0.015809]
+  loss 0.2250 -> 0.2112 after one step with learning rate 1 (w = 2.1213, b = -0.9842)

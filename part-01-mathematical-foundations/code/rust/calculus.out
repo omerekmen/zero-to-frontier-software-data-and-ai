@@ -1,0 +1,17 @@
+central difference of exp at 1, error against e
+  h        f64 error   f32 error
+  1e-1    4.53e-3    4.53e-3
+  1e-2    4.53e-5    3.58e-5
+  1e-3    4.53e-7    4.74e-5
+  1e-4    4.53e-9    8.82e-4
+  1e-5    5.86e-11    1.16e-2
+  1e-6    1.63e-10    9.57e-2
+  1e-7    5.86e-11    8.58e-1
+  1e-8    6.60e-9    2.72e0
+  1e-9    6.60e-9    2.72e0
+best h: f64 1e-5 (5.9e-11), f32 1e-2 (3.6e-5)
+theory, h ~ cbrt(eps): f64 6.1e-6, f32 4.9e-3
+
+gradient check, logistic loss: relative error 1.3e-11
+Simpson, integral of exp(-x^2) on [-8, 8]: 1.772453850906 (sqrt(pi) = 1.772453850906)
+Newton, sqrt(2) = 1.414213562373095 in 6 steps

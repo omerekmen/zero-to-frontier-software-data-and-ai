@@ -1,0 +1,46 @@
+1. f(x) = 1/2 x^T A x with eigenvalues 1 and kappa: iterations until f falls below 1e-10 f(x0)
+   kappa   GD (eta = 2/(L+mu))   heavy ball   Nesterov   theory GD   theory accelerated
+       10                    58           23         34          57                   18
+      100                   576           83        112         576                   57
+    1,000                 5,757          282        327       5,756                  182
+   10,000                57,565          953        919      57,565                  576
+   (paths for kappa = 10 written to ch1_9_paths.csv)
+
+2. L2-regularized logistic regression, n = 2000, d = 20: iterations until f - f* < 1e-10
+   condition number of the Hessian at the optimum: 30
+   gradient descent (1/L)      992 iterations,     97.4 ms
+   Nesterov momentum           168 iterations,     17.0 ms
+   Newton's method               7 iterations,      2.4 ms
+   L-BFGS (SciPy)               31 iterations,      5.7 ms
+   L-BFGS final gap 1.1e-16
+
+3. SGD on the same problem, 20 epochs (same number of gradient evaluations per row)
+   batch   step size        updates   f - f*      test accuracy
+       1   0.05 constant     40,000   1.97e-02    0.8850
+       1   0.05 decaying     40,000   6.80e-04    0.8900
+      10   0.50 constant      4,000   2.44e-02    0.8780
+      10   0.50 decaying      4,000   1.31e-03    0.8890
+     100   2.00 constant        400   8.93e-03    0.8830
+   2,000   2.00 constant         20   1.82e-02    0.8875
+   (optimal model's test accuracy 0.8915)
+
+4. Five features divided by 100: loss gap after 2,000 steps, best of several step sizes
+   condition number of X^T X / n: original 16, rescaled 145,389
+   gradient descent: best step 3.0, gap 1.07e-01
+   Adam:             best step 0.3, gap 3.08e-09
+
+5. Minimum-variance weights, 5 assets, weights summing to 1
+   equality only (Lagrange): x = [-0.0639  0.3848  0.4652  0.141   0.0729], multiplier 1.0103, stationarity residual 4.4e-16
+   with x >= 0 (projected gradient): x = [0.     0.3252 0.4193 0.1352 0.1203]
+   KKT check: gradient on the support [1.0211 1.0211 1.0211 1.0211] (all equal to the multiplier 1.0211), off the support [1.1895] (all >= it)
+   SLSQP reference: max difference 1.0e-10
+
+6. Underdetermined least squares, 20 equations, 100 unknowns; minimum-norm solution has norm 0.5217
+   GD from zero            residual 2.8e-17, norm 0.5217, distance to the minimum-norm solution 1.2e-15
+   GD from a random start  residual 1.2e-15, norm 9.2688, distance to the minimum-norm solution 9.3e+00
+   separable data, unregularized logistic loss: angle between GD's w and the max-margin direction
+   after      10 steps: |w| =    2.13, angle 2.072 degrees
+   after     100 steps: |w| =    5.18, angle 1.025 degrees
+   after   1,000 steps: |w| =    9.41, angle 1.067 degrees
+   after  10,000 steps: |w| =   14.65, angle 0.756 degrees
+   after 100,000 steps: |w| =   20.71, angle 0.520 degrees

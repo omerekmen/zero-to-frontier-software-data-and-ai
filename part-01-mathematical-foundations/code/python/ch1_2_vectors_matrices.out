@@ -1,0 +1,44 @@
+u + v = [4. 6.] | 2u = [6. 8.] | u . v = 11.0
+norms of u: L1 = 7.0 L2 = 5.0 Linf = 4.0
+cos(angle) = 0.9839, angle = 10.30 degrees
+cosine(a, b) = 0.9258 | cosine(a, c) = 0.0000
+Cauchy-Schwarz: largest |x.y| / (|x||y|) over 100,000 pairs = 0.5987
+projection of v onto u = [1.32 1.76] | residual . u = 0.0
+
+A @ x = [4. 7.] | row view: [4. 7.] | column view: [4. 7.]
+AB =
+ [[ 1. -2.]
+ [ 3. -1.]] 
+BA =
+ [[-1. -3.]
+ [ 2.  1.]]
+(AB)^T == B^T A^T: True
+
+det(A) = 5.0 | inverse of A =
+ [[ 0.6 -0.2]
+ [-0.2  0.4]]
+solve A z = b: [1. 3.]
+unit square corners mapped by A:
+ [[0. 0.]
+ [2. 1.]
+ [3. 4.]
+ [1. 3.]]
+
+rank(C) = 2
+C @ (1, 1, -1) = [0. 0. 0.]
+Hilbert 12x12: residual |Hz - b| solve = 6.0e-16, inv = 2.4e-01
+  error in z: solve = 4.5e-01, inv = 9.4e+00, condition number = 1.6e+16
+
+shapes: (3,) (3, 1) -> (y - y_hat) has shape (3, 3)
+wrong MSE (broadcast to 3x3): 0.75 | right MSE: 0.4167
+
+dot of 1e6: loop 181 ms, NumPy 0.74 ms, same answer: True
+100x100 matmul: loop 181 ms, NumPy 0.091 ms, max diff 2.1e-14
+
+predictions X w + b for a batch of 5: [-0.3321  2.0046 -3.5819 -4.4475  1.2939]
+
+X^T X =
+ [[3. 3.]
+ [3. 5.]] 
+X^T y = [ 8. 11.] | det(X^T X) = 6.0
+w = [1.1667 1.5   ] | residuals = [-0.1667  0.3333 -0.1667] | X^T residuals = [0. 0.]

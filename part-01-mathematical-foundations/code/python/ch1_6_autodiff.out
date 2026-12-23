@@ -1,0 +1,55 @@
+f(x1, x2) = log(x1) + x1*x2 - sin(x2) at (2.0, 5.0): f = 11.6521
+  exact gradient         (5.500000, 1.716338)
+  forward mode, 2 passes (5.500000, 1.716338)
+  reverse mode, 1 pass   (5.500000, 1.716338)
+  central differences    (5.500000, 1.716338)
+
+the tape (creation order), with each node's value and adjoint d f / d node:
+  v1 = input        value    2.0000   adjoint   5.5000
+  v2 = input        value    5.0000   adjoint   1.7163
+  v3 = log(v1)      value    0.6931   adjoint   1.0000
+  v4 = mul(v1, v2)  value   10.0000   adjoint   1.0000
+  v5 = add(v3, v4)  value   10.6931   adjoint   1.0000
+  v6 = sin(v2)      value   -0.9589   adjoint  -1.0000
+  v7 = sub(v5, v6)  value   11.6521   adjoint   1.0000
+
+f_k = f_(k-1) * sin(f_(k-1)), f_0 = x: size of the symbolic derivative vs the program
+  k   operations in the program   operations in d f_k / dx (SymPy)   tape entries
+  1                           2                                  4              3
+  2                           4                                 24              5
+  3                           6                                 88              7
+  4                           8                                272              9
+  5                          10                                768             11
+  6                          12                               2048             13
+
+f_many with n = 10: |reverse - forward| = 1.1e-16, |reverse - central differences| = 1.6e-10
+
+cost of a full gradient, as a multiple of one plain evaluation of f
+      n   plain (ms)   reverse / plain   forward / plain
+     10       0.002              31.9              49.2
+     30       0.006              32.2             137.1
+    100       0.019              23.8             489.9
+    300       0.054              27.0            1578.7
+   1000       0.171              30.4            5526.2
+
+training a 2-4-1 network on XOR with the reverse-mode engine (binary cross-entropy, lr 0.5)
+  step    0: loss 0.6712
+  step  200: loss 0.0379
+  step  400: loss 0.0149
+  step  600: loss 0.0092
+  step  800: loss 0.0066
+  step 1000: loss 0.0051
+  predictions: (0.0, 0.0) -> 0.001, (0.0, 1.0) -> 0.994, (1.0, 0.0) -> 0.994, (1.0, 1.0) -> 0.008
+  nodes on the tape for one loss evaluation: 400
+
+checkpointing a chain of 64 tanh layers, batch 1024, width 128 (one activation = 1.0 MiB)
+     k   stored at peak   measured peak (MiB)   layer evaluations   time (ms)   max |grad - reference|
+     1               65                  67.3                  64       167.5   0.0e+00
+     2               34                  38.4                  96       191.3   0.0e+00
+     4               20                  24.9                 112       170.6   0.0e+00
+     8               16                  21.9                 120       157.2   0.0e+00
+    16               20                  29.9                 124       158.2   0.0e+00
+    32               34                  45.9                 126       201.5   0.0e+00
+    64               65                  75.9                 127       230.7   0.0e+00
+
+d/dx where(x > 0, sqrt(x), 0) at x = [-1.  0.  4.]: naive [ nan  nan 0.25], with a safe input [0.   0.   0.25]

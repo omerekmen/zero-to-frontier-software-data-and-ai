@@ -1,0 +1,8 @@
+test tests::both_categorical_samplers_match_their_weights ... ok
+test tests::invalid_weights_are_rejected ... ok
+test tests::seeds_are_reproducible_and_forks_differ ... ok
+test tests::uniform_normal_exponential_poisson_moments ... ok
+test tests::welford_is_stable_and_merges_exactly ... ok
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

@@ -1,0 +1,7 @@
+A/A tests, 20,000 simulations, nominal level 0.05
+  analysed once, at the end:           false positive rate 0.051
+  stopped at the first of  5 looks:     false positive rate 0.142
+  stopped at the first of 10 looks:     false positive rate 0.196
+  stopped at the first of 20 looks:     false positive rate 0.252
+
+CUPED with a covariate correlated 0.7 with the metric: variance 0.992 -> 0.503 (predicted factor 1 - rho^2 = 0.51)

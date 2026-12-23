@@ -1,0 +1,14 @@
+1. Share of the cube [-1, 1]^d taken by the unit ball
+   d =     2: 10^-0.10
+   d =    10: 10^-2.60
+   d =   100: 10^-69.73
+   d =  1000: 10^-1186.54
+
+2. Random projections of 500 points from 10000 dimensions (124750 pairs; all distances in 787 ms)
+   map            k     nonzeros      project   distances   max error   mean error   JL bound for that max
+   Gaussian       128      1280000       463 ms        8 ms      0.6218       0.1019        220
+   sparse s=3     128       426470       218 ms        7 ms      0.6315       0.0976        216
+   sparse s=100   128        12721        28 ms        7 ms      0.6619       0.0994        204
+   Gaussian       512      5120000      4410 ms       34 ms      0.3132       0.0485        641
+   sparse s=3     512      1706187       803 ms       34 ms      0.2857       0.0505        753
+   sparse s=100   512        51227        51 ms       33 ms      0.2706       0.0498        829

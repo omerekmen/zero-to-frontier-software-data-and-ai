@@ -1,0 +1,6 @@
+A/B test, true rates 10% vs 11%, 5000 users per arm: observed 484 vs 550 conversions
+  z-test:            z = 2.168, p = 0.0302
+  bootstrap:         difference 0.0132, 95% interval [0.0012, 0.0252] (0.29 s for 10,000 resamples)
+  permutation test:  p = 0.0314 (0.16 s for 10,000 permutations)
+  Bayes:             posterior means 0.0970 and 0.1102, P(B > A | data) = 0.9850
+  Metropolis-Hastings for B: acceptance 0.461, chain mean 0.1102 (exact 0.1102)

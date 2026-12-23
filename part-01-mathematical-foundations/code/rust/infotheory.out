@@ -1,0 +1,7 @@
+10000000 symbols from the 4-state Markov chain of the Python layer (bits per symbol)
+   empirical order-0 entropy H(X)            1.7542
+   empirical order-1 entropy H(X_t | X_t-1)  0.8307
+   coder                       bits/symbol   encode       decode       (lengths)
+   Huffman, order 0                 1.8105   266.9 Msym/s   146.8 Msym/s   [1, 3, 2, 3]
+   arithmetic, adaptive order 0      1.7515    36.8 Msym/s    42.6 Msym/s   (ideal 1.7515; output exceeds it by 3.0 bits in total)
+   arithmetic, adaptive order 1      0.8313    47.4 Msym/s    50.0 Msym/s   (ideal 0.8313; output exceeds it by 5.4 bits in total)

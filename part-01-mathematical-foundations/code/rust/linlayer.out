@@ -1,0 +1,8 @@
+step   0: loss 1.0986
+step  50: loss 0.1692
+step 100: loss 0.1575
+step 150: loss 0.1538
+step 200: loss 0.1523
+step 250: loss 0.1515
+step 300: loss 0.1511
+training accuracy: 282/300 = 0.940

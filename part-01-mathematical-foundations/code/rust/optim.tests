@@ -1,0 +1,8 @@
+test tests::adam_first_step_has_length_lr_per_coordinate_and_adamw_decays ... ok
+test tests::backtracking_accepts_only_sufficient_decrease ... ok
+test tests::gradients_match_finite_differences ... ok
+test tests::heavy_ball_iteration_counts_match_the_python_layer ... ok
+test tests::lbfgs_solves_rosenbrock_and_logistic_regression ... ok
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

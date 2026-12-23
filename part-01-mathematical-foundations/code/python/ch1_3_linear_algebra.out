@@ -1,0 +1,64 @@
+eigenvalues of [[2,1],[1,2]]: [1. 3.]
+eigenvectors (columns):
+ [[-0.7071  0.7071]
+ [ 0.7071  0.7071]]
+trace = 4.0 = sum of eigenvalues 4.0 | det = 3.0 = product 3.0
+A^10 via eigenvalues:
+ [[29525. 29524.]
+ [29524. 29525.]] 
+matches matrix_power: True
+eigenvalues of a rotation: [0.+1.j 0.-1.j]
+
+Markov chain eigenvalues: [1.     0.7225 0.4775] | stationary distribution: [0.6207 0.2414 0.1379]
+P @ pi == pi: True | P^50 @ (1,0,0) = [0.6207 0.2414 0.1379]
+
+symmetric 5x5: Q^T Q = I: True | Q diag(lam) Q^T = S: True
+eigenvalues of M^T M (all >= 0): [0.112  0.2429 3.3676 6.6151 8.0793]
+
+SVD of [[3,0],[4,5]]: singular values [6.7082 2.2361] | squares [45.  5.] | eigenvalues of B^T B [45.  5.]
+U =
+ [[-0.3162 -0.9487]
+ [-0.9487  0.3162]] 
+V^T =
+ [[-0.7071 -0.7071]
+ [-0.7071  0.7071]] 
+U S V^T = B: True
+condition number sigma_max / sigma_min = 3.0 = 3.0
+ellipse half-axes = singular values: 6.7082 2.2361 (sampled on 49 points)
+
+min-norm solution of x1+x2+x3=3: [1. 1. 1.] norm 1.7321 | another solution (3,0,0) has norm 3.0
+
+digits: shape (1797, 64), rank of centred data 61
+variance explained by the first 5 components: [0.1489 0.1362 0.1179 0.0841 0.0578]
+  components needed for 50%: 5
+  components needed for 80%: 13
+  components needed for 90%: 21
+  components needed for 95%: 29
+  components needed for 99%: 41
+matches scikit-learn PCA: True
+  rank  2: ||X - X_k||_F^2 =    1543523.8, sum of discarded sigma^2 =    1543523.8
+  rank 10: ||X - X_k||_F^2 =     565183.4, sum of discarded sigma^2 =     565183.4
+  rank 21: ||X - X_k||_F^2 =     209000.0, sum of discarded sigma^2 =     209000.0
+  rank 40: ||X - X_k||_F^2 =      25471.0, sum of discarded sigma^2 =      25471.0
+cumulative ratio rows for the chart: 0.1489, 0.2851, 0.4030, 0.4871, 0.5450, 0.5941, 0.6373, 0.6739, 0.7074, 0.7382, 0.7620, 0.7847, 0.8029, 0.8206, 0.8353, 0.8494, 0.8626, 0.8751, 0.8852, 0.8943, 0.9032, 0.9112, 0.9188, 0.9261, 0.9330, 0.9390, 0.9447, 0.9499, 0.9548, 0.9591, 0.9628, 0.9664, 0.9697, 0.9730, 0.9761, 0.9790, 0.9816, 0.9839, 0.9861, 0.9882, 0.9901, 0.9917, 0.9932, 0.9946, 0.9958, 0.9968, 0.9978, 0.9986, 0.9991, 0.9995, 0.9998, 0.9998, 0.9999, 0.9999, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000
+
+power iteration step  10: lambda = 168.086447, angle to true eigenvector 5.75e+01 degrees
+power iteration step  50: lambda = 178.977188, angle to true eigenvector 2.53e+00 degrees
+power iteration step 100: lambda = 179.006926, angle to true eigenvector 2.91e-02 degrees
+power iteration step 200: lambda = 179.006930, angle to true eigenvector 3.31e-06 degrees
+eigh gives 179.006930; lambda correct to 1e-6 (relative) from step 79; ratio lambda2/lambda1 = 0.9146
+
+4000x2000 rank-20 plus noise: full SVD 2.05 s, our randomized SVD 0.069 s, scikit-learn 0.528 s
+top 5 singular values, full: [6366.6916 5996.7693 5833.9204 5569.4532 5084.8999]
+top 5 singular values, ours: [6366.6916 5996.7693 5833.9204 5569.4532 5084.8999]
+largest relative error in top 10: 1.2e-15
+gap 1: a perturbation of size 1e-4 turns the top eigenvector by 0.0057 degrees
+gap 0.001: a perturbation of size 1e-4 turns the top eigenvector by 5.6550 degrees
+
+noise only, n=2000, d=500: true covariance is I (all eigenvalues 1)
+sample eigenvalues range [0.2530, 2.2584]; Marchenko-Pastur edges [0.2500, 2.2500]
+histogram counts: [0, 0, 42, 52, 49, 50, 44, 40, 38, 33, 29, 29, 22, 21, 18, 16, 12, 4, 1, 0]
+Marchenko-Pastur expected counts: [0.0, 0.0, 40.5, 52.7, 51.3, 47.8, 44.0, 40.3, 36.8, 33.4, 30.3, 27.2, 24.2, 21.2, 18.1, 14.9, 11.2, 6.0, 0.0, 0.0]
+
+Rust example cross-check, top 3 eigenvalues of G G^T: [142.9061 142.1283 134.4683]
+full eigvalsh 57 ms; Lanczos (eigsh) top 3 [142.9061 142.1283 134.4683] in 24 ms using 69 matrix-vector products

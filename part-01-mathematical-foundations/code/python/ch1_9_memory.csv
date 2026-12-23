@@ -1,0 +1,9 @@
+configuration,gb_per_gpu
+fp32 SGD,60.00
+fp32 SGD + momentum,90.00
+fp32 Adam,120.00
+mixed-precision Adam,120.00
+mixed precision + 8-bit Adam states,75.00
+ZeRO stage 1: optimizer state split,31.41
+ZeRO stage 2: + gradients split,16.64
+ZeRO stage 3: + parameters split,1.88

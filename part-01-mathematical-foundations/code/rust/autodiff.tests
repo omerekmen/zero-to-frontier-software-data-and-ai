@@ -1,0 +1,8 @@
+test tests::example_gradient_both_modes ... ok
+test tests::reverse_matches_central_differences ... ok
+test tests::rosenbrock_matches_hand_derivation ... ok
+test tests::tape_records_one_node_per_operation ... ok
+test tests::unused_and_later_variables_have_zero_gradient ... ok
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

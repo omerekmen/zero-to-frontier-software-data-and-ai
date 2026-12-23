@@ -1,0 +1,10 @@
+test tests::bootstrap_interval_has_the_right_width ... ok
+test tests::gamma_and_beta_samplers_have_the_right_moments ... ok
+test tests::metropolis_recovers_a_beta_posterior ... ok
+test tests::normal_tail_matches_tables ... ok
+test tests::permutation_test_separates_null_from_shift ... ok
+test tests::quantiles_and_median ... ok
+test tests::z_test_matches_a_hand_calculation ... ok
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
