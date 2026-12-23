@@ -1,0 +1,26 @@
+Bayesian networks: every variable, given three others
+time net alarm       34 answers 0.0010 s   gap to Python 2e-16
+time net hailfinder  53 answers 0.0037 s   gap to Python 8e-17
+time net andes      220 answers 0.3814 s   gap to Python 2e-16
+time net pigs       438 answers 0.0083 s   gap to Python 0e0
+
+Hidden Markov models
+time fit 20 starts on 2,780 returns 0.71 s   best -3444.97, found 19 times
+time hmm  3 states, 1,000,000 steps: filter 0.064 s, smooth 0.089 s, path 0.047 s
+time hmm 10 states, 1,000,000 steps: filter 0.147 s, smooth 0.259 s, path 0.250 s
+
+Gaussian processes
+time fit 300 samples of concrete 0.29 s   evidence -170.528
+time gp  1000 rows, 1 threads 0.053 s
+time gp  1000 rows, 2 threads 0.032 s
+time gp  2000 rows, 1 threads 0.331 s
+time gp  2000 rows, 2 threads 0.176 s
+time gp  4000 rows, 1 threads 2.568 s
+time gp  4000 rows, 2 threads 1.495 s
+time gp  8000 rows, 1 threads 24.714 s
+time gp  8000 rows, 2 threads 13.296 s
+
+NUTS on the radon model: 4 chains of 1,000 draws
+time nuts 0.365 s   effective draws 1490, 4086 per second, R-hat 1.002
+14.8 gradients per draw, 0 paths broke off
+level 1.50, uranium 0.70, spread 0.15

@@ -1,0 +1,14 @@
+ex4 raw: 5 nearest ['apple', 'pear', 'pear', 'apple', 'pear']
+ex4 standardized: 5 nearest ['apple', 'apple', 'pear', 'apple', 'pear']
+ex5: spam 4/1125 = 0.00356, ham 9/1280 = 0.00703, P(spam) = 0.3358
+ex6: present adds 1.7918, absent adds -0.3054, w_j = 2.0971
+ex9: k >= 84.0
+ex10 constant 0.2: R* = 0.2000, R_1NN = 0.3200, bound 0.3200
+ex10 0.1 or 0.4: R* = 0.2500, R_1NN = 0.3300, bound 0.3750
+ex11: Var per coordinate 7/180, relative sd 1.1832 / sqrt(d)
+      d =   10: 0.3742
+      d =  100: 0.1183
+      d = 1000: 0.0374
+ex12: naive Bayes limit 0.3447, best linear rule 0.2635
+ex13: float32 102.4 GB, PQ 64 bytes 3.2 GB
+ex14: log-odds shift -2.1972

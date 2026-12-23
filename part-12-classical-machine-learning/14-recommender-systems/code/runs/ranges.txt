@@ -1,0 +1,51 @@
+== timings: 4 runs (run1, run2, run3, run4)
+Training on 5,378,619 ratings, two cores
+  neighbours, SciPy                               4.55..7.09 s
+  factors, k = 64, 8 sweeps, NumPy               29.80..32.23 s
+  factors, k = 64, 8 sweeps, LensKit             18.06..19.62 s
+  item regression, SciPy                         11.34..13.10 s
+  item regression, LensKit                       15.66..21.01 s
+  next books, SciPy                              19.24..24.42 s
+Lists of ten for all 53,040 readers, one after the other in blocks of 1,000
+  factors                                         3.11..4.98 s
+  item regression                                30.12..40.74 s
+One new reader with 100 books, k = 64
+  NumPy                                             42..49 µs
+
+== timings_implicit: 4 runs (run1, run2, run3, run4)
+Training on 5,378,619 ratings, two threads
+  factors, k = 64, conjugate gradients      5.35..7.23 s   NDCG 0.2083   hits 1.43   books shown  1,736
+  factors, k = 64, Cholesky                28.75..40.15 s   NDCG 0.2083   hits 1.43   books shown  1,722
+  neighbours                                1.69..2.85 s
+
+== recommend-rs: 4 runs (run1, run2, run3, run4)
+5976479 ratings read in 198.77..222.48ms
+a tenth hidden at random, 53062 readers, 2 threads
+  neighbours          fit 657.80..711.57ms   NDCG 0.2302
+  factors, k =  16    fit 1.62..1.73s      NDCG 0.1423
+  factors, k =  32    fit 3.50..4.44s      NDCG 0.1701
+  factors, k =  64    fit 9.18..10.86s     NDCG 0.2039
+  factors, k = 128    fit 28.15..32.37s     NDCG 0.2331
+one reader, one thread, k = 64
+  the vector of a new reader                20.1..27.5µs 
+  the ten best of 10,000, one by one        106.7..178.6µs
+  the ten best of 10,000, 64 at a time      62.3..116.1µs 
+one reader, one thread, the ten best of 1000000 books
+  exactly, one reader after the other       18.06..25.10ms
+  exactly, 100 readers at once              2.09..2.77ms 
+  one byte per number, then the best 10     11.07..18.14ms   87.3% found
+  one byte per number, then the best 20     11.55..22.02ms   99.8% found
+  one byte per number, then the best 50     12.51..20.72ms   100.0% found
+
+== recommend-ext: 4 runs (run1, run2, run3, run4)
+a tenth hidden at random, 53062 readers, 2 threads, k = 64, 8 sweeps
+  recommend-rs, factors          7.99..9.77s      NDCG 0.2039
+  discorec, one thread           27.26..29.64s     NDCG 0.2048
+hnsw_rs, 200000 books: index built in 32.9..38.1s
+  exactly, one after the other   1.8..2.4ms    per reader
+  index, effort  20              46.2..64.0µs   per reader   57.3..60.5% found
+  index, effort  50              66.7..95.4µs   per reader   73.5..76.5% found
+  index, effort 100              109.3..137.8µs  per reader   82.2..83.6% found
+  index, effort 200              196.0..231.3µs  per reader   89.0..90.5% found
+  index, effort 400              376.9..458.1µs  per reader   94.2..95.4% found
+

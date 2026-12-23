@@ -1,0 +1,6 @@
+                          neighbours kept   new pictures: 10 nearest name the kind
+   50 components                    1.000             0.858
+   PCA, 2 of them                   0.020             0.529
+   t-SNE, openTSNE                  0.394             0.815
+   UMAP, pipeline of 0.5            0.140             0.765
+   UMAP, pipeline of 0.6            0.155             0.772

@@ -1,0 +1,31 @@
+model,mean_predicted,observed
+logistic,0.4735,0.4584
+logistic,0.5652,0.5684
+logistic,0.6179,0.6118
+logistic,0.6502,0.6365
+logistic,0.6707,0.6761
+logistic,0.6988,0.7250
+logistic,0.7328,0.7465
+logistic,0.7704,0.7889
+logistic,0.8203,0.7944
+logistic,0.8770,0.8702
+balanced weights,0.2936,0.4596
+balanced weights,0.3727,0.5676
+balanced weights,0.4242,0.6087
+balanced weights,0.4578,0.6376
+balanced weights,0.4809,0.6789
+balanced weights,0.5136,0.7221
+balanced weights,0.5545,0.7466
+balanced weights,0.6032,0.7890
+balanced weights,0.6734,0.7958
+balanced weights,0.7637,0.8697
+naive Bayes,0.3987,0.5277
+naive Bayes,0.4392,0.5699
+naive Bayes,0.4632,0.5795
+naive Bayes,0.4926,0.6424
+naive Bayes,0.5347,0.6909
+naive Bayes,0.6365,0.7327
+naive Bayes,0.6925,0.7525
+naive Bayes,0.7287,0.7886
+naive Bayes,0.8320,0.7683
+naive Bayes,0.9699,0.8236

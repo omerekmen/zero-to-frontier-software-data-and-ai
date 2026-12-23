@@ -1,0 +1,5 @@
+breast cancer: 398 train, 171 test, 30 standardized features
+  sklearn 5-NN accuracy 0.9474
+  sklearn GaussianNB accuracy 0.9123
+digits: 1257 train, 540 test, 64 pixel counts
+  sklearn MultinomialNB accuracy 0.8963

@@ -1,0 +1,35 @@
+ex1: rescaling a feature (breast cancer, fully grown tree, training accuracy)
+     all features times 1: 22 leaves, training accuracy 1.0000
+     all features times 0.001: 22 leaves, training accuracy 1.0000
+     all features times 1e-06: 30 leaves, training accuracy 1.0000
+     all features times 1e-09: 3 leaves, training accuracy 0.6608
+     share of the majority class: 0.6274
+ex4: impurities
+     counts [6, 2, 0]: Gini 0.3750, entropy 0.8113 bits
+     counts [4, 4]: Gini 0.5000, entropy 1.0000 bits
+     counts [5, 5, 5, 5]: Gini 0.7500, entropy 2.0000 bits
+ex5: ten points x = 1..10 with labels 0 0 0 1 0 1 1 1 1 1
+     x <= 1.5: weighted Gini 0.4000
+     x <= 2.5: weighted Gini 0.3000
+     x <= 3.5: weighted Gini 0.1714
+     x <= 4.5: weighted Gini 0.3167
+     x <= 5.5: weighted Gini 0.1600
+     x <= 6.5: weighted Gini 0.2667
+     x <= 7.5: weighted Gini 0.3429
+     x <= 8.5: weighted Gini 0.4000
+     x <= 9.5: weighted Gini 0.4444
+ex6: y = 2 4 4 8 9 10 at x = 1..6
+     x <= 1.5: means 2.000 and 7.000, SSE 32.0000
+     x <= 2.5: means 3.000 and 7.750, SSE 22.7500
+     x <= 3.5: means 3.333 and 9.000, SSE 4.6667
+     x <= 4.5: means 4.500 and 9.500, SSE 19.5000
+     x <= 5.5: means 5.400 and 10.000, SSE 35.2000
+ex7: Gini decrease = 2 w_L w_R (p_L - p_R)^2, on 10,000 random two-class splits
+     largest difference 3.5e-16
+     worked example root: 2 (5/14)(9/14)(0 - 6/9)^2 = 0.2041
+ex11: exact CART, 1,000,000 rows, 20 features, depth 10
+     about 4.0e+09 comparisons for the sorts (10 levels x 20 sorts of n)
+ex12: the error of 1-nearest-neighbour-like leaves, E[2 eta (1 - eta)]
+     Bayes error 0.2459; E[2 eta (1 - eta)] = 0.3311; 2 R*(1 - R*) = 0.3709
+ex15: memory of a fully grown tree (100,000 rows generated as in timings.py)
+     17927 nodes; 96 bytes per node record plus 16 bytes of class values: 2.01 MB; pickled model 2.01 MB

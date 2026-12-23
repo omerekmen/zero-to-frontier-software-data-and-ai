@@ -1,0 +1,40 @@
+Step 1: k-NN on raw features, query width 6.9 cm, weight 168 g
+  A2  apple  distance   2.062
+  P3  pear   distance   3.195
+  P1  pear   distance   7.058
+  A1  apple  distance  18.000
+  P2  pear   distance  22.011
+  A3  apple  distance  28.000
+  1-NN votes: {'apple': 1}
+  3-NN votes: {'apple': 1, 'pear': 2}
+
+Step 2: the same after standardizing each feature (training mean and sd)
+  mean 6.5333 cm, 165.0 g; sd 0.5735 cm, 16.3299 g
+  A2  apple  distance   0.880
+  A1  apple  distance   1.116
+  P1  pear   distance   1.627
+  A3  apple  distance   1.723
+  P2  pear   distance   1.818
+  P3  pear   distance   1.927
+  1-NN votes: {'apple': 1}
+  3-NN votes: {'apple': 2, 'pear': 1}
+
+Step 3: Gaussian naive Bayes on the raw features
+  apple: means 7.0667 cm, 153.3333 g; variances 0.062222, 155.5556; log p(width|c) 0.2464, log p(weight|c) -4.1339, log p(c) + sum -4.5806
+  pear: means 6.0000 cm, 176.6667 g; variances 0.026667, 105.5556; log p(width|c) -14.2943, log p(weight|c) -3.6043, log p(c) + sum -18.5918
+  P(apple | query) = 0.999999
+  P(pear | query) = 0.000001
+
+Step 4: multinomial naive Bayes on five messages, Laplace smoothing alpha = 1
+  vocabulary (8 words): free lunch meeting money now prize tomorrow win
+  spam: 2 messages, 7 words: free 2, money 2, now 1, prize 1, win 1
+  ham: 3 messages, 8 words: free 1, lunch 2, meeting 2, now 1, tomorrow 2
+  'free money now', alpha 1: spam 4/1875 = 2.133e-03; ham 3/5120 = 5.859e-04; P(spam) = 0.7845, P(ham) = 0.2155
+  'free money now', alpha 0: spam 8/1715 = 4.665e-03; ham 0 = 0.000e+00; P(spam) = 1.0000, P(ham) = 0.0000
+  'free lunch now', alpha 1: spam 4/5625 = 7.111e-04; ham 9/5120 = 1.758e-03; P(spam) = 0.2880, P(ham) = 0.7120
+  'free lunch now', alpha 0: spam 0 = 0.000e+00; ham 3/1280 = 2.344e-03; P(spam) = 0.0000, P(ham) = 1.0000
+
+Step 5: why software works in logs
+  0.3 ** 1000 in float64 = 0.0
+  1000 * log(0.3)        = -1203.9728
+  distance to A2 by hand = sqrt(0.5**2 + 2**2) = 2.062

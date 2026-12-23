@@ -1,0 +1,23 @@
+47 tables, 3 to 1555 columns, 0.03% to 40% anomalies
+                        AUC  precision  rank  best in  behind in  p-value
+detector                                                                 
+tails                 0.739      0.341  4.84        7         30   0.0304
+Mahalanobis           0.758      0.327  4.74        3         30   0.0431
+5th neighbour         0.733      0.309  4.47        5         30   0.1353
+20th neighbour        0.755      0.338  3.46        7         21   0.9521
+local outlier factor  0.655      0.230  5.68        6         33   0.0002
+isolation forest      0.761      0.376  4.29       10         27   0.0595
+one-class machine     0.741      0.358  4.95        3         35   0.0003
+8 random rows         0.774      0.373  3.57        9          0      NaN
+best detector of each table 0.827, worst 0.581, share of anomalies 0.119
+tables where no detector reaches 0.6: 4
+tables where all are above 0.9: 3
+
+detector      tails  Mahalanobis  5th neighbour  20th neighbour  local outlier factor  isolation forest  one-class machine  8 random rows
+table                                                                                                                                    
+16_http        0.98         1.00           0.13            0.12                  0.40              1.00               0.99           1.00
+32_shuttle     0.99         0.98           0.69            0.80                  0.52              1.00               0.99           0.99
+20_letter      0.57         0.80           0.89            0.84                  0.90              0.63               0.60           0.74
+1_ALOI         0.52         0.55           0.62            0.56                  0.67              0.54               0.54           0.55
+37_Stamps      0.88         0.86           0.83            0.90                  0.60              0.89               0.87           0.91
+39_vertebral   0.42         0.43           0.38            0.33                  0.44              0.36               0.42           0.33

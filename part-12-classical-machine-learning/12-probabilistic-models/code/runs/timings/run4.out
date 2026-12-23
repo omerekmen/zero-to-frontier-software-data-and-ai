@@ -1,0 +1,17 @@
+Bayesian networks: every variable, given three others
+time net alarm       34 answers   0.012 s
+time net hailfinder  53 answers   0.034 s
+time net andes      220 answers   2.557 s
+time net pigs       438 answers   0.138 s
+
+Hidden chains: 100,000 steps here, 1,000,000 steps in hmmlearn
+time hmm.py    3 states: filter 0.56 s, smooth 1.29 s, path 0.37 s
+time hmmlearn  3 states: filter 0.17 s, smooth 0.50 s, path 0.07 s
+time hmm.py   10 states: filter 0.57 s, smooth 1.55 s, path 0.42 s
+time hmmlearn 10 states: filter 1.00 s, smooth 2.36 s, path 0.29 s
+
+Gaussian processes: the Cholesky factor, and the evidence with its slope
+time gp  1000 rows: ready to predict 0.041 s, evidence and slope 0.145 s
+time gp  2000 rows: ready to predict 0.218 s, evidence and slope 0.615 s
+time gp  4000 rows: ready to predict 1.179 s, evidence and slope 3.634 s
+time gp  8000 rows: ready to predict 6.881 s

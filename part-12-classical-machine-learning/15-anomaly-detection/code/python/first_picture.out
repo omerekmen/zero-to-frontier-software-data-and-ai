@@ -1,0 +1,29 @@
+10,320 half hours, 8 to 39,197 passengers
+further than 3 standard deviations from the mean: 1
+further than 3 from the usual value for the time: 692
+
+median distance over the 48 half hours of a day, the 13 strangest days
+  Tue 27 Jan   9.76  blizzard
+  Thu 25 Dec   7.75  Christmas
+  Thu 01 Jan   7.32  New Year's Day
+  Thu 27 Nov   5.61  Thanksgiving
+  Fri 26 Dec   4.90  the day after
+  Fri 04 Jul   4.60  Independence Day
+  Fri 02 Jan   3.59  the day after
+  Fri 28 Nov   3.30  the day after
+  Wed 24 Dec   3.23  Christmas Eve
+  Sat 05 Jul   2.90  the day after
+  Wed 28 Jan   2.87  the day after
+  Mon 01 Sep   2.72  Labor Day
+  Mon 19 Jan   2.57  Martin Luther King Day
+
+the largest value, 39,197, and its neighbours
+  Sun 02 Nov 00:00  25,110  usual  25,594
+  Sun 02 Nov 00:30  23,109  usual  24,532
+  Sun 02 Nov 01:00  39,197  usual  23,100
+  Sun 02 Nov 01:30  35,212  usual  21,234
+  Sun 02 Nov 02:00  13,259  usual  19,483
+  Sun 02 Nov 02:30  12,250  usual  17,414
+
+storm, 19:00: 11,967 passengers, usual 23,664
+days with a number within 1,000 of it: 212 of 215

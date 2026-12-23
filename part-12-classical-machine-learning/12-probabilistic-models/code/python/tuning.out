@@ -1,0 +1,9 @@
+1,200 candidates: best error 4.350 MPa, median 5.490
+Best error after so many trials, median of the searches
+trials  at random   guided   random trials with the same median
+     8      4.588    4.553        12
+    15      4.537    4.504        22
+    20      4.506    4.478        38
+    30      4.486    4.441        85
+    40      4.470    4.428       154
+    60      4.449    4.413       351

@@ -1,0 +1,14 @@
+revision session: intercept -0.4055, slope 1.7918 (log 6 = 1.7918), s.e. 1.0206, 5 iterations
+
+breast cancer, 3 features: 9 iterations
+  weights [-0.656, 2.311, 1.401, 3.922]
+  max |Rust - statsmodels|: weights 1.2e-14, standard errors 7.8e-16
+
+30 features, no penalty: the classes are separated (after 30 iterations every point is fitted perfectly); the weights are infinite without a penalty
+30 features, alpha = 1: 10 iterations, max |Rust - scikit-learn| = 1.6e-11
+
+Poisson, 20190 person-years: 7 iterations, max |Rust - statsmodels| = 1.5e-14
+  deviance 83934.2, Pearson dispersion 6.28
+
+1,000,000 x 10 logistic: 6 iterations, 7 passes, 444.7 ms (63.5 ms per pass)
+  max |w - w_true| = 0.0058, intercept -1.0037

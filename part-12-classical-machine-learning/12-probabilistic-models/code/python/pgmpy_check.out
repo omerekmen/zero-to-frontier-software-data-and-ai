@@ -1,0 +1,8 @@
+asia       0 seen,  8 queries: gap 1e-16
+asia       3 seen,  5 queries: gap 1e-16
+insurance  0 seen, 27 queries: gap 2e-16
+insurance  3 seen, 24 queries: gap 2e-16
+alarm      0 seen, 37 queries: gap 1e-16
+alarm      3 seen, 34 queries: gap 1e-16
+win95pts   0 seen, 76 queries: gap 1e-16
+win95pts   3 seen, 73 queries: gap 2e-16

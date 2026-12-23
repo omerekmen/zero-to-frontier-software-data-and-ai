@@ -1,0 +1,7 @@
+540 test images; largest joint log-likelihood per image from
+  -1489.2 to -600.6
+log of the smallest normal double -708.4, of the smallest subnormal
+  -744.4; exp() of anything below -745.1 is 0
+normalizing without the maximum: 538 rows not finite
+  finite row 45: largest jll -600.6, exp of it 1.51e-261, max error 0.0e+00
+  finite row 164: largest jll -741.0, exp of it 1.48e-322, max error 7.3e-03

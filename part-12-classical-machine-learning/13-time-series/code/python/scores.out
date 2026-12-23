@@ -1,0 +1,6 @@
+Airline passengers, twelve months ahead: the same month of the last year
+  learned from 96 months: MASE 1.38, sMAPE 11.4
+  learned from 108 months: MASE 0.41, sMAPE 3.2
+  learned from 120 months: MASE 1.66, sMAPE 11.8
+  learned from 132 months: MASE 1.57, sMAPE 10.6
+Demand with a Poisson distribution of mean 3: the pinball loss at 90% is smallest for 5, the 90% quantile is 5

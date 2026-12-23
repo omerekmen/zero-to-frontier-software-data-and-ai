@@ -1,0 +1,10 @@
+a tenth hidden at random, 53062 readers, 2 threads, k = 64, 8 sweeps
+  recommend-rs, factors          9.77s      NDCG 0.2039
+  discorec, one thread           28.25s     NDCG 0.2048
+hnsw_rs, 200000 books: index built in 35.3s
+  exactly, one after the other   2.4ms    per reader
+  index, effort  20              46.2µs   per reader   60.2% found
+  index, effort  50              66.7µs   per reader   76.5% found
+  index, effort 100              109.3µs  per reader   83.6% found
+  index, effort 200              196.0µs  per reader   89.0% found
+  index, effort 400              376.9µs  per reader   95.4% found

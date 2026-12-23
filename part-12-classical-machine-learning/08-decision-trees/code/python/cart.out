@@ -1,0 +1,24 @@
+1. Classification: breast cancer, 398 training and 171 test tumours
+   gini     root split: ours feature 22 <= 106.099998, sklearn feature 22 <= 106.099998
+            ours: 31 nodes, 16 leaves, depth 6, test accuracy 0.9181
+            sklearn: 31 nodes, 16 leaves, depth 6, test accuracy 0.9064; predictions agree on 169/171
+            splits chosen among equally good candidates: 8 of 15
+   entropy  root split: ours feature 22 <= 106.099998, sklearn feature 22 <= 106.099998
+            ours: 23 nodes, 12 leaves, depth 6, test accuracy 0.9240
+            sklearn: 23 nodes, 12 leaves, depth 6, test accuracy 0.9298; predictions agree on 168/171
+            splits chosen among equally good candidates: 4 of 11
+   sklearn, random_state 0 to 19 (it visits features in random order and keeps the first best): test accuracy 0.8947 to 0.9357, 8 different values
+
+2. Regression: diabetes, 309 training and 133 test patients, squared error
+   min_samples_leaf  1: ours 298 leaves, test RMSE 77.12; sklearn 298 leaves, test RMSE 76.03; max |prediction diff| 1.40e+02
+   min_samples_leaf  5: ours  48 leaves, test RMSE 71.99; sklearn  48 leaves, test RMSE 71.99; max |prediction diff| 0.00e+00
+   min_samples_leaf 20: ours  11 leaves, test RMSE 65.59; sklearn  11 leaves, test RMSE 65.59; max |prediction diff| 0.00e+00
+
+3. Cost-complexity pruning path of scikit-learn's breast-cancer tree (Gini)
+   12 steps; sklearn 12 steps
+   max |alpha difference| 3.5e-18, max |total impurity difference| 1.4e-17
+      alpha   leaf impurity R(T)   leaves   test accuracy
+    0.00000              0.00000       16   0.9064
+    0.00419              0.01417       11   0.9123
+    0.00879              0.04263        6   0.9181
+    0.02586              0.09707        3   0.8889

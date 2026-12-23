@@ -1,0 +1,10 @@
+1. Ridge, n = 500, lambda = 0.001: milliseconds, best of three
+      p    primal      dual     lstsq   max |primal - dual|
+    250       1.2       4.6       8.8   2.6e-12
+    500       5.5       5.4      31.2   1.8e-12
+   1000      26.8       7.6      50.4   1.4e-12
+   2000     156.1      11.7      76.6   1.5e-12
+   4000    1018.8      19.0     161.2   9.4e-13
+
+2. Rademacher complexity of intervals, n = 100,000, 1,000 sign vectors
+  estimate 0.00788; NumPy 2275.3 ms

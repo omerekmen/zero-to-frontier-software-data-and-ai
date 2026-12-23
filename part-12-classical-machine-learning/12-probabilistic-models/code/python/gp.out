@@ -1,0 +1,22 @@
+300 samples of concrete, 8 features; strength in MPa
+  evidence -170.528, largest slope 1e-03
+  noise 4.17 MPa, signal 24.2
+  length scale     0.64  age
+  length scale     2.33  water
+  length scale     3.90  cement
+  length scale     4.62  blast_furnace_slag
+  length scale     5.41  coarse_aggregate
+  length scale     6.10  fly_ash
+  length scale     7.22  fine_aggregate
+  length scale    37.36  superplasticizer
+  gradient against differences: 2e-07
+
+Against scikit-learn
+  evidence -170.528
+  predictions differ by at most 5e-04 MPa
+  standard deviations by 4e-04 MPa
+
+730 other samples
+  root mean squared error 6.40 MPa
+  inside the 95% interval: 93.4%
+  half width of the interval 8.6 to 32.8 MPa

@@ -1,0 +1,11 @@
+[package]
+name = "causal-rs"
+version = "0.1.0"
+edition = "2024"
+description = "Causal inference from scratch: a lottery, streaming tests, causal graphs, a causal forest"
+
+[dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1

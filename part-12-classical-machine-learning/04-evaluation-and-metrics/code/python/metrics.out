@@ -1,0 +1,32 @@
+breast cancer: 569 tumours, 212 malignant; 5-fold out-of-fold probabilities
+threshold 0.5: TP 203, FP 3, FN 9, TN 354
+  metric                             ours    sklearn
+  accuracy                       0.978910   0.978910   diff 0.0e+00
+  precision                      0.985437   0.985437   diff 0.0e+00
+  recall                         0.957547   0.957547   diff 0.0e+00
+  F1                             0.971292   0.971292   diff 0.0e+00
+  MCC                            0.954876   0.954876   diff 0.0e+00
+  ROC AUC (trapezoid)            0.995283   0.995283   diff 0.0e+00
+  ROC AUC (rank-sum)             0.995283   0.995283   diff 1.1e-16
+  average precision              0.994152   0.994152   diff 0.0e+00
+  log loss                       0.073837   0.073837   diff 0.0e+00
+  Brier score                    0.019503   0.019503   diff 0.0e+00
+  ECE (10 bins)                  0.016267   0.016267   diff 3.5e-18
+
+digits: 1797 images, 10 classes; 5-fold out-of-fold probabilities
+  metric                             ours    sklearn
+  accuracy                       0.969393   0.969393   diff 0.0e+00
+  F1 macro                       0.969414   0.969414   diff 0.0e+00
+  F1 weighted                    0.969432   0.969432   diff 0.0e+00
+  F1 micro (= accuracy)          0.969393   0.969393   diff 0.0e+00
+  ROC AUC one-vs-rest, macro     0.999096   0.999096   diff 0.0e+00
+  log loss                       0.107876   0.107876   diff 0.0e+00
+  top-2 accuracy                 0.988870   0.988870   diff 0.0e+00
+
+diabetes: 442 patients; least squares, 10-fold out-of-fold predictions
+  metric                             ours    sklearn
+  MAE                           44.277579  44.277579   diff 0.0e+00
+  RMSE                          54.656123  54.656123   diff 0.0e+00
+  R^2                            0.496231   0.496231   diff 0.0e+00
+  MAPE                           0.396597   0.396597   diff 0.0e+00
+  always predicting the overall mean: MAE 65.76, RMSE 77.01

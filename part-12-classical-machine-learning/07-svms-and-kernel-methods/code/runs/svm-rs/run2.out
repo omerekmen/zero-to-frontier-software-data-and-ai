@@ -1,0 +1,20 @@
+worked example
+  hard margin: alpha = [0.2500, 0.2500, 0.0000, 0.0000, 0.5000, 0.0000, 0.0000, 0.0000]
+  w = (1.000000, 0.000000), b = -2.000000, dual objective -0.500000, 30 iterations
+  kernel (x z)^2 on x = -2, -1, 1, 2: b = -1.666667; f(0) = -1.666667, f(1.5) = -0.166667, f(3) = 4.333333
+
+against scikit-learn (files written by export_for_rust.py)
+  breast cancer, RBF, C = 1: 156 iterations; dual objective -42.768065 (sklearn -42.768062)
+    support vectors 96 (sklearn 96); b = -0.267965 (sklearn -0.267985); max |alpha diff| 6.6e-3
+    test: predictions agree on 171/171; max |f diff| 6.6e-4; accuracy 0.9532
+  breast cancer, linear, hinge, C = 1: 301 epochs; primal objective 14.222027 (LinearSVC 14.222026); max |w diff| 8.8e-7; accuracy 0.9532
+
+RBF SVM, gamma = 0.05, C = 1, tol = 1e-3, 200 MB kernel cache, one thread; seconds, best of 3
+  test set 10000 points; synthetic data of timings.py
+       n        fit   iterations   rows computed   cached rows     SVs   predict    acc
+    1000      0.014         1083             801          1000     793     0.092  0.7575
+    2000      0.055         2114            1488          2000    1455     0.173  0.7972
+    4000      0.240         4086            2641          4000    2552     0.331  0.8285
+    8000      1.217         7335            4702          3276    4389     0.664  0.8476
+   16000      5.633        13500            9667          1638    7806     1.828  0.8678
+   32000     29.358        24291           38728           819   13745     3.431  0.8827

@@ -1,0 +1,28 @@
+The digits, and the digits with a constant added to all squared distances
+
+constant 0
+   distances from 5.3 to 77.0
+   largest change of a probability of t-SNE  0.0e+00
+   silhouette of the digits in the data      0.163
+   PCA    silhouette on the map 0.105, difference from the first map 0.0000
+   t-SNE  silhouette on the map 0.555, difference from the first map 0.0000
+   UMAP   silhouette on the map 0.644, difference from the first map 0.0000
+   variance that PCA reports to keep: 28.5%
+
+constant 1,000
+   distances from 32.1 to 83.3
+   largest change of a probability of t-SNE  0.0e+00
+   silhouette of the digits in the data      0.097
+   PCA    silhouette on the map 0.105, difference from the first map 0.0000
+   t-SNE  silhouette on the map 0.555, difference from the first map 0.0001
+   UMAP   silhouette on the map 0.672, difference from the first map 0.0198
+   variance that PCA reports to keep: 20.2%
+
+constant 10,000
+   distances from 100.1 to 126.2
+   largest change of a probability of t-SNE  0.0e+00
+   silhouette of the digits in the data      0.022
+   PCA    silhouette on the map 0.105, difference from the first map 0.0000
+   t-SNE  silhouette on the map 0.555, difference from the first map 0.0002
+   UMAP   silhouette on the map 0.668, difference from the first map 0.0203
+   variance that PCA reports to keep: 5.6%

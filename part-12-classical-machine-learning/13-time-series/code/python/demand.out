@@ -1,0 +1,29 @@
+2014, 17,520 half hours, learned from 2012 and 2013; mean error
+  the same half hour yesterday                 367 MW   7.81%   above 7,500 MW:   992 MW
+  the same half hour a week ago                343 MW   7.06%   above 7,500 MW:  2993 MW
+  calendar and past demand, linear             249 MW   5.18%   above 7,500 MW:  1959 MW
+  calendar and past demand, boosting           211 MW   4.26%   above 7,500 MW:  2468 MW
+  ... and yesterday's heat, linear             249 MW   5.19%   above 7,500 MW:  2329 MW
+  ... and yesterday's heat, boosting           210 MW   4.24%   above 7,500 MW:  2478 MW
+  ... and today's heat, linear                 173 MW   3.70%   above 7,500 MW:   848 MW
+  ... and today's heat, boosting               135 MW   2.80%   above 7,500 MW:  1327 MW
+  ... and half an hour ago, linear              59 MW   1.27%   above 7,500 MW:   127 MW
+  ... and half an hour ago, boosting            45 MW   0.93%   above 7,500 MW:   621 MW
+
+The peak: 2014-01-16 17:00, 9,345 MW at 38.8 degrees
+  the largest value before 2014: 8,897 MW
+  truth                                        9,345 MW
+  the same half hour yesterday                 9,081 MW
+  the same half hour a week ago                5,964 MW
+  calendar and past demand, linear             7,166 MW
+  calendar and past demand, boosting           5,794 MW
+  ... and yesterday's heat, linear             7,278 MW
+  ... and yesterday's heat, boosting           5,841 MW
+  ... and today's heat, linear                 8,533 MW
+  ... and today's heat, boosting               7,633 MW
+  ... and half an hour ago, linear             9,401 MW
+  ... and half an hour ago, boosting           8,311 MW
+
+The same boosting model, judged on 2012 and 2013 in two ways
+  shuffled, 5 parts              77 MW
+  learning only from the past   219 MW [339, 152, 132, 252]

@@ -1,0 +1,23 @@
+1. What a series remembers
+  gaps to the mean [ 0.  2.  1. -1. -2.  0.]  squares add up to 10.0
+  autocorrelation at the lags 1, 2, 3: [ 0.3 -0.4 -0.4]
+  partial, at the lags 1 and 2:        [ 0.3   -0.538]
+2. A series that returns: mean 10, phi 0.8, shocks of variance 1, last value 15
+  steps ahead       1      2      3      5     10    far away
+  forecast      14.00  13.20  12.56  11.64  10.54     10
+  variance       1.00   1.64   2.05   2.48   2.75     2.78
+  95% within     1.96   2.51   2.81   3.09   3.25     3.27
+3. Exponential smoothing by one half: 10, 12, 11, 15
+  level 10.0 11.0 11.0 13.0   weights of the four values: 1/8, 1/8, 1/4, 1/2 -> 13.0
+4. The same values, a level that wanders (shocks 1) under noise (2)
+  value   10: variance before  9e+09, gain 1.000, level 10.000, variance after 2.000
+  value   12: variance before      3, gain 0.600, level 11.200, variance after 1.200
+  value   11: variance before    2.2, gain 0.524, level 11.095, variance after 1.048
+  value   15: variance before   2.05, gain 0.506, level 13.071, variance after 1.012
+  in the long run: variance before 2.000, gain 0.500
+5. Which number is the best forecast? Demand 0, 0, 0, 0, 5
+  the median        0: absolute error 1.0, squared error 5.0, cost 9.0
+  the mean          1: absolute error 1.6, squared error 4.0, cost 8.0
+  the 90% quantile  5: absolute error 4.0, squared error 20.0, cost 4.0
+6. An error without a unit
+  steps of the past [4. 3. 2.], errors [2. 1.]: MASE 0.50

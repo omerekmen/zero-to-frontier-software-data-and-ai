@@ -1,0 +1,41 @@
+ex2: 200 trees of different depths, Friedman's data, squared error
+     depth 1     forest   training 17.182, test 18.093
+                 boosting training  2.547, test  3.650
+     depth 3     forest   training  8.794, test 10.529
+                 boosting training  0.257, test  2.648
+     depth None  forest   training  0.710, test  5.099
+                 boosting training  0.000, test  9.911
+ex3: 100 and 2,000 trees
+       100 trees  forest   training  0.747, test  5.173
+                  boosting training  0.606, test  2.827
+     2,000 trees  forest   training  0.682, test  5.027
+                  boosting training  0.000, test  2.606
+ex4: a bootstrap sample of n = 4
+     a row is missed with probability 81/256 = 0.3164
+     distinct rows on average: 4 (1 - 81/256) = 2.7344
+ex5: ten points of weight 1/10, three mistakes
+     vote 0.4236; new weights: mistakes 1/6 each, others 1/14 each
+     factor of the training bound 0.9165
+ex6: a leaf with three positives and one negative at p = 1/2
+     lambda 0: G = -1, H = 1, leaf 1, p after 0.3 0.5744
+     lambda 1: G = -1, H = 1, leaf 1/2, p after 0.3 0.5374
+ex8: Poisson loss, a leaf with counts 0, 2, 3, 1, starting from F = 0
+     Newton step 1: F = 0.500000
+     Newton step 2: F = 0.409796
+     Newton step 3: F = 0.405474
+     Newton step 4: F = 0.405465
+     best constant log(3/2) = 0.405465
+ex9: a forest of 100 trees on diabetes, squared errors on test patients
+     mean of the trees 6849.4 - spread 3412.9 = 3436.5; forest 3436.5
+ex10: rounds until AdaBoost's training error must be zero, breast cancer
+     every edge at least 0.1: 300 rounds for n = 398
+     smallest edge in 200 rounds: 0.0594
+     bound below 1/n from round 67; no training mistakes after round 31
+ex12: trees until the variance is within 5% of its floor
+     10 features:  160 trees
+      5 features:  289 trees
+      3 features:  450 trees
+      1 features:  778 trees
+ex15: the size of two models of the flights (fold 1)
+     forest: 200 trees, 1,747,678 nodes, pickle 199 MB
+     XGBoost: 103 trees, 11,329 nodes, 0.5 MB as binary JSON

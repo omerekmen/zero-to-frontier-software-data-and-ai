@@ -1,0 +1,31 @@
+4. P(bug | alarm) = 0.796, with a peak 0.576
+5. worn on day 4: 0.394; good on day 4 had probability 0.603; worn on days 1 to 4 now [0.394 0.752 0.752 0.394]
+6. weights [0.381 0.381], mean 1.143, spread 0.787
+7. P(lung cancer | visit, x-ray, breath) = 0.4443
+   rejection: 0.10% of the samples count, error 0.1820
+   weighting: 100.00% of the samples count, error 0.0128
+8. inside 95%, before 14 ms (21 points) and after
+   one noise level  100% 93%, mean half width 48 g and 47 g
+   changing noise   100% 96%, mean half width 9 g and 52 g
+9. 82.8% of the missing eruptions named correctly, 65.8% by always saying long
+10. largest table for 3 states: chain 9, ring 27
+11. 2 variables, correlation 0.9: lost 0.830 nats
+11. 10 variables, correlation 0.9: lost 1.735 nats
+11. 100 variables, correlation 0.9: lost 2.900 nats
+    vi.py for 10 variables: 1.735
+12. evaluations per draw 31,294 and 19; for 1,000 draws 8.7 hours and 58 s
+16. true values outside the central 80% interval, in 300 simulated data sets
+    sampled             mean 21%, spread 19%
+    independent normal  mean 27%, spread 39%
+17. log loss: share of bad parts 0.5349
+    logistic regression on the last  1 parts 0.5228
+    logistic regression on the last  2 parts 0.5202
+    logistic regression on the last  5 parts 0.5199
+    logistic regression on the last 10 parts 0.5199
+    filter of the true model 0.5196
+18. evidence for 200 samples, and mean log density of the 830 others
+    Matern 1/2   -99.18  -0.407
+    Matern 3/2   -89.21  -0.435
+    Matern 5/2   -91.84  -0.442
+    RBF   -96.24  -0.460
+    mean rank correlation within a data set 0.12

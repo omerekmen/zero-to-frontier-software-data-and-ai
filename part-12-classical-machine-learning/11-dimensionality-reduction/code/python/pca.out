@@ -1,0 +1,16 @@
+1. The digits, 10 of 64 components, against scikit-learn: largest gaps
+   scores              2.9e-13
+   reconstruction      5.7e-14
+   mean log-density    2.8e-14, at -159.9937
+   variance 1202.15 = kept 887.46 + lost 314.69; kept 73.8%
+
+2. The same scores without the features
+   from inner products 4.2e-13
+   from distances      4.2e-13
+   ClassicalMDS        4.4e-13
+
+3. Two rings, one inside the other: a line that separates them
+   kernel PCA against scikit-learn: gap 5.5e-15
+   PCA, both components             50.2% right
+   kernel PCA, components 1 and 2   51.2% right
+   kernel PCA, component 3 alone    100.0% right

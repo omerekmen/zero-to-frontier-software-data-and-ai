@@ -1,0 +1,77 @@
+1. How big? Breast cancer, 5-fold cross-validation
+   fully grown tree: CV accuracy 0.9262
+   max_depth         1: 0.8963  2: 0.9175  3: 0.9297  4: 0.9262  5: 0.9385  6: 0.9262  8: 0.9262
+   min_samples_leaf  1: 0.9262  2: 0.9174  5: 0.9332  10: 0.9227  20: 0.9280  50: 0.8928
+   max_leaf_nodes    2: 0.8963  4: 0.9245  8: 0.9315  16: 0.9244  32: 0.9209
+   ccp_alpha from the training split's pruning path; CV on all 569 tumours:
+     ccp_alpha   train acc   CV acc   leaves (fitted on all 569)
+      0.00000      1.0000   0.9262       22
+      0.00249      0.9952   0.9350       13
+      0.00250      0.9952   0.9350       13
+      0.00419      0.9881   0.9456        9
+      0.00490      0.9842   0.9403        7
+      0.00492      0.9842   0.9403        7
+      0.00879      0.9710   0.9297        6
+      0.00899      0.9710   0.9297        6
+      0.01959      0.9578   0.9245        3
+      0.02586      0.9460   0.9245        3
+      0.02655      0.9460   0.9245        3
+   best ccp_alpha 0.00419: CV accuracy 0.9456 with 9 leaves
+
+2. Missing values: y depends on x0; 30% of x0 removed, two ways (4,000 rows)
+   missing at random        (30%): NaN handled by the tree 0.7615, median imputed 0.7675, imputed + indicator 0.7685
+   missing when x0 is large (31%): NaN handled by the tree 0.8370, median imputed 0.8265, imputed + indicator 0.8335
+
+3. A categorical feature with 24 categories (binary target, 6,000 rows, test 50%)
+   encoding                    depth   CV-chosen min_samples_leaf   test accuracy
+   integer codes as numbers       13                           20   0.7117
+   one-hot, 24 columns            19                           20   0.7210
+   categorical_features=[0]        8                          100   0.7347
+   the true model's decision rule on the same test rows: 0.7467
+
+4. Feature importances: one weak real signal and two kinds of pure noise
+   fully grown tree: 247 leaves, test accuracy 0.5733
+     signal, binary      impurity importance 0.2020, permutation importance on test +0.1074 +- 0.0194
+     noise, continuous   impurity importance 0.6021, permutation importance on test -0.0282 +- 0.0228
+     noise, 10 levels    impurity importance 0.1959, permutation importance on test -0.0163 +- 0.0164
+   depth 2 tree: 4 leaves, test accuracy 0.7067
+     signal, binary      impurity importance 0.9180, permutation importance on test +0.1999 +- 0.0277
+     noise, continuous   impurity importance 0.0820, permutation importance on test +0.0034 +- 0.0079
+     noise, 10 levels    impurity importance 0.0000, permutation importance on test +0.0000 +- 0.0000
+
+5. Reading a small tree (depth 3, fitted on the 398 training tumours)
+|--- worst perimeter <= 106.10
+|   |--- worst concave points <= 0.16
+|   |   |--- area error <= 48.98
+|   |   |   |--- weights: [3.00, 231.00] class: 1
+|   |   |--- area error >  48.98
+|   |   |   |--- weights: [1.00, 0.00] class: 0
+|   |--- worst concave points >  0.16
+|   |   |--- worst concavity <= 1.05
+|   |   |   |--- weights: [5.00, 0.00] class: 0
+|   |   |--- worst concavity >  1.05
+|   |   |   |--- weights: [0.00, 1.00] class: 1
+|--- worst perimeter >  106.10
+|   |--- worst perimeter <= 115.35
+|   |   |--- mean texture <= 19.48
+|   |   |   |--- weights: [2.00, 14.00] class: 1
+|   |   |--- mean texture >  19.48
+|   |   |   |--- weights: [17.00, 2.00] class: 0
+|   |--- worst perimeter >  115.35
+|   |   |--- mean symmetry <= 0.13
+|   |   |   |--- weights: [0.00, 1.00] class: 1
+|   |   |--- mean symmetry >  0.13
+|   |   |   |--- weights: [120.00, 1.00] class: 0
+   test accuracy 0.9006
+
+6. Trees do not extrapolate: y = 2x + noise, trained on x in [0, 10]
+   x =   5.0: tree predicts   9.87, true mean   10.0
+   x =   9.9: tree predicts  20.05, true mean   19.8
+   x =  12.0: tree predicts  20.05, true mean   24.0
+   x =  20.0: tree predicts  20.05, true mean   40.0
+   x = 100.0: tree predicts  20.05, true mean  200.0
+
+7. Instability: 200 bootstrap samples of the training tumours, depth-3 trees
+   root split feature: worst perimeter 100, worst concave points 43, mean concave points 29, worst radius 17, worst area 11
+   different top three splits (root and both children): 27 among 200 trees
+   test accuracy: 0.8655 to 0.9415, mean 0.9125

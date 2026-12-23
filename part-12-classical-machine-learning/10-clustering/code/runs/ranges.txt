@@ -1,0 +1,156 @@
+== timings: 4 runs (run1, run2, run3, run4)
+k-means, 200,000 points, 16 features, k = 64, all from the same k-means++ start
+time kmeans Lloyd                0.89..1.21 s   rounds   56   cost 1.0000
+time kmeans Elkan                2.11..2.53 s   rounds   56   cost 1.0000
+time kmeans Lloyd, tol 1e-4      0.72..0.93 s   rounds   44   cost 1.0000
+time kmeans mini-batches         0.76..0.87 s   rounds    3   cost 1.0029
+time start  k-means++            0.16..0.23 s
+time assign 200,000 points      0.014..0.022 s
+
+Growth with the number of points in the plane
+time grow k-means               1000     0.002..0.003 s
+time grow Gaussian mixture      1000     0.020..0.033 s
+time grow DBSCAN                1000     0.005..0.007 s
+time grow HDBSCAN               1000     0.011..0.017 s
+time grow Ward                  1000     0.024..0.041 s
+time grow k-means               3000     0.004..0.005 s
+time grow Gaussian mixture      3000     0.035..0.048 s
+time grow DBSCAN                3000     0.007..0.013 s
+time grow HDBSCAN               3000     0.054..0.091 s
+time grow Ward                  3000     0.143..0.235 s
+time grow k-means              10000     0.007..0.010 s
+time grow Gaussian mixture     10000     0.115..0.153 s
+time grow DBSCAN               10000     0.027..0.043 s
+time grow HDBSCAN              10000     0.563..0.893 s
+time grow Ward                 10000     2.342..2.865 s
+time grow k-means              20000     0.013..0.015 s
+time grow Gaussian mixture     20000     0.178..0.197 s
+time grow DBSCAN               20000     0.055..0.084 s
+time grow HDBSCAN              20000     2.133..2.591 s
+time grow Ward                 20000    12.392..14.922 s
+time grow k-means              30000     0.016..0.023 s
+time grow Gaussian mixture     30000     0.331..0.373 s
+time grow DBSCAN               30000     0.096..0.137 s
+time grow HDBSCAN              30000     4.798..5.696 s
+time grow k-means             100000     0.049..0.064 s
+time grow Gaussian mixture    100000     2.280..2.977 s
+time grow DBSCAN              100000     0.367..0.514 s
+time grow HDBSCAN             100000    59.928..64.489 s
+time grow k-means             300000     0.310..0.415 s
+time grow Gaussian mixture    300000     5.679..7.155 s
+time grow DBSCAN              300000     1.300..1.953 s
+time grow k-means            1000000     0.663..1.133 s
+time grow DBSCAN             1000000     7.663..9.714 s
+
+The 10 nearest of 100,000 points, for 1,000 of them
+time near kd_tree    2       3.2..4.7 ms
+time near brute      2     90.1..152.2 ms
+time near kd_tree    4      8.6..13.6 ms
+time near brute      4     106.2..154.5 ms
+time near kd_tree    8     97.9..163.8 ms
+time near brute      8     98.2..157.0 ms
+time near kd_tree   16    1895.7..2598.0 ms
+time near brute     16     148.3..176.1 ms
+time near kd_tree   32    4240.4..6887.8 ms
+time near brute     32     192.0..207.4 ms
+
+DBSCAN's neighbours for 100,000 points in the plane, 8 bytes each
+memory eps 0.40         16 per point     0.013 GB
+memory eps 1.60        236 per point     0.189 GB
+memory eps 6.40       3048 per point     2.439 GB
+memory eps 25.60      17710 per point    14.168 GB
+
+== hdbscan: 4 runs (run1, run2, run3, run4)
+first call of fast_hdbscan, which compiles: 0.0..0.1 s
+                              points   seconds   clusters    noise   ARI with scikit-learn
+time scikit-learn               30000     4.663..6.418 s         8     3074      1.000
+time hdbscan, default tree      30000     2.332..3.370 s        10     2157      0.667
+time hdbscan, exact tree        30000     0.561..0.750 s         8     3074      1.000
+time fast_hdbscan               30000     0.254..0.380 s         8     3074      1.000
+time hdbscan, default tree     100000     2.504..3.232 s        11     9470   
+time hdbscan, exact tree       100000     2.199..3.196 s         8     8048   
+time fast_hdbscan              100000     1.173..1.264 s         8     8049   
+
+== clusters-rs: 4 runs (run1, run2, run3, run4)
+digits, k = 10, from scikit-learn's start: cost 1165160.378841
+the same cluster as scikit-learn for 1797 of 1797 images
+penguins, Single, cut into 3: [213, 119, 1]
+penguins, Complete, cut into 3: [151, 119, 63]
+penguins, Average, cut into 3: [149, 119, 65]
+penguins, Ward, cut into 3: [157, 119, 57]
+
+k-means, 200,000 points, 16 features, k = 64, from scikit-learn's k-means++ start
+time kmeans every distance, 1 thread    5.255..7.969 s   56 rounds, 100.0% of the distances, cost 1592291.13
+time kmeans every distance, 2 threads   3.852..5.468 s   56 rounds, 100.0% of the distances, cost 1592291.13
+time kmeans with bounds, 1 thread       1.459..1.735 s   56 rounds,  17.0% of the distances, cost 1592291.13
+time kmeans with bounds, 2 threads      0.748..0.968 s   56 rounds,  17.0% of the distances, cost 1592291.13
+
+Growth with the number of points in the plane
+time grow DBSCAN      1000    0.0007..0.0011 s   10 clusters, 671 core, 129 noise
+time grow single      1000    0.0025..0.0041 s   last merge 1.1383
+time grow Ward        1000    0.0059..0.0099 s   last merge 116.1622
+time grow table       1000    0.0124..0.0152 s   last merge 116.1622
+time grow DBSCAN      3000    0.0030..0.0034 s   13 clusters, 2072 core, 498 noise
+time grow single      3000    0.0237..0.0357 s   last merge 1.6257
+time grow Ward        3000    0.0610..0.0853 s   last merge 350.0675
+time grow table       3000    0.2143..0.2281 s   last merge 350.0675
+time grow DBSCAN     10000    0.0099..0.0122 s   28 clusters, 6711 core, 2195 noise
+time grow single     10000    0.2626..0.3394 s   last merge 1.7448
+time grow Ward       10000    0.6287..0.9277 s   last merge 1162.4018
+time grow table      10000    2.6014..3.2947 s   last merge 1162.4018
+time grow DBSCAN     20000    0.0169..0.0246 s   45 clusters, 13552 core, 4436 noise
+time grow single     20000    0.7215..1.2234 s   last merge 2.6973
+time grow Ward       20000    2.6238..3.2863 s   last merge 2348.6994
+time grow table      20000   13.2834..14.7563 s   last merge 2348.6994
+time grow DBSCAN     30000    0.0270..0.0417 s   77 clusters, 20272 core, 6784 noise
+time grow single     30000    1.8853..2.9635 s   last merge 2.2334
+time grow Ward       30000    5.4438..8.3363 s   last merge 3684.9157
+time grow DBSCAN    100000    0.0870..0.1428 s   314 clusters, 67195 core, 23554 noise
+time grow single    100000   21.1489..24.2177 s   last merge 4.3287
+time grow Ward      100000   62.1729..73.0268 s   last merge 12245.4006
+time grow DBSCAN    300000    0.3091..0.4526 s   1072 clusters, 201937 core, 69783 noise
+time grow DBSCAN   1000000    1.1805..1.6505 s   3747 clusters, 671030 core, 236108 noise
+
+== clusters-ext: 4 runs (run1, run2, run3, run4)
+1. linfa-clustering: k-means on the digits, k = 10; ours and scikit-learn's cost 1165160.38
+   Lloyd, tolerance 1e-4: cost 1165160.38, agreement with ours 1.000
+   Lloyd, tolerance 1e-9: cost 1165160.38, agreement with ours 1.000
+   Hamerly, tolerance 1e-4: cost 1165160.38, agreement with ours 1.000
+   Hamerly, tolerance 1e-9: cost 1165160.38, agreement with ours 1.000
+   5 runs with Lloyd: cluster_count() is off by more than 20 images for 19 of 20 seeds
+2. linfa-clustering: a Gaussian mixture on the penguins, k = 3
+   from k-means: sizes [67, 119, 147]; scikit-learn's best: [67, 119, 147]
+   from random shares, 1 run: that answer for 15 of 20 seeds
+   from random shares, 10 runs: 15 of 20, the same seeds: true
+3. DBSCAN and HDBSCAN on two moons, against scikit-learn
+   DBSCAN: linfa 1.000, petal 1.000
+   HDBSCAN: petal 0.995, hdbscan 1.000
+   petal, clusters of 5 or more, rows shuffled 20 times: lowest agreement 1.000
+   hdbscan, clusters of 5 or more, rows shuffled 20 times: lowest agreement 0.980
+4. kodama against SciPy's heights on the penguins
+   Single: largest gap 0.0e0
+   Complete: largest gap 0.0e0
+   Average: largest gap 0.0e0
+   Ward: largest gap 7.1e-15
+5. Time
+time linfa k-means Lloyd 200000     6.136..7.178 s   cost 1592299.03
+time linfa k-means Hamerly 200000     1.285..1.666 s   cost 1592299.03
+time clusters-rs DBSCAN   10000     0.007..0.011 s
+time linfa DBSCAN   10000     0.023..0.032 s   agreement 1.000
+time petal DBSCAN   10000     0.027..0.040 s   agreement 0.988, core points called noise: 8
+time petal HDBSCAN   10000     0.209..0.256 s
+time hdbscan HDBSCAN   10000     0.712..0.893 s   agreement 0.999
+time clusters-rs DBSCAN   30000     0.026..0.037 s
+time linfa DBSCAN   30000     0.080..0.120 s   agreement 1.000
+time petal DBSCAN   30000     0.088..0.116 s   agreement 0.993, core points called noise: 16
+time petal HDBSCAN   30000     0.948..1.061 s
+time hdbscan HDBSCAN   30000     6.974..7.795 s   agreement 1.000
+time clusters-rs DBSCAN  100000     0.090..0.120 s
+time linfa DBSCAN  100000     0.325..0.404 s   agreement 1.000
+time petal DBSCAN  100000     0.352..0.399 s   agreement 0.995, core points called noise: 30
+time petal HDBSCAN  100000     5.479..5.756 s
+time kodama Ward   10000     1.944..2.419 s
+time clusters-rs Ward   10000     2.034..3.343 s
+time kodama Ward   20000     8.754..9.489 s
+time clusters-rs Ward   20000    11.721..14.286 s
+

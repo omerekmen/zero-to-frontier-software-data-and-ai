@@ -1,0 +1,17 @@
+mean earnings in dollars
+               re74     re75     re78
+group                                
+losing lot   2107.0   1267.0   4555.0
+programme    2096.0   1532.0   6349.0
+survey      14017.0  13651.0  14847.0
+{'losing lot': 260, 'programme': 185, 'survey': 15992}
+programme minus survey: -8,498 (-9,641 to -7,354), p = 0.000
+programme minus losing lot: 1,794 (479 to 3,109), p = 0.007
+
+who they were
+              age   educ  black  marr  nodegree
+group                                          
+losing lot  25.05  10.09   0.83  0.15      0.83
+programme   25.82  10.35   0.84  0.19      0.71
+survey      33.23  12.03   0.07  0.71      0.30
+no earnings at all in 1974: {'losing lot': 0.75, 'programme': 0.71, 'survey': 0.12}

@@ -1,0 +1,18 @@
+3,732 known rows, 36 columns, 1,000 rows with a wrong value
+largest error of the shortcut: 5e-12
+
+4 standard deviations added
+                     row found  right column first
+tails                     0.6%               98.7%
+8 random rows             7.9%               99.8%
+isolation forest          0.7%               87.8%
+Mahalanobis             100.0%              100.0%
+  without the column                        100.0%
+
+value of another row
+                     row found  right column first
+tails                     0.2%               14.4%
+8 random rows             1.1%               52.7%
+isolation forest          0.5%               40.8%
+Mahalanobis              16.2%               58.5%
+  without the column                         75.6%

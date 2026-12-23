@@ -1,0 +1,36 @@
+    Finished `release` profile [optimized] target(s) in 0.01s
+     Running unittests src/lib.rs (target/release/build/timeseries-rs/ec26122e1feb1a97/out/timeseries_rs-ec26122e1feb1a97)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/release/build/timeseries-rs/85b5408491b3745b/out/timeseries_rs-85b5408491b3745b)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/answers.rs (target/release/build/timeseries-rs/e8b0078131584ae8/out/answers-e8b0078131584ae8)
+
+running 11 tests
+test levinson_solves_the_equations ... ok
+test missing_years_are_filled_in ... ok
+test smoothing_by_one_half ... ok
+test smoothing_the_airline_data_matches_python ... ok
+test the_airline_model_matches_statsmodels ... ok
+test the_gain_settles_at_one_half ... ok
+test the_likelihood_of_a_short_autoregression ... ok
+test the_likelihood_of_two_values_of_a_moving_average ... ok
+test the_nile_as_in_the_textbook ... ok
+test the_season_of_the_theta_method ... ok
+test threads_keep_the_order ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+   Doc-tests timeseries_rs
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

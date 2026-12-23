@@ -1,0 +1,20 @@
+1. Exact 10-NN search: 100,000 points, 1,000 queries, milliseconds, best of 3
+   uniform points in [0, 1]^d
+       d   brute query   k-d build   k-d query   ball build   ball query
+       2        200.4        33.0         3.3         23.1          6.5
+       4        136.0        43.1         8.9         31.5         33.4
+       8        152.6        85.0        91.0         51.4        194.4
+      16        186.9       141.1      1731.6         88.4       2113.4
+      32        296.1       375.5      6139.1        212.7       5424.9
+      64        347.3       920.7     28238.3        886.5      26567.8
+   points on a random 4-dimensional plane inside 64 dimensions
+      64        350.5       663.5       176.0        640.1        812.7
+
+2. Approximate search with an inverted file: 100,000 points in 32-D, 100 clusters
+   brute-force query 227.4 ms; k-means index, 316 cells, built in 3777 ms
+   nprobe   points scanned   recall@10   query ms   speed-up
+        1              367       0.544       37.6        6.1
+        2              696       0.823       57.3        4.0
+        4            1,275       0.990      113.9        2.0
+        8            2,552       1.000      143.2        1.6
+       16            5,174       1.000      245.7        0.9

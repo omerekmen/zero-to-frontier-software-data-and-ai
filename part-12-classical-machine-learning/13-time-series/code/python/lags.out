@@ -1,0 +1,8 @@
+414 hourly series. The depth of the trees, chosen on the last two days of the past:
+   8: MASE 0.887
+  12: MASE 0.840
+  16: MASE 0.838
+The next two days, learned from 254,140 rows with 16 features
+  same hour, last day   MASE 1.193   sMAPE 13.91
+  same hour, last week  MASE 2.867   sMAPE 12.70
+  one model for all     MASE 0.794   sMAPE 9.10

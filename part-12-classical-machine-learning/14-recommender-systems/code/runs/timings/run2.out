@@ -1,0 +1,12 @@
+Training on 5,378,619 ratings, two cores
+  neighbours, SciPy                               6.28 s
+  factors, k = 64, 8 sweeps, NumPy               29.80 s
+  factors, k = 64, 8 sweeps, LensKit             18.54 s
+  item regression, SciPy                         11.34 s
+  item regression, LensKit                       17.87 s
+  next books, SciPy                              19.24 s
+Lists of ten for all 53,040 readers, one after the other in blocks of 1,000
+  factors                                         3.11 s
+  item regression                                30.12 s
+One new reader with 100 books, k = 64
+  NumPy                                             43 µs

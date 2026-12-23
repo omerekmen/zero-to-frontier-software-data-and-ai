@@ -1,0 +1,20 @@
+linfa-bayes 0.9.0 against scikit-learn
+  breast cancer, GaussianNb: agrees on 171/171; max |log-proba diff| 2.3e-13
+  digits, MultinomialNb: predictions agree on 540/540; log-probabilities not finite for 538 test images; max |diff| on the other 2: 7.3e-3
+  first test image: largest joint log-likelihood -1172.0, so exp() of every class underflows to 0e0
+  knnnb-rs subtracts the maximum first: its log P(class) for that image -4.604e-10 (sklearn -4.604e-10); linfa gives inf
+
+linfa-nn 0.9.0: exact 10-NN, 100000 uniform points, 1000 queries, milliseconds, best of 3
+      d   linear search    k-d build    k-d query   ball build   ball query   matches knnnb-rs
+      2          2045.3         33.5          3.4         39.2          5.2               true
+      8          2260.6         51.2         92.4         73.1        272.9               true
+     32          4872.7        106.0      12444.6        256.3       7862.8               true
+
+brute force as a matrix product (ndarray 0.16, matrixmultiply): exact 10-NN, 100000 uniform points, 1000 queries
+      d   milliseconds, best of 3   matches knnnb-rs
+      2                     361.9        1000/1000
+      4                     442.3        1000/1000
+      8                     262.8        1000/1000
+     16                     350.7        1000/1000
+     32                     301.9        1000/1000
+     64                     603.9        1000/1000

@@ -1,0 +1,7 @@
+90% intervals for 2014, from the errors of the second half of 2013: +-361 MW
+  inside, by month        1     2     3     4     5     6     7     8     9    10    11    12   year
+  fixed                 50%   68%   88%   91%   89%   96%   90%   93%   94%   93%   83%   81%   84.7%
+  adapted, step 0.005   55%   80%   94%   97%   97%   97%   92%   96%   96%   93%   84%   83%   88.7%
+  adapted, step 0.02    76%   93%   94%   95%   92%   96%   87%   92%   91%   91%   82%   85%   89.4%
+  adapted, step 0.1     87%   91%   92%   89%   92%   91%   86%   93%   89%   92%   85%   91%   89.9%
+  days with less than half inside: fixed 10%, adapted, step 0.005 5%, adapted, step 0.02 4%, adapted, step 0.1 3%

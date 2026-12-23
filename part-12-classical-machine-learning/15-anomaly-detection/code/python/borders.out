@@ -1,0 +1,11 @@
+272 eruptions: 1.6 to 5.1 minutes, after waiting 43 to 96 minutes
+
+share of the 272 eruptions with a lower score, in percent
+                    (3, 68)  (2, 85)  (4.4, 55)  (6.2, 105)
+tails                    21       69         46         100
+Mahalanobis               6      100        100          99
+10th neighbour           99      100        100         100
+8 random rows            99      100        100         100
+isolation forest         95      100         99         100
+one-class machine        89      100        100         100
+one-class machine: 26 support vectors of 272

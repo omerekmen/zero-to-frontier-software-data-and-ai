@@ -1,0 +1,35 @@
+extra visits per 100 customers, by what they had bought before
+  mail for women   women's:   7.4 ± 1.0  men's:   1.1 ± 0.9  both:   7.1 ± 2.5
+  mail for men     women's:   7.1 ± 1.0  men's:   6.9 ± 1.0  both:  13.4 ± 2.5
+
+women's mail, visit: area above random, visits per 1,000 customers
+  two linear models        7.4 ± 0.9
+  two boosted models       6.7 ± 1.0
+  crossed (X-learner)      7.4 ± 0.9
+  table with 3 lines       7.4 ± 1.0
+  who visits anyway        2.6 ± 0.6
+  random numbers           0.1 ± 1.2
+
+men's mail, visit: area above random, visits per 1,000 customers
+  two linear models        1.8 ± 0.7
+  two boosted models       1.2 ± 1.4
+  crossed (X-learner)      1.4 ± 1.3
+  table with 3 lines       2.1 ± 0.8
+  who visits anyway        3.6 ± 1.0
+  random numbers           0.2 ± 1.2
+
+women's mail, spend: area above random, dollars per 1,000 customers
+  two linear models       64.2 ± 40.0
+  two boosted models      79.7 ± 68.2
+  crossed (X-learner)     62.7 ± 65.1
+  table with 3 lines      38.5 ± 40.0
+  who visits anyway      -17.8 ± 55.2
+  random numbers          -2.2 ± 61.6
+
+women's mail for the best half of the customers brings this share of all extra visits
+two linear models      0.80
+two boosted models     0.75
+crossed (X-learner)    0.80
+table with 3 lines     0.79
+who visits anyway      0.60
+random numbers         0.51

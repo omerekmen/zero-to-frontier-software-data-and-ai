@@ -1,0 +1,12 @@
+Noise-free measurements at 8 places, prediction at 0.5
+  standard deviation of the Gaussian process 0.3591
+  largest value of 20,000 random functions of norm 1 0.3591
+  the function from the proof 0.3591
+
+Share of the true curve inside the 95% band (half width of the band)
+30 of 101 points measured with noise 0.1, 200 curves per row
+the truth is     fit Matern 1/2   fit Matern 3/2   fit Matern 5/2          fit RBF
+Matern 1/2         92.7% (0.67)     79.5% (0.51)     75.7% (0.48)     67.3% (0.42)
+Matern 3/2         99.3% (0.36)     92.2% (0.22)     88.8% (0.20)     81.3% (0.18)
+Matern 5/2         99.4% (0.32)     94.3% (0.18)     92.1% (0.16)     86.7% (0.14)
+RBF                99.3% (0.27)     95.1% (0.14)     93.5% (0.12)     91.5% (0.11)

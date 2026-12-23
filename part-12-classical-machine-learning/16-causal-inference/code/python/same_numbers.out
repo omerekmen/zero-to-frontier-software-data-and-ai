@@ -1,0 +1,7 @@
+                   nothing     helps     harms
+pill, well           0.400     0.400     0.400
+pill, ill            0.100     0.100     0.100
+no pill, well        0.250     0.250     0.250
+no pill, ill         0.250     0.250     0.250
+effect                 +0%      +30%      -10%
+without any assumption the effect lies between -35% and +65%

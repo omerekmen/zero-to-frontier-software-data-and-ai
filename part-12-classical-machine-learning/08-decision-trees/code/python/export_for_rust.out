@@ -1,0 +1,4 @@
+breast cancer, gini: 31 nodes, 16 leaves, depth 6, test accuracy 0.9064
+breast cancer, entropy: 23 nodes, 12 leaves, depth 6, test accuracy 0.9298
+digits: 1797 images, fully grown tree: 168 leaves, training accuracy 1.0000
+synthetic: 1,100,000 rows x 20 features -> syn_x.f32, syn_y.u8

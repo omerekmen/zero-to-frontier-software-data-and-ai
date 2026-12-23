@@ -1,0 +1,14 @@
+[package]
+name = "trees-ext"
+version = "0.1.0"
+edition = "2024"
+description = "linfa-trees checked against scikit-learn and against trees-rs"
+
+[dependencies]
+trees-rs = { path = "../trees-rs" }
+linfa = "0.9.0"
+linfa-trees = "0.9.0"
+ndarray = "0.16"
+
+[profile.release]
+debug = false

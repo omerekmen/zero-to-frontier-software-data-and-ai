@@ -1,0 +1,41 @@
+1. linfa-clustering: k-means on the digits, k = 10; ours and scikit-learn's cost 1165160.38
+   Lloyd, tolerance 1e-4: cost 1165160.38, agreement with ours 1.000
+   Lloyd, tolerance 1e-9: cost 1165160.38, agreement with ours 1.000
+   Hamerly, tolerance 1e-4: cost 1165160.38, agreement with ours 1.000
+   Hamerly, tolerance 1e-9: cost 1165160.38, agreement with ours 1.000
+   5 runs with Lloyd: cluster_count() is off by more than 20 images for 19 of 20 seeds
+2. linfa-clustering: a Gaussian mixture on the penguins, k = 3
+   from k-means: sizes [67, 119, 147]; scikit-learn's best: [67, 119, 147]
+   from random shares, 1 run: that answer for 15 of 20 seeds
+   from random shares, 10 runs: 15 of 20, the same seeds: true
+3. DBSCAN and HDBSCAN on two moons, against scikit-learn
+   DBSCAN: linfa 1.000, petal 1.000
+   HDBSCAN: petal 0.995, hdbscan 1.000
+   petal, clusters of 5 or more, rows shuffled 20 times: lowest agreement 1.000
+   hdbscan, clusters of 5 or more, rows shuffled 20 times: lowest agreement 0.980
+4. kodama against SciPy's heights on the penguins
+   Single: largest gap 0.0e0
+   Complete: largest gap 0.0e0
+   Average: largest gap 0.0e0
+   Ward: largest gap 7.1e-15
+5. Time
+time linfa k-means Lloyd 200000     6.529 s   cost 1592299.03
+time linfa k-means Hamerly 200000     1.515 s   cost 1592299.03
+time clusters-rs DBSCAN   10000     0.007 s
+time linfa DBSCAN   10000     0.023 s   agreement 1.000
+time petal DBSCAN   10000     0.030 s   agreement 0.988, core points called noise: 8
+time petal HDBSCAN   10000     0.209 s
+time hdbscan HDBSCAN   10000     0.790 s   agreement 0.999
+time clusters-rs DBSCAN   30000     0.037 s
+time linfa DBSCAN   30000     0.120 s   agreement 1.000
+time petal DBSCAN   30000     0.116 s   agreement 0.993, core points called noise: 16
+time petal HDBSCAN   30000     1.023 s
+time hdbscan HDBSCAN   30000     7.556 s   agreement 1.000
+time clusters-rs DBSCAN  100000     0.120 s
+time linfa DBSCAN  100000     0.404 s   agreement 1.000
+time petal DBSCAN  100000     0.399 s   agreement 0.995, core points called noise: 30
+time petal HDBSCAN  100000     5.706 s
+time kodama Ward   10000     2.225 s
+time clusters-rs Ward   10000     2.034 s
+time kodama Ward   20000     8.754 s
+time clusters-rs Ward   20000    12.344 s

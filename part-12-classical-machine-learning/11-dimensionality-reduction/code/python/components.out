@@ -1,0 +1,28 @@
+1. Five components in 40 features, 100 data sets: median, and share of fives
+                                     equal noise     unequal noise
+   90% of the variance                  22     0%         26     0%    
+   variance above 1 (Kaiser)             5    91%          9     0%    
+   above shuffled columns (Horn)         4    44%          5    80%    
+   above the noise (Gavish-Donoho)       5   100%          5    64%    
+   most probable (Minka)                 5   100%         36     4%    
+   density of held-out points            5   100%          5    62%    
+
+2. Real data: the number that each rule chooses
+                                     digits (61)   cancer (30)   wine (13)
+   90% of the variance                       21           7           8
+   variance above 1 (Kaiser)                 17           6           3
+   above shuffled columns (Horn)              9           5           3
+   above the noise (Gavish-Donoho)           21          13           3
+   most probable (Minka)                     60          29          12
+   density of held-out points                57          29          12
+
+3. The digits: 5 nearest neighbours after PCA, share right in 5 folds
+    2 components 0.6316
+    5 components 0.9227
+    9 components 0.9744
+   15 components 0.9816
+   21 components 0.9800
+   30 components 0.9805
+   40 components 0.9828
+   60 components 0.9822
+   64 pixels     0.9822

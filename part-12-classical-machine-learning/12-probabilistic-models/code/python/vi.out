@@ -1,0 +1,13 @@
+Two variables with correlation 0.9, both with spread 1
+  independent  spreads [0.436 0.436], bound -0.830 (evidence 0)
+  full         spreads [1. 1.], bound -0.000 (evidence 0)
+
+Eight schools: log evidence -31.311
+  independent: bound -31.579, evidence by weighting -31.317, k-hat 0.65
+    z1         mean   0.29, after weighting   0.29, reference   0.29;  spread 0.97, 0.98, 0.99
+    mean       mean   4.55, after weighting   4.52, reference   4.41;  spread 3.15, 3.25, 3.31
+    log spread mean   0.81, after weighting   0.83, reference   0.81;  spread 0.78, 1.06, 1.17
+  full: bound -31.547, evidence by weighting -31.323, k-hat 0.68
+    z1         mean   0.28, after weighting   0.30, reference   0.29;  spread 0.99, 0.98, 0.99
+    mean       mean   4.49, after weighting   4.49, reference   4.41;  spread 3.23, 3.27, 3.31
+    log spread mean   0.84, after weighting   0.84, reference   0.81;  spread 0.82, 1.06, 1.17

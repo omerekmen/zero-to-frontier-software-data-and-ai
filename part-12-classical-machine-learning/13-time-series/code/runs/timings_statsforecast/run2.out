@@ -1,0 +1,5 @@
+200 monthly series, 100 months on average
+  SeasonalNaive      0.005 ms per series, the slowest       0.0 ms   MASE 1.174
+  AutoTheta         11.555 ms per series, the slowest      28.0 ms   MASE 0.859
+  AutoETS           74.302 ms per series, the slowest     100.2 ms   MASE 0.849
+  AutoARIMA        681.942 ms per series, the slowest    2763.8 ms   MASE 0.816

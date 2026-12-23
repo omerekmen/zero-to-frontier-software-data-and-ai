@@ -1,0 +1,4 @@
+1,797 digits, 64 features
+60,000 pictures of clothes, 784 features, [6000 6000 6000 6000 6000 6000 6000 6000 6000 6000]
+10,000 pictures of clothes, 784 features, [1000 1000 1000 1000 1000 1000 1000 1000 1000 1000]
+108,000 samples of a heartbeat, 300 seconds

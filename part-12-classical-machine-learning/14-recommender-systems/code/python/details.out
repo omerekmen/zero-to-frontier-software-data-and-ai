@@ -1,0 +1,8 @@
+Everything after one moment hidden, 25,181 readers
+  the constant alone                    NDCG 0.0597   hits 0.45   books shown     40
+  as in the listing                     NDCG 0.1235   hits 0.89   books shown  1,190
+  also readers who joined in the period NDCG 0.1193   hits 0.85   books shown  1,152
+  period of 2% instead of 5%            NDCG 0.1123   hits 0.80   books shown  1,217
+  period of 10%                         NDCG 0.1228   hits 0.88   books shown  1,048
+  penalty 300 instead of 1,000          NDCG 0.1176   hits 0.84   books shown  1,850
+  penalty 3,000                         NDCG 0.1210   hits 0.88   books shown    622

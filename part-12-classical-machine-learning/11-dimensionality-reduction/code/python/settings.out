@@ -1,0 +1,13 @@
+                              neighbours, trustworthiness, distances
+   t-SNE, perplexity 5                       0.542    0.991    0.524
+   t-SNE, perplexity 15                      0.584    0.992    0.489
+   t-SNE, perplexity 30                      0.583    0.993    0.505
+   t-SNE, perplexity 100                     0.540    0.990    0.500
+   t-SNE, perplexity 300                     0.478    0.986    0.537
+   UMAP, 5 neighbours                        0.491    0.987    0.534
+   UMAP, 15 neighbours                       0.451    0.986    0.518
+   UMAP, 50 neighbours                       0.395    0.982    0.499
+   UMAP, 200 neighbours                      0.369    0.980    0.479
+   UMAP, 15 neighbours, min_dist 0           0.428    0.985    0.525
+   UMAP, 15 neighbours, min_dist 0.5         0.454    0.984    0.529
+   UMAP, 15 neighbours, min_dist 0.99        0.423    0.979    0.541

@@ -1,0 +1,10 @@
+[package]
+name = "svm-rs"
+version = "0.1.0"
+edition = "2024"
+description = "Kernel and linear SVMs from scratch: SMO with second-order working sets and a kernel cache, and dual coordinate descent"
+
+[dependencies]
+
+[profile.release]
+debug = false

@@ -1,0 +1,11 @@
+A part of the data: 3,000 readers, 1,000 books, 187,262 ratings
+Offsets against ridge regression on 4,000 columns: largest gap 1.0e-15
+Cosines against their definition: 1.2e-07
+Item regression, one book against ridge regression on the others: 6.2e-07
+  all weights against LensKit's EASE: 1.2e-06
+Factorization, a reader against a dense least-squares problem: 3.7e-08
+  the loss falls in each of the 16 half sweeps: True
+NDCG, 500 readers: 0.049419, scikit-learn 0.049419   (192 hits, first place worth 1)
+All data, hidden at random, 64 numbers per vector
+  from scratch NDCG 0.2042   hits 1.41   books shown  1,920
+  LensKit      NDCG 0.2053   hits 1.42   books shown  1,908

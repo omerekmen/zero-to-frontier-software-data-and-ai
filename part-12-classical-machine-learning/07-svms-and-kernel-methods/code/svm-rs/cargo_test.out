@@ -1,0 +1,12 @@
+running 6 tests
+test tests::a_kernel_separates_what_a_line_cannot ... ok
+test tests::a_tiny_cache_gives_identical_answers ... ok
+test tests::dual_coordinate_descent_closes_the_duality_gap ... ok
+test tests::hard_margin_matches_the_hand_solution ... ok
+test tests::the_rbf_shortcut_matches_the_definition ... ok
+test tests::the_solution_satisfies_the_constraints_and_kkt ... ok
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+running 0 tests
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+running 0 tests
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

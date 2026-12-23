@@ -1,0 +1,7 @@
+level,alone,bottom,variance,correlations
+Australia,0.0000,0.5912,0.3201,0.1823
+purpose,0.0000,0.3272,0.1320,0.0379
+state,0.0000,0.2991,0.1132,0.0308
+state and purpose,0.0000,0.1346,0.0242,-0.0185
+region,0.0000,0.0414,-0.0329,-0.0604
+region and purpose,0.0000,0.0000,-0.0301,-0.0418

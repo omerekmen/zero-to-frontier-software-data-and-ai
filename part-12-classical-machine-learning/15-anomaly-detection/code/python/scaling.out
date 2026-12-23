@@ -1,0 +1,5 @@
+                           8 random rows    20th neighbour  isolation forest             tails
+as they are                        0.759             0.743             0.761             0.739
+standard deviations                0.774             0.755             0.761             0.739
+median distances                   0.778             0.757             0.761             0.739
+ranks                              0.751             0.653             0.752             0.739

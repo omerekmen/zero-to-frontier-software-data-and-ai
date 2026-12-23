@@ -1,0 +1,9 @@
+running 7 tests
+test tests::auc_counts_pairs ... ok
+test tests::auc_ignores_monotone_transforms ... ok
+test tests::average_precision_by_hand ... ok
+test tests::binned_auc_merges_and_converges ... ok
+test tests::delong_variance_by_hand ... ok
+test tests::log_loss_and_brier ... ok
+test tests::rates_at_threshold ... ok
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

@@ -1,0 +1,11 @@
+[package]
+name = "recommend-rs"
+version = "0.1.0"
+edition = "2024"
+description = "Recommender systems from scratch: matrix factorization, neighbours and top lists"
+
+[dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1

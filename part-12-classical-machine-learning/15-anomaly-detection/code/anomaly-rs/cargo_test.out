@@ -1,0 +1,26 @@
+
+running 11 tests
+test few::tests::a_far_row_is_the_strangest_with_any_number_of_threads ... ok
+test few::tests::nearest_of_eight ... ok
+test forest::tests::equal_rows_end_in_one_leaf ... ok
+test forest::tests::four_values_need_as_many_cuts_as_the_formula_says ... ok
+test forest::tests::usual_depth ... ok
+test metrics::tests::places_two_and_three_of_six ... ok
+test seasonal::tests::a_missing_hour_stands_out ... ok
+test seasonal::tests::median_after_removal ... ok
+test seasonal::tests::neighbours_become_one_incident ... ok
+test threshold::tests::eight_new_scores_of_the_worked_example ... ok
+test threshold::tests::exponential_values_have_shape_zero ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

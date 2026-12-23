@@ -1,0 +1,14 @@
+[package]
+name = "recommend-ext"
+version = "0.1.0"
+edition = "2024"
+description = "The same tasks with published crates"
+
+[dependencies]
+discorec = "0.3.0"
+hnsw_rs = "0.3.5"
+recommend-rs = { path = "../recommend-rs" }
+
+[profile.release]
+lto = true
+codegen-units = 1

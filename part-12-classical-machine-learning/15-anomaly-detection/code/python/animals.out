@@ -1,0 +1,17 @@
+65 species; largest z-score in one column: 2.71
+largest robust z-score in one column: 2.92
+limits for squared distances: [ 7.38 13.82]
+                     body   brain  plain  robust
+rownames                                        
+Brachiosaurus     87000.0   154.5   18.3    59.8
+Dipliodocus       11700.0    50.0   15.3    50.0
+Triceratops        9400.0    70.0   12.6    41.6
+Human                62.0  1320.0    5.3     6.7
+African elephant   6654.0  5712.0    5.1     4.9
+Water opossum         3.5     3.9    1.8     4.7
+Rhesus monkey         6.8   179.0    2.6     4.2
+Asian elephant     2547.0  4603.0    4.9     4.0
+above 13.8: plain 2, robust 3
+all rows: slope 0.59, correlation 0.88
+the clean half: slope 0.75, correlation 0.96
+without logarithms the strangest are Brachiosaurus, African elephant, Asian elephant, Human

@@ -1,0 +1,14 @@
+3.  variances [10.  1.  0.], first share 90.9%
+4.  variances [2.  0.5], kept by one 80%
+5.  perplexity 2.828
+6.  neighbours kept 0.833, trustworthiness 0.875
+7.  error for missing pixels: by the mean 4.34, 5 components 3.44, 10 components 3.15, 20 components 3.41, 40 components 4.38
+8.  sum of the gradient 3e-18, largest part 9e-04
+9.  new digits named on the map 0.972, in 64 dimensions 0.981
+10. smallest visible variance 5.0 and 1.58; squared cosines 2.5: 0.00, 5: 0.02, 10: 0.21, 20: 0.42
+11. excess kurtosis of a sum of Laplace variables 1: 2.96, 2: 1.49, 4: 0.76, 16: 0.19
+13. 307 GB, 51 GB, 2.0e+13 operations
+14. two random starts 0.777, started from the old map 0.001
+16. largest change of a weight of UMAP for a constant of 1000: 0.050, 10000: 0.063, 100000: 0.064
+17. neighbours kept with 64 numbers: PCA 0.753, random projection 0.608, random pixels 0.446
+18. mean excess kurtosis: principal components 15.0, independent components 28.2

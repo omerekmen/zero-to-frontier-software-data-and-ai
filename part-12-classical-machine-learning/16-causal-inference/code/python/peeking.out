@@ -1,0 +1,15 @@
+no effect: share of tests with an alarm at any look so far
+   looks   usual limit 1.96   limit for any time
+       1              4.1%                 0.0%
+       2              7.5%                 0.0%
+       5             13.4%                 0.0%
+      10             18.1%                 0.2%
+      23             24.6%                 0.8%
+the limit for any time falls from 4.89 to 3.04
+
+a real effect: share found, and customers needed on average
+  effect   one look at the end   any time   customers
+    +10%                 41.8%      15.1%      21,819
+    +20%                 91.8%      71.7%      16,246
+    +30%                 99.9%      98.3%      10,158
+    +50%                100.0%     100.0%       5,344

@@ -1,0 +1,14 @@
+Airline model for the logarithm of the passengers
+  weights of the last shock -0.4018, of the one a year ago -0.5569
+  variance 0.001348, log-likelihood 244.70, AICc -483.2
+  what is left over: Ljung-Box p 0.37
+  statsmodels: -0.4018 -0.5569, variance 0.001348, log-likelihood 244.70
+  the last two years, forecast from the years before:
+    off by 8.5% on average, 24 of 24 inside the 95% interval
+    the same month of the last known year: off by 15.5%
+    statsmodels: forecasts differ by at most 0.0001
+Orders by AICc, all with both differences
+  (0, 1, 1) (0, 1, 1): -483.2
+  (2, 1, 1) (0, 1, 1): -481.8
+  (0, 1, 1) (1, 1, 1): -481.6
+  (1, 1, 1) (0, 1, 1): -481.6

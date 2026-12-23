@@ -1,0 +1,9 @@
+running 7 tests
+test tests::bounds_match_the_worked_example ... ok
+test tests::linear_sup_is_the_norm_of_the_signed_sum ... ok
+test tests::one_point_intervals_have_complexity_one ... ok
+test tests::shattered_set_has_rademacher_one ... ok
+test tests::signs_are_balanced_and_reproducible ... ok
+test tests::sups_match_brute_force ... ok
+test tests::worked_example_thresholds_on_three_points ... ok
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

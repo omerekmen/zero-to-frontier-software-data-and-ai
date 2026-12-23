@@ -1,0 +1,17 @@
+5976479 ratings read in 222.48ms
+a tenth hidden at random, 53062 readers, 2 threads
+  neighbours          fit 657.80ms   NDCG 0.2302
+  factors, k =  16    fit 1.65s      NDCG 0.1423
+  factors, k =  32    fit 4.44s      NDCG 0.1701
+  factors, k =  64    fit 10.86s     NDCG 0.2039
+  factors, k = 128    fit 30.93s     NDCG 0.2331
+one reader, one thread, k = 64
+  the vector of a new reader                23.4µs 
+  the ten best of 10,000, one by one        167.4µs
+  the ten best of 10,000, 64 at a time      116.1µs
+one reader, one thread, the ten best of 1000000 books
+  exactly, one reader after the other       25.10ms
+  exactly, 100 readers at once              2.23ms 
+  one byte per number, then the best 10     14.47ms   87.3% found
+  one byte per number, then the best 20     14.26ms   99.8% found
+  one byte per number, then the best 50     14.51ms   100.0% found

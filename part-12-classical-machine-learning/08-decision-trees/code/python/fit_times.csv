@@ -1,0 +1,25 @@
+n,learner,seconds
+10000,scikit-learn exact,0.185
+10000,scikit-learn histogram,0.049
+10000,trees-rs exact,0.058
+10000,trees-rs histogram,0.027
+10000,linfa-trees exact,0.194
+30000,scikit-learn exact,0.618
+30000,scikit-learn histogram,0.095
+30000,trees-rs exact,0.184
+30000,trees-rs histogram,0.054
+30000,linfa-trees exact,0.707
+100000,scikit-learn exact,2.301
+100000,scikit-learn histogram,0.241
+100000,trees-rs exact,0.676
+100000,trees-rs histogram,0.148
+100000,linfa-trees exact,3.155
+300000,scikit-learn exact,7.882
+300000,scikit-learn histogram,0.638
+300000,trees-rs exact,2.218
+300000,trees-rs histogram,0.397
+300000,linfa-trees exact,19.588
+1000000,scikit-learn exact,30.183
+1000000,scikit-learn histogram,1.782
+1000000,trees-rs exact,8.842
+1000000,trees-rs histogram,1.478

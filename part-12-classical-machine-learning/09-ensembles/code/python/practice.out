@@ -1,0 +1,63 @@
+327,346 flights, 24.5% late; 15 numeric features, carrier (16), origin (3), dest (104)
+
+1. The split decides the score (XGBoost, early stopping on the validation part)
+   validation and test on   trees   test log loss   constant   test AUC
+   random rows               1073          0.4455     0.5571     0.7861
+   other days                 103          0.5038     0.5693     0.7219
+   later months                88          0.5256     0.5714     0.6884
+   random forest: out-of-bag AUC 0.7732, AUC on other days 0.7209
+
+2. Seven models, five folds of days; a positive difference is worse
+   model                    log loss   against XGBoost      AUC   trees   s/fold
+   XGBoost                    0.4959   +0.0000 (0.0000)   0.7189     108      3.0
+   LightGBM                   0.4949   -0.0010 (0.0006)   0.7207      83      2.3
+   scikit-learn histogram     0.4947   -0.0012 (0.0006)   0.7223     130      2.2
+   CatBoost (own script)      0.4957   -0.0002 (0.0008)   0.7178     187     25.0
+   random forest, leaves 20   0.4940   -0.0020 (0.0010)   0.7228     200     43.4
+   one tree, leaves 1,000     0.5162   +0.0203 (0.0019)   0.6868       1      1.3
+   logistic regression        0.5109   +0.0150 (0.0025)   0.6937       0      3.5
+   the training share         0.5573   +0.0613 (0.0049)
+
+3. How many trees? Test log loss on fold 1 after m trees
+                                1        3       10       30      100      300    1,000   lowest
+   boosting, rate 0.3      0.5447   0.5265   0.5121   0.5081   0.5128   0.5291   0.5721   0.5074 at 42
+   boosting, rate 0.1      0.5597   0.5459   0.5228   0.5086   0.5039   0.5057   0.5187   0.5034 at 120
+   boosting, rate 0.03     0.5663   0.5608   0.5464   0.5260   0.5090   0.5027   0.5048   0.5019 at 474
+   random forest           1.6957   0.6074   0.5201   0.5089   0.5056                     0.5052 at 200
+
+4. One knob at a time, five folds, against the XGBoost of part 2
+   learning_rate=0.3        +0.0040 (0.0007)     24 trees
+   learning_rate=0.03       -0.0004 (0.0003)    379 trees
+   max_depth=3              -0.0007 (0.0009)    292 trees
+   max_depth=10             +0.0048 (0.0009)     48 trees
+   min_child_weight=100     +0.0002 (0.0005)    100 trees
+   reg_lambda=100           -0.0000 (0.0006)    182 trees
+   subsample=0.5            +0.0000 (0.0006)     95 trees
+   colsample_bynode=0.3     -0.0016 (0.0007)    141 trees
+
+5. Adding the aircraft, a category with 4,037 values, in seven ways;
+   each against the same library without it
+   XGBoost, one-hot splits (default)   -0.0003 (0.0004)    115 trees
+   XGBoost, partition splits           +0.0082 (0.0010)     40 trees
+   XGBoost, integer codes              -0.0001 (0.0004)    113 trees
+   XGBoost, share of late flights      +0.0099 (0.0008)     84 trees
+   XGBoost, that share, cross-fitted   -0.0002 (0.0004)    122 trees
+   LightGBM, its own grouping          +0.0051 (0.0007)     42 trees
+   CatBoost, ordered statistics        +0.0001 (0.0005)    167 trees
+
+6. Weighting the late flights (fold 1)
+   scale_pos_weight 1.00: 103 trees, AUC 0.7219, log loss 0.5038, mean prediction 0.243 (late: 0.255)
+   scale_pos_weight 3.09: 603 trees, AUC 0.7094, log loss 0.5854, mean prediction 0.415 (late: 0.255)
+
+7. What the model uses (fold 1): share of gain, share of |SHAP|, and the rise
+   of the test log loss when the feature is shuffled
+   SHAP values sum to the margin within 2.6e-06
+   feature       gain   |SHAP|   shuffled
+   sched_dep    0.176    0.249    +0.0717
+   pressure     0.142    0.121    +0.0179
+   humid        0.123    0.118    +0.0149
+   carrier      0.065    0.113    +0.0133
+   dewp         0.107    0.075    +0.0109
+   weekday      0.073    0.058    +0.0068
+   temp         0.084    0.054    +0.0063
+   distance     0.029    0.034    +0.0027

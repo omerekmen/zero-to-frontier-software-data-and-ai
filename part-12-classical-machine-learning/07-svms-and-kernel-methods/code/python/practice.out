@@ -1,0 +1,42 @@
+1. Scaling: 5-fold accuracy of an RBF SVM (C = 1, gamma = 'scale')
+   wine           raw 0.6571   standardized 0.9830   (largest/smallest feature sd 2,530)
+   breast cancer  raw 0.9210   standardized 0.9771   (largest/smallest feature sd 215,171)
+
+2. C and gamma by grid search inside cross-validation (breast cancer)
+   mean CV accuracy; rows C, columns gamma
+        C \ gamma   0.0001   0.001    0.01     0.1       1      10
+             0.01   0.6274  0.6274  0.6274  0.6274  0.6274  0.6274
+              0.1   0.6274  0.7909  0.9456  0.9438  0.6274  0.6274
+                1   0.7944  0.9455  0.9701  0.9596  0.6309  0.6274
+               10   0.9455  0.9754  0.9789  0.9490  0.6309  0.6274
+              100   0.9719  0.9807  0.9736  0.9508  0.6309  0.6274
+             1000   0.9789  0.9719  0.9631  0.9508  0.6309  0.6274
+   best: C = 100, gamma = 0.001, CV accuracy 0.9807
+   nested CV accuracy of the whole search: 0.9754 (folds [0.9825, 0.9912, 0.9737, 0.9561, 0.9735])
+
+3. Validation curve over gamma (breast cancer, C = 10)
+      gamma   train acc   CV acc   support vectors (of 569)
+     0.0001      0.9517   0.9455      199
+     0.0003      0.9697   0.9631      138
+     0.0010      0.9785   0.9754       99
+     0.0032      0.9837   0.9824       73
+     0.0100      0.9868   0.9789       64
+     0.0316      0.9925   0.9771       92
+     0.1000      1.0000   0.9490      204
+     0.3162      1.0000   0.9227      440
+     1.0000      1.0000   0.6309      568
+     3.1623      1.0000   0.6274      569
+    10.0000      1.0000   0.6274      569
+
+4. Probabilities: calibrate the decision value (breast cancer, test 30%)
+   decision values on the test set run from -5.91 to 4.73: scores, not probabilities
+   sigmoid calibration: log loss 0.0917, Brier 0.0290
+   test points where predict and the 0.5 threshold on the probability disagree: 2
+
+5. Several classes (digits, 10 classes, test 30%)
+   SVC, RBF, one-vs-one: 45 binary problems, 664 support vectors in all, test accuracy 0.9815
+   LinearSVC, one-vs-rest: 10 binary problems, test accuracy 0.9500
+
+6. Unequal classes: 5% positives, 4,000 points, test 50%
+   class_weight=None       recall of the rare class 0.324, precision 1.000, accuracy 0.9625
+   class_weight=balanced   recall of the rare class 0.658, precision 0.378, accuracy 0.9210

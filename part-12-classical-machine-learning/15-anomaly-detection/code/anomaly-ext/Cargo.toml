@@ -1,0 +1,17 @@
+[package]
+name = "anomaly-ext"
+version = "0.1.0"
+edition = "2024"
+description = "The same tasks with published crates"
+
+[dependencies]
+anomaly-rs = { path = "../anomaly-rs" }
+extended-isolation-forest = "0.2.3"
+libsvm-rs = "0.9.3"
+ndarray = "0.17"
+petal-neighbors = "0.19.0"
+rcf3 = "0.6.0"
+
+[profile.release]
+lto = true
+codegen-units = 1

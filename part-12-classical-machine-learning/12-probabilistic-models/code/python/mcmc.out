@@ -1,0 +1,21 @@
+Eight schools, NUTS: 4 chains of 2,000 draws after 1,000 for warming up
+  R-hat at most 1.001, smallest effective size 4,313
+  7.2 gradients per draw, 3 divergences
+            mean  reference    spread  reference
+  school 1   6.22       6.15      5.59       5.62
+  school 2   4.91       4.94      4.63       4.65
+  school 3   3.99       3.91      5.14       5.28
+  school 4   4.73       4.80      4.90       4.77
+  school 5   3.64       3.61      4.64       4.61
+  school 6   4.02       4.05      4.83       4.80
+  school 7   6.26       6.32      4.98       5.00
+  school 8   4.91       4.88      5.20       5.32
+  mean       4.41       4.41      3.28       3.31
+  spread     3.57       3.60      3.18       3.20
+  means differ by at most 0.016 standard deviations
+
+The random walk with the same number of evaluations
+  step 0.1: accepted 87%, R-hat 1.442, smallest effective size 9
+  step 0.3: accepted 63%, R-hat 1.057, smallest effective size 56
+  step 0.5: accepted 43%, R-hat 1.053, smallest effective size 89
+  step 1: accepted 14%, R-hat 1.018, smallest effective size 122

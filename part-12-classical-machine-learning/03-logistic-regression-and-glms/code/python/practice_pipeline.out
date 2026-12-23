@@ -1,0 +1,35 @@
+train 398 (37.2% malignant), test 171 (37.4%)
+
+raw features: 100 iterations, convergence warning: True
+standardized: 19 iterations
+
+chosen alpha = 1
+                  log loss   Brier    accuracy  ROC AUC
+  prior only        0.6612   0.2342    0.6257     0.5
+  logistic (tuned)  0.1071   0.0327    0.9532    0.9917
+  largest weights: radius error +1.26, worst radius +1.02, worst symmetry +0.95
+
+threshold 0.500: missed cancers 4, false alarms 4, caught 60 of 64; cost 44
+
+threshold 0.091: missed cancers 1, false alarms 14, caught 63 of 64; cost 24
+
+any doctor visit: 20190 person-years, 13882 with a visit (0.688)
+out-of-fold predictions; shift = log(6308 / 13882) = -0.789
+  model                   mean pred  log loss   Brier   ROC AUC
+  logistic                  0.688    0.5890   0.2013   0.6540
+  balanced weights          0.514    0.6560   0.2324   0.6540
+  naive Bayes               0.619    0.6955   0.2196   0.6288
+  balanced, shifted back    0.688    0.5891   0.2013   0.6540
+
+reliability, 10 bins of 2,019 person-years: mean predicted -> observed
+  logistic          balanced weights   naive Bayes
+  0.473 -> 0.458   0.294 -> 0.460   0.399 -> 0.528
+  0.565 -> 0.568   0.373 -> 0.568   0.439 -> 0.570
+  0.618 -> 0.612   0.424 -> 0.609   0.463 -> 0.579
+  0.650 -> 0.636   0.458 -> 0.638   0.493 -> 0.642
+  0.671 -> 0.676   0.481 -> 0.679   0.535 -> 0.691
+  0.699 -> 0.725   0.514 -> 0.722   0.637 -> 0.733
+  0.733 -> 0.747   0.555 -> 0.747   0.692 -> 0.752
+  0.770 -> 0.789   0.603 -> 0.789   0.729 -> 0.789
+  0.820 -> 0.794   0.673 -> 0.796   0.832 -> 0.768
+  0.877 -> 0.870   0.764 -> 0.870   0.970 -> 0.824

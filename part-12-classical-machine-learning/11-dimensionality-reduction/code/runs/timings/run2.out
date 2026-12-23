@@ -1,0 +1,42 @@
+PCA to 50 components of 70,000 x 784
+time pca covariance_eigh  0.65 s   variance kept 0.86254
+time pca randomized       2.26 s   variance kept 0.86253
+time pca arpack           5.62 s   variance kept 0.86257
+time pca full             5.38 s   variance kept 0.86257
+time pca in batches       15.12 s   variance kept 0.86219
+
+PCA to 50 components of 2,000 x 20,000, rank 50 and noise
+time wide randomized      1.18 s   variance kept 0.98095
+time wide arpack          2.79 s   variance kept 0.98095
+time wide full            13.80 s   variance kept 0.98095
+
+Maps, from 50 principal components
+time map t-SNE, scikit-learn    1000   3.21 s
+time map t-SNE, openTSNE        1000   2.52 s
+time map UMAP, 0.5              1000   1.38 s
+time map UMAP, 0.6              1000   0.79 s
+time map PaCMAP                 1000   0.35 s
+time map t-SNE, scikit-learn    3000   12.00 s
+time map t-SNE, openTSNE        3000   8.81 s
+time map UMAP, 0.5              3000   3.43 s
+time map UMAP, 0.6              3000   1.30 s
+time map PaCMAP                 3000   1.07 s
+time map t-SNE, scikit-learn   10000   51.94 s
+time map t-SNE, openTSNE       10000   55.56 s
+time map UMAP, 0.5             10000   8.21 s
+time map UMAP, 0.6             10000   1.60 s
+time map PaCMAP                10000   3.80 s
+time map t-SNE, openTSNE       30000   94.94 s
+time map UMAP, 0.5             30000   13.52 s
+time map UMAP, 0.6             30000   2.03 s
+time map PaCMAP                30000   9.88 s
+time map t-SNE, openTSNE       70000   153.88 s
+time map UMAP, 0.5             70000   40.51 s
+time map UMAP, 0.6             70000   6.03 s
+time map PaCMAP                70000   34.28 s
+
+A place for 10,000 pictures on the maps of 70,000
+time new PCA, 784 to 50   0.020 s
+time new UMAP, 0.6        0.47 s
+time new UMAP, 0.5        1.43 s
+time new t-SNE, openTSNE  3.83 s

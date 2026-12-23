@@ -1,0 +1,10 @@
+[package]
+name = "trees-rs"
+version = "0.1.0"
+edition = "2024"
+description = "CART classification trees from scratch: exact split search on sorted values, and histograms of binned values"
+
+[dependencies]
+
+[profile.release]
+debug = false

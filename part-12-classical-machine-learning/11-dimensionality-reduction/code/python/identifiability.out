@@ -1,0 +1,14 @@
+Median error in degrees of 50 runs; a guess would be off by 22.5 on average
+   sources        excess kurtosis     1,000    10,000   100,000
+   uniform                  -1.20      1.22      0.34      0.12
+   Laplace                   3.00      1.41      0.60      0.14
+   between, 1.5              0.76      2.26      1.14      0.31
+   between, 1.8              0.23     12.25      2.98      0.92
+   between, 1.9              0.11     16.78      7.93      2.24
+   normal                   -0.00     20.99     24.31     21.55
+
+Why mixing is visible: excess kurtosis of c s1 + d s2 with c^2 + d^2 = 1
+    0 degrees:  3.03, by the formula 3.00
+   15 degrees:  2.64, by the formula 2.63
+   30 degrees:  1.88, by the formula 1.88
+   45 degrees:  1.50, by the formula 1.50

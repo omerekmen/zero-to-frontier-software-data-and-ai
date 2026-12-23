@@ -1,0 +1,39 @@
+2000 reviews (1000 positive), median length 696 tokens, longest 2678
+vocabulary over all reviews: 39,659 words
+
+1. Accuracy, 5-fold cross-validation (vectorizer fitted inside each fold)
+   model                                     accuracy   folds
+   multinomial NB, word counts                 0.8165   0.780-0.840
+   multinomial NB, word present (0/1)          0.8215   0.780-0.863
+   Bernoulli NB, word present                  0.7870   0.735-0.825
+   complement NB, word counts                  0.8165   0.780-0.840
+   logistic regression, tf-idf                 0.8540   0.838-0.880
+   25-NN, tf-idf, cosine                       0.5170   0.502-0.568
+
+2. Smoothing: multinomial NB on word counts, 5-fold accuracy against alpha
+   alpha  0.001: 0.7565
+   alpha   0.01: 0.7760
+   alpha    0.1: 0.7930
+   alpha    0.5: 0.8055
+   alpha    1.0: 0.8165
+   alpha    2.0: 0.8195
+   alpha    5.0: 0.8130
+
+3. The words that move the decision most (all 2,000 reviews, alpha = 1)
+   (4,807 words that appear in at least 20 reviews)
+   negative: seagal -3.33, schumacher -2.73, alicia -2.48, ludicrous -2.39, insulting -2.38, sucks -2.34, stupidity -2.31, idiotic -2.21
+   positive: damon 2.53, truman 2.44, outstanding 2.35, avoids 2.19, finest 2.03, religion 1.93, castle 1.87, jedi 1.87
+
+4. Why it is computed in logs: the first review
+   682 tokens; joint log-likelihoods -4617.4 (negative), -4666.8 (positive)
+   exp() of either is 0.0; log-probabilities [  0.    -49.395]
+
+5. Why k-NN fails here: hubs in 39,659 dimensions
+     1-NN, tf-idf, cosine: 5-fold accuracy 0.6645
+     5-NN, tf-idf, cosine: 5-fold accuracy 0.5815
+    25-NN, tf-idf, cosine: 5-fold accuracy 0.5170
+   101-NN, tf-idf, cosine: 5-fold accuracy 0.5460
+   N_25: mean 25, median 3, max 1984
+   reviews never chosen: 348; the 5% most chosen fill 81.3% of all neighbour slots
+   those hubs: 61.0% positive, median length 1314 tokens against 696 overall
+   share of neighbour slots held by positive reviews: 73.8%

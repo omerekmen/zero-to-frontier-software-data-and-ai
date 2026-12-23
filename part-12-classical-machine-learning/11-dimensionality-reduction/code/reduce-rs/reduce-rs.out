@@ -1,0 +1,19 @@
+the digits, 10 components: variance kept 73.8%
+largest gap to scikit-learn's scores 1.1e-10
+three signals: 7 rounds, largest gap to scikit-learn's sources 1.0e-8
+
+t-SNE of the digits, 1,000 steps: divergence, neighbours kept
+time digits, theta 0   9.78 s   0.7382   0.585
+time digits, theta 0.5   1.92 s   0.7644   0.585
+
+70,000 pictures of clothes, 784 features, 50 components
+time PCA, 1 threads   7.55 s   variance kept 0.86257
+time PCA, 2 threads   5.52 s   variance kept 0.86257
+
+t-SNE from these components, two threads: seconds for the neighbours and for 1,000
+steps, divergence, neighbours kept
+time t-SNE   1000   0.05 s   0.97 s   0.697   0.599
+time t-SNE   3000   0.22 s   3.44 s   1.036   0.527
+time t-SNE  10000   1.36 s   15.37 s   1.489   0.476
+time t-SNE  30000   8.81 s   62.17 s   2.017   0.430
+time t-SNE  70000   50.76 s   197.20 s   2.494   0.391

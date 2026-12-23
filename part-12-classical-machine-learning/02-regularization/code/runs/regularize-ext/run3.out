@@ -1,0 +1,11 @@
+ridge       lambda = 1: max |linfa - regularize-rs| = 3.1e-13 (100000 sweeps)
+elastic net lambda = 1: max |linfa - regularize-rs| = 6.4e-12 (31 sweeps)
+lasso       lambda = 1: max |linfa - regularize-rs| = 3.1e-12 (44 sweeps)
+ridge with default settings: 1000 sweeps (max_iterations defaults to 1,000), duality gap 8.5e5
+with_intercept(true), uncentered features, lambda = 1e-6: training MSE 3205.1
+with_intercept(true), centered   features, lambda = 1e-6: training MSE 2859.7
+
+1,000,000 x 10, lasso at lambda = 0.0132:
+  regularize-rs, Gram pass + fit: 52.8 ms (5 sweeps)
+  linfa-elasticnet, default tolerance: 292.5 ms (3 sweeps over the rows)
+  max |linfa - regularize-rs| = 3.2e-10

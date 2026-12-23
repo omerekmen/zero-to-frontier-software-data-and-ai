@@ -1,0 +1,124 @@
+== timings: 4 runs (run1, run2, run3, run4)
+Bayesian networks: every variable, given three others
+time net alarm       34 answers   0.009..0.012 s
+time net hailfinder  53 answers   0.030..0.034 s
+time net andes      220 answers   2.480..2.557 s
+time net pigs       438 answers   0.116..0.138 s
+
+Hidden chains: 100,000 steps here, 1,000,000 steps in hmmlearn
+time hmm.py    3 states: filter 0.53..0.56 s, smooth 1.21..1.29 s, path 0.35..0.37 s
+time hmmlearn  3 states: filter 0.15..0.17 s, smooth 0.46..0.50 s, path 0.06..0.07 s
+time hmm.py   10 states: filter 0.53..0.57 s, smooth 1.23..1.55 s, path 0.39..0.44 s
+time hmmlearn 10 states: filter 0.87..1.00 s, smooth 2.05..2.36 s, path 0.26..0.29 s
+
+Gaussian processes: the Cholesky factor, and the evidence with its slope
+time gp  1000 rows: ready to predict 0.035..0.041 s, evidence and slope 0.099..0.145 s
+time gp  2000 rows: ready to predict 0.186..0.218 s, evidence and slope 0.574..0.657 s
+time gp  4000 rows: ready to predict 1.159..1.179 s, evidence and slope 3.530..3.636 s
+time gp  8000 rows: ready to predict 6.033..6.881 s
+
+== samplers: 4 runs (run1, run2, run3, run4)
+program             compile     sample   effective draws   per second   R-hat
+                                         of the worst unknown
+time mcmc.py              0.00 s   8.99..11.10 s     1,380        124..154   1.005   level 1.50 spread 0.15
+time PyMC                 1.21..1.60 s    5.45..5.96 s     1,188        199..218   1.004   level 1.50 spread 0.15
+time PyMC with NumPyro    0.00 s    5.61..6.15 s       552         90..98   1.008   level 1.50 spread 0.15
+time NumPyro              0.00 s    4.00..4.51 s     1,340        297..335   1.004   level 1.49 spread 0.15
+time BlackJAX             3.17..3.56 s    0.54..0.55 s     1,120      2,024..2,084   1.005   level 1.50 spread 0.15
+
+== gp_scale: 4 runs (run1, run2, run3, run4)
+43,920 rows, 9 features; 10,000 new diamonds; errors of the log price
+time settings from 2,000 rows   39.4..41.9 s
+time exact,  2,000 rows               1.8..1.9 s   error 0.0983   inside 95%: 94.1%   log density 0.951
+time exact,  5,000 rows               8.0..8.5 s   error 0.0936   inside 95%: 94.1%   log density 0.985
+time exact, 10,000 rows              27.8..28.7 s   error 0.0905   inside 95%: 94.3%   log density 1.003
+time all rows,   100 inducing         0.2..0.3 s   error 0.1026   inside 95%: 96.2%   log density 0.893
+time all rows,   300 inducing         1.0 s   error 0.0936   inside 95%: 94.7%   log density 0.981
+time all rows, 1,000 inducing         4.5..4.9 s   error 0.0889   inside 95%: 94.3%   log density 1.021
+time all rows, 2,000 inducing        12.1..12.7 s   error 0.0878   inside 95%: 94.4%   log density 1.029
+time all rows,  30 neighbours         0.6..0.7 s   error 0.0891   inside 95%: 95.3%   log density 1.016
+time all rows, 100 neighbours         5.0..5.7 s   error 0.0869   inside 95%: 95.0%   log density 1.036
+time all rows, boosting               1.4..1.7 s   error 0.0831
+
+== many_rows: 4 runs (run1, run2, run3, run4)
+log loss without features 0.5566
+    rows   best weights   average, normal   average, sampled
+     100        0.5837           0.5690             0.5777
+         normal against sampled: centres differ by 0.06 standard deviations (median), spread 0.99 times as large
+time      100 rows   normal 0.001..0.002 s   sampled 0.8..0.9 s
+     300        0.5423           0.5410             0.5415
+         normal against sampled: centres differ by 0.04 standard deviations (median), spread 0.98 times as large
+time      300 rows   normal 0.001 s   sampled 1.7..1.8 s
+   1,000        0.5397           0.5390             0.5396
+         normal against sampled: centres differ by 0.03 standard deviations (median), spread 1.00 times as large
+time    1,000 rows   normal 0.001..0.002 s   sampled 3.5..3.6 s
+  10,000        0.5291           0.5291             0.5291
+         normal against sampled: centres differ by 0.03 standard deviations (median), spread 0.99 times as large
+time   10,000 rows   normal 0.012..0.013 s   sampled 28.9..30.3 s
+  30,000        0.5280           0.5280             0.5280
+         normal against sampled: centres differ by 0.05 standard deviations (median), spread 1.00 times as large
+time   30,000 rows   normal 0.039..0.042 s   sampled 90.2..98.5 s
+
+== nutpie_run: 4 runs (run1, run2, run3, run4)
+time nutpie               3.37..3.87 s    0.24..0.27 s       610      2,236..2,504   1.006   level 1.49 spread 0.15
+
+== probmodels-rs: 4 runs (run1, run2, run3, run4)
+Bayesian networks: every variable, given three others
+time net alarm       34 answers 0.0009..0.0011 s   gap to Python 2e-16
+time net hailfinder  53 answers 0.0035..0.0043 s   gap to Python 8e-17
+time net andes      220 answers 0.3733..0.3994 s   gap to Python 2e-16
+time net pigs       438 answers 0.0080..0.0089 s   gap to Python 0e0
+
+Hidden Markov models
+time fit 20 starts on 2,780 returns 0.70..0.72 s   best -3444.97, found 19 times
+time hmm  3 states, 1,000,000 steps: filter 0.060..0.066 s, smooth 0.087..0.113 s, path 0.047..0.072 s
+time hmm 10 states, 1,000,000 steps: filter 0.147..0.239 s, smooth 0.259..0.334 s, path 0.250..0.273 s
+
+Gaussian processes
+time fit 300 samples of concrete 0.29..0.30 s   evidence -170.528
+time gp  1000 rows, 1 threads 0.044..0.060 s
+time gp  1000 rows, 2 threads 0.028..0.040 s
+time gp  2000 rows, 1 threads 0.318..0.348 s
+time gp  2000 rows, 2 threads 0.176..0.206 s
+time gp  4000 rows, 1 threads 2.416..2.724 s
+time gp  4000 rows, 2 threads 1.381..1.721 s
+time gp  8000 rows, 1 threads 23.302..24.714 s
+time gp  8000 rows, 2 threads 12.791..13.296 s
+
+NUTS on the radon model: 4 chains of 1,000 draws
+time nuts 0.365..0.414 s   effective draws 1490, 3602..4086 per second, R-hat 1.002
+14.8 gradients per draw, 0 paths broke off
+level 1.50, uranium 0.70, spread 0.15
+
+== probmodels-ext: 4 runs (run1, run2, run3, run4)
+The radon model with nuts-rs: 4 chains of 1,000 draws
+time nuts 0.114..0.129 s   effective draws 543, 4205..4768 per second, R-hat 1.009
+8.3 gradients per draw
+
+Eight schools, 4 chains of 10,000 draws: the logarithm of the spread
+reference: mean 0.81, 5.0% below log 0.26
+NUTS, centred          200 paths broke off,  11.3 gradients, mean 0.63, 17.9% below, R-hat 1.723, effective draws 6
+WALNUTS, centred        99 paths broke off,  43.5 gradients, mean 0.86, 5.3% below, R-hat 1.010, effective draws 304
+NUTS, not centred       29 paths broke off,   6.6 gradients, mean 0.80, 5.0% below, R-hat 1.000, effective draws 15087
+WALNUTS, not centred     0 paths broke off,   8.7 gradients, mean 0.82, 4.9% below, R-hat 1.000, effective draws 15787
+
+Gaussian processes: 300 samples of concrete, 730 others
+time gp ours            0.29..0.34 s   error 0.3822   inside 95%: 93.4%
+time gp egobox-gp       1.93..2.03 s   error 0.3798   inside 95%: 95.2%
+friedrich, one length scale for all features, from length scale 3 and noise 0.3:
+time gp as started      0.00 s   error 0.4171   inside 95%: 92.7%
+time gp Matern 5/2      1.12..1.38 s   error 0.9953   inside 95%: 96.0%
+  fitted length scale 949365, noise 1.000
+time gp squared exp.    0.18..0.21 s   error 0.4517   inside 95%: 94.5%
+  fitted length scale 3.623, noise 0.383
+
+friedrich's kernels: the stated slope in the length scale at 1, and the true one
+  squared exp.  distance 0:  0.0000  0.0000  distance 0.5:  0.2206  0.2206  distance 1:  0.6065  0.6065  distance 2:  0.5413  0.5413
+  exponential   distance 0:  0.0000  0.0000  distance 0.5:  0.3894  0.3894  distance 1:  0.6065  0.6065  distance 2:  0.7358  0.7358
+  Matern 3/2    distance 0:  0.0000  0.0000  distance 0.5:  0.3155  0.3155  distance 1:  0.5308  0.5308  distance 2:  0.3756  0.3756
+  Matern 5/2    distance 0:  1.6667  0.0000  distance 0.5:  1.3977  0.2885  distance 1:  0.7358  0.5764  distance 2:  0.1382  0.4167
+
+The geyser with bio
+  log-likelihood -239.816, states that differ 0
+time bio  2 states, 1,000,000 steps: filter 0.139..0.155 s, path 0.073..0.077 s
+

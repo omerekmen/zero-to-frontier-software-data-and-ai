@@ -1,0 +1,29 @@
+method,points,seconds
+"PaCMAP",1000,0.27
+"PaCMAP",3000,0.76
+"PaCMAP",10000,3.39
+"PaCMAP",30000,8.88
+"PaCMAP",70000,20.64
+"UMAP, 0.5",1000,1.03
+"UMAP, 0.5",3000,3.23
+"UMAP, 0.5",10000,8.21
+"UMAP, 0.5",30000,12.16
+"UMAP, 0.5",70000,33.44
+"UMAP, 0.6",1000,0.66
+"UMAP, 0.6",3000,1.08
+"UMAP, 0.6",10000,1.59
+"UMAP, 0.6",30000,1.85
+"UMAP, 0.6",70000,4.07
+"t-SNE, openTSNE",1000,1.98
+"t-SNE, openTSNE",3000,7.04
+"t-SNE, openTSNE",10000,53.08
+"t-SNE, openTSNE",30000,91.34
+"t-SNE, openTSNE",70000,123.57
+"t-SNE, reduce-rs",1000,0.91
+"t-SNE, reduce-rs",3000,3.47
+"t-SNE, reduce-rs",10000,16.38
+"t-SNE, reduce-rs",30000,70.81
+"t-SNE, reduce-rs",70000,228.95
+"t-SNE, scikit-learn",1000,2.21
+"t-SNE, scikit-learn",3000,8.64
+"t-SNE, scikit-learn",10000,49.59

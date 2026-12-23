@@ -1,0 +1,21 @@
+2,493 parts with all months; 74% of the past is 0
+  parts that need something in less than half of the months: 84%
+
+The next 12 months: mean absolute error, root of the mean squared error, bias
+  always 0                 0.414   1.195   -0.414
+  the median of the past   0.465   1.195   -0.247
+  the mean of the past     0.672   1.163   +0.124
+  exponential smoothing    0.609   1.099   +0.074
+  Croston                  0.708   1.221   +0.122
+  Croston, corrected       0.691   1.209   +0.096
+
+Stock for one month at a time; a missing part costs 9, one left over costs 1
+  always 0                         cost 3.730   demand served 0%
+  the median of the past           cost 3.316   demand served 14%
+  the mean of the past             cost 2.878   demand served 32%
+  exponential smoothing            cost 2.707   demand served 35%
+  Croston                          cost 3.082   demand served 27%
+  Croston, corrected               cost 3.098   demand served 26%
+  the mean, rounded up             cost 2.438   demand served 60%
+  90% quantile of the past         cost 2.540   demand served 71%
+  90% quantile, negative binomial  cost 2.623   demand served 68%

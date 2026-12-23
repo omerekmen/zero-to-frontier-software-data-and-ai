@@ -1,0 +1,10 @@
+[package]
+name = "clusters-rs"
+version = "0.1.0"
+edition = "2024"
+description = "Clustering from scratch: k-means with Hamerly's bounds, DBSCAN on a k-d tree, and hierarchical clustering by the nearest-neighbour chain"
+
+[dependencies]
+
+[profile.release]
+debug = false

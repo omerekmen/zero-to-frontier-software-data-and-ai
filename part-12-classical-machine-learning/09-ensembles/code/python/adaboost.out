@@ -1,0 +1,14 @@
+1. Against scikit-learn's AdaBoostClassifier, 200 stumps
+   votes that agree to 1e-6: 200 of 200 (scikit-learn's are doubled)
+   first three: 1.3102, 1.0569, 0.7935
+
+2. Round by round: errors in %, the bound of the training error, margins y f(x)
+   rounds   weighted   training     bound   test    smallest   10th percentile
+        1       6.78       6.78        50   11.11      -1.000             1.000
+        2      10.78       6.78        31   11.11      -1.000             0.107
+        5      22.57       2.76        16   7.02      -0.366             0.248
+       10      25.55       2.26       8.8   5.85      -0.158             0.235
+       20      28.58       0.25       4.3   6.43      -0.069             0.217
+       50      34.37       0.00      0.59   5.85       0.066             0.203
+      100      30.57       0.00     0.043   5.85       0.113             0.175
+      200      35.52       0.00   0.00037   4.09       0.134             0.170

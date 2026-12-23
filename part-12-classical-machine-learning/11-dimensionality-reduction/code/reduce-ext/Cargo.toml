@@ -1,0 +1,18 @@
+[package]
+name = "reduce-ext"
+version = "0.1.0"
+edition = "2024"
+default-run = "reduce-ext"
+
+[dependencies]
+bhtsne = "0.7.14"
+linfa = "0.9.0"
+linfa-ica = "0.9.0"
+linfa-reduction = "0.9.0"
+linfa-tsne = "0.9.0"
+ndarray = "0.16.1"
+manifolds-rs = { version = "0.13.0", features = ["fft_tsne"] }
+reduce-rs = { path = "../reduce-rs" }
+
+[profile.release]
+debug = false

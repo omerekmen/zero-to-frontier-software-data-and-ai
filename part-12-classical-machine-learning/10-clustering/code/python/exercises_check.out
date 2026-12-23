@@ -1,0 +1,26 @@
+2.  heights in m: A to B 1.04, A to C 4.00
+2.  heights in cm: A to B 30.02, A to C 4.12
+3.  silhouettes 0.6 and -0.6
+4.  costs [26.0, 4.778, 1.5], labels [0 0 1 1], centres [[1.5, 1.0], [4.5, 3.5]]
+5.  probabilities [0.    0.016 0.403 0.581], 5 or 6: 0.984
+6.  adjusted Rand index 0.597
+7.  penguins, k = 3: cost 370.7661, from pairs of points 370.7661
+9.  silhouette from scratch 0.446193, scikit-learn 0.446193
+10. seven points, k = 1 to 4: [400.857, 52.75, 16.0, 10.0]
+    body mass in kg, k = 8: optimum 4.565213; scikit-learn, 100 seeds: best 4.570237, median 1.044 times the optimum, worst 1.391
+11. rectangle 1 x 10: stuck at 100, optimum 1
+12. log-likelihood with a component on the point 11: sd 1: -26.80 sd 0.1: -24.61 sd 0.01: -22.31 sd 0.001: -20.01
+13. 100,000 points: a table of distances takes 40 GB
+13. 2,000,000 points: a table of distances takes 16,000 GB
+14. held-out earthquakes with the label of the full run: 99.7%
+16. s = 1, p / n = 0.5: predicted 0.282, known means 0.159, first component 0.282 (n = 2,000, 20 data sets)
+17. penguins, 10 folds: held-out cost per bird of k-means, held-out log-likelihood per bird
+    k = 1    4.031    -4.484
+    k = 2    1.681    -3.633
+    k = 3    1.146    -3.541
+    k = 4    0.918    -3.574
+    k = 5    0.706    -3.608
+    k = 6    0.629    -3.607
+    k = 7    0.593    -3.708
+    k = 8    0.542    -3.847
+18. digits, adjusted Rand index: k-means 0.667, spectral clustering 0.756

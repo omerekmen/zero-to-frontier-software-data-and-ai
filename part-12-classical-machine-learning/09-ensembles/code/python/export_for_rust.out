@@ -1,0 +1,5 @@
+breast cancer: 398 training and 171 test tumours
+digits: XGBoost has 1565 leaves, test accuracy 0.9711
+digits_gaps: XGBoost has 2000 leaves, test accuracy 0.9399
+flights: 103 trees, flights_model.json 699,511 bytes, 9,310 rows with 6.4% missing values
+synthetic: 1,100,000 rows x 20 features -> syn_x.f32, syn_y.u8

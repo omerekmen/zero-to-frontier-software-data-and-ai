@@ -1,0 +1,41 @@
+1. Breast cancer, standardized
+
+RBF: 398 training points, rbf kernel, C = 1.0, gamma = 0.03333
+                       from scratch   scikit-learn
+   iterations                   156            164
+   dual objective        -42.768065     -42.768062
+   support vectors               96             96
+     of them at C                45             45
+   b                      -0.267965      -0.267985
+   test accuracy             0.9532         0.9532
+   test predictions agree on 171/171; max |f diff| 6.6e-04; final KKT violation 9.8e-04
+
+Linear: 398 training points, linear kernel, C = 1.0, gamma = 0
+                       from scratch   scikit-learn
+   iterations                   918            903
+   dual objective        -14.197500     -14.197500
+   support vectors               27             27
+     of them at C                11             11
+   b                       0.232339       0.232273
+   test accuracy             0.9532         0.9532
+   test predictions agree on 171/171; max |f diff| 6.6e-03; final KKT violation 9.4e-04
+
+2. Two moons, noise 0.25
+
+RBF: 300 training points, rbf kernel, C = 10.0, gamma = 1
+                       from scratch   scikit-learn
+   iterations                    65            112
+   dual objective       -300.213872    -300.213872
+   support vectors               38             38
+     of them at C                32             32
+   b                      -0.056281      -0.056374
+   test accuracy             0.9233         0.9233
+   test predictions agree on 300/300; max |f diff| 5.6e-04; final KKT violation 4.8e-04
+
+3. Tolerance against work and accuracy (breast cancer, RBF, C = 1)
+       tol   iterations   dual objective   max |f - f(tol=1e-8)| on test
+     1e-01           68     -42.73268547   4.5e-02
+     1e-02          112     -42.76778247   3.8e-03
+     1e-03          156     -42.76806471   4.2e-04
+     1e-05          245     -42.76806816   4.3e-06
+     1e-08          381     -42.76806816   0.0e+00

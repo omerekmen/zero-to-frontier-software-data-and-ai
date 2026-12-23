@@ -1,0 +1,15 @@
+double descent, one repetition: nalgebra SVD against NumPy lstsq
+     p   train MSE     test MSE   NumPy test MSE   relative difference
+    50    6.885e-2     0.600076         0.600076               6.8e-13
+    90    9.889e-4     2.675129         2.675129               6.7e-13
+   110   4.672e-30     0.751270         0.751270               3.6e-13
+   200   3.730e-30     0.384292         0.384292               5.4e-13
+  2000   6.647e-30     0.268185         0.268185               2.6e-13
+
+ridge, n = 500, lambda = 0.001: milliseconds, best of three
+      p    primal      dual       SVD   max |primal - dual|
+    250       2.0       7.3      43.2   3.0e-12
+    500       9.6       9.8     327.0   3.3e-12
+   1000      63.1      14.3     745.3   3.0e-12
+   2000     673.4      22.8    1517.4   2.3e-12
+   4000         -      59.3    5550.9

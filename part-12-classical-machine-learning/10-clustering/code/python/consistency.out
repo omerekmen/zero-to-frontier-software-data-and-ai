@@ -1,0 +1,6 @@
+The best split into two clusters for k-means, among all 63
+   before  ABCDEF + G   cost 2.5000   (ABCDEF + G: 2.5000)
+   after   ABCG + DEF   cost 0.9077   (ABCDEF + G: 1.5001)
+Single linkage, two clusters
+   before  ABCDEF + G
+   after   ABCDEF + G

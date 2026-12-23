@@ -1,0 +1,20 @@
+[package]
+name = "probmodels-ext"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+probmodels-rs = { path = "../probmodels-rs" }
+bio = "4.2.2"
+egobox-gp = "0.40.0"
+friedrich = "0.6.0"
+linfa = "0.9.0"
+nalgebra = "0.34"
+ndarray = "0.16"
+ndarray17 = { package = "ndarray", version = "0.17" }
+nuts-rs = "0.19.1"
+statrs = "0.18"
+thiserror = "2"
+
+[profile.release]
+lto = "thin"

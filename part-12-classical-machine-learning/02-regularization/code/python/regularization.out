@@ -1,0 +1,36 @@
+diabetes: n = 442, p = 10, y mean = 152.13, y std = 77.01
+
+ridge, lam = 1.0: max |scratch - sklearn Ridge(alpha=442)| = 1.6e-14
+lasso, lam = 1.0: max |scratch - sklearn Lasso| = 3.2e-12 (47 sweeps), nonzero: sex, bmi, bp, s1, s3, s5, s6
+elastic net, lam = 1.0, alpha = 0.5: max |scratch - sklearn| = 6.2e-12 (34 sweeps), 10 nonzero
+
+  feature      OLS    ridge    lasso  elastic net
+  age       -0.48     1.40     0.00     0.64
+  sex      -11.41    -3.96    -9.32    -5.69
+  bmi       24.73    14.57    24.83    18.10
+  bp        15.43     9.59    14.09    11.41
+  s1       -37.68     0.28    -4.84    -0.24
+  s2        22.68    -1.40     0.00    -2.37
+  s3         4.81    -7.23   -10.62    -8.22
+  s4         8.42     5.58     0.00     5.30
+  s5        35.73    12.51    24.42    15.45
+  s6         3.22     5.32     2.56     5.06
+  norm      65.54    24.33    40.51    29.26
+most correlated pair: s1 and s2, r = 0.90
+singular values of X: 42.2 down to 1.95 (condition number 22)
+ridge effective degrees of freedom at lam = 1.0: 3.94 of 10
+
+lasso path: lam_max = 45.160, 100 values down to 0.0452, 33961 sweeps in all
+order of entry: bmi (45.16), s5 (42.12), bp (20.96), s3 (14.79), sex (5.97), s6 (4.21), s1 (3.19), s4 (0.91), s2 (0.26), age (0.24)
+at the end of the path: max |w - OLS| = 7.30
+ridge path: lam from 100 to 0.001; at lam = 100 the largest |w| is 0.44, and no coefficient is exactly 0 anywhere on the path: True
+
+10-fold CV: predicting the mean gives MSE 5945
+  lam_min = 1.043: CV MSE 2981 +- 147, 7 features
+  lam_1se = 5.568: CV MSE 3114, 5 features: sex, bmi, bp, s3, s5
+  smallest lam (0.0452, close to OLS): CV MSE 2984
+  LassoCV on the same folds picks lam = 1.043 (it standardizes once on all the data, so its curve differs slightly)
+
+BayesianRidge (evidence maximization): noise std 54.2, prior std 14.0
+  equivalent ridge penalty sigma^2/tau^2 = 14.86 (lam = 0.0336); max |posterior mean - Ridge(alpha=14.86)| = 2.4e-13
+  RidgeCV (efficient leave-one-out) picks alpha = 2.00 (lam = 0.0045)

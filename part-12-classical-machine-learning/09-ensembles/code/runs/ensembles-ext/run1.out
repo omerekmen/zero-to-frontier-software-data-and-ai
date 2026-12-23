@@ -1,0 +1,16 @@
+linfa-ensemble 0.9.0 on breast cancer, 201 trees, 10 seeds: test accuracy
+  linfa,  5 features drawn per tree   0.9404 (sd 0.0044)
+  linfa, 15 features drawn per tree   0.9427 (sd 0.0063)
+  linfa, 30 features drawn per tree   0.9304 (sd 0.0080)
+  ensembles-rs, 5 features per split   0.9456 (sd 0.0064)
+  one linfa forest of 10 trees, asked 100 more times: 3 of 171 predictions changed
+
+perpetual 2.6.2 on the synthetic data of timings.py, one thread
+        n   budget   trees        fit     acc
+    10000      0.5     184     28.330  0.8729
+    10000      1.0     431     65.471  0.8789
+   100000      0.5     247    136.223  0.9240
+
+The XGBoost model of the flights, read from JSON and served from Rust
+  103 trees, 11329 nodes, 680 splits on categories, loaded in 6 ms
+  9310 flights: largest gap in the margin 0.0e0, 7.18 microseconds per flight

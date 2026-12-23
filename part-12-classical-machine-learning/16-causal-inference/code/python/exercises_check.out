@@ -1,0 +1,36 @@
+4. a course: 40 of 50 with it and 60 of 150 without it pass the exam
+   course: 40/50 = 80% (diligent 90%, others 40%), same mix 57.5%
+   no course: 60/150 = 40% (diligent 80%, others 30%), same mix 47.5%
+
+5. from 4.0% to 4.4% buyers: 16 p (1 - p) / d² = 38,400, exact 37,675, 16 days with 5,000 visitors a day
+
+6. the offer 0.030, taking it 0.100
+
+7. fair sets: [['A', 'C'], ['B', 'C']]
+   nothing: False   A: False   B: False   C: False   A+B: False   A+C: True   B+C: True   A+B+C: True
+
+8. the treatment brings 10% more orders; the past, and a column from the test
+   plain: 2.04   1997: 1.98   orders in the test: -0.09   (true: 2.02)
+
+9. half of the treated buyers order once more, for 15 dollars
+   dollars per order -3.96, dollars per customer +1.68
+
+10. E-value of a risk ratio of 10.7: 20.9
+
+11. looks at 25%, 50%, 75% and 100% of a test, 200,000 random tests
+   limit 1.96: 12.6%   limit 2.20: 7.3%   limit 2.36: 5.0%   limit 2.50: 3.5%
+
+12. the step at 50% of the votes with other widths
+   2%: +10.9% ± 2.4%   5%: +9.2% ± 1.6%   10%: +9.5% ± 1.2%   20%: +9.6% ± 0.9%   40%: +9.4% ± 0.7%
+
+14. real and false winners a month, 20 ideas, a power of 80%
+   10% work: 1.6 real, 0.45 false, 22% false
+   33% work: 5.3 real, 0.33 false, 6% false
+
+17. one idea in ten works, and a simulation is right in
+   67%: 18% of its favourites work
+   83%: 35% of its favourites work
+
+18. the pill: 40% take it and are well, 50% take it, 25% are well without it
+   effect between -35% and +65%, a width of 100%
+   if the pill harms nobody: between +0% and +65%

@@ -1,0 +1,21 @@
+Two forecasts with errors of variance 1 and v, correlation r: variance of the average
+and of the best mixture
+  v = 1.0, r = 0.0: average 0.500, best 0.500 with weight 0.50
+  v = 1.0, r = 0.5: average 0.750, best 0.750 with weight 0.50
+  v = 1.0, r = 0.9: average 0.950, best 0.950 with weight 0.50
+  v = 1.5, r = 0.0: average 0.625, best 0.600 with weight 0.60
+  v = 1.5, r = 0.5: average 0.931, best 0.882 with weight 0.70
+  v = 1.5, r = 0.9: average 1.176, best 0.965 with weight 1.35
+  v = 2.5, r = 0.0: average 0.875, best 0.714 with weight 0.71
+  v = 2.5, r = 0.5: average 1.270, best 0.977 with weight 0.89
+  v = 2.5, r = 0.9: average 1.587, best 0.726 with weight 1.65
+
+Four forecasts, errors 1, 1.05, 1.1 and 1.2, all correlated by 0.7
+  best weights [ 0.48  0.33  0.2  -0.  ]
+  variance: the best forecast 1.000, average 0.917, best weights 0.869
+  weights learned from n past errors, and picking the best one in the past:
+    n =    10: weights 1.303, pick 1.114
+    n =    20: weights 1.032, pick 1.090
+    n =    50: weights 0.925, pick 1.056
+    n =   200: weights 0.882, pick 1.021
+    n = 1,000: weights 0.871, pick 1.002

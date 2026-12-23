@@ -1,0 +1,15 @@
+compared,way,effect_1978,error_1978,effect_1975,error_1975
+losing lot,plain difference,1794.3,671.0,265.1,305.0
+losing lot,regression,1594.8,,228.5,
+losing lot,prediction,1903.7,607.0,184.6,172.1
+losing lot,twins,1440.7,,243.0,
+losing lot,weights,1766.3,687.5,228.6,309.8
+losing lot,doubly robust,1836.7,782.3,243.8,232.3
+losing lot,"doubly robust, boosting",2183.4,697.4,137.1,238.6
+survey,plain difference,-8497.5,583.4,-12118.7,247.8
+survey,regression,1199.0,,-1083.0,
+survey,prediction,1273.9,605.8,-1038.2,245.0
+survey,twins,2125.2,,-1425.8,
+survey,weights,1549.3,759.1,-1392.3,503.2
+survey,doubly robust,1389.1,796.4,-1504.7,523.2
+survey,"doubly robust, boosting",1458.6,917.0,-1112.4,274.1

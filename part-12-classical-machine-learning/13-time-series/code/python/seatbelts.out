@@ -1,0 +1,11 @@
+192 months, the law from month 170 on (February 1983)
+  mean of the 12 months before 1,625, after 1,278: -21.4%
+With season, wandering level and the price of petrol:
+  variances: noise 0.00404, level 0.000268, season 4e-11
+  petrol -0.277 +- 0.098, law -0.238 +- 0.046
+  effect of the law -21.1%, 95% between -28.0% and -13.6%
+  statsmodels: petrol, law [-0.277 -0.238]
+Forecast from January 1983: 65% of the 23 months lie below the 90% interval
+  6,728 fewer drivers killed or badly hurt in these months than expected
+A lost year (1974), filled in: off by 9.4% on average
+  a straight line across the gap: off by 19.5%

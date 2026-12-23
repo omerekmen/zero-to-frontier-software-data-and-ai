@@ -1,0 +1,23 @@
+Spread found by independent normal factors; the true one is 1
+correlation   2 variables   10 variables   1,000 variables   limit
+        0.1         0.995          0.975             0.949   0.949
+        0.5         0.866          0.742             0.707   0.707
+        0.9         0.436          0.333             0.316   0.316
+       0.99         0.141          0.105             0.100   0.100
+vi.py for 10 variables with correlation 0.9: 0.333
+
+One normal distribution for two hills, 0.3 N(-2, 0.7) + 0.7 N(2, 0.7)
+  KL(q || p) from +2: mean 1.99, spread 0.72, divergence 0.352
+  KL(q || p) from -2: mean -1.97, spread 0.74, divergence 1.191
+  KL(p || q): mean 0.80, spread 1.96
+
+The radon model, 90 unknowns: posterior spreads
+                mean, sampled and variational   spread, sampled and variational
+  level               1.494       1.494               0.037       0.024
+  uranium             0.698       0.702               0.088       0.062
+  first floor        -0.639      -0.636               0.067       0.059
+  spread              0.150       0.141               0.049       0.024
+  noise               0.730       0.730               0.018       0.017
+  85 county levels: spread 0.93 times the sampled one (median)
+  the spread at the highest point of the density 1.98, its posterior mean 0.15
+  length of the 85 county numbers: 1.71 there, 6.6 to 12.0 in 4,000 draws

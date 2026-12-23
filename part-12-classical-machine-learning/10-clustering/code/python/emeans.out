@@ -1,0 +1,8 @@
+200,000 points, 16 features, 5 seeds: mean passes, range of seconds,
+range of the cost relative to the best cost found
+   k =   64   Lloyd, to the end          45.6     0.71 to  1.21 s   1.0188 to 1.0299
+   k =   64   Lloyd, at most 5 rounds     5.0     0.25 to  0.26 s   1.0423 to 1.0551
+   k =   64   e-means, 5 passes           5.0     0.48 to  0.72 s   1.0000 to 1.0000
+   k = 1000   Lloyd, to the end         144.6    27.04 to 49.32 s   1.0020 to 1.0027
+   k = 1000   Lloyd, at most 5 rounds     5.0     3.99 to  5.41 s   1.0175 to 1.0187
+   k = 1000   e-means, 5 passes           5.0     2.46 to  3.71 s   1.0000 to 1.0007

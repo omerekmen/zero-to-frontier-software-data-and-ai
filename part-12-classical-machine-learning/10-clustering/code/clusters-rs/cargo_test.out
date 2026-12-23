@@ -1,0 +1,24 @@
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+running 7 tests
+test dbscan_matches_scikit_learn_on_two_moons ... ok
+test linkages_match_scipy_on_the_penguins ... ok
+test kmeans_matches_scikit_learn_on_the_digits ... ok
+test the_tree_finds_every_neighbour ... ok
+test the_worked_example_comes_out_as_by_hand ... ok
+test trees_keep_what_they_must ... ok
+test the_bounds_change_nothing_but_the_work ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.39s
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

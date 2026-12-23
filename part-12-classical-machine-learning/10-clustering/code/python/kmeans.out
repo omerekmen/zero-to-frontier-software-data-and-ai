@@ -1,0 +1,25 @@
+1. Lloyd's algorithm against scikit-learn, from the same random points
+   data        k   rounds         cost   scikit-learn   same labels   best of 50 starts
+   digits     10       15   1165160.38     1165160.38          True          1165154.00
+   penguins    3        3       475.44         475.44          True              370.77
+
+2. 200 starts on the digits, k = 10: cost relative to the best one found
+                      at the start   after Lloyd: median    worst   within 0.1%
+   random points             1.964                1.0053   1.0903           22%   (21 rounds)
+   k-means++                 1.923                1.0057   1.0880           16%   (20 rounds)
+   greedy, 4 tries           1.708                1.0042   1.0730           30%   (19 rounds)
+
+3. The best clustering of the digits, and the digits themselves
+   cluster       0    1    2    3    4    5    6    7    8    9
+               177    .    1    .    .    .    1    .    .    .
+                 .   55    2    .    7    .    1    2    6   20
+                 .   24  148    .    .    .    .    .    3    .
+                 .    1   13  154    .    1    .    .    2    6
+                 1    .    .    .  162    2    .    .    .    .
+                 .    1    .    2    .  136    .    .    4    6
+                 .    2    .    .    .    1  177    .    2    .
+                 .    .    3    7    9    .    .  175    5    7
+                 .   99    8    7    3    .    2    2  100    2
+                 .    .    2   13    .   42    .    .   52  139
+   adjusted Rand index 0.666; 79.2% of the images have the
+   most common digit of their cluster

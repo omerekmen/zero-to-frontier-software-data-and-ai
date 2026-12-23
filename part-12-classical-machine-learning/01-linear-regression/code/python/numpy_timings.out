@@ -1,0 +1,4 @@
+normal equations, data already in one matrix      27.8 ms   max |w - w_true| = 0.0002
+normal equations, building the matrix first       56.2 ms   max |w - w_true| = 0.0002
+lstsq (SVD-based)                                206.1 ms   max |w - w_true| = 0.0002
+NumPy 2.5.5, BLAS: scipy-openblas

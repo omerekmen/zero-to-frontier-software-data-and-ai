@@ -1,0 +1,60 @@
+k-means, 200,000 points, 16 features, k = 64, all from the same k-means++ start
+time kmeans Lloyd                1.21 s   rounds   56   cost 1.0000
+time kmeans Elkan                2.40 s   rounds   56   cost 1.0000
+time kmeans Lloyd, tol 1e-4      0.93 s   rounds   44   cost 1.0000
+time kmeans mini-batches         0.87 s   rounds    3   cost 1.0029
+time start  k-means++            0.22 s
+time assign 200,000 points      0.021 s
+
+Growth with the number of points in the plane
+time grow k-means               1000     0.003 s
+time grow Gaussian mixture      1000     0.030 s
+time grow DBSCAN                1000     0.007 s
+time grow HDBSCAN               1000     0.017 s
+time grow Ward                  1000     0.041 s
+time grow k-means               3000     0.005 s
+time grow Gaussian mixture      3000     0.048 s
+time grow DBSCAN                3000     0.012 s
+time grow HDBSCAN               3000     0.091 s
+time grow Ward                  3000     0.235 s
+time grow k-means              10000     0.010 s
+time grow Gaussian mixture     10000     0.153 s
+time grow DBSCAN               10000     0.043 s
+time grow HDBSCAN              10000     0.893 s
+time grow Ward                 10000     2.681 s
+time grow k-means              20000     0.015 s
+time grow Gaussian mixture     20000     0.184 s
+time grow DBSCAN               20000     0.057 s
+time grow HDBSCAN              20000     2.591 s
+time grow Ward                 20000    14.922 s
+time grow k-means              30000     0.022 s
+time grow Gaussian mixture     30000     0.331 s
+time grow DBSCAN               30000     0.137 s
+time grow HDBSCAN              30000     5.696 s
+time grow k-means             100000     0.064 s
+time grow Gaussian mixture    100000     2.537 s
+time grow DBSCAN              100000     0.514 s
+time grow HDBSCAN             100000    64.489 s
+time grow k-means             300000     0.415 s
+time grow Gaussian mixture    300000     7.155 s
+time grow DBSCAN              300000     1.953 s
+time grow k-means            1000000     1.133 s
+time grow DBSCAN             1000000     9.714 s
+
+The 10 nearest of 100,000 points, for 1,000 of them
+time near kd_tree    2       4.7 ms
+time near brute      2     152.2 ms
+time near kd_tree    4      13.2 ms
+time near brute      4     154.5 ms
+time near kd_tree    8     137.4 ms
+time near brute      8     154.8 ms
+time near kd_tree   16    2598.0 ms
+time near brute     16     161.9 ms
+time near kd_tree   32    6887.8 ms
+time near brute     32     207.4 ms
+
+DBSCAN's neighbours for 100,000 points in the plane, 8 bytes each
+memory eps 0.40         16 per point     0.013 GB
+memory eps 1.60        236 per point     0.189 GB
+memory eps 6.40       3048 per point     2.439 GB
+memory eps 25.60      17710 per point    14.168 GB

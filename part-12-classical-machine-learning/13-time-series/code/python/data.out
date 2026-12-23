@@ -1,0 +1,11 @@
+nile      100 years, 1871 to 1970
+air       144 months
+seatbelts 192 months
+m3          645 yearly    series, 14 to 41 values, 6 to forecast
+m3          756 quarterly series, 16 to 64 values, 8 to forecast
+m3        1,428 monthly   series, 48 to 126 values, 18 to forecast
+m3          174 other     series, 63 to 96 values, 8 to forecast
+hourly    414 series, 700 to 960 values, 48 to forecast
+demand    52,608 half hours from 2012-01-01 to 2014-12-31, 31 holidays
+parts     2,674 parts, 51 months, 71% of the values are 0
+tourism   304 series, 80 quarters, 76 regions, 8 states

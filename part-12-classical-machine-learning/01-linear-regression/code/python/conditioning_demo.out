@@ -1,0 +1,5 @@
+cond(X)     = 1.2e+05
+cond(X^T X) = 1.4e+10
+normal equations  relative error in w = 2.4e-07
+QR                relative error in w = 3.1e-12
+SVD (lstsq)       relative error in w = 6.1e-13

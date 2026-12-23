@@ -1,0 +1,9 @@
+share of the attack found at 1% false alarms, by its share among the known rows
+            1st neighbour    20th neighbour     8 random rows    64 random rows  isolation forest             tails
+   0.0%             99.9%             82.0%             79.5%             79.5%            100.0%             99.5%
+   0.1%             34.4%             83.2%             79.5%             79.5%            100.0%             99.5%
+   0.3%             21.1%             26.1%             79.5%             79.4%            100.0%             99.4%
+   1.0%             17.1%              6.2%             86.4%             34.7%             99.5%             98.7%
+   3.0%              9.6%              3.0%             47.3%              3.0%             64.7%             95.5%
+  10.0%              2.3%              2.9%              2.9%              2.9%              2.7%             34.7%
+  30.0%              0.2%              1.0%              0.0%              1.1%              0.0%              0.8%

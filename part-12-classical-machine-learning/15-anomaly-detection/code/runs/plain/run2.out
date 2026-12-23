@@ -1,0 +1,17 @@
+AUC on three tables    8 random rows   isolation forest
+  6_cardio                    0.9128             0.9296
+  32_shuttle                  0.9940             0.9972
+  38_thyroid                  0.9579             0.9761
+
+taxis: largest difference from Python 2e-14
+  483 alarms in 7 incidents
+  143 ns per value
+
+six numbers about thresholds: largest difference 1e-12
+
+142404 card payments with 29 columns, 142403 known
+                         threads   fit ms   score ms   ns per row    AUC   first 1,000
+  8 random rows                1      0.0     7527.9        52863  0.961            96
+  isolation forest             1     19.7      293.7         2062  0.957           100
+  8 random rows                2      0.0     3781.1        26552  0.961            96
+  isolation forest             2      9.3      147.4         1035  0.957           100

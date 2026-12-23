@@ -1,0 +1,51 @@
+1. The root: 14 students, 6 passed
+   Gini impurity 1 - (6/14)^2 - (8/14)^2 = 24/49 = 0.4898
+   the five best of the 13 candidate splits:
+   split              left  right   weighted Gini   decrease
+   studied <= 3.5         5      9       2/7 = 0.2857   0.2041
+   studied <= 4.5         7      7     16/49 = 0.3265   0.1633
+   studied <= 2.5         4     10     12/35 = 0.3429   0.1469
+   studied <= 8.5        12      2      8/21 = 0.3810   0.1088
+   studied <= 5.5         8      6     17/42 = 0.4048   0.0850
+
+2. Growing on: the best split of every impure node, depth first
+   root: 14 students, 6 passed, Gini 0.4898; best split studied <= 3.5 (decrease 0.2041)
+   L: 5 student(s), 0 passed -> leaf
+   R: 9 students, 6 passed, Gini 0.4444; best split slept <= 5.5 (decrease 0.2778)
+   RL: 4 students, 1 passed, Gini 0.3750; best split studied <= 8.5 (decrease 0.3750)
+   RLL: 3 student(s), 0 passed -> leaf
+   RLR: 1 student(s), 1 passed -> leaf
+   RR: 5 student(s), 5 passed -> leaf
+
+3. The same data in scikit-learn (fully grown tree)
+|--- studied <= 3.50
+|   |--- class: 0
+|--- studied >  3.50
+|   |--- slept <= 5.50
+|   |   |--- studied <= 8.50
+|   |   |   |--- class: 0
+|   |   |--- studied >  8.50
+|   |   |   |--- class: 1
+|   |--- slept >  5.50
+|   |   |--- class: 1
+   4 leaves, depth 3, training accuracy 1.00
+
+4. Cost-complexity pruning: R_alpha(T) = R(T) + alpha |leaves(T)|
+   alpha    total leaf impurity R(T)   leaves   training accuracy
+   0.0000                     0.0000        4              1.0000
+   0.1071                     0.1071        3              0.9286
+   0.1786                     0.2857        2              0.7857
+   0.2041                     0.4898        1              0.5714
+   weakest-link values g(t) = (R(t) - R(T_t)) / (|leaves(T_t)| - 1) of the full tree:
+   node 0: studied <= 3.5, R(t) = 0.4898, R(T_t) = 0.0000, 4 leaves, g(t) = 0.1633
+   node 2: slept <= 5.5, R(t) = 0.2857, R(T_t) = 0.0000, 3 leaves, g(t) = 0.1429
+   node 3: studied <= 8.5, R(t) = 0.1071, R(T_t) = 0.0000, 2 leaves, g(t) = 0.1071
+
+5. A regression split: minimize the sum of squared errors
+   y = [5, 6, 5, 10, 11, 12], mean 8.1667, SSE 50.8333
+   x <= 1.5: means 5.0000 and 8.8000, SSE 38.8000
+   x <= 2.5: means 5.5000 and 9.5000, SSE 29.5000
+   x <= 3.5: means 5.3333 and 11.0000, SSE 2.6667
+   x <= 4.5: means 6.5000 and 11.5000, SSE 17.5000
+   x <= 5.5: means 7.4000 and 12.0000, SSE 33.2000
+   scikit-learn, depth 1: x <= 3.5, leaf values 5.3333 and 11.0000

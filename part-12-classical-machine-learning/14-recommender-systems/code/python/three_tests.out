@@ -1,0 +1,27 @@
+Hidden: at random. 53,040 readers, 7.8 liked books each
+  Highest predicted stars     NDCG 0.0226   hits 0.15   books shown    437
+  Bestsellers of all time     NDCG 0.0572   hits 0.41   books shown     53
+  Bestsellers of the last 1%  NDCG 0.0054   hits 0.04   books shown     24
+  Matrix factorization        NDCG 0.2042   hits 1.41   books shown  1,920
+  Neighbours                  NDCG 0.2314   hits 1.55   books shown  6,252
+  Item regression             NDCG 0.3346   hits 2.31   books shown  6,595
+  a later book of the same author is known for 40% of the hidden books and 74% of the hits
+  lists with at least one hit: 85%
+Hidden: the last of each reader. 52,969 readers, 7.5 liked books each
+  Highest predicted stars     NDCG 0.0095   hits 0.07   books shown    443
+  Bestsellers of all time     NDCG 0.0227   hits 0.18   books shown     61
+  Bestsellers of the last 1%  NDCG 0.0282   hits 0.22   books shown     36
+  Matrix factorization        NDCG 0.0382   hits 0.29   books shown  2,036
+  Neighbours                  NDCG 0.0484   hits 0.37   books shown  6,203
+  Item regression             NDCG 0.0515   hits 0.39   books shown  6,035
+  a later book of the same author is known for 0% of the hidden books and 0% of the hits
+  lists with at least one hit: 29%
+Hidden: all after one moment. 25,181 readers, 13.1 liked books each
+  Highest predicted stars     NDCG 0.0102   hits 0.09   books shown    376
+  Bestsellers of all time     NDCG 0.0296   hits 0.28   books shown     53
+  Bestsellers of the last 1%  NDCG 0.0611   hits 0.48   books shown     39
+  Matrix factorization        NDCG 0.0469   hits 0.41   books shown  1,786
+  Neighbours                  NDCG 0.0461   hits 0.40   books shown  5,894
+  Item regression             NDCG 0.0504   hits 0.44   books shown  5,709
+  a later book of the same author is known for 0% of the hidden books and 0% of the hits
+  lists with at least one hit: 27%

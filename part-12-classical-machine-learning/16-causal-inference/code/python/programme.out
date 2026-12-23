@@ -1,0 +1,15 @@
+compared with                     way    1978  error     1975  error 1975
+   losing lot        plain difference  1794.0  671.0    265.0       305.0
+   losing lot              regression  1595.0    NaN    229.0         NaN
+   losing lot              prediction  1904.0  607.0    185.0       172.0
+   losing lot                   twins  1441.0    NaN    243.0         NaN
+   losing lot                 weights  1766.0  688.0    229.0       310.0
+   losing lot           doubly robust  1837.0  782.0    244.0       232.0
+   losing lot doubly robust, boosting  2183.0  697.0    137.0       239.0
+       survey        plain difference -8498.0  583.0 -12119.0       248.0
+       survey              regression  1199.0    NaN  -1083.0         NaN
+       survey              prediction  1274.0  606.0  -1038.0       245.0
+       survey                   twins  2125.0    NaN  -1426.0         NaN
+       survey                 weights  1549.0  759.0  -1392.0       503.0
+       survey           doubly robust  1389.0  796.0  -1505.0       523.0
+       survey doubly robust, boosting  1459.0  917.0  -1112.0       274.0

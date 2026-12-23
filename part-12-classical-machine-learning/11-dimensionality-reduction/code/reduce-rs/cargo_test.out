@@ -1,0 +1,15 @@
+running 0 tests
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+running 0 tests
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+running 7 tests
+test eigenvectors_put_a_matrix_together_again ... ok
+test ica_matches_scikit_learn_on_the_heartbeat ... ok
+test the_gradient_is_the_slope_of_the_divergence ... ok
+test pca_matches_scikit_learn_on_the_digits ... ok
+test the_search_finds_the_nearest_points ... ok
+test two_coins_come_out_of_two_microphones ... ok
+test the_map_of_the_digits_is_as_good_as_scikit_learns ... ok
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.01s
+running 0 tests
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

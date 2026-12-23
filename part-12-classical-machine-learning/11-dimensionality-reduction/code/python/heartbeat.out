@@ -1,0 +1,22 @@
+excess kurtosis: {'heart': 6.52, 'hum': -1.5, 'breath': -1.5}
+
+largest correlation of a channel with the true signal, by the noise added to
+every electrode (its standard deviation; the signals have 1)
+   noise   channels                 heart   hum     breath
+   0       electrodes               0.698   0.730   0.847
+   0       principal components     0.835   0.719   0.695
+   0       independent components   0.997   1.000   0.993
+   0.1     electrodes               0.697   0.727   0.844
+   0.1     principal components     0.834   0.713   0.697
+   0.1     independent components   0.993   0.996   0.989
+   0.2     electrodes               0.691   0.720   0.835
+   0.2     principal components     0.827   0.707   0.693
+   0.2     independent components   0.983   0.986   0.978
+   0.4     electrodes               0.670   0.693   0.803
+   0.4     principal components     0.803   0.689   0.671
+   0.4     independent components   0.945   0.948   0.940
+
+the heart by the length of the recording, for ten random starts of ICA
+    10 seconds   0.983 to 0.999
+    60 seconds   0.997 to 0.997
+   300 seconds   1.000 to 1.000

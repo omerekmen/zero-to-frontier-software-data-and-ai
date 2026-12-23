@@ -1,0 +1,27 @@
+1. Fitting 100 trees, one thread; seconds, best of 3
+                               10,000     30,000    100,000    300,000  1,000,000
+   scikit-learn histogram       0.447      0.595      1.529      3.135     12.995
+   XGBoost                      0.569      0.631      1.435      4.369     11.971
+   LightGBM                     0.367      0.495      1.506      4.369     13.682
+   random forest                3.327     12.851     46.967
+
+2. Accuracy on 100,000 test rows
+                               10,000     30,000    100,000    300,000  1,000,000
+   scikit-learn histogram      0.8394     0.8543     0.8633     0.8664     0.8680
+   XGBoost                     0.8318     0.8534     0.8634     0.8654     0.8645
+   LightGBM                    0.8415     0.8566     0.8655     0.8673     0.8678
+   random forest               0.8418     0.8738     0.8970
+
+3. Scoring with the models of 100,000 rows
+                             100,000 rows, s   one row, microseconds (median of 1,000)
+   scikit-learn histogram              0.370                     647
+   XGBoost                             0.117                     225
+   LightGBM                            0.676                     344
+   random forest                       2.245                    4586
+
+4. LightGBM until 50 rounds bring no gain on the last fifth of the rows
+        rows   leaves   trees   seconds   accuracy
+      10,000       31     329      0.89   0.8548
+      10,000      127      93      1.30   0.8651
+     100,000       31    1626     12.90   0.9122
+     100,000      127     533      8.24   0.9136

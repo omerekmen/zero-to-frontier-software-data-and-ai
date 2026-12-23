@@ -1,0 +1,3 @@
+P(malignant) = sigmoid(-5.844 + 106.99 x), x = mean concave points
+the curve crosses 0.5 at x = 0.0546; each +0.01 in x multiplies the odds by 2.92
+accuracy of the rule 'malignant if x > 0.0546': 0.907

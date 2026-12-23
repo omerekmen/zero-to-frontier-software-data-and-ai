@@ -1,0 +1,24 @@
+1. Three groups at 0, 10 and 60: second distance / first distance, truth 5
+   PCA               5.02 (4.91 to 5.13)
+   t-SNE             1.00 (0.92 to 1.93)
+   UMAP              1.00 (0.93 to 1.18)
+   UMAP, as in 0.5   1.03 (0.67 to 1.40)
+2. The third group is 5 times as wide: width of the third / first
+   PCA               6.25 (5.78 to 6.79)
+   t-SNE             1.00 (0.99 to 1.02)
+   UMAP              1.01 (0.98 to 1.05)
+   UMAP, as in 0.5   1.00 (0.95 to 1.06)
+3. Pure noise, 1,000 points in 50 dimensions: clusters that HDBSCAN finds in ten
+   data sets, of at least 10 and of at least 50 points
+   50 features      [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]            [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+   PCA              [2, 2, 3, 3, 2, 2, 2, 2, 3, 4]            [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+   t-SNE            [2, 2, 3, 2, 2, 2, 3, 2, 2, 6]            [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+   UMAP             [23, 2, 2, 17, 21, 21, 4, 22, 30, 26]     [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+   UMAP, as in 0.5  [2, 2, 4, 2, 3, 6, 4, 4, 18, 2]           [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+4. The digits and a copy with every column shuffled: HDBSCAN, at least 50 points
+                      clusters   noise   adjusted Rand index with the digits
+   64 pixels                 2      55%   0.059
+   10 of PCA                 6      68%   0.091
+   10 of UMAP               11       2%   0.904
+   shuffled, 64 pixels       0     100%   
+   shuffled, 10 of UMAP      3      72%   

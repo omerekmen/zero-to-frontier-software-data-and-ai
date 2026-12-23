@@ -1,0 +1,19 @@
+1. Dual coordinate descent against LinearSVC (breast cancer, standardized, C = 1)
+   loss            epochs   primal objective   LinearSVC objective   max |w diff|   test acc
+   hinge              505          14.222027             14.222026        1.6e-07     0.9532
+   squared_hinge      694          17.346577             17.346577        4.3e-08     0.9474
+
+2. Which training points carry weight (C = 1)
+   hinge SVM: 10 points inside or beyond the margin,
+     16 on it, 372 outside it with no influence
+   logistic regression: every point has weight; smallest 8.4e-22, median 8.6e-04
+   test accuracy: hinge SVM 0.9532, logistic 0.9591
+
+3. Losses as functions of the margin z = y f(x)
+       z     0-1    hinge   squared hinge   logistic (log2)
+    -2.0   1.000   3.000           9.000             3.069
+    -1.0   1.000   2.000           4.000             1.895
+     0.0   1.000   1.000           1.000             1.000
+     1.0   0.000   0.000           0.000             0.452
+     2.0   0.000   0.000           0.000             0.183
+     3.0   0.000   0.000           0.000             0.070

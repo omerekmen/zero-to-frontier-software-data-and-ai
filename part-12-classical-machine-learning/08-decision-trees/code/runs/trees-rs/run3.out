@@ -1,0 +1,31 @@
+worked example: 14 students (hours studied, hours slept)
+  |--- studied <= 3.5
+  |   |--- counts [5, 0]
+  |--- studied >  3.5
+  |   |--- slept <= 5.5
+  |   |   |--- studied <= 8.5
+  |   |   |   |--- counts [3, 0]
+  |   |   |--- studied >  8.5
+  |   |   |   |--- counts [0, 1]
+  |   |--- slept >  5.5
+  |   |   |--- counts [0, 5]
+
+against scikit-learn (files written by export_for_rust.py)
+  breast cancer, gini   : 31 nodes, 16 leaves, depth 6, test accuracy 0.9181; predictions agree with sklearn on 169/171
+  breast cancer, entropy: 23 nodes, 12 leaves, depth 6, test accuracy 0.9240; predictions agree with sklearn on 168/171
+  digits, fully grown: 168 leaves, training accuracy 1.0000
+
+Depth-10 trees, Gini, one thread; synthetic data of timings.py, 100,000 test points; seconds, best of 3
+        n   exact: fit  predict  leaves     acc   bin: fit  histogram: fit  predict  leaves     acc
+    10000        0.059    0.007     386  0.7529      0.008           0.020    0.007     411  0.7509
+    30000        0.188    0.007     509  0.7678      0.026           0.029    0.007     507  0.7683
+   100000        0.676    0.008     755  0.7978      0.092           0.060    0.008     755  0.7990
+   300000        2.218    0.007     885  0.8018      0.289           0.110    0.007     898  0.8004
+  1000000        8.918    0.008     969  0.8108      1.205           0.358    0.008     980  0.8105
+
+Fully grown exact trees; seconds, best of 3
+        n        fit   predict   leaves    depth     acc
+    10000      0.139     0.018     1290       27  0.7294
+    30000      0.297     0.019     3432       30  0.7651
+   100000      1.208     0.025    10078       35  0.7981
+   300000      4.639     0.032    26776       46  0.8262

@@ -1,0 +1,4 @@
+CatBoost 1.2.10, learning rate 0.1, five folds of days
+   18 features: log loss 0.4957, AUC 0.7178, 187 trees, 25 s per fold
+   and tailnum: log loss 0.4958, AUC 0.7187, 167 trees, 30 s per fold
+   chosen by the library: boosting_type=Plain, bootstrap_type=MVS, subsample=0.800000011920929, l2_leaf_reg=3, grow_policy=SymmetricTree

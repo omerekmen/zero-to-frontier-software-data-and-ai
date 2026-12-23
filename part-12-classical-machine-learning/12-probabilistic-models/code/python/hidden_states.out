@@ -1,0 +1,31 @@
+Forecasts for the last 1,280 days: mean log density of the next return
+  one normal distribution  -1.884
+  Student's t              -1.673
+  mixture of three normals -1.785
+  spread of the last  20 days  -1.549
+  spread of the last  60 days  -1.537
+  spread of the last 250 days  -1.558
+  2 hidden states          -1.572   (on the first 1,500 days -1.024, BIC 3,124)
+  3 hidden states          -1.533   (on the first 1,500 days -1.008, BIC 3,128)
+  4 hidden states          -1.536   (on the first 1,500 days -0.998, BIC 3,163)
+  5 hidden states          -1.608   (on the first 1,500 days -0.994, BIC 3,230)
+
+Three states, all 2,780 days
+  mean per day [ 0.086  0.061 -0.022], spread [0.45  0.773 1.461]
+  moves
+[[0.976 0.024 0.   ]
+ [0.011 0.976 0.013]
+ [0.    0.026 0.974]]
+  days in a row [42.442 41.178 38.994]
+
+Do 500 simulated decades look like the real one? Middle 95%
+  worst day          data  -7.11   normal [-4.049 -2.79 ]   three states [-5.791 -3.71 ]
+  excess kurtosis    data   4.71   normal [-0.182  0.191]   three states [1.275 3.017]
+  size after 20 days data   0.13   normal [-0.036  0.036]   three states [0.054 0.173]
+
+Hold the index only when the nervous state is less likely than 50%; the model
+comes from the first 1,500 days, the result from the 1,280 days after them
+  always                              in 100% of days,  14.3% a year, spread 18.4%, ratio 0.78
+  state known from all days           in  45% of days,  14.8% a year, spread  7.4%, ratio 1.99
+  state known at the close of the day in  56% of days,   9.2% a year, spread  8.5%, ratio 1.08
+  state expected the day before       in  57% of days,   0.9% a year, spread 11.3%, ratio 0.08

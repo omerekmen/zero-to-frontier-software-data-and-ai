@@ -1,0 +1,31 @@
+classics: Pride and Prejudice; Jane Eyre; Emma
+  neighbours              Sense and Sensibility; Wuthering Heights; Persuasion; Little Women
+  item regression         Sense and Sensibility; Wuthering Heights; Persuasion; Little Women
+  next books              Harry Potter and the Deathly Hallows; Harry Potter and the Prisoner of Azkaban; Harry Potter and the Goblet of Fire; Harry Potter and the Chamber of Secrets
+    without the constant  Sense and Sensibility; Wuthering Heights; The Fault in Our Stars; A Court of Thorns and Roses
+a series: The Hunger Games; Divergent
+  neighbours              Catching Fire; Mockingjay; Insurgent; Twilight
+  item regression         Insurgent; Twilight; Catching Fire; Harry Potter and the Sorcerer's Stone
+  next books              Harry Potter and the Prisoner of Azkaban; Harry Potter and the Deathly Hallows; Harry Potter and the Goblet of Fire; Harry Potter and the Chamber of Secrets
+    without the constant  Harry Potter and the Sorcerer's Stone; Mockingjay; Harry Potter and the Prisoner of Azkaban; Harry Potter and the Chamber of Secrets
+business: The Lean Startup; Thinking, Fast and Slow; Steve Jobs
+  neighbours              Zero to One; The Hard Thing About Hard Things; Elon Musk; The Power of Habit
+  item regression         The Power of Habit; Zero to One; Quiet; Freakonomics
+  next books              Harry Potter and the Goblet of Fire; Harry Potter and the Prisoner of Azkaban; Harry Potter and the Chamber of Secrets; Harry Potter and the Deathly Hallows
+    without the constant  When Breath Becomes Air; Shoe Dog; Elon Musk; Sapiens
+Everything after one moment hidden. How much of the constant is counted:
+  100%   NDCG 0.1235   hits 0.89   books shown  1,190
+         books that fill 80% of the places: 101
+         The Martian is shown to 68% of the readers
+         The Girl on the Train is shown to 51% of the readers
+         All the Light We Cannot See is shown to 46% of the readers
+   50%   NDCG 0.1246   hits 0.88   books shown  1,765
+         books that fill 80% of the places: 156
+         The Martian is shown to 49% of the readers
+         The Girl on the Train is shown to 36% of the readers
+         All the Light We Cannot See is shown to 34% of the readers
+    0%   NDCG 0.1205   hits 0.84   books shown  2,630
+         books that fill 80% of the places: 246
+         The Martian is shown to 27% of the readers
+         The Nightingale is shown to 27% of the readers
+         All the Light We Cannot See is shown to 23% of the readers

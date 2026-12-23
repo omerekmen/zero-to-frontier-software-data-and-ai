@@ -1,0 +1,32 @@
+n,learner,seconds
+10000,scikit-learn histogram,0.306
+30000,scikit-learn histogram,0.502
+100000,scikit-learn histogram,1.182
+300000,scikit-learn histogram,3.063
+1000000,scikit-learn histogram,10.468
+10000,XGBoost,0.373
+30000,XGBoost,0.602
+100000,XGBoost,1.313
+300000,XGBoost,3.359
+1000000,XGBoost,11.861
+10000,LightGBM,0.256
+30000,LightGBM,0.491
+100000,LightGBM,1.294
+300000,LightGBM,3.363
+1000000,LightGBM,10.191
+10000,CatBoost,0.525
+30000,CatBoost,0.960
+100000,CatBoost,2.502
+300000,CatBoost,7.009
+1000000,CatBoost,22.815
+10000,random forest,3.076
+30000,random forest,11.032
+100000,random forest,45.346
+10000,ensembles-rs,0.265
+30000,ensembles-rs,0.471
+100000,ensembles-rs,1.113
+300000,ensembles-rs,2.875
+1000000,ensembles-rs,9.792
+10000,ensembles-rs forest,1.452
+30000,ensembles-rs forest,5.417
+100000,ensembles-rs forest,22.280

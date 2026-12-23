@@ -1,0 +1,11 @@
+method,size,seconds,error
+exact,2000,1.8,0.0983
+exact,5000,8.0,0.0936
+exact,10000,27.8,0.0905
+inducing,100,0.2,0.1026
+inducing,300,1.0,0.0936
+inducing,1000,4.5,0.0889
+inducing,2000,12.1,0.0878
+neighbours,30,0.6,0.0891
+neighbours,100,5.0,0.0869
+boosting,0,1.4,0.0831

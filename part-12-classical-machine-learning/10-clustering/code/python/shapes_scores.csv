@@ -1,0 +1,13 @@
+shape,method,row,column,agreement
+"One large, two small",k-means,0,0,0.56
+"One large, two small",Gaussian mixture,0,1,1.0
+"One large, two small",Average linkage,0,2,0.97
+"One large, two small",HDBSCAN,0,3,0.86
+Stretched,k-means,1,0,0.67
+Stretched,Gaussian mixture,1,1,0.97
+Stretched,Average linkage,1,2,0.62
+Stretched,HDBSCAN,1,3,0.66
+Two moons,k-means,2,0,0.46
+Two moons,Gaussian mixture,2,1,0.49
+Two moons,Average linkage,2,2,0.69
+Two moons,HDBSCAN,2,3,0.85

@@ -1,0 +1,17 @@
+Boosting against XGBoost's exact method: is the digit even? 100 trees, depth 6
+  complete             : 1565 leaves, largest gap in the margins of 899 test images 0.0e0, accuracy 0.9711
+  20% of pixels missing: 2000 leaves, largest gap in the margins of 899 test images 0.0e0, accuracy 0.9399
+
+Forests of 200 trees on breast cancer, 10 seeds: accuracy (compare forest.py)
+  bagging, 30 features  test 0.9263 (sd 0.0047)   out of bag 0.9545 (sd 0.0029)
+  forest, 5 features    test 0.9462 (sd 0.0068)   out of bag 0.9646 (sd 0.0031)
+
+100 trees on the synthetic data of timings.py, one thread; seconds, best of 3
+           boosting, depth 6                  random forest, 4 features per split
+        n     bin     fit   score     acc       fit   score     acc
+    10000   0.007   0.313   0.218  0.8341     1.679   1.275  0.8388
+    30000   0.032   0.703   0.214  0.8542     6.773   1.330  0.8734
+   100000   0.097   1.131   0.228  0.8593    25.919   3.775  0.8968
+           (row by row, boosting scores in 5.46 microseconds per row; the forest grows in 14.312 s on 2 threads)
+   300000   0.222   3.230   0.224  0.8682
+  1000000   0.345  11.609   0.213  0.8670

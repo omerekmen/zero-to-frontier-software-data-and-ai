@@ -1,0 +1,34 @@
+3,146 aircraft with at least 20 flights, 8 features
+2,861 aircraft with at least 10 flights in each half of the year
+
+1. How many segments? Halves: each half of the year clustered on its own
+   k   silhouette   halves: adjusted Rand index   same segment after matching
+   2        0.202                         0.516                         85.9%
+   3        0.229                         0.704                         89.3%
+   4        0.246                         0.661                         86.4%
+   5        0.247                         0.698                         87.7%
+   6        0.237                         0.607                         79.0%
+   7        0.263                         0.573                         78.4%
+   8        0.270                         0.614                         76.4%
+   9        0.285                         0.592                         73.7%
+   HDBSCAN: 6 clusters, 35% of the aircraft are noise
+
+2. The 5 segments, means of the features
+   aircraft  flights    miles  spread  places   hour   jfk   lga  weekend
+0      1123    47.53   934.00  316.73    6.23  12.52  0.09  0.63     0.25
+1       817   126.74  1477.78  676.58   19.24  13.17  0.25  0.18     0.26
+2       502   183.75   645.26  257.70   24.95  13.17  0.07  0.44     0.23
+3       372   114.96   443.84  232.31   15.20  14.31  0.80  0.13     0.28
+4       332    87.96  1991.00  409.27    3.97  12.26  0.75  0.02     0.28
+
+3. What the clustering did not see
+   segment 0: median seats 140, mean arrival delay  6.5 min; WN 33%, AA 27%, DL 18%
+   segment 1: median seats 189, mean arrival delay  3.8 min; UA 63%, B6 16%, AA 12%
+   segment 2: median seats 55, mean arrival delay 10.6 min; EV 52%, DL 25%, MQ 14%
+   segment 3: median seats 55, mean arrival delay  9.3 min; 9E 51%, MQ 31%, B6 16%
+   segment 4: median seats 182, mean arrival delay  1.7 min; AA 34%, DL 19%, US 17%
+
+4. In use: a model fitted on January to June, applied to July to December
+   aircraft that move to another segment, same model:    11.8%
+   labels that change when the model is fitted again:    83.9%
+   the same after matching the numbers of the segments:  12.3%

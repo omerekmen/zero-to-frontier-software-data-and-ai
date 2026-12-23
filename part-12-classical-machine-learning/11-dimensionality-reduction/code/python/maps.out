@@ -1,0 +1,9 @@
+The digits in the plane, 1,797 points: neighbours kept, trustworthiness,
+rank correlation of the distances, silhouette of the ten digits
+   64 features      1.000  1.000  1.000  0.163
+   PCA              0.118  0.830  0.582  0.105
+   Isomap           0.181  0.838  0.504  0.174
+   t-SNE            0.583  0.993  0.505  0.555
+   UMAP             0.451  0.986  0.518  0.628
+   UMAP, as in 0.5  0.493  0.989  0.369  0.619
+   PaCMAP           0.438  0.982  0.493  0.647

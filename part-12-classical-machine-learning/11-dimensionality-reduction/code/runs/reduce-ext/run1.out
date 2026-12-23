@@ -1,0 +1,22 @@
+1. linfa-reduction: PCA of the digits, 10 components
+   largest relative gap between the variances 1.1e-13
+2. linfa-ica: correlation with scikit-learn's sources, by the seed
+   seed 0: 1.0000  1.0000  1.0000
+   seed 1: 1.0000  1.0000  1.0000
+   seed 2: 1.0000  1.0000  1.0000
+3. Maps, perplexity 30, 1,000 steps: neighbours kept, seconds
+time digits     1797 linfa-tsne               0.584   6.77 s
+time digits     1797 bhtsne, Barnes-Hut       0.539   1.16 s
+time digits     1797 bhtsne, FFT              0.537   1.58 s
+time digits     1797 manifolds-rs, t-SNE bh   0.589   1.65 s
+time digits     1797 manifolds-rs, t-SNE fft  0.586   2.89 s
+time digits     1797 manifolds-rs, UMAP       0.387   0.15 s
+time clothes   10000 linfa-tsne               0.461   43.53 s
+time clothes   10000 bhtsne, Barnes-Hut       0.325   8.89 s
+time clothes   10000 bhtsne, FFT              0.323   5.52 s
+time clothes   10000 manifolds-rs, t-SNE bh   0.475   14.52 s
+time clothes   10000 manifolds-rs, t-SNE fft  0.472   8.05 s
+time clothes   10000 manifolds-rs, UMAP       0.264   0.79 s
+time clothes   70000 bhtsne, FFT              0.148   69.90 s
+time clothes   70000 manifolds-rs, t-SNE fft  0.372   29.90 s
+time clothes   70000 manifolds-rs, UMAP       0.120   3.33 s

@@ -1,0 +1,24 @@
+breast cancer: 398 training and 171 test tumours, 30 features
+
+1. The tree learner with g = -y and h = 1 is CART with Gini
+   leaves: ours 16, scikit-learn 16
+   root: feature 22 at 106.10, scikit-learn 22 at 106.10
+
+2. 200 trees, 10 seeds: accuracy, mean (standard deviation)
+                                        test              out of bag
+   bagging, 30 features  ours           0.9298 (sd 0.0069)   0.9482 (sd 0.0030)
+                         scikit-learn   0.9281 (sd 0.0046)   0.9540 (sd 0.0028)
+   forest, 5 features    ours           0.9439 (sd 0.0047)   0.9636 (sd 0.0032)
+                         scikit-learn   0.9444 (sd 0.0047)   0.9646 (sd 0.0048)
+   one tree              scikit-learn   0.9146 (sd 0.0099)
+
+3. Errors as trees are added (forest of part 2, seed 0)
+   trees   rows never out of bag   out-of-bag error   test error
+       1                     250             0.0743       0.1053
+       5                      35             0.0634       0.0760
+      10                       3             0.0608       0.0585
+      25                       0             0.0377       0.0585
+      50                       0             0.0377       0.0526
+     100                       0             0.0402       0.0643
+     200                       0             0.0327       0.0643
+     400                       0             0.0377       0.0643

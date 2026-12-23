@@ -1,0 +1,14 @@
+[package]
+name = "timeseries-ext"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anofox-forecast = "0.23.0"
+augurs = { version = "0.11.1", features = ["ets", "mstl"] }
+chrono = "0.4"
+timeseries-rs = { path = "../timeseries-rs" }
+
+[profile.release]
+lto = true
+codegen-units = 1

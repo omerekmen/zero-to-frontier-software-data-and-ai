@@ -1,0 +1,15 @@
+breast cancer, 569 tumours
+  3 features, alpha 0, linfa defaults : max |linfa - IRLS| = 2.5e-6, objective 82.191667 vs 82.191667 (0.6 ms)
+  3 features, alpha 0, tight settings : max |linfa - IRLS| = 1.5e-9, objective 82.191667 vs 82.191667 (0.5 ms)
+  30 standardized, alpha 1, defaults  : max |linfa - IRLS| = 1.1e-5, objective 37.758946 vs 37.758946 (2.6 ms)
+  30 raw features, alpha 1, defaults  : max |linfa - IRLS| = 2.8e1, objective 66.648622 vs 53.794611 (5.9 ms)
+  30 raw features, alpha 1, tight     : max |linfa - IRLS| = 2.7e-4, objective 53.794611 vs 53.794611 (326.6 ms)
+  30 standardized, alpha 0, defaults  : linfa returned weights (largest |w| 21.7); logit-rs: the classes are separated (after 30 iterations every point is fitted perfectly); the weights are infinite without a penalty
+
+digits, 10 classes, alpha 1, defaults: max |linfa - scikit-learn| probability 2.1e-4, test accuracy 0.9711 (83 ms)
+
+digits, 10 classes, alpha 1, tight: max |linfa - scikit-learn| probability 3.1e-8, test accuracy 0.9711 (276 ms)
+
+1,000,000 x 10, no penalty:
+  logit-rs IRLS: 472.5 ms (7 passes)
+  linfa-logistic L-BFGS, defaults: 5650.3 ms; max |linfa - IRLS| = 8.4e-10

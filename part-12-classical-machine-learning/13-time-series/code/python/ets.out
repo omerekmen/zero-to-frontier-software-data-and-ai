@@ -1,0 +1,8 @@
+The Nile, a level only: alpha 0.246
+  the gain of the Kalman filter for the same data settles at 0.267
+Airline passengers, logarithm, 120 months: Shape(trend=True, damped=False, season=12)
+  alpha, beta, gamma, phi [0.77 0.   0.   1.  ], AICc -427.0
+  the last two years: off by 5.8%, 24 of 24 inside the 95% interval
+  MASE 0.49
+  statsmodels: alpha, beta, gamma [1. 0. 0.], squared errors 0.15071 against 0.14347 here
+    the forecasts of the logarithm differ by at most 0.0110

@@ -1,0 +1,17 @@
+1. odds 4.000, log-odds 1.3863, after +1: p = 0.9158
+2. odds ratio e^0.7 = 2.014
+   baseline 0.50 -> 0.6682 (risk ratio 1.336)
+   baseline 0.20 -> 0.3349 (risk ratio 1.674)
+   baseline 0.01 -> 0.0199 (risk ratio 1.994)
+4. odds treated 3.000, control 0.8182, odds ratio 3.6667
+   intercept -0.2007, slope 1.2993, se 0.6846
+   95% CI for the odds ratio 0.958 to 14.029
+   statsmodels: weights -0.2007 1.2993, se 0.6846
+5. rates 0.4000 and 0.5000 per day, rate ratio 1.2500
+   intercept log 0.40 = -0.9163, slope 0.2231
+   statsmodels: weights -0.9163 0.2231
+   intercept-only model: 0.4571 per day
+6. threshold with c_FN = 20, c_FP = 1: 0.0476 (was 0.0909)
+14. threshold 0.0099
+    per day: 50,000 frauds, 499,500 negatives kept at r = 0.01
+    intercept correction log r = -4.6052

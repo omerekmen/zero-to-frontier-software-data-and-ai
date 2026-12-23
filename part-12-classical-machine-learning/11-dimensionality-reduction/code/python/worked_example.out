@@ -1,0 +1,30 @@
+1. PCA of the four points [[3, 3], [1, -1], [-1, 1], [-3, -3]]
+   covariance [[5.0, 4.0], [4.0, 5.0]]
+   variances   9.000    1.000, kept by one 90%
+   first scores     4.243    0.000    0.000   -4.243
+   second scores    0.000    1.414   -1.414    0.000
+
+2. Whitening: each score divided by its standard deviation
+   first            1.414    0.000    0.000   -1.414
+   second           0.000    1.414   -1.414    0.000
+
+3. ICA: excess kurtosis of the first coordinate after a turn
+    0 degrees  -1.000
+   15 degrees  -1.250
+   30 degrees  -1.750
+   45 degrees  -2.000
+   FastICA, first coin    1.000    1.000   -1.000   -1.000
+   FastICA, second coin   1.000   -1.000    1.000   -1.000
+   the inverse of the mixing times 3: [[2.0, -1.0], [-1.0, 2.0]]
+
+4. One step of t-SNE for the points 0, 1 and 4
+   shares of 0.8 and 0.2 are the perplexity 1.649
+   map   0.000    1.000    2.000   KL 0.0275
+      p of AB, BC, AC   0.267    0.167    0.067
+      q of AB, BC, AC   0.208    0.208    0.083
+      gradient         -0.090    0.200   -0.110
+   map   0.090    0.800    2.110   KL 0.0043
+
+5. UMAP's weights for the same points, 3 neighbours with the point itself
+   nearest 1, the other 0.585
+   both ends agree: AB 1, BC 1, AC 0.828

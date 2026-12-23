@@ -1,0 +1,24 @@
+kidney stones: patients and successes
+  open surgery  small 93.1%, large 73.0%, all 273/350 = 78.0%, same mix 83.3%
+  puncture      small 86.7%, large 68.8%, all 289/350 = 82.6%, same mix 77.9%
+  share of small stones 51.0%
+  by weights: open surgery 332.4 + 250.4 = 582.8/700 = 83.3%
+  fair sets: [{'size'}]
+
+sample size: from 10% to 11%
+  16 p (1 - p) / d² = 14,400, exact 14,128
+  half the effect: 56,512
+
+CUPED with eight customers
+  slope 1.000, without the past [8. 7. 8. 7. 5. 6. 5. 6.]
+  plain: 2.00 ± 1.87, ratio 1.1
+  CUPED: 2.00 ± 0.41, ratio 4.9
+
+cholera: before and after, deaths per 10,000
+  (84.9 - 130.1) - (146.6 - 134.9) = -56.9
+
+an offer that 40% accept: 12% and 10% buy
+  effect of the offer 0.02, of accepting 0.05
+
+four kinds of customers, buying with and without a mail
+  with 25%, without 15%, effect +10%

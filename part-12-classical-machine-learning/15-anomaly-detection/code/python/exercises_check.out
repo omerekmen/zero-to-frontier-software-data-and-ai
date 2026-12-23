@@ -1,0 +1,25 @@
+1: 9.0% of the alarms are right
+4: mean 10, sd 12.17, z 2.466, limit 2.475, robust z 22.9
+5: [ 5. 20.]
+6: cuts [1.9 2.  1.1], usual 1.667, scores [0.454 0.435 0.633]
+7 and 8: mean AUC {'plain': 0.757, 'slanted': 0.765, '8 rows': 0.774, 'Mahalanobis': 0.758, 'mean rank': 0.771}
+   slanted better than plain on 23 tables, mean rank better than all three on 2
+9: limit 3: 677 alarms, 12 incidents
+9: limit 4: 483 alarms, 7 incidents
+9: limit 6: 344 alarms, 5 incidents
+   holidays as Sundays: 529 alarms, 9 incidents
+   Mon 13 Oct 01:30 to Mon 13 Oct 10:30, 16 alarms
+   Sat 01 Nov 04:00 to Sun 02 Nov 06:00, 16 alarms
+   Tue 11 Nov 00:30 to Wed 12 Nov 00:30, 37 alarms
+   Tue 25 Nov 21:00 to Sun 30 Nov 11:30, 138 alarms
+   Thu 18 Dec 02:30 to Fri 19 Dec 05:00, 8 alarms
+   Wed 24 Dec 08:00 to Fri 02 Jan 11:30, 227 alarms
+   Sun 04 Jan 04:00 to Sun 04 Jan 05:30, 4 alarms
+   Mon 19 Jan 02:30 to Mon 19 Jan 06:00, 8 alarms
+   Mon 26 Jan 16:30 to Wed 28 Jan 05:30, 75 alarms
+10: rows set aside for one row in 1,000: 9999
+11: {8: 0.7837, 20: 0.5438, 64: 0.1424, 256: 0.0004}
+12: half are found up to 96 columns; rough formula 120
+13: 72,000,000 values a day, one in 7,200,000; per machine and hour one in 2,400
+14: worth it from 5%, which is 52.6 times more likely under fraud
+18: a distance below 7 has probability 4.1e-06, median distance 9.97

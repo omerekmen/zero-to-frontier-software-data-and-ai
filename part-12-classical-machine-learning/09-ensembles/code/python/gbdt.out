@@ -1,0 +1,19 @@
+1. Second-order boosting against XGBoost, tree_method='exact' (100 trees)
+   data            depth  rate   leaves: ours  XGBoost   largest difference
+   breast cancer       3   0.1            510      510   9.5e-07 (margin)
+   diabetes            3   0.1            739      739   0.0e+00 (prediction, about 150)
+   breast cancer       6   0.3            316      316   2.9e-06 (margin)
+   diabetes            6   0.3           3312     3312   0.0e+00 (prediction, about 150)
+
+2. First-order splits against scikit-learn's GradientBoosting (100 trees)
+   diabetes, leaves of at least 10 patients: largest difference in prediction
+     x < threshold goes left : training 9.9e-05, test 3.0e+00 (5 of 133 patients differ)
+     x <= threshold goes left: training 9.9e-05, test 1.2e-04 (0 of 133 patients differ)
+   breast cancer, log loss: training margins differ by at most 3.7e-06,
+     test log loss 0.1931 and 0.1864, same class on 169/171
+
+3. How many trees? Diabetes, depth 3, 10-fold CV: RMSE after m trees
+   learning rate   m=0     m=10    m=25    m=50    m=100   m=200   m=400    best
+            0.30    77.10   57.27   57.77   60.14   62.78   65.07   66.05   57.27 at m=10
+            0.10    77.10   60.34   56.98   57.12   58.35   60.32   62.71   56.83 at m=30
+            0.03    77.10   69.42   62.61   58.31   56.83   57.31   58.82   56.72 at m=129

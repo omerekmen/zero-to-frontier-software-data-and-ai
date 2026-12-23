@@ -1,0 +1,8 @@
+200 monthly series, one core
+  timeseries-rs, smoothing         20.303 ms per series   MASE 0.834
+  timeseries-rs, Theta              0.053 ms per series   MASE 0.866
+  timeseries-rs, airline model      4.291 ms per series   MASE 0.876
+  anofox AutoETS                   64.869 ms per series   MASE 0.841
+  anofox AutoTheta                  0.891 ms per series   MASE 0.845
+  anofox AutoARIMA, approximate   272.184 ms per series   MASE 0.830
+  augurs MSTL + AutoETS             2.370 ms per series   MASE 0.840

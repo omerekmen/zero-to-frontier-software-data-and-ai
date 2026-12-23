@@ -1,0 +1,12 @@
+found        by formula: sum of squares, largest value    isolation   20th       tails
+columns      (either)    in one column    spread out      forest      neighbour       
+      1        100.0%           100.0%        100.0%       99.9%       99.9%       99.9%
+      3         99.8%            99.9%         97.4%       17.5%       99.8%       99.3%
+     10         97.8%            99.7%         57.5%        7.5%       97.5%       29.2%
+     30         85.8%            99.2%         17.4%        2.2%       83.3%        8.9%
+    100         48.7%            98.3%          4.9%        2.6%       50.5%        5.7%
+    300         18.9%            96.8%          2.2%        1.4%       18.2%        2.6%
+   1000          6.5%            94.4%          1.4%        1.1%        6.1%        2.1%
+
+100 columns, 100,000 rows: distance from the middle 7.3 to 12.9, mean 9.98
+the row with zeros everywhere has the highest density, and distance 0

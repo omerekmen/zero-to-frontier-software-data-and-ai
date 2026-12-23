@@ -1,0 +1,8 @@
+327,346 flights at once, or 12 updates with 756 numbers kept
+  weights differ by 0.20 standard deviations in the median, 1.18 at most
+
+Forecasts for the next month: log loss by how much of the past still counts
+  January only     mean 0.5503   worst month 0.6749
+  all months       mean 0.5352   worst month 0.6513
+  7/10 a month     mean 0.5361   worst month 0.6734
+  1/10 a month     mean 0.5406   worst month 0.6973

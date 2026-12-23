@@ -1,0 +1,22 @@
+4. Two points: (0, 0) labelled -1, (2, 2) labelled +1
+   w = [0.5, 0.5], b = -1.000000, width 2/|w| = 2.828427 (2 sqrt 2 = 2.828427), alpha = [0.25, 0.25]
+5. (x.z + 1)^2 for x = (1, 2), z = (3, -1), directly and through 6 features
+   direct 4.000000; features 4.000000
+6. Hinge losses with the printed C = 1 coefficients of the worked example
+   (1.5, 0.5): f = 0.1345, hinge = 0.8655
+   (3.0, 1.0): f = 1.5380, hinge = 0.0000
+   (1.0, 0.0): f = -0.4230, hinge = 0.5770
+10. Rademacher term for the RBF kernel: B / sqrt(n) and twice it
+   B / sqrt(n) = 0.3132; 2 B / sqrt(n) = 0.6263
+11. Conditional hinge risk eta max(0, 1 - f) + (1 - eta) max(0, 1 + f), eta = 0.7
+   minimum 0.6000 at f = 1.0000; 2 min(eta, 1 - eta) = 0.6000
+12. RBF: |phi(x) - phi(z)|^2 = 2 - 2 k(x, z), gamma = 0.5, distance 1
+   2 - 2 exp(-0.5) = 0.7869
+13. Kernel matrix of 50 million points in float64
+   (5e7)^2 * 8 bytes = 20 PB
+15. Work per prediction: 13,746 support vectors, 20 features
+   274,920 multiply-adds and 13,746 exponentials; a 1000-feature approximation: 21,000 multiply-adds and 1000 cosines
+17. Random Fourier features for exp(-|x - z|^2 / 2), |x - z| = 1
+   m =       100: estimate 0.6597 (exact 0.6065)
+   m =    10,000: estimate 0.5962 (exact 0.6065)
+   m = 1,000,000: estimate 0.6081 (exact 0.6065)

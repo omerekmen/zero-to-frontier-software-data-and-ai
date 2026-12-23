@@ -1,0 +1,13 @@
+148,517 connections, 77,054 normal; 30,000 of them for training
+found at 1% false alarms (and the share of false alarms on new normal connections)
+  family attacks    isolation forest       5th neighbour       8 random rows   trees, family new trees, family known
+     DoS  53,387        87.1% (0.9%)        88.6% (0.8%)        69.9% (1.0%)        86.0% (0.9%)       100.0% (0.9%)
+   Probe  14,077        70.2% (0.9%)        51.6% (0.8%)        35.6% (1.0%)        33.1% (0.9%)        99.6% (0.9%)
+     R2L   3,880         2.6% (0.9%)         8.8% (0.8%)         2.7% (1.0%)        28.3% (0.9%)        97.1% (1.0%)
+     U2R     119        10.9% (0.9%)        73.9% (0.8%)        40.3% (1.0%)        40.3% (1.0%)        78.7% (0.8%)
+
+the isolation forest with five other seeds, smallest and largest share found
+     DoS 87.0% to 87.3%
+   Probe 50.9% to 63.7%
+     R2L 2.4% to 2.5%
+     U2R 9.2% to 12.6%

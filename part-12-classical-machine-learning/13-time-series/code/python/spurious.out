@@ -1,0 +1,10 @@
+20,000 pairs of independent random walks: share with p < 0.05, median R2, R2 > 0.5
+  n =    25: 53.1%   0.18   16.7%   after differencing 4.9%
+  n =    50: 66.2%   0.17   16.2%   after differencing 5.0%
+  n =   100: 75.9%   0.17   16.2%   after differencing 5.3%
+  n =   200: 83.3%   0.17   16.2%   after differencing 5.1%
+  n =   500: 89.2%   0.17   16.2%   after differencing 4.8%
+  n = 1,000: 92.5%   0.17   16.2%   after differencing 5.4%
+The same for two stationary series with autocorrelation 0.9
+  n =   100: 50.1%   0.04
+  n = 1,000: 52.8%   0.00

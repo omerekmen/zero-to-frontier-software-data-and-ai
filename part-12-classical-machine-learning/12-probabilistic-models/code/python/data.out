@@ -1,0 +1,24 @@
+geyser    299 eruptions, 78 of them
+          stored as exactly 2, 3 or 4 minutes
+sp500     2,780 days, standard deviation 0.948%
+mcycle    133 measurements
+baseball  18 batters
+radon     919 houses in 85 counties, 1 to
+          116 houses each, 22 counties with 1 to 3
+concrete  1,030 samples, 8 features
+diamonds  53,920 stones, 9 features
+schools   10,000 reference draws
+asia         8 variables,      18 free probabilities, 10^2 joint states, rows add up to 1 within 0e+00
+child       20 variables,     230 free probabilities, 10^9 joint states, rows add up to 1 within 2e-16
+insurance   27 variables,   1,008 free probabilities, 10^13 joint states, rows add up to 1 within 7e-10
+alarm       37 variables,     509 free probabilities, 10^16 joint states, rows add up to 1 within 1e-07
+water       32 variables,  10,083 free probabilities, 10^18 joint states, rows add up to 1 within 1e-07
+mildew      35 variables, 540,150 free probabilities, 10^33 joint states, rows add up to 1 within 1e-07
+barley      48 variables, 114,005 free probabilities, 10^42 joint states, rows add up to 1 within 3e-07
+hailfinder  56 variables,   2,656 free probabilities, 10^32 joint states, rows add up to 1 within 2e-16
+hepar2      70 variables,   1,453 free probabilities, 10^25 joint states, rows add up to 1 within 1e-07
+win95pts    76 variables,     574 free probabilities, 10^23 joint states, rows add up to 1 within 0e+00
+munin1     186 variables,  15,622 free probabilities, 10^124 joint states, rows add up to 1 within 1e-07
+andes      223 variables,   1,157 free probabilities, 10^67 joint states, rows add up to 1 within 0e+00
+pigs       441 variables,   5,618 free probabilities, 10^210 joint states, rows add up to 1 within 0e+00
+link       724 variables,  14,211 free probabilities, 10^278 joint states, rows add up to 1 within 0e+00

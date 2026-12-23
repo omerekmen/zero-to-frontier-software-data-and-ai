@@ -1,0 +1,14 @@
+1. always 'healthy': accuracy 0.998, recall 0, no positive predictions
+4. accuracy 0.9700, precision 0.8000, recall 0.6667, F1 0.7273, specificity 0.9894, balanced accuracy 0.8280, MCC 0.7149
+5. ROC AUC 0.7778 (sklearn 0.7778), average precision 0.8056 (sklearn 0.8056)
+6. prevalence 0.01: precision 0.1391
+6. prevalence 0.10: precision 0.6400
+6. prevalence 0.50: precision 0.9412
+10. base rate 0.0573: Brier 0.0540, log loss 0.2193
+11. Hoeffding, epsilon 0.02, delta 0.05: n = 4,612
+11. normal approximation: n = 2,401 at accuracy 0.5, 865 at 0.9
+12. McNemar exact, b = 15, c = 5: p = 0.0414
+12. chi-squared with continuity correction: 4.05, p = 0.0442
+13. best of 20 above the truth by 2 sigma: probability 0.3689
+14. 30 alerts a day for 200,000 admissions a year: 0.0548 of admissions
+scale layer: AUC standard error 4.0e-04, 36 times the 1,000-bin error

@@ -1,0 +1,8 @@
+1,000,000 rows x 10 features, 0.328 positive
+  method                                         time (ms)   max |w - IRLS|
+  one weighted pass X^T W X (NumPy)                   61.5   
+  NumPy IRLS, 7 iterations                           683.5   
+  scikit-learn lbfgs, 7 iterations                   451.6   1.0e-05
+  scikit-learn newton-cholesky, 4 iterations         759.1   1.5e-05
+  statsmodels Logit (Newton)                        1478.0   8.3e-17
+max |IRLS - true weights| = 0.0082

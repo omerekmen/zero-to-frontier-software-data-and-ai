@@ -1,0 +1,4 @@
+Training on 5,378,619 ratings, two threads
+  factors, k = 64, conjugate gradients      7.23 s   NDCG 0.2083   hits 1.43   books shown  1,736
+  factors, k = 64, Cholesky                40.15 s   NDCG 0.2083   hits 1.43   books shown  1,722
+  neighbours                                2.85 s

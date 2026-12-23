@@ -1,0 +1,10 @@
+mean estimate      predict only   weigh only   doubly robust
+  both right               1.00         0.97         1.00
+  outcome wrong            1.90         0.97         0.96
+  chance wrong             1.00         1.89         1.00
+  both wrong               1.90         1.89         1.90
+
+boosted trees that      mean   claimed error   true error   95% intervals that hold 1
+  have seen the rows    1.05           0.056        0.069                         79%
+  have not seen them    1.01           0.079        0.075                         95%
+  predictions alone     1.09            none        0.069

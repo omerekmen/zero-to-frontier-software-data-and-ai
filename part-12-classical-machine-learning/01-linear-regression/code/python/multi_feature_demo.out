@@ -1,0 +1,5 @@
+from scratch: [ 4.041  1.948 -2.954  0.55 ]
+scikit-learn: [ 4.041  1.948 -2.954  0.55 ]
+test RMSE = 1.029
+test R2   = 0.922
+max |difference| between the two: 5.329070518200751e-15

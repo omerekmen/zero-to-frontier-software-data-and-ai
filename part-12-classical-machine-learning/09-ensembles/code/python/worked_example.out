@@ -1,0 +1,50 @@
+1. Majority vote of B independent classifiers, each right with probability p
+      B    p = 0.51   p = 0.60   p = 0.70
+      1     0.5100     0.6000     0.7000
+      5     0.5187     0.6826     0.8369
+     25     0.5402     0.8462     0.9825
+    101     0.5799     0.9791     1.0000
+   1001     0.7366     1.0000     1.0000
+
+2. Share of the n training points that a bootstrap sample holds: 1 - (1 - 1/n)^n
+   n =     6: 0.6651
+   n =    14: 0.6457
+   n =   100: 0.6340
+   n = 10000: 0.6321
+   limit: 1 - 1/e = 0.6321
+
+3. AdaBoost on x = 1..8 with labels + + - - - - + +
+   x < 2.5 gives +, else -: weighted error 1/4, vote 0.5493
+      new weights 1/12, 1/12, 1/12, 1/12, 1/12, 1/12, 1/4, 1/4
+      training errors of the sum 2/8, bound 0.8660
+   x > 6.5 gives +, else -: weighted error 1/6, vote 0.8047
+      new weights 1/4, 1/4, 1/20, 1/20, 1/20, 1/20, 3/20, 3/20
+      training errors of the sum 2/8, bound 0.6455
+   always +: weighted error 1/5, vote 0.6931
+      new weights 5/32, 5/32, 1/8, 1/8, 1/8, 1/8, 3/32, 3/32
+      training errors of the sum 0/8, bound 0.5164
+   final sums 0.4377, 0.4377, -0.6609, -0.6609, -0.6609, -0.6609, 0.9486, 0.9486
+   scikit-learn's votes, halved: 0.5493, 0.8047, 0.6931
+
+4. Gradient boosting, squared error, learning rate 1/2, stumps (data of 12.8)
+   start: F = 49/6 = 8.1667, SSE = 50.8333
+   tree 1: x < 3.5, leaves -2.8333 and 2.8333
+      F = 6.7500, 6.7500, 6.7500, 9.5833, 9.5833, 9.5833; SSE = 14.7083
+   tree 2: x < 3.5, leaves -1.4167 and 1.4167
+      F = 6.0417, 6.0417, 6.0417, 10.2917, 10.2917, 10.2917; SSE = 5.6771
+   tree 3: x < 4.5, leaves -0.6042 and 1.2083
+      F = 5.7396, 5.7396, 5.7396, 9.9896, 10.8958, 10.8958; SSE = 2.3919
+   tree 4: x < 5.5, leaves -0.2208 and 1.1042
+      F = 5.6292, 5.6292, 5.6292, 9.8792, 10.7854, 11.4479; SSE = 1.2947
+
+5. One second-order split: the students of 12.8, log loss, lambda = 1, p = 1/2
+   root: G = 1, H = 7/2, G^2 / (H + 1) = 2/9 = 0.2222
+   studied < 1.5: G_L =    1, H_L =  1/2, gain 0.2222, leaves -0.6667 and 0.0000
+   studied < 2.5: G_L =    2, H_L =    1, gain 1.0317, leaves -1.0000 and 0.2857
+   studied < 3.5: G_L =  5/2, H_L =  5/4, gain 1.6239, leaves -1.1111 and 0.4615
+   studied < 4.5: G_L =  5/2, H_L =  7/4, gain 1.4343, leaves -0.9091 and 0.5455
+   studied < 5.5: G_L =    2, H_L =    2, gain 0.7556, leaves -0.6667 and 0.4000
+   studied < 6.5: G_L =    2, H_L =  5/2, gain 0.7103, leaves -0.5714 and 0.5000
+   studied < 7.5: G_L =  3/2, H_L = 11/4, gain 0.2603, leaves -0.4000 and 0.2857
+   studied < 8.5: G_L =    2, H_L =    3, gain 0.7222, leaves -0.5000 and 0.6667
+   XGBoost: 0:[f0<3.5] yes=1,no=2,missing=1,gain=3.24786329,cover=3.5 1:leaf=-1.11111116,cover=1.25 2:leaf=0.461538464,cover=2.25 

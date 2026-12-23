@@ -1,0 +1,17 @@
+A share with a flat prior, 10% successes: distance of the posterior from the
+normal distribution
+       10 trials: 0.1987, times sqrt(n) 0.63
+       30 trials: 0.1243, times sqrt(n) 0.68
+      100 trials: 0.0701, times sqrt(n) 0.70
+    1,000 trials: 0.0224, times sqrt(n) 0.71
+   10,000 trials: 0.0071, times sqrt(n) 0.71
+  100,000 trials: 0.0022, times sqrt(n) 0.71
+
+The mean of counts, 20,000 data sets each: how often is the truth inside the
+95% interval, and how wide is it?
+     rows   Poisson model,       Poisson model,       robust interval
+            Poisson data         spread-out data      for the latter
+       20    94.6% (1.519)    78.1% (1.513)       91.4% (2.328)
+      200    95.2% (0.480)    79.0% (0.480)       94.4% (0.756)
+    2,000    95.2% (0.152)    78.3% (0.152)       95.1% (0.240)
+  limit for the wrong model: 78.5%

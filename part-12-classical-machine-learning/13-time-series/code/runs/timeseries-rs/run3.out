@@ -1,0 +1,28 @@
+The Nile
+  fit of the two variances                             0.000481 s
+  noise 15099, shocks 1469, log-likelihood -632.55
+  level of 1898 in hindsight: 1000 +- 48
+  one pass over 100,000 values                         0.003068 s
+Airline passengers, logarithm
+  fit of the airline model                             0.006074 s
+  weights -0.4018 and -0.5569, variance 0.001348, log-likelihood 244.70, AICc -483.2
+Seat belts
+  fit of the structural model                          0.151749 s
+  law -0.238 +- 0.046: -21.1%
+  filter and smoother, 192 months, 14 states           0.000881 s
+The monthly series of the M3 competition: 1428
+  smoothing, 12 models each          1 threads 28.588 s
+  smoothing, 12 models each          2 threads 15.358 s
+  smoothing, 12 models each          MASE 0.867   sMAPE 14.09
+  Theta                              1 threads 0.076 s
+  Theta                              2 threads 0.037 s
+  Theta                              MASE 0.864   sMAPE 13.86
+  airline model                      1 threads 6.361 s
+  airline model                      2 threads 3.310 s
+  airline model                      MASE 0.905   sMAPE 15.01
+  average of the three               MASE 0.837   sMAPE 13.64
+18 months, one at a time: every fifth series, two threads
+  all 18 months forecast at the start: MASE 0.854
+  new values every month, fitted again never          : MASE 0.521, 3.21 s
+  new values every month, fitted again every 6 months : MASE 0.500, 10.58 s
+  new values every month, fitted again every month    : MASE 0.494, 60.51 s

@@ -1,0 +1,21 @@
+Hidden at random: 597,860 ratings of known readers and books
+  Mean of all ratings           0.9907
+  Mean of the book              0.9538   variance explained 7.3%
+  Mean of the reader            0.8935   variance explained 18.7%
+  Offsets of reader and book    0.8527   variance explained 25.9%
+  Offsets and vectors           0.8252   variance explained 30.6%
+All after one moment: 459,874 ratings of known readers and books
+  Mean of all ratings           0.9475
+  Mean of the book              0.9151   variance explained 6.7%
+  Mean of the reader            0.9153   variance explained 6.7%
+  Offsets of reader and book    0.8550   variance explained 18.6%
+  Offsets and vectors           0.8500   variance explained 19.5%
+Books with the highest offsets (median: 248 ratings)
+  +1.05      75 ratings  The Divan
+  +0.99     482 ratings  The Complete Calvin and Hobbes
+  +0.92     214 ratings  The Indispensable Calvin and Hobbes
+  +0.91   1,373 ratings  Words of Radiance (The Stormlight Archive, #2)
+  +0.90     147 ratings  Attack of the Deranged Mutant Killer Monster Snow Goons
+  +0.89     243 ratings  The Authoritative Calvin and Hobbes: A Calvin and Hobbes Treasury
+  +0.87     238 ratings  Jesus the Christ
+  +0.84     256 ratings  The Days Are Just Packed: A Calvin and Hobbes Collection

@@ -1,0 +1,21 @@
+worked example: query width 6.9 cm, weight 168 g
+  3-NN on raw         : A2 2.062, P3 3.195, P1 7.058 -> pear
+  3-NN on standardized: A2 0.880, A1 1.116, P1 1.627 -> apple
+  Gaussian naive Bayes: P(apple) = 0.999999, P(pear) = 8.22e-7
+
+against scikit-learn (files written by export_for_rust.py)
+  breast cancer, 5-NN: accuracy 0.9474; agrees with sklearn on 171/171, k-d tree with brute force on 171/171
+  breast cancer, Gaussian NB: agrees on 171/171; max |log-proba diff| 2.3e-13
+  digits, multinomial NB: agrees on 540/540; max |log-proba diff| 1.1e-12
+
+exact 10-NN, 100000 points, 1000 queries, one thread, milliseconds, best of 3
+  uniform points in [0, 1]^d
+      d   brute, one sum   brute, 8 sums   brute, tiled   k-d build   k-d query
+      2            246.5           333.9          202.2         9.9         1.2
+      4            319.8           579.3          281.0        19.2         4.0
+      8            525.1           532.7          407.4        38.1        67.6
+     16            978.5           971.9          520.4       101.5      1014.6
+     32           1275.1          1036.0          922.2       261.9      1448.2
+     64           9188.0          4910.2         1490.4       731.9      7435.7
+  points on a random 4-dimensional plane inside 64 dimensions
+     64           9612.4          5731.8         1693.7       422.6       189.7

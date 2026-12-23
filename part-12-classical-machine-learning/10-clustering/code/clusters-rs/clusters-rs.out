@@ -1,0 +1,38 @@
+digits, k = 10, from scikit-learn's start: cost 1165160.378841
+the same cluster as scikit-learn for 1797 of 1797 images
+penguins, Single, cut into 3: [213, 119, 1]
+penguins, Complete, cut into 3: [151, 119, 63]
+penguins, Average, cut into 3: [149, 119, 65]
+penguins, Ward, cut into 3: [157, 119, 57]
+
+k-means, 200,000 points, 16 features, k = 64, from scikit-learn's k-means++ start
+time kmeans every distance, 1 thread    5.356 s   56 rounds, 100.0% of the distances, cost 1592291.13
+time kmeans every distance, 2 threads   4.490 s   56 rounds, 100.0% of the distances, cost 1592291.13
+time kmeans with bounds, 1 thread       1.610 s   56 rounds,  17.0% of the distances, cost 1592291.13
+time kmeans with bounds, 2 threads      0.748 s   56 rounds,  17.0% of the distances, cost 1592291.13
+
+Growth with the number of points in the plane
+time grow DBSCAN      1000    0.0011 s   10 clusters, 671 core, 129 noise
+time grow single      1000    0.0038 s   last merge 1.1383
+time grow Ward        1000    0.0092 s   last merge 116.1622
+time grow table       1000    0.0151 s   last merge 116.1622
+time grow DBSCAN      3000    0.0032 s   13 clusters, 2072 core, 498 noise
+time grow single      3000    0.0303 s   last merge 1.6257
+time grow Ward        3000    0.0790 s   last merge 350.0675
+time grow table       3000    0.2247 s   last merge 350.0675
+time grow DBSCAN     10000    0.0122 s   28 clusters, 6711 core, 2195 noise
+time grow single     10000    0.3164 s   last merge 1.7448
+time grow Ward       10000    0.8856 s   last merge 1162.4018
+time grow table      10000    3.2947 s   last merge 1162.4018
+time grow DBSCAN     20000    0.0169 s   45 clusters, 13552 core, 4436 noise
+time grow single     20000    0.7833 s   last merge 2.6973
+time grow Ward       20000    2.6238 s   last merge 2348.6994
+time grow table      20000   14.1414 s   last merge 2348.6994
+time grow DBSCAN     30000    0.0286 s   77 clusters, 20272 core, 6784 noise
+time grow single     30000    1.8853 s   last merge 2.2334
+time grow Ward       30000    6.0389 s   last merge 3684.9157
+time grow DBSCAN    100000    0.1428 s   314 clusters, 67195 core, 23554 noise
+time grow single    100000   24.2177 s   last merge 4.3287
+time grow Ward      100000   73.0268 s   last merge 12245.4006
+time grow DBSCAN    300000    0.3178 s   1072 clusters, 201937 core, 69783 noise
+time grow DBSCAN   1000000    1.4973 s   3747 clusters, 671030 core, 236108 noise

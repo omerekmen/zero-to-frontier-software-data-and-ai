@@ -1,0 +1,9 @@
+first call of fast_hdbscan, which compiles: 0.1 s
+                              points   seconds   clusters    noise   ARI with scikit-learn
+time scikit-learn               30000     6.418 s         8     3074      1.000
+time hdbscan, default tree      30000     3.370 s        10     2157      0.667
+time hdbscan, exact tree        30000     0.723 s         8     3074      1.000
+time fast_hdbscan               30000     0.375 s         8     3074      1.000
+time hdbscan, default tree     100000     3.232 s        11     9470   
+time hdbscan, exact tree       100000     3.196 s         8     8048   
+time fast_hdbscan              100000     1.232 s         8     8049   

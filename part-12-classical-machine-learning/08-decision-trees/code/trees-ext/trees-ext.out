@@ -1,0 +1,27 @@
+linfa-trees 0.9.0 against scikit-learn and trees-rs (breast cancer, fully grown)
+  gini   : 17 leaves, depth 6, test accuracy 0.9123; agrees with sklearn on 168/171, with trees-rs on 168/171
+  entropy: 13 leaves, depth 6, test accuracy 0.9298; agrees with sklearn on 165/171, with trees-rs on 168/171
+
+Repeated values: digits (pixel intensities 0 to 16), fully grown trees
+  linfa-trees, min_impurity_decrease 1.1920929e-7: 117 leaves, training accuracy 0.8542
+  linfa-trees, min_impurity_decrease 1e-5: 117 leaves, training accuracy 0.8542
+  trees-rs: 168 leaves, training accuracy 1.0000
+
+The smallest case: y = x1 AND x2 on four rows, in two row orders
+  rows (1,0) (1,1) (0,0) (0,1): linfa-trees leaves 1, training accuracy 0.75; trees-rs training accuracy 1.00
+  rows (0,0) (1,0) (1,1) (0,1): linfa-trees leaves 3, training accuracy 1.00; trees-rs training accuracy 1.00
+
+Values closer together than 1e-5: x = 0, 1e-6, 2e-6, 3e-6 with y = 0, 0, 1, 1
+  linfa-trees: 1 leaf, training accuracy 0.50; trees-rs: training accuracy 1.00
+
+A point exactly on the threshold: trained on x = 0 (y = 0) and x = 1 (y = 1)
+  threshold 0.5; linfa-trees predicts class 1 for x = 0.5 (its fit sends x <= threshold left, to class 0); trees-rs predicts 0
+
+linfa-trees, Gini, synthetic data of timings.py, 100,000 test points; seconds, best of 3
+  depth      n        fit   predict   leaves     acc
+     10    10000      0.194     0.005      364  0.7518
+     10    30000      0.718     0.005      470  0.7669
+     10   100000      3.558     0.006      664  0.7975
+     10   300000     22.752     0.006      761  0.8020
+   full    10000      0.635     0.009     1290  0.7285
+   full    30000      5.091     0.015     3460  0.7608

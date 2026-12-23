@@ -1,0 +1,20 @@
+mean 28.0, standard deviation 24.26
+z-score of 97: 2.844, limit (n - 1) / sqrt(n) = 2.846
+median 20.5, median distance 0.5
+robust z-score of 97: 103.2
+
+squared distances of (2, 2) and (1.5, -1.5): [ 4.44 22.5 ]
+
+second neighbours: [ 2.  1.  1.  2.  4. 20. 10. 10. 20.]
+local outlier factors, k = 2: [1.   1.   1.   1.   2.33 1.   1.   1.   1.  ]
+
+expected cuts for 0, 1, 2 and 10: [2.3   2.889 2.5   1.211]
+usual for four rows: 2.167
+scores: [0.479 0.397 0.449 0.679]
+
+anomalies at places 2 and 3 of 6: AUC 0.750, average precision 0.583
+base rate: 90 right and 999 false alarms, 8.3% right
+
+p-values: [0.05 0.05 0.05 0.15 0.4  0.6  0.75 0.9 ]
+limits for 20%: [0.025 0.05  0.075 0.1   0.125 0.15  0.175 0.2  ]
+alarms: [1 1 1 0 0 0 0 0]

@@ -1,0 +1,8 @@
+151 Adelie penguins and 123 Gentoo penguins; 5% of all are flagged
+flagged Adelie and Gentoo penguins, mean of 200 random groups of Gentoo
+ Gentoo               tails      20th neighbour       8 random rows    isolation forest
+      5       2.0% / 100.0%       2.0% / 100.0%       2.0% / 100.0%       2.0% / 100.0%
+     10        0.7% / 69.9%        0.0% / 80.0%        0.0% / 80.0%        0.6% / 71.5%
+     20        0.7% / 39.9%        0.0% / 45.0%        0.0% / 45.0%        1.6% / 33.2%
+     60        1.3% / 15.0%        3.0% / 10.9%        2.4% / 12.4%        3.0% / 10.8%
+    120         4.0% / 6.6%         6.0% / 4.1%         5.6% / 4.7%         4.3% / 6.2%

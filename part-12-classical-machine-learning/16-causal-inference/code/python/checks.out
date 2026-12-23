@@ -1,0 +1,12 @@
+tea-tasting: effect and p-value, theirs and ours
+  plain: 1.180552 1.180552   0.268326 0.268326
+  cuped: 1.083189 1.083189   0.173411 0.173411
+  ratio: 1.496683 1.496683   0.166393 0.166393
+
+three groups, chi-squared test: SciPy 0.903693, ours 0.903693
+
+blocked paths in 2,000 random graphs: networkx agrees 2000 times
+
+smokers: DoubleML 3.32 (0.52), ours 3.32 (0.52)
+elections: rdrobust 0.094930 (0.005896), ours 0.094930 (0.005896)
+e-mails: linearmodels 10.051332 (1.874263), ours 10.051332 (1.874307)

@@ -1,0 +1,16 @@
+0, 1, 2, 10: formula [2.3   2.889 2.5   1.211]
+  20,000 trees       [2.305 2.889 2.498 1.209]
+  10 is alone after the first cut in 80.3% of them
+
+256 values, equal steps: mean 10.25, 2 (H - 1) = 10.25
+  smallest value 6.12, middle value 10.86
+
+256 values, normal: mean 11.40, 2 (H - 1) = 10.25
+  smallest value 2.88, middle value 11.63
+
+one value far away, 255 normal ones: cuts for the far value
+  at   3:  3.05 cuts, score 0.814
+  at   5:  2.04 cuts, score 0.871
+  at  10:  1.50 cuts, score 0.904
+  at 100:  1.05 cuts, score 0.931
+  ten close together at 100: 5.24 cuts each

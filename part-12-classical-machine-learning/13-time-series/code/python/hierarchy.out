@@ -1,0 +1,19 @@
+304 series at the bottom, 425 with their sums, 80 quarters
+The sum of the bottom forecasts misses the forecast of the whole by 3.5%
+  after the correction by 0.0%
+Root mean squared error, 1 to 4 quarters ahead, 24 windows, in thousands
+                                     Australia             purpose               state   state and purpose              region  region and purpose
+  each on its own                       1245.8               403.8               222.8                78.6                43.0                17.4
+  only the bottom                       1982.4               535.9               289.4                89.2                44.7                17.4
+  all, weights by variance              1644.6               457.1               248.0                80.5                41.5                16.9
+  all, with correlations                1472.9               419.1               229.7                77.2                40.4                16.7
+  change against each on its own
+  each on its own                         0.0%                0.0%                0.0%                0.0%                0.0%                0.0%
+  only the bottom                        59.1%               32.7%               29.9%               13.5%                4.1%                0.0%
+  all, weights by variance               32.0%               13.2%               11.3%                2.4%               -3.3%               -3.0%
+  all, with correlations                 18.2%                3.8%                3.1%               -1.9%               -6.0%               -4.2%
+Trips in Australia in the last year: 107.7 million, six years before 81.2; the forecasts of the whole are too low by
+  each on its own           4.0%
+  only the bottom           7.3%
+  all, weights by variance  6.0%
+  all, with correlations    5.3%

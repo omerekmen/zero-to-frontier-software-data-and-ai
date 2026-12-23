@@ -1,0 +1,23 @@
+299 eruptions, two hidden states
+  means [1.995 4.272], spreads [0.3   0.378]
+  moves from short [0. 1.], from long [0.553 0.447]
+  log-likelihood -239.816
+  the same without order (mixture): -298.144
+
+Largest difference from hmmlearn
+  means 3e-06
+  moves 3e-06
+  smoothed probabilities 6e-05
+  most probable path 0 of 299
+  log-likelihood 3e-08
+
+What comes next?
+  after a short one: 4.27 minutes expected, short with probability 0.000
+  after a long one: 3.01 minutes expected, short with probability 0.553
+  eruptions with a state less certain than 90%: 2
+    3.00 minutes: short 0.621 now, 0.785 once the rest is known
+    3.00 minutes: short 0.621 now, 0.785 once the rest is known
+
+The machine of the worked example
+  worn: [0.414 0.795 0.824], path [1 1 1]
+  probability of the three days 0.046687

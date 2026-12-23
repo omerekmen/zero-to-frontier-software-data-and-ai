@@ -1,0 +1,10 @@
+[package]
+name = "ensembles-rs"
+version = "0.1.0"
+edition = "2024"
+description = "Tree ensembles from scratch: parallel random forests and second-order gradient boosting on histograms"
+
+[dependencies]
+
+[profile.release]
+debug = false

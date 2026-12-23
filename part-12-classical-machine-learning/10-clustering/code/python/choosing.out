@@ -1,0 +1,50 @@
+1. Units matter: k-means with k = 3 on the penguins
+   variances: bill_length_mm 30, bill_depth_mm 4, flipper_length_mm 196, body_mass_g 646425
+   raw units     adjusted Rand index with the species 0.321
+   standardized  adjusted Rand index with the species 0.799
+   in raw units, the answer is that of the body mass alone: adjusted Rand index 1.000
+
+2. The standardized measurements: criteria for the number of clusters
+                     Calinski-                           BIC, mixture    ARI with   ARI with
+   k     cost  silhouette  Harabasz     gap  stability  full covariance   species  species and sex
+   1   1332.0                         0.582                        3040
+   2    552.7       0.531       467   0.996      1.000             2524     0.649            0.313
+   3    370.8       0.446       428   1.198      0.918             2495     0.799            0.476
+   4    293.9       0.398       387   1.251      0.753             2541     0.645            0.550
+   5    228.5       0.374       396   1.359      0.866             2601     0.578            0.715
+   6    200.3       0.364       370   1.359      0.802             2658     0.532            0.744
+   7    183.0       0.328       341   1.341      0.721             2719     0.476            0.686
+   8    166.6       0.297       325   1.335      0.683             2765     0.394            0.627
+   the gap statistic picks the first k with gap(k) >= gap(k + 1) - error(k + 1): 5
+
+3. Other methods, told to find 3 clusters or none
+   single             adjusted Rand index with the species 0.651
+   complete           adjusted Rand index with the species 0.943
+   average            adjusted Rand index with the species 0.943
+   ward               adjusted Rand index with the species 0.913
+   Gaussian mixture   adjusted Rand index with the species 0.959
+   HDBSCAN            2 clusters: {'Adelie': 146, 'Chinstrap': 66}; {'Gentoo': 118}
+
+4. The silhouette of single birds, k-means with k = 3
+   mostly Adelie     129 birds, mean 0.43, lowest  0.06
+   mostly Gentoo     119 birds, mean 0.57, lowest  0.31
+   mostly Chinstrap   85 birds, mean 0.30, lowest -0.06
+   27 birds in a cluster of another species: mean silhouette 0.13; others 0.47
+
+5. Species and sex in the clusters of k-means
+k = 5              0   1   2   3   4
+row_0                               
+Adelie female      0  70   3   0   0
+Adelie male        0  14  57   2   0
+Chinstrap female   0   5   0  29   0
+Chinstrap male     0   0   0  34   0
+Gentoo female     56   0   0   0   2
+Gentoo male        6   0   0   0  55
+k = 6              0   1   2   3   4   5
+row_0                                   
+Adelie female      0   0  70   3   0   0
+Adelie male        0   0  14  57   2   0
+Chinstrap female   3   0   5   0  26   0
+Chinstrap male    30   0   0   0   4   0
+Gentoo female      0   2   0   0   0  56
+Gentoo male        0  55   0   0   0   6

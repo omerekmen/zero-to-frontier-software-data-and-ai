@@ -1,0 +1,11 @@
+1347 training and 450 test images, 64 pixels, 10 classes
+Newton's method: 10 iterations, 650 parameters
+scikit-learn solver: newton-cholesky, 9 iterations
+max |weights, ours - scikit-learn| = 4.1e-15
+max |test probabilities, ours - scikit-learn| = 3.8e-15
+intercepts sum to -8.0e-14; every pixel's 10 weights sum to at most 1.7e-14
+
+penalized objective at the optimum: 93.8471
+test accuracy 0.9711; test log loss 0.1143
+errors: 13 of 450; most common: true 8 read as 1 (3 times)
+mean confidence 0.960 on correct, 0.773 on wrong answers

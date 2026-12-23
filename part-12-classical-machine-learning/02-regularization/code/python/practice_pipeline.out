@@ -1,0 +1,14 @@
+442 patients, 10 features -> 65 with squares and pairwise products
+
+nested CV: 20 outer test folds (5 folds x 4 repeats), penalty chosen by 5-fold CV inside each
+  model                                            test MSE        test R2
+  least squares, 10 features                  2994 +-   91   0.491 +- 0.016   (0.0 s)
+  least squares, 65 features                  3635 +-  118   0.380 +- 0.023   (0.1 s)
+  ridge (RidgeCV), 65 features                3008 +-   81   0.489 +- 0.014   (0.3 s)
+  lasso (LassoCV), 65 features                3014 +-   86   0.487 +- 0.015   (8.7 s)
+  elastic net (ElasticNetCV), 65 features     3010 +-   83   0.488 +- 0.015   (17.3 s)
+
+lasso refit on all 442 patients: lambda = 0.259, keeps 22 of 65:
+  age sex +30.5, bmi bp +28.4, sex^2 -27.5, age -26.0, s5 +21.1, s2 s5 +19.7, s4 s6 +18.8, s1 -18.5, age^2 +10.8, s1 s4 -10.5, bmi^2 +5.6, sex s4 -4.6, bmi s5 +3.7, bmi s3 -3.5, sex s2 -3.0, age s2 -3.0, sex -2.4, sex bmi +2.2, s3 s5 +2.1, s6 -1.9, s3 s6 -0.7, s3 s4 -0.3
+elastic net refit: l1_ratio = 1.0, lambda = 0.259, 22 nonzero
+ridge refit: alpha = 20.0 (lambda = 0.045 in the chapter's scaling)

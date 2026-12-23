@@ -1,0 +1,8 @@
+method,yearly,quarterly,monthly,other,all
+the season before,3.172,1.425,1.146,3.089,1.764
+exponential smoothing,2.695,1.143,0.863,1.801,1.382
+Theta,2.598,1.103,0.861,2.014,1.362
+ARIMA,2.882,1.191,0.876,1.852,1.443
+average of the three,2.601,1.075,0.829,1.801,1.328
+median of the three,2.599,1.092,0.842,1.816,1.339
+best per series,2.801,1.158,0.856,1.836,1.406

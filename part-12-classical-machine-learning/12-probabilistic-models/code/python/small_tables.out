@@ -1,0 +1,12 @@
+Root mean squared error in MPa on all other samples, means of 10 random splits
+samples   ridge  forest  boosting    GP  GP, log of the age
+     50   12.20   10.42      9.53  9.12                8.22
+    100   11.07    8.74      7.72  7.57                7.24
+    200   10.69    7.06      6.21  6.91                6.19
+    400   10.60    6.06      5.24  6.28                5.46
+    800   10.60    4.88      4.13  5.02                4.26
+
+Share of the truth inside the 95% interval, and mean log density per sample
+samples   largest evidence   prior, best settings   prior, averaged settings
+     50    83.9%    -5.57       89.0%     -3.54         94.2%     -3.43
+    100    88.4%    -3.42       90.6%     -3.33         93.8%     -3.26

@@ -1,0 +1,17 @@
+Eight schools: the spread tau between the schools
+  reference: mean of log tau 0.81, 5% of the draws below 0.26
+  centred: 270 of 8,000 paths broke off, 16 gradients
+    R-hat 1.072, effective size 46, in the tails 43
+    mean of log tau 1.08, below 0.26: 0.0%
+  centred, small steps: 51 of 8,000 paths broke off, 64 gradients
+    R-hat 1.020, effective size 217, in the tails 318
+    mean of log tau 0.98, below 0.26: 1.1%
+  not centred: 3 of 8,000 paths broke off, 7 gradients
+    R-hat 1.001, effective size 4,052, in the tails 3,333
+    mean of log tau 0.83, below 0.26: 5.1%
+
+Two hills: 30% of the probability around -8, 70% around 8
+  all four chains start at 5: R-hat 1.00, effective size 2,580, share on the left 0%
+    share on the left by chain [0. 0. 0. 0.]
+  starts at -10, -3, 3 and 10: R-hat 1.53, effective size 7, share on the left 25%
+    share on the left by chain [0. 1. 0. 0.]

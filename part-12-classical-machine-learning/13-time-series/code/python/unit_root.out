@@ -1,0 +1,26 @@
+Random walks: 1%, 5% and 10% points of the t-value (a normal one has -2.33, -1.64, -1.28)
+  n =    50: [-3.58 -2.94 -2.61]
+  n =   100: [-3.47 -2.89 -2.58]
+  n =   250: [-3.46 -2.87 -2.58]
+  n = 1,000: [-3.43 -2.87 -2.57]
+How often does the test at 5% see that the series returns?
+  phi = 0.99: n = 50 5%  n = 100 6%  n = 250 7%  n = 1000 33%
+  phi = 0.95: n = 50 7%  n = 100 12%  n = 250 47%  n = 1000 100%
+  phi = 0.9: n = 50 12%  n = 100 33%  n = 250 97%  n = 1000 100%
+  phi = 0.8: n = 50 33%  n = 100 88%  n = 250 100%  n = 1000 100%
+Root mean squared error of forecasts from 100 values: random walk, estimated phi, true phi
+  phi =  1.0,  1 ahead: 1.00  1.02  1.00
+  phi =  1.0, 10 ahead: 3.17  3.42  3.17
+  phi =  1.0, 30 ahead: 5.49  6.28  5.49
+  phi = 0.99,  1 ahead: 1.00  1.02  1.00
+  phi = 0.99, 10 ahead: 3.10  3.30  3.02
+  phi = 0.99, 30 ahead: 5.11  5.66  4.76
+  phi = 0.95,  1 ahead: 1.02  1.02  1.01
+  phi = 0.95, 10 ahead: 2.87  2.76  2.55
+  phi = 0.95, 30 ahead: 3.96  3.56  3.11
+  phi =  0.9,  1 ahead: 1.04  1.02  1.01
+  phi =  0.9, 10 ahead: 2.63  2.30  2.17
+  phi =  0.9, 30 ahead: 3.19  2.50  2.29
+  phi =  0.8,  1 ahead: 1.06  1.01  1.00
+  phi =  0.8, 10 ahead: 2.23  1.71  1.65
+  phi =  0.8, 30 ahead: 2.35  1.74  1.66

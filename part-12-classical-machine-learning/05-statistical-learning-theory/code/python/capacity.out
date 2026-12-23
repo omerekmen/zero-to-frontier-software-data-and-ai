@@ -1,0 +1,36 @@
+Part 1: growth function of lines in the plane (VC dimension 3)
+  n   separable  Cover  Sauer   2^n
+  1          2      2      2     2
+  2          4      4      4     4
+  3          8      8      8     8
+  4         14     14     15    16
+  5         22     22     26    32
+  6         32     32     42    64
+  7         44     44     64   128
+  8         58     58     93   256
+  four points at the corners of a square: 14 of 16 (the two XOR labelings fail)
+  rectangles, 4 points in a diamond: 16 of 16
+  rectangles, the diamond and its centre: 21 of 32
+
+Part 2: empirical Rademacher complexity, 2,000 sign vectors per estimate
+      n  thresholds  bound   intervals  bound   linear  bound  sqrt(n)*intervals
+     10      0.5347 0.7740      0.6206 0.8973  0.3086 0.3162              1.963
+    100      0.1887 0.3255      0.2321 0.4130  0.0972 0.1000              2.321
+   1000      0.0615 0.1233      0.0778 0.1620  0.0310 0.0316              2.459
+  10000      0.0194 0.0445      0.0247 0.0595  0.0097 0.0100              2.469
+
+Part 3: random labels on n = 40 Gaussian points; 200 labelings per dimension
+  dims  fitted   Cover
+     2   0.000   0.000
+     6   0.000   0.000
+    10   0.000   0.002
+    14   0.050   0.054
+    16   0.170   0.168
+    18   0.380   0.375
+    19   0.475   0.500
+    20   0.605   0.625
+    22   0.865   0.832
+    24   0.945   0.946
+    28   1.000   0.998
+    34   1.000   1.000
+  half of all labelings fit at dims + 1 = n/2, that is dims = 19

@@ -1,0 +1,7 @@
+4 chains of 1,000 draws
+                                   R-hat   bulk   tail     ArviZ
+independent draws                  1.000   3926   4028     1.000   3926   4028
+steps correlated by 0.95           1.057     93    178     1.057     93    178
+one chain off by 1                 1.115     23     79     1.115     23     80
+one chain three times as wide      1.152   3900     32     1.152   3900     33
+heavy tails (Cauchy)               1.002   3981   3940     1.002   3981   3940

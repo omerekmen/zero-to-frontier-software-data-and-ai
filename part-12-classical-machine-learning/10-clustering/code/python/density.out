@@ -1,0 +1,27 @@
+1. DBSCAN on the earthquakes, at least 5 within eps kilometres
+   eps   clusters   core   border   noise   sizes              same as scikit-learn
+   100         10    904       48      48   716, 119, 47, 16, ... True
+   150          4    968       16      16   782, 186, 11, 5    True
+   200          3    989        4       7   791, 188, 14       True
+   300          3    994        2       4   794, 188, 14       True
+   400          2    995        2       3   795, 202           True
+
+2. HDBSCAN: clusters and noise points; adjusted Rand index of scikit-learn's answer
+   with ours, and with its own after shuffling the rows (the lowest of 20 shuffles)
+   data          smallest cluster   clusters   noise   with ours   shuffled
+   earthquakes                  5         42     313       0.946      0.942
+   earthquakes                 20          7     320       0.998      0.992
+   earthquakes                 50          2      28       1.000      1.000
+   penguins                     5          2       2       1.000      1.000
+   penguins                    20          2       4       1.000      1.000
+   penguins                    50          2      59       1.000      1.000
+   moons                        5         12      71       0.980      0.976
+   moons                       20          2      13       1.000      0.990
+   moons                       50          2     101       1.000      1.000
+
+3. One tree holds DBSCAN's answer for every eps: core points of the earthquakes
+   cut at 100: adjusted Rand index 1.000
+   cut at 150: adjusted Rand index 1.000
+   cut at 200: adjusted Rand index 1.000
+   cut at 300: adjusted Rand index 1.000
+   cut at 400: adjusted Rand index 1.000

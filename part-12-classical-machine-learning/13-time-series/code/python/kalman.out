@@ -1,0 +1,15 @@
+The Nile, 100 years: a level that wanders
+  variance of the noise 15,099, of the shocks 1,469
+  Durbin and Koopman (2012): 15,099 and 1,469
+  log-likelihood without the first year -632.55
+  gain in the years 1, 2, 3, 5, 10, 100: [1.    0.523 0.383 0.297 0.268 0.267]
+  1880: 1,140 measured, level 1,163 by then, 1,098 +- 48 in hindsight
+  1898: 1,100 measured, level 1,133 by then, 1,000 +- 48 in hindsight
+  1899: 774 measured, level 1,037 by then, 951 +- 48 in hindsight
+  1920: 821 measured, level 849 by then, 835 +- 48 in hindsight
+  forecast 798, 90% within +-236 in 1 year, +-303 in 10
+  statsmodels: 15,099 1,469, log-likelihood -633.46
+Without the years 1891-1910 and 1931-1950:
+  1890: level 1,000 +- 60
+  1900: level 903 +- 99
+  1910: level 807 +- 69

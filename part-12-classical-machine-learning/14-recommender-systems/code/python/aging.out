@@ -1,0 +1,10 @@
+The lists are always made with everything that is known of the reader today
+  learned up to  90%   NDCG 0.1235   hits 0.89   later ratings of books it hardly knows: 8.8%
+  learned up to  89%   NDCG 0.1162   hits 0.84   later ratings of books it hardly knows: 9.6%
+  learned up to  88%   NDCG 0.1083   hits 0.78   later ratings of books it hardly knows: 10.2%
+  learned up to  86%   NDCG 0.1028   hits 0.72   later ratings of books it hardly knows: 12.1%
+  learned up to  84%   NDCG 0.1034   hits 0.72   later ratings of books it hardly knows: 13.6%
+  learned up to  80%   NDCG 0.0875   hits 0.64   later ratings of books it hardly knows: 17.0%
+  learned up to  70%   NDCG 0.0548   hits 0.46   later ratings of books it hardly knows: 23.9%
+  learned up to  60%   NDCG 0.0442   hits 0.37   later ratings of books it hardly knows: 28.0%
+  learned up to  50%   NDCG 0.0388   hits 0.34   later ratings of books it hardly knows: 32.6%

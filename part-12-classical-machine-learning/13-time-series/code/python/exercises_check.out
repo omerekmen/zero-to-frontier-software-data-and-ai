@@ -1,0 +1,19 @@
+3. four or more of 20 outside, by chance: 0.016
+4. [ 1.    0.   -0.75  0.    0.5 ]
+5. forecasts [24. 22. 21.] +- [3.39 3.8  3.89]
+6. variance before [3.  2.2 3.2]  level [10.    11.2   11.2   13.538]
+7. psi [1.2  1.12 0.96] variance after 3 steps 3.694, far away 6.419
+8. autocorrelation 0.400, variance of the errors with 0.5: 4.001
+9. without logarithms: off by 14.4%, 12 of 24 inside
+   95% range of the first and the last month: +-20, +-119
+   July: [493. 497.] instead of [548. 622.]
+10. shock / noise for the gains 0.2, 0.5, 0.8: [0.05, 0.5, 3.2]
+    equal variances: gain 0.618
+11. the average wins while the variance is below [3.   1.7  1.11]
+12. ['0.496', '0.126', '0.027']
+13. hours on one core at 20 ms and 0.05 ms: 111.11111111111111 0.2777777777777778
+16. MASE of the hourly series, by whether the model has seen their future
+    clean      seen half 0.795, other half 0.794
+    half seen  seen half 0.729, other half 0.786
+17. plain average 1.328, weights by past errors 1.344, difference +0.016 +- 0.010
+18. steps until two starts 1e-10 apart differ by 0.1: 30.8; log2(1e9) = 29.9

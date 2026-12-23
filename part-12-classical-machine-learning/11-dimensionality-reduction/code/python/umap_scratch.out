@@ -1,0 +1,9 @@
+1. The graph of the digits, 15 neighbours, against umap-learn
+   34,236 and 34,236 weights
+   largest gap 2.2e-06
+   the curve for min_dist 0.1: a = 1.577, b = 0.895
+
+2. The map: trustworthiness
+   this code                    0.9877
+   umap-learn, pipeline of 0.5  0.9892
+   umap-learn, pipeline of 0.6  0.9864

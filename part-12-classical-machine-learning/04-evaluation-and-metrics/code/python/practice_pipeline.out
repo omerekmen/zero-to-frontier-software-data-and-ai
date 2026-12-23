@@ -1,0 +1,16 @@
+1. noise only (true accuracy 0.5), 5-fold cross-validated accuracy
+   features chosen before the split: 0.870 (folds [0.95 0.85 0.75 0.95 0.85])
+   features chosen inside each fold: 0.470 (folds [0.55 0.6  0.4  0.35 0.45])
+
+2. RAND, 20190 person-years, prevalence 0.0573; 5-fold means
+   model                 accuracy bal. acc.   ROC AUC        AP  log loss     Brier
+   base rate (prior)       0.9427    0.5000    0.5000    0.0573    0.2193    0.0540
+   coin flip               0.4939    0.5101    0.5000    0.0573    0.6931    0.2500
+   logistic regression     0.9426    0.5015    0.6786    0.1395    0.2070    0.0523
+
+3. F1 against the threshold, on out-of-fold training predictions
+   best threshold 0.0780 gives F1 0.2156; F1*/2 = 0.1078
+   at the threshold F1*/2 instead: F1 0.2002
+   at the default threshold 0.5: F1 0.0073
+   test set (6057 cases), threshold 0.0780 from training: F1 0.2016
+   test set, threshold tuned on the test set itself (0.0748): F1 0.2063  <- optimistic

@@ -1,0 +1,18 @@
+odds: attended 4.000, not attended 0.667
+odds ratio 6.000
+exact fit: intercept = log(4/6) = -0.4055, slope = log(6) = 1.7918
+
+Newton's method from w = 0
+  step 1: gradient before (2.00e+00, 3.00e+00), w = (-0.400000, 1.600000), log-likelihood -11.762977
+  step 2: gradient before (3.02e-01, 3.15e-01), w = (-0.405462, 1.782394), log-likelihood -11.734211
+  step 3: gradient before (1.50e-02, 1.50e-02), w = (-0.405465, 1.791733), log-likelihood -11.734141
+  step 4: gradient before (4.19e-05, 4.19e-05), w = (-0.405465, 1.791759), log-likelihood -11.734141
+  step 5: gradient before (3.28e-10, 3.28e-10), w = (-0.405465, 1.791759), log-likelihood -11.734141
+
+fitted P(pass): attended 0.8000, not attended 0.4000
+sum of fitted probabilities 12.0000 = number of passes 12
+standard error of the slope 1.0206 (2x2 formula: 1.0206)
+95% interval for the odds ratio: 0.81 to 44.35
+
+statsmodels Logit: [-0.4055  1.7918], standard errors [0.6455 1.0206]
+scikit-learn LogisticRegression(alpha=0): intercept -0.4055, slope 1.7918

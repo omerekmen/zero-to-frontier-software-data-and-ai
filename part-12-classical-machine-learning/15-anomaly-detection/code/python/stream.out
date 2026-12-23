@@ -1,0 +1,14 @@
+mean over 0.5 hours: 469 alarms in 7,296 half hours, 10 incidents
+mean over 1.0 hours: 474 alarms in 7,295 half hours, 9 incidents
+mean over 2.0 hours: 483 alarms in 7,293 half hours, 11 incidents
+mean over 4.0 hours: 483 alarms in 7,289 half hours, 7 incidents
+mean over 8.0 hours: 507 alarms in 7,281 half hours, 5 incidents
+
+the incidents with the mean over 4 hours
+  Sat 01 Nov 04:00 to Sun 02 Nov 06:00    16 alarms, more passengers, up to 8
+  Tue 25 Nov 21:30 to Sun 30 Nov 11:30   144 alarms, fewer passengers, up to 21
+  Thu 18 Dec 02:30 to Fri 19 Dec 05:00     8 alarms, more passengers, up to 5
+  Wed 24 Dec 08:00 to Fri 02 Jan 11:30   234 alarms, fewer passengers, up to 22
+  Sun 04 Jan 03:30 to Sun 04 Jan 05:30     5 alarms, fewer passengers, up to 4
+  Mon 19 Jan 09:00 to Mon 19 Jan 09:00     1 alarms, fewer passengers, up to 4
+  Mon 26 Jan 16:30 to Wed 28 Jan 05:30    75 alarms, fewer passengers, up to 46

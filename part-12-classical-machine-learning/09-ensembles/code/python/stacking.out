@@ -1,0 +1,19 @@
+1. Members and combinations, five folds of days; a negative difference is better
+   model                                log loss   against XGBoost      AUC
+   XGBoost                              0.4959   +0.0000 (0.0000)   0.7189
+   LightGBM                             0.4949   -0.0010 (0.0006)   0.7207
+   scikit-learn histogram               0.4947   -0.0012 (0.0006)   0.7223
+   random forest                        0.4940   -0.0020 (0.0010)   0.7228
+   logistic regression                  0.5109   +0.0150 (0.0025)   0.6937
+   mean of XGBoost and LightGBM         0.4938   -0.0021 (0.0003)   0.7222
+   mean of XGBoost and random forest    0.4926   -0.0033 (0.0005)   0.7246
+   mean of all five                     0.4922   -0.0038 (0.0007)   0.7249
+   stacked                              0.4922   -0.0037 (0.0007)   0.7253
+
+2. How alike are the members? Correlation of their log-odds with XGBoost's,
+   and the weight that the combiner gives each of them
+   XGBoost                  1.000   +0.15
+   LightGBM                 0.953   +0.01
+   scikit-learn histogram   0.948   +0.34
+   random forest            0.922   +0.43
+   logistic regression      0.785   +0.11

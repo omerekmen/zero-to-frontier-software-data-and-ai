@@ -1,0 +1,20 @@
+network     variables   joint states   largest table: greedy order, random orders
+child             20           10^9            216       29,160
+insurance         27          10^13         76,800         10^7
+alarm             37          10^16            144       62,208
+water             32          10^18           10^7        10^10
+mildew            35          10^33           10^7        10^14
+barley            48          10^42           10^7        10^19
+hailfinder        56          10^32          3,267        10^12
+hepar2            70          10^25            384        10^13
+win95pts          76          10^23            512        10^10
+munin1           186         10^124           10^8        10^39
+andes            223          10^67           10^5        10^27
+pigs             441         10^210           10^6        10^53
+link             724         10^278           10^8        10^98
+
+Grids of n x n variables with two states, each tied to its four neighbours
+  n =  5:   25 variables, largest table 2^6
+  n = 10:  100 variables, largest table 2^14
+  n = 20:  400 variables, largest table 2^29
+  n = 30:  900 variables, largest table 2^44

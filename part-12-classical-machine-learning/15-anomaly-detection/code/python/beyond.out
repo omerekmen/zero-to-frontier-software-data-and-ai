@@ -1,0 +1,24 @@
+false alarms, as a multiple of the wanted number: median (5% to 95%) of 1,000 runs
+                                       mean + z sd         largest value        peaks over 95%
+10,000 values, wanted 0.0001
+  normal                             1.0 (0.8-1.2)         0.7 (0.1-3.2)         1.5 (0.4-4.3)
+  exponential                     89.6 (80.9-99.0)         0.7 (0.1-3.1)         1.0 (0.3-3.0)
+  Student t, 4                    31.6 (27.5-34.9)         0.7 (0.1-2.7)         1.2 (0.5-2.9)
+  lognormal                     117.2 (96.2-135.8)         0.7 (0.0-3.0)         0.9 (0.3-2.3)
+  gamma, 0.5                   123.3 (111.4-136.8)         0.7 (0.0-2.7)         0.9 (0.2-2.7)
+10,000 values, wanted 1e-05
+  normal                             1.0 (0.8-1.3)        6.8 (0.5-31.2)        3.1 (0.2-19.8)
+  exponential                  515.5 (460.9-574.6)        6.8 (0.4-28.3)         1.0 (0.1-7.6)
+  Student t, 4                 192.0 (167.0-212.1)        7.3 (0.5-29.7)         1.7 (0.4-7.1)
+  lognormal                   871.0 (706.2-1006.9)        7.0 (0.6-29.8)         0.6 (0.1-3.5)
+  gamma, 0.5                   797.4 (718.4-901.3)        7.4 (0.5-31.0)         0.8 (0.0-6.4)
+
+scores of 67,054 real normal connections; thresholds from 1,000 of them,
+tested on the others: false alarms as a multiple of the wanted number, mean of 300
+                                       mean + z sd   largest or quantile        peaks over 95%
+  isolation forest    0.0010                   5.6                   1.0                   1.6
+  isolation forest    0.0001                   7.3                   9.2                   7.0
+  8 random rows       0.0010                  15.4                   0.9                   1.3
+  8 random rows       0.0001                 110.1                   9.7                   1.6
+  tails               0.0010                   9.7                   1.1                   1.5
+  tails               0.0001                  54.7                  10.6                   2.5

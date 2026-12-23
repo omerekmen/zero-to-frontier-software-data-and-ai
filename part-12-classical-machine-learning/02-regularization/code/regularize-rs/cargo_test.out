@@ -1,0 +1,8 @@
+test tests::bad_input_is_reported ... ok
+test tests::elastic_net_with_alpha_zero_is_ridge ... ok
+test tests::everything_is_zero_above_lambda_max ... ok
+test tests::large_means_do_not_destroy_the_variance ... ok
+test tests::lasso_solution_satisfies_the_optimality_conditions ... ok
+test tests::soft_threshold_shrinks_and_zeroes ... ok
+test tests::worked_example_matches_the_hand_calculation ... ok
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

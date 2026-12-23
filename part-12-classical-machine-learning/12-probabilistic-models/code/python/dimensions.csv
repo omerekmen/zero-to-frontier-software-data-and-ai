@@ -1,0 +1,26 @@
+method,dimensions,evaluations
+random walk,1,4.412
+Langevin,1,1.310
+Hamiltonian,1,1.959
+random walk,3,10.518
+Langevin,3,2.021
+Hamiltonian,3,2.131
+random walk,10,32.842
+Langevin,10,3.536
+Hamiltonian,10,2.636
+random walk,30,90.712
+Langevin,30,5.939
+Hamiltonian,30,4.055
+random walk,100,279.941
+Langevin,100,9.658
+Hamiltonian,100,5.541
+random walk,300,919.592
+Langevin,300,15.162
+Hamiltonian,300,7.418
+random walk,1000,3129.428
+Langevin,1000,24.445
+Hamiltonian,1000,10.928
+NUTS,1,8.201
+NUTS,10,3.216
+NUTS,100,5.658
+NUTS,1000,9.403

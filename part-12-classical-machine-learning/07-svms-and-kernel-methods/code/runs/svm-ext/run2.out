@@ -1,0 +1,20 @@
+linfa-svm 0.9.0 against scikit-learn and svm-rs (breast cancer, RBF, C = 1)
+  tolerance 1e-3: Exited after 183 iterations with obj = -42.76806077611324 and 96 support vectors
+    support vectors 96; b = -0.268008; max |alpha diff| from sklearn 9.9e-3
+    test: agrees with sklearn on 171/171, with svm-rs on 171/171; max |f diff| from sklearn 6.8e-4; accuracy 0.9532
+  default tolerance 1e-7: Exited after 408 iterations with obj = -42.768068164633476 and 96 support vectors
+    support vectors 96; b = -0.268021; max |alpha diff| from sklearn 4.5e-3
+    test: agrees with sklearn on 171/171, with svm-rs on 171/171; max |f diff| from sklearn 4.1e-4; accuracy 0.9532
+
+linfa-svm with shrinking(true), synthetic data, RBF, gamma = 0.05, C = 1
+  n =   300: panicked: index out of bounds: the len is 300 but the index is 18446744073709551615
+  n =  1000: panicked: index out of bounds: the len is 1000 but the index is 18446744073709551615
+  n =  4000: panicked: index out of bounds: the len is 4000 but the index is 18446744073709551615
+
+linfa-svm, RBF, gamma = 0.05, C = 1, tolerance 1e-3, no shrinking, dense kernel matrix; seconds, best of 3
+       n   kernel matrix MB        fit     SVs   predict    acc
+    1000                  8      0.024     793     0.105  0.7573
+    2000                 32      0.154    1455     0.362  0.7972
+    4000                128      1.140    2552     0.395  0.8284
+    8000                512      5.977    4389     0.762  0.8477
+   16000               2048     25.472    7807     1.650  0.8678

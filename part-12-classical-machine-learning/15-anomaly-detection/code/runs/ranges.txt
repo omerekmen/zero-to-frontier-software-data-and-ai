@@ -1,0 +1,66 @@
+== timings: 4 runs (run1, run2, run3, run4)
+                                    known    scored    fit s   score s    us per row
+tails                             142,403   142,403     0.00      0.91..0.95           6.4..6.7
+Mahalanobis                       142,403   142,403     0.00      0.02..0.03           0.2
+8 random rows                     142,403   142,403     0.00      2.22..2.58          15.6..18.1
+isolation forest, from scratch    142,403   142,403     0.00      7.21..9.67          50.6..67.9
+isolation forest, scikit-learn    142,403   142,403     0.15..0.17      0.49..0.92           3.4..6.4
+20th neighbour                    142,403    10,000     0.01      1.61..2.85         161.1..285.3
+local outlier factor               10,000   142,403     0.13..0.14      1.85..2.12          13.0..14.9
+one-class machine                  10,000    10,000     2.04..2.72      2.20..3.12         220.1..312.0
+
+== anomaly-rs: 4 runs (run1, run2, run3, run4)
+AUC on three tables    8 random rows   isolation forest
+  6_cardio                    0.9128             0.9296
+  32_shuttle                  0.9940             0.9972
+  38_thyroid                  0.9579             0.9761
+
+taxis: largest difference from Python 2e-14
+  483 alarms in 7 incidents
+  142..144 ns per value
+
+six numbers about thresholds: largest difference 1e-12
+
+142404 card payments with 29 columns, 142403 known
+                         threads   fit ms   score ms   ns per row    AUC   first 1,000
+  8 random rows                1      0.0      261.3..266.1         1835..1868  0.961            96
+  isolation forest             1     18.8..19.0      291.0..299.0         2044..2099  0.957           100
+  8 random rows                2      0.0      132.8..136.0          933..955  0.961            96
+  isolation forest             2      8.9..9.6      144.8..151.9         1017..1067  0.957           100
+
+== plain: 4 runs (run1, run2, run3, run4)
+AUC on three tables    8 random rows   isolation forest
+  6_cardio                    0.9128             0.9296
+  32_shuttle                  0.9940             0.9972
+  38_thyroid                  0.9579             0.9761
+
+taxis: largest difference from Python 2e-14
+  483 alarms in 7 incidents
+  143..191 ns per value
+
+six numbers about thresholds: largest difference 1e-12
+
+142404 card payments with 29 columns, 142403 known
+                         threads   fit ms   score ms   ns per row    AUC   first 1,000
+  8 random rows                1      0.0     7474.6..7527.9        52488..52863  0.961            96
+  isolation forest             1     19.5..19.7      293.7..297.3         2062..2087  0.957           100
+  8 random rows                2      0.0     3760.2..3797.3        26405..26666  0.961            96
+  isolation forest             2      9.3..9.8      146.2..150.5         1027..1057  0.957           100
+
+== anomaly-ext: 4 runs (run1, run2, run3, run4)
+AUC, and milliseconds for learning and scoring on one core
+                                              6_cardio    32_shuttle    38_thyroid
+this chapter, 8 random rows                0.913     3   0.994     6..7   0.958     2
+this chapter, isolation forest             0.919    17   0.997    25..26   0.978    12
+extended-isolation-forest, plain           0.911..0.937    54   0.997..0.998   108..114   0.976..0.985    34..35
+extended-isolation-forest, slanted         0.910..0.936    53..55   0.990..0.993   106..109   0.953..0.967    33..35
+rcf3, cut forest, order of the file        0.304   223..230   0.944   786..1465   0.916   319..331
+rcf3, cut forest, shuffled                 0.871   217..299   0.700   751..935   0.913   319..759
+rcf3, online isolation forest, shuffled    0.951    23   0.994   109..111   0.973    35..84
+petal-neighbors, 20th neighbour            0.790   193..207   0.796  1135..1635   0.965   202..433
+libsvm-rs, one-class machine               0.935   146..151   0.991  2592..3780   0.959   220..243
+
+taxis: 483 alarms of the weekly baseline are 7 incidents
+  the 483 highest scores of a random cut forest are 37
+  4 of the 7 are among them; 179..244 microseconds per value
+

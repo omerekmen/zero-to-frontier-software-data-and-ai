@@ -1,0 +1,33 @@
+Points: 2, 4, 6, 11, 18, 20, 22
+mean 11.8571, total sum of squares 400.857
+
+1. k-means, two centres
+   from 2 and 4
+      {2}  {4, 6, 11, 18, 20, 22}   means 2 and 13.5, cost 287.5
+      {2, 4, 6}  {11, 18, 20, 22}   means 4 and 17.75, cost 76.75
+      {2, 4, 6}  {11, 18, 20, 22}   means 4 and 17.75, cost 76.75
+   from 2 and 22
+      {2, 4, 6, 11}  {18, 20, 22}   means 5.75 and 20, cost 52.75
+      {2, 4, 6, 11}  {18, 20, 22}   means 5.75 and 20, cost 52.75
+   k-means++ after 2: squared distances 0, 4, 16, 81, 256, 324, 400 sum 1081
+   chance that the second centre is 18, 20 or 22: 0.907
+
+2. One round of EM: equal weights, variance 16, means 5.75 and 20
+   share of the left group: 1.000, 1.000, 0.998, 0.842, 0.010, 0.002, 0.000
+   new weights 0.550 and 0.450, means 5.57 and 19.54, variances 11.0 and 6.6
+
+3. Agglomerative clustering: the heights of the six merges
+   single   2, 2, 2, 2, 5, 7
+   complete 2, 2, 4, 4, 9, 20
+   average  2, 2, 3, 3, 7, 14.25
+   ward     2, 2, 3.464, 3.464, 8.573, 26.39; costs 2, 2, 6, 6, 36.75, 348.1, sum 400.857
+
+4. DBSCAN, at least 3 points within eps
+   eps 2: {2, 4, 6}  {18, 20, 22}  noise: 11   core: 4, 20
+   eps 3: {2, 4, 6}  {18, 20, 22}  noise: 11   core: 4, 20
+   eps 5: {2, 4, 6, 11}  {18, 20, 22}   core: 2, 4, 6, 18, 20, 22
+   eps 7: {2, 4, 6, 11, 18, 20, 22}   core: 2, 4, 6, 11, 18, 20, 22
+
+5. The adjusted Rand index of the two answers of k-means
+   table [[3, 0], [1, 3]]: pairs together in both 6, in a 9, in b 9, of 21
+   Rand index 0.714, by chance 3.857 together in both, adjusted 0.417

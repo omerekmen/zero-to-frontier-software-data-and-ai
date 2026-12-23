@@ -1,0 +1,22 @@
+4. cosines: 0.3 0.1
+5. 0.651 and 0.531
+6. system [[3.5, 1.5], [1.5, 2.5]], p = [0.538 0.077], scores [0.538 0.615 0.077]
+7. ratings until 90% of the mean count, penalty 5: 45
+10. loss of the swap: 0.0369
+11. place 101: among the best ten with a chance of 100.0%
+11. place 1,001: among the best ten with a chance of 45.1%
+12. looked at by 100%: 900 showings
+12. looked at by 5%: 19,900 showings
+13. item regression: 160 GB, 27 hours; factors, k = 64: 1.33 GB
+16. 3 codes: 16,777,216 names, 44.90% of the items share one
+16. 4 codes: 4,294,967,296 names, 0.23% of the items share one
+9. neighbours, the 20 closest ones of every book
+   common readers                            NDCG 0.1245
+   divided by the readers of the other book  NDCG 0.2515
+   divided by the root of both               NDCG 0.2314
+17. next books, target liked books:  NDCG 0.1235
+    next books, target all ratings:  NDCG 0.1171
+18. item regression, newest 100%:  NDCG 0.0504
+18. item regression, newest  50%:  NDCG 0.0537
+18. item regression, newest  25%:  NDCG 0.0581
+18. item regression, newest  10%:  NDCG 0.0618

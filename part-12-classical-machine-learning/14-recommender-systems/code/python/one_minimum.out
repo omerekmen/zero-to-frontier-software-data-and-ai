@@ -1,0 +1,9 @@
+300 readers, 200 books, 43% of the pairs rated
+Convex problem: 9939.151, a table of rank 6
+Factorized, ten random starts: above the convex optimum
+   1 numbers per vector: 1.0183% to 1.0183%
+   2 numbers per vector: 0.4645% to 0.4645%
+   4 numbers per vector: 0.0679% to 0.0679%
+   6 numbers per vector: 0.0000% to 0.0000%
+   8 numbers per vector: 0.0000% to 0.0000%
+  16 numbers per vector: 0.0000% to 0.0000%

@@ -1,0 +1,15 @@
+AUC, and milliseconds for learning and scoring on one core
+                                              6_cardio    32_shuttle    38_thyroid
+this chapter, 8 random rows                0.913     3   0.994     6   0.958     2
+this chapter, isolation forest             0.919    17   0.997    25   0.978    12
+extended-isolation-forest, plain           0.916    54   0.998   109   0.985    34
+extended-isolation-forest, slanted         0.910    54   0.993   109   0.967    34
+rcf3, cut forest, order of the file        0.304   230   0.944   808   0.916   319
+rcf3, cut forest, shuffled                 0.871   222   0.700   767   0.913   759
+rcf3, online isolation forest, shuffled    0.951    23   0.994   111   0.973    84
+petal-neighbors, 20th neighbour            0.790   201   0.796  1635   0.965   433
+libsvm-rs, one-class machine               0.935   151   0.991  2737   0.959   243
+
+taxis: 483 alarms of the weekly baseline are 7 incidents
+  the 483 highest scores of a random cut forest are 37
+  4 of the 7 are among them; 234 microseconds per value

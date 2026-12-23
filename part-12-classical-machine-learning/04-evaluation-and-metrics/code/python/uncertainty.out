@@ -1,0 +1,38 @@
+Part 1: 171 test tumours
+model            accuracy   Wald 95%          Wilson 95%        bootstrap 95%
+A: 30 features    0.9532   [0.9216, 0.9849]  [0.9104, 0.9761]  [0.9181, 0.9825]
+B: 3 features     0.9357   [0.8989, 0.9724]  [0.8885, 0.9637]  [0.8947, 0.9708]
+difference A - B: 0.0175, paired bootstrap 95% [-0.0175, 0.0526]
+McNemar: A right and B wrong 6, B right and A wrong 3; exact p = 0.508
+
+Part 2: 6057 test person-years, 347 positive
+model                ROC AUC   s.e. DeLong   Hanley-McNeil   bootstrap   DeLong 95%
+A: all nine features   0.6590      0.0158         0.0163      0.0162   [0.6279, 0.6900]
+B: insurance only      0.5530      0.0160         0.0163      0.0156   [0.5217, 0.5844]
+difference A - B 0.1059; correlation of the two AUC estimates 0.499
+paired s.e. 0.0159 (z = 6.65, p = 3e-11); ignoring the pairing 0.0225 (z = 4.71)
+paired bootstrap s.e. of the difference 0.0159
+
+Part 3: 95% half-width of an accuracy near 0.90, by test-set size
+  n =     100: +/- 0.0588
+  n =     500: +/- 0.0263
+  n =   1,000: +/- 0.0186
+  n =   5,000: +/- 0.0083
+  n =  10,000: +/- 0.0059
+  n = 100,000: +/- 0.0019
+half-width 0.01 needs n = 3,458 (normal approximation at 0.90)
+half-width 0.01 for any accuracy, Hoeffding's bound: n = 18,445
+
+Part 4: best of K equally good models (true accuracy 0.90), 2,000 repetitions
+and the normal approximation sigma * E[max of K standard normals]
+     K   E[max]   n = 500: simulated  approx   n = 5,000: simulated  approx
+     1   0.0000              0.0006  0.0000                0.0000  0.0000
+     2   0.5642              0.0077  0.0076                0.0024  0.0024
+     5   1.1630              0.0157  0.0156                0.0049  0.0049
+    10   1.5388              0.0204  0.0206                0.0066  0.0065
+    20   1.8675              0.0246  0.0251                0.0079  0.0079
+    50   2.2491              0.0288  0.0302                0.0094  0.0095
+   100   2.5076              0.0320  0.0336                0.0104  0.0106
+   200   2.7460              0.0350  0.0368                0.0115  0.0117
+   500   3.0367              0.0385  0.0407                0.0126  0.0129
+  1000   3.2414              0.0405  0.0435                0.0135  0.0138

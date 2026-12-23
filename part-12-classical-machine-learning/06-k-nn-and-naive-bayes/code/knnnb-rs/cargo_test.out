@@ -1,0 +1,15 @@
+running 9 tests
+test tests::a_tied_vote_goes_to_the_smallest_label ... ok
+test tests::blocked_brute_force_gives_the_same_answers ... ok
+test tests::both_distance_functions_agree_to_rounding ... ok
+test tests::gaussian_nb_matches_the_hand_calculation ... ok
+test tests::kd_tree_finds_exactly_what_brute_force_finds ... ok
+test tests::logsumexp_survives_where_exp_underflows ... ok
+test tests::multinomial_nb_matches_the_exact_fractions ... ok
+test tests::scaling_changes_the_three_nearest_neighbours ... ok
+test tests::top_k_keeps_the_k_smallest_in_order ... ok
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+running 0 tests
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+running 0 tests
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

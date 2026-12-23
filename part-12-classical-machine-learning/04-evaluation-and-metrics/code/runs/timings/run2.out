@@ -1,0 +1,7 @@
+10,000,000 scores, 500,533 positive
+scikit-learn roc_auc_score      0.760221    4164.1 ms
+rank sum (scipy rankdata)       0.760221    2227.7 ms
+sort, sweep and trapezoid       0.760221    2375.7 ms
+binned,     100 bins            0.759366     147.6 ms   error -8.6e-04
+binned,   1,000 bins            0.760210     148.5 ms   error -1.1e-05
+binned, 100,000 bins            0.760221     147.2 ms   error -1.4e-08

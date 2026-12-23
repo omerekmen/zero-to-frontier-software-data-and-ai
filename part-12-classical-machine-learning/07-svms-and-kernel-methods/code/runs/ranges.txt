@@ -1,0 +1,62 @@
+== timings: 4 runs (run1, run2, run3, run4)
+1. Time against n: 20 features, 2 classes, 10,000 test points; seconds, best of 3
+       n   RBF SVM: fit  predict    SVs     acc   linear: fit     acc   Nystroem 1000: fit  predict     acc
+     1000         0.018..0.019    0.271..0.277    794  0.7580        0.0022..0.0029  0.6460                0.547..0.766    0.394..0.451  0.7683
+     2000         0.063..0.067    0.482..0.527   1456  0.7981        0.0028..0.0033  0.6469                0.699..1.010    0.388..0.459  0.8025
+     4000         0.230..0.248    0.845..0.873   2544  0.8294        0.0038..0.0044  0.6477                1.742..2.162    0.379..0.404  0.8277
+     8000         0.861..0.920    1.438..1.481   4373  0.8483        0.0084..0.0116  0.6480                3.544..3.840    0.376..0.413  0.8458
+    16000         3.671..4.717    2.617..2.682   7792  0.8678        0.0208..0.0367  0.6488               9.025..10.641    0.380..0.427  0.8532
+    32000        15.830..17.292    4.668..5.058  13746  0.8825        0.0360..0.0507  0.6507               18.533..22.901    0.384..0.429  0.8616
+
+2. Approximate kernel features against their number, n = 16,000; seconds, best of 3
+   components   Nystroem: fit      acc   random Fourier: fit      acc
+          100           0.229..0.334   0.7167                 0.165..0.285   0.6803
+          200           0.938..1.528   0.7713                 0.922..1.061   0.7084
+          400           2.625..2.901   0.8255                 2.729..3.426   0.7675
+          800           7.097..8.066   0.8460                 5.880..7.003   0.8027
+         1600          12.631..15.605   0.8630                14.871..16.677   0.8328
+
+== svm-rs: 4 runs (run1, run2, run3, run4)
+worked example
+  hard margin: alpha = [0.2500, 0.2500, 0.0000, 0.0000, 0.5000, 0.0000, 0.0000, 0.0000]
+  w = (1.000000, 0.000000), b = -2.000000, dual objective -0.500000, 30 iterations
+  kernel (x z)^2 on x = -2, -1, 1, 2: b = -1.666667; f(0) = -1.666667, f(1.5) = -0.166667, f(3) = 4.333333
+
+against scikit-learn (files written by export_for_rust.py)
+  breast cancer, RBF, C = 1: 156 iterations; dual objective -42.768065 (sklearn -42.768062)
+    support vectors 96 (sklearn 96); b = -0.267965 (sklearn -0.267985); max |alpha diff| 6.6e-3
+    test: predictions agree on 171/171; max |f diff| 6.6e-4; accuracy 0.9532
+  breast cancer, linear, hinge, C = 1: 301 epochs; primal objective 14.222027 (LinearSVC 14.222026); max |w diff| 8.8e-7; accuracy 0.9532
+
+RBF SVM, gamma = 0.05, C = 1, tol = 1e-3, 200 MB kernel cache, one thread; seconds, best of 3
+  test set 10000 points; synthetic data of timings.py
+       n        fit   iterations   rows computed   cached rows     SVs   predict    acc
+    1000      0.014         1083             801          1000     793     0.092..0.096  0.7575
+    2000      0.055..0.063         2114            1488          2000    1455     0.173..0.175  0.7972
+    4000      0.238..0.259         4086            2641          4000    2552     0.331..0.353  0.8285
+    8000      1.217..1.310         7335            4702          3276    4389     0.664..0.731  0.8476
+   16000      5.171..5.731        13500            9667          1638    7806     1.657..1.828  0.8678
+   32000     29.358..30.848        24291           38728           819   13745     2.831..3.431  0.8827
+
+== svm-ext: 4 runs (run1, run2, run3, run4)
+linfa-svm 0.9.0 against scikit-learn and svm-rs (breast cancer, RBF, C = 1)
+  tolerance 1e-3: Exited after 183 iterations with obj = -42.76806077611324 and 96 support vectors
+    support vectors 96; b = -0.268008; max |alpha diff| from sklearn 9.9e-3
+    test: agrees with sklearn on 171/171, with svm-rs on 171/171; max |f diff| from sklearn 6.8e-4; accuracy 0.9532
+  default tolerance 1e-7: Exited after 408 iterations with obj = -42.768068164633476 and 96 support vectors
+    support vectors 96; b = -0.268021; max |alpha diff| from sklearn 4.5e-3
+    test: agrees with sklearn on 171/171, with svm-rs on 171/171; max |f diff| from sklearn 4.1e-4; accuracy 0.9532
+
+linfa-svm with shrinking(true), synthetic data, RBF, gamma = 0.05, C = 1
+  n =   300: panicked: index out of bounds: the len is 300 but the index is 18446744073709551615
+  n =  1000: panicked: index out of bounds: the len is 1000 but the index is 18446744073709551615
+  n =  4000: panicked: index out of bounds: the len is 4000 but the index is 18446744073709551615
+
+linfa-svm, RBF, gamma = 0.05, C = 1, tolerance 1e-3, no shrinking, dense kernel matrix; seconds, best of 3
+       n   kernel matrix MB        fit     SVs   predict    acc
+    1000                  8      0.024..0.027     793     0.104..0.118  0.7573
+    2000                 32      0.154..0.237    1455     0.201..0.362  0.7972
+    4000                128      1.140..1.284    2552     0.373..0.395  0.8284
+    8000                512      5.518..6.053    4389     0.755..0.802  0.8477
+   16000               2048     24.557..25.823    7807     1.477..1.650  0.8678
+

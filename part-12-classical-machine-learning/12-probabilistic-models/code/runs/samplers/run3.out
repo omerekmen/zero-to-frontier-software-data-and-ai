@@ -1,0 +1,7 @@
+program             compile     sample   effective draws   per second   R-hat
+                                         of the worst unknown
+time mcmc.py              0.00 s    9.34 s     1,380        148   1.005   level 1.50 spread 0.15
+time PyMC                 1.60 s    5.96 s     1,188        199   1.004   level 1.50 spread 0.15
+time PyMC with NumPyro    0.00 s    6.15 s       552         90   1.008   level 1.50 spread 0.15
+time NumPyro              0.00 s    4.15 s     1,340        323   1.004   level 1.49 spread 0.15
+time BlackJAX             3.17 s    0.54 s     1,120      2,067   1.005   level 1.50 spread 0.15

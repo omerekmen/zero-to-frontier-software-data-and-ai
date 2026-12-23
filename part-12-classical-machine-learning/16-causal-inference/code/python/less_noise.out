@@ -1,0 +1,20 @@
+spending in the test: mean 20.20, standard deviation 81.87, 23% of the customers buy anything
+
+how far to look back        correlation   variance left
+  December                       0.44             81%
+  three months                   0.68             54%
+  all of 1997                    0.67             56%
+
+4,000 random splits     no effect   10% more spending   standard error
+  plain                        4.9%               43.9%             1.09
+  CUPED                        5.1%               67.4%             0.82
+the true effect of 10%: 2.02 dollars
+customers for the same error without CUPED: 1.80 times as many
+
+the 24 customers who spent most make 47% of the variance
+nobody counts for more than   customers concerned   10% found   and with CUPED
+  no limit                                 0.0%           45%             68%
+  $1,000                                   0.1%           54%             71%
+  $500                                     0.4%           59%             74%
+  $200                                     2.0%           55%             66%
+  $100                                     5.5%           44%             51%

@@ -1,0 +1,30 @@
+
+Experiment 1: n = 100, p = 200, 10 true features, neighbour correlation 0.5
+noise variance 1.00 is the best possible test MSE
+  method                                       test MSE: median (range)  selected  true found
+  predict 0 (no model)                           10.97 ( 10.60- 11.20)         0        0/10
+  min-norm least squares                          5.90 (  5.27-  7.01)       200       10/10
+  ridge (CV)                                      5.78 (  5.13-  6.59)       200       10/10
+  lasso (CV)                                      1.71 (  1.30-  2.44)        38       10/10
+  elastic net (CV, alpha = 0.5)                   2.41 (  1.84-  3.91)        66       10/10
+  oracle: least squares on the true support       1.12 (  1.01-  1.20)        10       10/10
+
+Experiment 2: n = 100, p = 200, signal spread over 2 groups of 5 features with correlation 0.95
+noise variance 1.00 is the best possible test MSE
+  method                                       test MSE: median (range)  selected  true found
+  predict 0 (no model)                           13.05 ( 12.64- 13.38)         0        0/10
+  min-norm least squares                          2.76 (  2.29-  3.57)       200       10/10
+  ridge (CV)                                      1.74 (  1.45-  2.74)       200       10/10
+  lasso (CV)                                      1.18 (  1.09-  1.49)        14        8/10
+  elastic net (CV, alpha = 0.5)                   1.19 (  1.08-  1.48)        21       10/10
+  oracle: least squares on the true support       1.12 (  1.01-  1.19)        10       10/10
+
+Experiment 3: n = 100, p = 200, all 200 features matter (|w| = 0.2), independent features
+noise variance 1.00 is the best possible test MSE
+  method                                       test MSE: median (range)  selected  true found
+  predict 0 (no model)                            9.04 (  8.86-  9.34)         0        0/200
+  min-norm least squares                          6.29 (  5.13-  6.97)       200      200/200
+  ridge (CV)                                      6.12 (  5.13-  6.63)       200      200/200
+  lasso (CV)                                      8.88 (  7.75-  9.21)        34       34/200
+  elastic net (CV, alpha = 0.5)                   8.06 (  7.11-  9.03)        78       78/200
+  oracle: least squares on the true support       6.29 (  5.13-  6.97)       200      200/200

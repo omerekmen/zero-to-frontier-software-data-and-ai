@@ -1,0 +1,22 @@
+lambda = 0.4: ridge 2.5000 + 0.5000 x, lasso 2.8000 + 0.4000 x
+lambda = 2: ridge 3.1000 + 0.3000 x, lasso 4.0000 + 0.0000 x
+
+diabetes, lambda = 1 (standardized units), lasso in 47 sweeps
+  feature    ridge    lasso
+  age        1.40     0.00
+  sex       -3.96    -9.32
+  bmi       14.57    24.83
+  bp         9.59    14.09
+  s1         0.28    -4.84
+  s2        -1.40     0.00
+  s3        -7.23   -10.62
+  s4         5.58     0.00
+  s5        12.51    24.42
+  s6         5.32     2.56
+lasso path, 100 lambdas from 45.160: 33960 sweeps, max |Rust - Python| = 5.0e-5
+  objective values agree to 4.7e-12 (relative)
+
+1,000,000 x 10: one pass to build the Gram matrix in 48.7 ms
+  lasso path, 100 lambdas: 0.060 ms (383 sweeps)
+  ridge, the same 100 lambdas: 0.038 ms
+  at lambda = 0.0132 the lasso keeps x0, x1, x4, x8; at the end of the path max |w - w_true| = 0.0046

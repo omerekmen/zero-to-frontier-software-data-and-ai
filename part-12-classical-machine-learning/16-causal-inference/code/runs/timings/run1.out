@@ -1,0 +1,9 @@
+lottery: 499,672 of 1,000,000 customers in the first group, 549 ns each
+means, variances and covariance: 3.5 ns for each customer
+4,000 lotteries with nothing to find: 4.0 s
+5 smallest fair sets of a graph with 16 nodes: 124 ms
+
+uplift models, 21,346 customers      learning   predicting
+  two linear models                      7 ms         2 ms
+  two boosted models                    99 ms        22 ms
+  crossed (X-learner)                  170 ms        15 ms

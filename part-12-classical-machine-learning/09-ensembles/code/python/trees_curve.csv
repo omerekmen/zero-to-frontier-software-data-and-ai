@@ -1,0 +1,173 @@
+trees,model,log_loss
+1,"boosting, rate 0.3",0.54467
+2,"boosting, rate 0.3",0.53369
+3,"boosting, rate 0.3",0.52647
+4,"boosting, rate 0.3",0.52072
+5,"boosting, rate 0.3",0.51938
+6,"boosting, rate 0.3",0.51718
+7,"boosting, rate 0.3",0.51560
+8,"boosting, rate 0.3",0.51455
+9,"boosting, rate 0.3",0.51319
+10,"boosting, rate 0.3",0.51212
+12,"boosting, rate 0.3",0.51088
+13,"boosting, rate 0.3",0.51059
+15,"boosting, rate 0.3",0.51034
+17,"boosting, rate 0.3",0.51072
+19,"boosting, rate 0.3",0.51002
+21,"boosting, rate 0.3",0.50903
+24,"boosting, rate 0.3",0.50864
+27,"boosting, rate 0.3",0.50869
+30,"boosting, rate 0.3",0.50814
+34,"boosting, rate 0.3",0.50779
+38,"boosting, rate 0.3",0.50792
+42,"boosting, rate 0.3",0.50741
+48,"boosting, rate 0.3",0.50919
+54,"boosting, rate 0.3",0.50860
+60,"boosting, rate 0.3",0.50916
+68,"boosting, rate 0.3",0.51001
+76,"boosting, rate 0.3",0.51083
+86,"boosting, rate 0.3",0.51130
+96,"boosting, rate 0.3",0.51265
+108,"boosting, rate 0.3",0.51351
+122,"boosting, rate 0.3",0.51385
+137,"boosting, rate 0.3",0.51542
+154,"boosting, rate 0.3",0.51655
+173,"boosting, rate 0.3",0.51840
+194,"boosting, rate 0.3",0.52021
+218,"boosting, rate 0.3",0.52225
+245,"boosting, rate 0.3",0.52501
+276,"boosting, rate 0.3",0.52764
+310,"boosting, rate 0.3",0.52992
+349,"boosting, rate 0.3",0.53275
+392,"boosting, rate 0.3",0.53565
+441,"boosting, rate 0.3",0.53873
+495,"boosting, rate 0.3",0.54343
+557,"boosting, rate 0.3",0.54703
+626,"boosting, rate 0.3",0.55042
+704,"boosting, rate 0.3",0.55502
+791,"boosting, rate 0.3",0.56000
+890,"boosting, rate 0.3",0.56479
+1000,"boosting, rate 0.3",0.57207
+1,"boosting, rate 0.1",0.55969
+2,"boosting, rate 0.1",0.55194
+3,"boosting, rate 0.1",0.54592
+4,"boosting, rate 0.1",0.54036
+5,"boosting, rate 0.1",0.53651
+6,"boosting, rate 0.1",0.53286
+7,"boosting, rate 0.1",0.52983
+8,"boosting, rate 0.1",0.52695
+9,"boosting, rate 0.1",0.52494
+10,"boosting, rate 0.1",0.52276
+12,"boosting, rate 0.1",0.51944
+13,"boosting, rate 0.1",0.51806
+15,"boosting, rate 0.1",0.51575
+17,"boosting, rate 0.1",0.51391
+19,"boosting, rate 0.1",0.51288
+21,"boosting, rate 0.1",0.51176
+24,"boosting, rate 0.1",0.51031
+27,"boosting, rate 0.1",0.50930
+30,"boosting, rate 0.1",0.50860
+34,"boosting, rate 0.1",0.50736
+38,"boosting, rate 0.1",0.50683
+42,"boosting, rate 0.1",0.50636
+48,"boosting, rate 0.1",0.50536
+54,"boosting, rate 0.1",0.50519
+60,"boosting, rate 0.1",0.50497
+68,"boosting, rate 0.1",0.50427
+76,"boosting, rate 0.1",0.50433
+86,"boosting, rate 0.1",0.50378
+96,"boosting, rate 0.1",0.50375
+108,"boosting, rate 0.1",0.50399
+122,"boosting, rate 0.1",0.50345
+137,"boosting, rate 0.1",0.50371
+154,"boosting, rate 0.1",0.50397
+173,"boosting, rate 0.1",0.50389
+194,"boosting, rate 0.1",0.50409
+218,"boosting, rate 0.1",0.50457
+245,"boosting, rate 0.1",0.50521
+276,"boosting, rate 0.1",0.50571
+310,"boosting, rate 0.1",0.50581
+349,"boosting, rate 0.1",0.50694
+392,"boosting, rate 0.1",0.50809
+441,"boosting, rate 0.1",0.50911
+495,"boosting, rate 0.1",0.50978
+557,"boosting, rate 0.1",0.51101
+626,"boosting, rate 0.1",0.51228
+704,"boosting, rate 0.1",0.51316
+791,"boosting, rate 0.1",0.51492
+890,"boosting, rate 0.1",0.51682
+1000,"boosting, rate 0.1",0.51872
+1,"boosting, rate 0.03",0.56630
+2,"boosting, rate 0.03",0.56346
+3,"boosting, rate 0.03",0.56079
+4,"boosting, rate 0.03",0.55826
+5,"boosting, rate 0.03",0.55597
+6,"boosting, rate 0.03",0.55381
+7,"boosting, rate 0.03",0.55185
+8,"boosting, rate 0.03",0.54996
+9,"boosting, rate 0.03",0.54808
+10,"boosting, rate 0.03",0.54644
+12,"boosting, rate 0.03",0.54348
+13,"boosting, rate 0.03",0.54210
+15,"boosting, rate 0.03",0.53955
+17,"boosting, rate 0.03",0.53711
+19,"boosting, rate 0.03",0.53501
+21,"boosting, rate 0.03",0.53310
+24,"boosting, rate 0.03",0.53033
+27,"boosting, rate 0.03",0.52793
+30,"boosting, rate 0.03",0.52599
+34,"boosting, rate 0.03",0.52360
+38,"boosting, rate 0.03",0.52176
+42,"boosting, rate 0.03",0.51989
+48,"boosting, rate 0.03",0.51758
+54,"boosting, rate 0.03",0.51592
+60,"boosting, rate 0.03",0.51456
+68,"boosting, rate 0.03",0.51310
+76,"boosting, rate 0.03",0.51183
+86,"boosting, rate 0.03",0.51066
+96,"boosting, rate 0.03",0.50943
+108,"boosting, rate 0.03",0.50816
+122,"boosting, rate 0.03",0.50708
+137,"boosting, rate 0.03",0.50603
+154,"boosting, rate 0.03",0.50522
+173,"boosting, rate 0.03",0.50451
+194,"boosting, rate 0.03",0.50399
+218,"boosting, rate 0.03",0.50371
+245,"boosting, rate 0.03",0.50331
+276,"boosting, rate 0.03",0.50294
+310,"boosting, rate 0.03",0.50264
+349,"boosting, rate 0.03",0.50240
+392,"boosting, rate 0.03",0.50227
+441,"boosting, rate 0.03",0.50196
+495,"boosting, rate 0.03",0.50192
+557,"boosting, rate 0.03",0.50226
+626,"boosting, rate 0.03",0.50259
+704,"boosting, rate 0.03",0.50284
+791,"boosting, rate 0.03",0.50323
+890,"boosting, rate 0.03",0.50378
+1000,"boosting, rate 0.03",0.50480
+1,random forest,1.69575
+2,random forest,0.77028
+3,random forest,0.60742
+4,random forest,0.55947
+5,random forest,0.53886
+6,random forest,0.53020
+7,random forest,0.52693
+9,random forest,0.52127
+10,random forest,0.52012
+11,random forest,0.51840
+14,random forest,0.51449
+18,random forest,0.51185
+22,random forest,0.51048
+27,random forest,0.50920
+30,random forest,0.50887
+34,random forest,0.50801
+43,random forest,0.50723
+53,random forest,0.50638
+66,random forest,0.50630
+83,random forest,0.50606
+100,random forest,0.50560
+103,random forest,0.50554
+129,random forest,0.50567
+160,random forest,0.50527
+200,random forest,0.50519

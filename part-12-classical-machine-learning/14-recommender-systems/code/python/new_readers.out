@@ -1,0 +1,11 @@
+22,857 readers with 50 known books or more. NDCG (and hits per list) of
+a model that learned from whole histories, and of one that learned from short ones
+  last   0 books   0.0535 (0.37)
+  last   1 books   0.0555 (0.39)   0.0631 (0.42)
+  last   2 books   0.0575 (0.40)   0.0648 (0.43)
+  last   3 books   0.0595 (0.42)   0.0673 (0.46)
+  last   5 books   0.0637 (0.45)   0.0725 (0.51)
+  last  10 books   0.0737 (0.52)   0.0852 (0.62)
+  last  20 books   0.0886 (0.63)   0.1003 (0.71)
+  last  50 books   0.1087 (0.76)   0.1147 (0.80)
+  last 200 books   0.1188 (0.81)

@@ -1,0 +1,14 @@
+robust covariance: rank correlation 0.997; determinant
+  of the densest half 0.02170, library 0.02200
+largest difference
+  5th neighbour        0.0e+00
+  local outlier factor 2.0e-10
+  one-class machine    1.4e-06 of 0.010
+  alarms               0
+
+shape 0.2 and scale 2 of a Pareto distribution from 100,000 values: 0.202 and 1.991
+
+AUC on three tables      forest  sklearn     tails     ECOD   8 rows
+  6_cardio               0.9092   0.9329   0.9321   0.9350   0.9154
+  32_shuttle             0.9981   0.9960   0.9936   0.9929   0.9939
+  38_thyroid             0.9814   0.9749   0.9770   0.9771   0.9590

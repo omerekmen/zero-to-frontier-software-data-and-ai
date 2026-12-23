@@ -1,0 +1,46 @@
+1. An alarm with two causes
+   bug 0, peak 0: 0.72 x 0.05 = 0.0360
+   bug 0, peak 1: 0.18 x 0.30 = 0.0540
+   bug 1, peak 0: 0.08 x 0.90 = 0.0720
+   bug 1, peak 1: 0.02 x 0.95 = 0.0190
+   P(alarm) = 0.1810
+   P(bug | alarm) = 0.503
+   P(peak | alarm) = 0.403
+   P(bug | alarm, peak) = 0.260, no peak: 0.667
+
+2. A machine: fine or worn; three days: good, bad, bad
+   shares in the long run: [0.75 0.25]
+   day 1: forward [0.675 0.1  ], filtered [0.871 0.129], backward [0.0405 0.1935], smoothed [0.5855 0.4145]
+   day 2: forward [0.0638 0.0825], filtered [0.4359 0.5641], backward [0.15 0.45], smoothed [0.2048 0.7952]
+   day 3: forward [0.0082 0.0385], filtered [0.1759 0.8241], backward [1. 1.], smoothed [0.1759 0.8241]
+   P(good, bad, bad) = 0.046688
+   path WWW: 0.017640, share 0.378
+   path FWW: 0.017010, share 0.364
+   path FFF: 0.005468, share 0.117
+   path FFW: 0.003645, share 0.078
+   path WWF: 0.001260, share 0.027
+   path FWF: 0.001215, share 0.026
+   path WFF: 0.000270, share 0.006
+   path WFW: 0.000180, share 0.004
+
+3. A curve through (0, 1) and (2, 2), similarity 2^(-d^2)
+   x = 1: weights [0.4706 0.4706], mean 1.412, spread 0.728
+   x = 2: weights [0. 1.], mean 2.000, spread 0.000
+   x = 3: weights [-0.0294  0.5018], mean 0.974, spread 0.866
+   x = 4: weights [-0.0039  0.0627], mean 0.122, spread 0.998
+
+4. Three rooms with the weights 1, 2, 3
+   one step from each room: [0.  0.5 0.5] [0.25 0.25 0.5 ] [0.1667 0.3333 0.5   ]
+   flow from room i to room j: [0.  0.5 0.5] [0.5 0.5 1. ] [0.5 1.  1.5]
+   after 1 steps: [0.  0.5 0.5], distance 0.1667
+   after 2 steps: [0.2083 0.2917 0.5   ], distance 0.0417
+   after 3 steps: [0.1562 0.3438 0.5   ], distance 0.0104
+   after 4 steps: [0.1693 0.3307 0.5   ], distance 0.0026
+   after 5 steps: [0.166 0.334 0.5  ], distance 0.0007
+   after 6 steps: [0.1668 0.3332 0.5   ], distance 0.0002
+   after 7 steps: [0.1666 0.3334 0.5   ], distance 0.0000
+   after 8 steps: [0.1667 0.3333 0.5   ], distance 0.0000
+
+5. Two unknowns with correlation 0.9, described as if independent
+   spread 0.436 instead of 1
+   what is lost: 0.830 nats

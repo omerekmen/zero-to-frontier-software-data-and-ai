@@ -1,0 +1,30 @@
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 10 tests
+test a_catalogue_that_does_not_fill_its_last_block ... ok
+test a_list_with_two_hits ... ok
+test a_system_of_equations ... ok
+test cosines_of_six_readers ... ok
+test known_books_are_left_out ... ok
+test one_step_with_one_number_per_book ... ok
+test one_step_with_two_numbers_per_book ... ok
+test products_of_eight_vectors ... ok
+test rows_and_columns_change_places ... ok
+test the_loss_falls_with_every_sweep ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

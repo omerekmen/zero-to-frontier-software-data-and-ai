@@ -1,0 +1,11 @@
+[package]
+name = "linreg-ext"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+linfa = "0.9.0"
+linfa-linear = "0.9.0"
+linreg-rs = { version = "0.1.0", path = "../linreg-rs" }
+ndarray = "0.16"
+rayon = "1.12.0"

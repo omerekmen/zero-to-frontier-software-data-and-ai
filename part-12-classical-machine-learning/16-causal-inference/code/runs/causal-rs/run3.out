@@ -1,0 +1,17 @@
+effects, errors, CUPED, ratio, any time: largest difference from Python 4e-13
+
+5 smallest fair sets of a graph with 16 nodes, as in Python: true
+  0.57 ms
+
+lottery: 500328 of 1,000,000 customers in the first group, 11.7 ns each
+six numbers per group: 5.3 ns for one more customer
+
+4,000 lotteries with nothing to find, 23,570 customers
+  1 threads:  483 ms, false alarms 5.2% plain, 5.1% CUPED
+  2 threads:  336 ms, false alarms 5.2% plain, 5.1% CUPED
+
+causal forest, women's mail, ten halves of 42693 customers
+  1 threads: learning 227 ms, predicting 242 ms
+    area above random: forest 6.8 ± 0.5, table 7.0 ± 0.7
+  2 threads: learning 142 ms, predicting 149 ms
+    area above random: forest 6.8 ± 0.5, table 7.0 ± 0.7

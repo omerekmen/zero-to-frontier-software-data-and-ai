@@ -1,0 +1,11 @@
+the smallest fair sets: loyalty
+
+held fixed                        effect   error  explained   by the graph
+nothing                             1.82   0.033        13%   not fair
+loyalty                             1.05   0.033        27%   fair
+loyalty + past spending             1.01   0.023        63%   fair
+loyalty + region                    1.04   0.036        27%   fair
+loyalty + newsletter                0.69   0.032        33%   not fair
+loyalty + visits                    0.59   0.035        30%   not fair
+loyalty + thanks                   -0.63   0.015        87%   not fair
+all six columns                    -0.59   0.015        90%   not fair

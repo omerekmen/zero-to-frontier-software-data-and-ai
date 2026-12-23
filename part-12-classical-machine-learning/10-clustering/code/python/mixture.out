@@ -1,0 +1,28 @@
+1. EM against scikit-learn, 3 components on the penguins, both starting from
+   the clusters of k-means, 200 rounds
+   log-likelihood: ours -1119.830469, scikit-learn -1119.830469
+   BIC: ours 2495.2192, scikit-learn 2495.2192
+   largest gap in weights, means and covariances: 1.7e-16
+
+2. The log-likelihood rises in every round
+   round                    1         2         3         5        10        20        50       200
+   log-likelihood   -1138.667 -1133.290 -1131.218 -1128.545 -1121.856 -1119.831 -1119.830 -1119.830
+   largest step down in 200 rounds: 6e-12 (rounding)
+
+3. What the components are
+   k-means: adjusted Rand index with the species 0.799
+   mixture: adjusted Rand index with the species 0.959
+   Adelie         2     0   144
+   Chinstrap     65     0     3
+   Gentoo         0   119     0
+   largest responsibility 0.99 to 1.00: 299 birds, 0 in a component of another species
+   largest responsibility 0.90 to 0.99:  26 birds, 2 in a component of another species
+   largest responsibility 0.00 to 0.90:   8 birds, 3 in a component of another species
+
+4. Components that shrink: EM with one fixed variance against Lloyd, same start
+   variance   largest gap between the means and the centres of k-means
+     1.0000   6.5e-01
+     0.1000   2.2e-02
+     0.0100   4.6e-03
+     0.0010   1.8e-09
+     0.0001   0.0e+00

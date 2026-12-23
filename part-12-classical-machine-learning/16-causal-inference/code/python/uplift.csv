@@ -1,0 +1,247 @@
+share,first,visits
+0.0,two linear models,0.0
+0.025,two linear models,1.32
+0.05,two linear models,3.15
+0.075,two linear models,5.09
+0.1,two linear models,6.78
+0.125,two linear models,8.78
+0.15,two linear models,10.36
+0.175,two linear models,12.35
+0.2,two linear models,14.35
+0.225,two linear models,16.49
+0.25,two linear models,18.32
+0.275,two linear models,20.12
+0.3,two linear models,21.98
+0.325,two linear models,23.71
+0.35,two linear models,25.32
+0.375,two linear models,27.12
+0.4,two linear models,29.0
+0.425,two linear models,30.92
+0.45,two linear models,33.08
+0.475,two linear models,35.09
+0.5,two linear models,37.16
+0.525,two linear models,39.14
+0.55,two linear models,40.42
+0.575,two linear models,41.03
+0.6,two linear models,41.23
+0.625,two linear models,41.73
+0.65,two linear models,41.92
+0.675,two linear models,42.39
+0.7,two linear models,42.83
+0.725,two linear models,43.2
+0.75,two linear models,43.26
+0.775,two linear models,43.72
+0.8,two linear models,44.06
+0.825,two linear models,44.01
+0.85,two linear models,44.47
+0.875,two linear models,44.73
+0.9,two linear models,45.1
+0.925,two linear models,45.1
+0.95,two linear models,45.78
+0.975,two linear models,46.26
+1.0,two linear models,46.49
+0.0,two boosted models,0.0
+0.025,two boosted models,1.9
+0.05,two boosted models,3.72
+0.075,two boosted models,5.48
+0.1,two boosted models,7.2
+0.125,two boosted models,9.02
+0.15,two boosted models,11.28
+0.175,two boosted models,13.03
+0.2,two boosted models,14.82
+0.225,two boosted models,16.43
+0.25,two boosted models,18.48
+0.275,two boosted models,20.39
+0.3,two boosted models,22.28
+0.325,two boosted models,24.01
+0.35,two boosted models,25.78
+0.375,two boosted models,27.64
+0.4,two boosted models,29.07
+0.425,two boosted models,30.59
+0.45,two boosted models,32.31
+0.475,two boosted models,33.78
+0.5,two boosted models,34.8
+0.525,two boosted models,35.91
+0.55,two boosted models,36.93
+0.575,two boosted models,37.89
+0.6,two boosted models,38.36
+0.625,two boosted models,39.04
+0.65,two boosted models,39.83
+0.675,two boosted models,40.43
+0.7,two boosted models,41.07
+0.725,two boosted models,41.65
+0.75,two boosted models,42.3
+0.775,two boosted models,42.76
+0.8,two boosted models,43.25
+0.825,two boosted models,43.5
+0.85,two boosted models,43.83
+0.875,two boosted models,44.26
+0.9,two boosted models,44.78
+0.925,two boosted models,45.23
+0.95,two boosted models,45.66
+0.975,two boosted models,46.05
+1.0,two boosted models,46.49
+0.0,crossed (X-learner),0.0
+0.025,crossed (X-learner),1.63
+0.05,crossed (X-learner),3.55
+0.075,crossed (X-learner),5.18
+0.1,crossed (X-learner),7.01
+0.125,crossed (X-learner),9.05
+0.15,crossed (X-learner),10.94
+0.175,crossed (X-learner),13.13
+0.2,crossed (X-learner),15.12
+0.225,crossed (X-learner),16.87
+0.25,crossed (X-learner),18.78
+0.275,crossed (X-learner),20.37
+0.3,crossed (X-learner),22.88
+0.325,crossed (X-learner),24.8
+0.35,crossed (X-learner),26.48
+0.375,crossed (X-learner),28.6
+0.4,crossed (X-learner),29.93
+0.425,crossed (X-learner),31.75
+0.45,crossed (X-learner),33.68
+0.475,crossed (X-learner),35.6
+0.5,crossed (X-learner),37.26
+0.525,crossed (X-learner),38.65
+0.55,crossed (X-learner),39.35
+0.575,crossed (X-learner),40.04
+0.6,crossed (X-learner),40.39
+0.625,crossed (X-learner),40.91
+0.65,crossed (X-learner),41.12
+0.675,crossed (X-learner),41.84
+0.7,crossed (X-learner),42.0
+0.725,crossed (X-learner),42.42
+0.75,crossed (X-learner),42.84
+0.775,crossed (X-learner),43.42
+0.8,crossed (X-learner),43.99
+0.825,crossed (X-learner),43.89
+0.85,crossed (X-learner),44.19
+0.875,crossed (X-learner),44.26
+0.9,crossed (X-learner),44.58
+0.925,crossed (X-learner),45.05
+0.95,crossed (X-learner),45.35
+0.975,crossed (X-learner),45.72
+1.0,crossed (X-learner),46.49
+0.0,table with 3 lines,0.0
+0.025,table with 3 lines,1.98
+0.05,table with 3 lines,3.54
+0.075,table with 3 lines,5.26
+0.1,table with 3 lines,6.85
+0.125,table with 3 lines,8.71
+0.15,table with 3 lines,10.3
+0.175,table with 3 lines,11.49
+0.2,table with 3 lines,13.74
+0.225,table with 3 lines,15.77
+0.25,table with 3 lines,17.74
+0.275,table with 3 lines,19.67
+0.3,table with 3 lines,21.63
+0.325,table with 3 lines,23.73
+0.35,table with 3 lines,25.76
+0.375,table with 3 lines,27.38
+0.4,table with 3 lines,28.99
+0.425,table with 3 lines,31.04
+0.45,table with 3 lines,32.74
+0.475,table with 3 lines,34.99
+0.5,table with 3 lines,36.92
+0.525,table with 3 lines,39.11
+0.55,table with 3 lines,40.99
+0.575,table with 3 lines,41.01
+0.6,table with 3 lines,41.68
+0.625,table with 3 lines,42.05
+0.65,table with 3 lines,42.32
+0.675,table with 3 lines,42.97
+0.7,table with 3 lines,43.44
+0.725,table with 3 lines,43.5
+0.75,table with 3 lines,43.98
+0.775,table with 3 lines,44.45
+0.8,table with 3 lines,44.6
+0.825,table with 3 lines,44.43
+0.85,table with 3 lines,44.6
+0.875,table with 3 lines,44.8
+0.9,table with 3 lines,45.11
+0.925,table with 3 lines,45.46
+0.95,table with 3 lines,45.45
+0.975,table with 3 lines,45.85
+1.0,table with 3 lines,46.49
+0.0,who visits anyway,0.0
+0.025,who visits anyway,1.6
+0.05,who visits anyway,3.0
+0.075,who visits anyway,4.8
+0.1,who visits anyway,6.75
+0.125,who visits anyway,8.45
+0.15,who visits anyway,10.15
+0.175,who visits anyway,11.52
+0.2,who visits anyway,13.06
+0.225,who visits anyway,13.86
+0.25,who visits anyway,15.72
+0.275,who visits anyway,16.96
+0.3,who visits anyway,18.46
+0.325,who visits anyway,20.0
+0.35,who visits anyway,21.25
+0.375,who visits anyway,22.86
+0.4,who visits anyway,24.49
+0.425,who visits anyway,25.56
+0.45,who visits anyway,26.35
+0.475,who visits anyway,27.17
+0.5,who visits anyway,28.07
+0.525,who visits anyway,28.29
+0.55,who visits anyway,28.87
+0.575,who visits anyway,29.66
+0.6,who visits anyway,30.54
+0.625,who visits anyway,31.28
+0.65,who visits anyway,32.05
+0.675,who visits anyway,32.65
+0.7,who visits anyway,33.48
+0.725,who visits anyway,34.29
+0.75,who visits anyway,35.47
+0.775,who visits anyway,37.02
+0.8,who visits anyway,38.11
+0.825,who visits anyway,39.71
+0.85,who visits anyway,40.77
+0.875,who visits anyway,41.9
+0.9,who visits anyway,42.79
+0.925,who visits anyway,43.65
+0.95,who visits anyway,44.85
+0.975,who visits anyway,46.07
+1.0,who visits anyway,46.49
+0.0,random numbers,0.0
+0.025,random numbers,1.08
+0.05,random numbers,1.98
+0.075,random numbers,3.11
+0.1,random numbers,4.08
+0.125,random numbers,5.42
+0.15,random numbers,6.4
+0.175,random numbers,7.49
+0.2,random numbers,8.79
+0.225,random numbers,10.41
+0.25,random numbers,11.96
+0.275,random numbers,13.16
+0.3,random numbers,14.19
+0.325,random numbers,15.36
+0.35,random numbers,16.22
+0.375,random numbers,17.53
+0.4,random numbers,18.28
+0.425,random numbers,19.45
+0.45,random numbers,20.83
+0.475,random numbers,22.16
+0.5,random numbers,23.83
+0.525,random numbers,25.02
+0.55,random numbers,26.12
+0.575,random numbers,27.29
+0.6,random numbers,28.33
+0.625,random numbers,29.42
+0.65,random numbers,30.65
+0.675,random numbers,31.82
+0.7,random numbers,32.85
+0.725,random numbers,34.14
+0.75,random numbers,35.3
+0.775,random numbers,36.52
+0.8,random numbers,37.63
+0.825,random numbers,38.51
+0.85,random numbers,39.47
+0.875,random numbers,40.65
+0.9,random numbers,41.76
+0.925,random numbers,42.82
+0.95,random numbers,43.85
+0.975,random numbers,45.34
+1.0,random numbers,46.49

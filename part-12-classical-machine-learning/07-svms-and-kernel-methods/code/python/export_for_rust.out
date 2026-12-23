@@ -1,0 +1,4 @@
+breast cancer: 398 train, 171 test, 30 standardized features
+  SVC, RBF, C = 1, gamma = 0.033333: 96 support vectors, b = -0.267985, test accuracy 0.9532
+  LinearSVC, hinge, C = 1: test accuracy 0.9532
+synthetic (as in timings.py): 32,000 train, 10,000 test, 20 features, standardized on the training rows

@@ -1,0 +1,29 @@
+
+running 14 tests
+test forest::tests::finds_nothing_where_nothing_is ... ok
+test forest::tests::finds_the_group_that_gains ... ok
+test forest::tests::threads_do_not_change_the_answer ... ok
+test graph::tests::chain_fork_and_collider ... ok
+test graph::tests::the_coupon_needs_only_loyalty ... ok
+test graph::tests::two_ways_to_be_fair ... ok
+test lottery::tests::groups_have_the_right_size ... ok
+test lottery::tests::more_traffic_does_not_change_a_group ... ok
+test lottery::tests::two_tests_do_not_know_each_other ... ok
+test sums::tests::one_order_per_customer_makes_the_ratio_a_mean ... ok
+test sums::tests::the_worked_example ... ok
+test sums::tests::two_servers_are_as_good_as_one ... ok
+test uplift::tests::a_useless_score_with_equal_effects ... ok
+test uplift::tests::four_people ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

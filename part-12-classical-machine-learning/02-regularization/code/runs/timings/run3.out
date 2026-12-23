@@ -1,0 +1,7 @@
+1,000,000 x 10, one thread
+  standardize X, center y:                   194.8 ms
+  Gram matrix X^T X / n and X^T y / n:        41.7 ms
+  lasso_path, 100 lambdas, precompute=True:    138.6 ms (Gram included)
+  lasso_path, 100 lambdas, precompute=False:  2866.5 ms (a pass over the rows per update)
+  one Ridge fit (cholesky):                  100.6 ms
+  at lambda = 0.0132 the lasso keeps x0, x1, x4, x8

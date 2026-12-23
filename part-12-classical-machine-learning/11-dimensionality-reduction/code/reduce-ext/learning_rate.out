@@ -1,0 +1,5 @@
+neighbours kept by bhtsne::fit_sne, 1,000 steps, by the learning rate
+     n   automatic    n/12     n/3       n
+  1797       0.538   0.566   0.586   0.585
+ 10000       0.325   0.407   0.454   0.472
+ 70000       0.150   0.228   0.311   0.365

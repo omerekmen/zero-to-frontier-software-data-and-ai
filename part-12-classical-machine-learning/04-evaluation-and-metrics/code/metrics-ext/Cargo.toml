@@ -1,0 +1,9 @@
+[package]
+name = "metrics-ext"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+linfa = "0.9.0"
+ndarray = "0.16"
+metrics-rs = { version = "0.1.0", path = "../metrics-rs" }

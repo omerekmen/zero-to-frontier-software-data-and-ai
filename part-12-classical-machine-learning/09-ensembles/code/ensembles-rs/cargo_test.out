@@ -1,0 +1,26 @@
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 6 tests
+test a_bootstrap_sample_misses_about_a_share_1_over_e_of_the_rows ... ok
+test a_forest_does_not_depend_on_the_number_of_threads ... ok
+test missing_values_follow_the_side_that_gains_more ... ok
+test every_boosting_round_lowers_the_training_loss ... ok
+test the_second_order_split_comes_out_as_by_hand ... ok
+test the_histogram_scan_finds_the_brute_force_best_split ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

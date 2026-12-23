@@ -1,0 +1,7 @@
+the loss that 99% of the training data stay below: one picture 28.4, the mean of 100 pictures 9.8
+                                mean loss   pictures above   batches above
+   new pictures of known kinds        8.7             1.0%            2.2%
+   bags, a kind not seen before      19.0             9.2%          100.0%
+   moved by two pixels               16.0             5.3%          100.0%
+   a tenth brighter                  10.5             2.2%           83.3%
+   with noise of 0.1                 16.0             3.5%          100.0%

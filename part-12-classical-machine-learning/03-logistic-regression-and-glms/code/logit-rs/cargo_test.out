@@ -1,0 +1,8 @@
+running 6 tests
+test tests::bad_input_is_reported ... ok
+test tests::poisson_with_two_groups_gives_the_log_rate_ratio ... ok
+test tests::first_newton_step_matches_the_hand_calculation ... ok
+test tests::separated_classes_are_reported_and_a_penalty_fixes_them ... ok
+test tests::score_is_zero_and_means_match_counts_at_the_solution ... ok
+test tests::two_by_two_table_gives_the_log_odds_ratio ... ok
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

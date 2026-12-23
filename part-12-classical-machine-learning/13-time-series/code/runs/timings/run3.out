@@ -1,0 +1,15 @@
+Best of three
+  kalman.py, a level, 100,000 values                         1.036600 s
+  statsmodels, the same filter                               0.210559 s
+  kalman.py, fit to the Nile                                 0.094425 s
+  statsmodels, fit to the Nile                               0.006592 s
+  arima.py, the airline model                                0.054519 s
+  statsmodels, the airline model                             0.064818 s
+  ets.py, one shape                                          0.104234 s
+  statsmodels, one shape                                     0.030518 s
+  series.py, levinson for 1,000 lags                         0.005153 s
+  NumPy, the same equations solved directly                  0.017490 s
+  boosting, two cores,  15,883 rows, once                      4.162718 s
+  boosting, two cores,  63,535 rows, once                     11.194528 s
+  boosting, two cores, 254,140 rows, once                     24.165336 s
+  its forecasts for 414 series, once                              0.931795 s

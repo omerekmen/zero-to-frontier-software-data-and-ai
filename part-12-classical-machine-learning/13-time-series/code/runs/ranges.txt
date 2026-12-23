@@ -1,0 +1,64 @@
+== timings: 4 runs (run1, run2, run3, run4)
+Best of three
+  kalman.py, a level, 100,000 values                         1.036600..1.132482 s
+  statsmodels, the same filter                               0.210559..0.252625 s
+  kalman.py, fit to the Nile                                 0.094425..0.106444 s
+  statsmodels, fit to the Nile                               0.006592..0.009169 s
+  arima.py, the airline model                                0.053330..0.054519 s
+  statsmodels, the airline model                             0.064818..0.070754 s
+  ets.py, one shape                                          0.101396..0.111112 s
+  statsmodels, one shape                                     0.029544..0.030518 s
+  series.py, levinson for 1,000 lags                         0.004884..0.005153 s
+  NumPy, the same equations solved directly                  0.016802..0.018258 s
+  boosting, two cores,  15,883 rows, once                      4.059215..4.773764 s
+  boosting, two cores,  63,535 rows, once                     9.923622..13.093132 s
+  boosting, two cores, 254,140 rows, once                     23.995788..26.954221 s
+  its forecasts for 414 series, once                              0.931795..1.005029 s
+
+== timings_statsforecast: 4 runs (run1, run2, run3, run4)
+200 monthly series, 100 months on average
+  SeasonalNaive      0.005..0.006 ms per series, the slowest       0.0 ms   MASE 1.174
+  AutoTheta         11.555..12.037 ms per series, the slowest      28.0..30.1 ms   MASE 0.859
+  AutoETS           74.302..78.862 ms per series, the slowest      99.4..160.8 ms   MASE 0.849
+  AutoARIMA        681.942..782.931 ms per series, the slowest    2763.8..3481.7 ms   MASE 0.816
+
+== timeseries-rs: 4 runs (run1, run2, run3, run4)
+The Nile
+  fit of the two variances                             0.000476..0.000481 s
+  noise 15099, shocks 1469, log-likelihood -632.55
+  level of 1898 in hindsight: 1000 +- 48
+  one pass over 100,000 values                         0.002718..0.003085 s
+Airline passengers, logarithm
+  fit of the airline model                             0.005895..0.006263 s
+  weights -0.4018 and -0.5569, variance 0.001348, log-likelihood 244.70, AICc -483.2
+Seat belts
+  fit of the structural model                          0.142672..0.151749 s
+  law -0.238 +- 0.046: -21.1%
+  filter and smoother, 192 months, 14 states           0.000744..0.000881 s
+The monthly series of the M3 competition: 1428
+  smoothing, 12 models each          1 threads 28.101..29.075 s
+  smoothing, 12 models each          2 threads 13.870..15.358 s
+  smoothing, 12 models each          MASE 0.867   sMAPE 14.09
+  Theta                              1 threads 0.072..0.076 s
+  Theta                              2 threads 0.035..0.038 s
+  Theta                              MASE 0.864   sMAPE 13.86
+  airline model                      1 threads 5.670..6.361 s
+  airline model                      2 threads 2.837..3.310 s
+  airline model                      MASE 0.905   sMAPE 15.01
+  average of the three               MASE 0.837   sMAPE 13.64
+18 months, one at a time: every fifth series, two threads
+  all 18 months forecast at the start: MASE 0.854
+  new values every month, fitted again never          : MASE 0.521, 2.84..3.21 s
+  new values every month, fitted again every 6 months : MASE 0.500, 8.90..10.58 s
+  new values every month, fitted again every month    : MASE 0.494, 56.34..60.51 s
+
+== timeseries-ext: 4 runs (run1, run2, run3, run4)
+200 monthly series, one core
+  timeseries-rs, smoothing         20.096..20.760 ms per series   MASE 0.834
+  timeseries-rs, Theta              0.050..0.054 ms per series   MASE 0.866
+  timeseries-rs, airline model      3.982..4.291 ms per series   MASE 0.876
+  anofox AutoETS                   62.870..64.869 ms per series   MASE 0.841
+  anofox AutoTheta                  0.848..0.891 ms per series   MASE 0.845
+  anofox AutoARIMA, approximate   264.271..290.869 ms per series   MASE 0.830
+  augurs MSTL + AutoETS             2.370..2.686 ms per series   MASE 0.840
+

@@ -1,0 +1,12 @@
+running 6 tests
+test tests::a_fully_grown_tree_fits_distinct_points_exactly ... ok
+test tests::depth_and_leaf_size_limits_hold ... ok
+test tests::impurities_match_their_definitions ... ok
+test tests::histograms_with_a_bin_per_value_give_the_exact_partitions ... ok
+test tests::the_worked_example_comes_out_as_by_hand ... ok
+test tests::the_sorted_scan_finds_the_brute_force_best_split ... ok
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+running 0 tests
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+running 0 tests
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

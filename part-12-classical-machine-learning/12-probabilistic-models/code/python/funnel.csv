@@ -1,0 +1,1857 @@
+model,effect,log_tau,broken
+centred,7.660,1.399,0
+centred,-0.678,0.258,0
+centred,0.466,1.135,0
+centred,7.312,1.937,0
+centred,10.282,1.506,0
+centred,6.172,0.303,0
+centred,3.972,0.853,0
+centred,6.244,1.452,0
+centred,3.971,0.989,0
+centred,4.001,0.629,0
+centred,15.275,1.939,0
+centred,12.999,1.008,0
+centred,-1.404,1.595,0
+centred,4.387,-0.220,0
+centred,2.938,0.358,0
+centred,21.519,2.053,0
+centred,16.795,2.285,0
+centred,1.203,0.268,0
+centred,-2.745,1.326,0
+centred,10.303,1.561,0
+centred,10.514,0.504,0
+centred,9.039,0.112,0
+centred,10.847,0.464,0
+centred,11.796,2.472,0
+centred,0.377,1.293,0
+centred,2.981,2.576,0
+centred,3.413,0.035,0
+centred,12.808,1.846,0
+centred,-0.029,0.241,0
+centred,15.358,1.284,0
+centred,6.237,0.749,0
+centred,3.602,0.349,0
+centred,2.472,1.006,0
+centred,13.408,1.060,0
+centred,5.213,1.108,0
+centred,-2.931,0.898,0
+centred,-0.285,1.272,0
+centred,-0.409,1.783,0
+centred,6.550,1.161,0
+centred,8.384,1.686,0
+centred,5.524,0.241,0
+centred,-3.796,2.392,0
+centred,7.795,2.240,0
+centred,15.255,1.632,0
+centred,1.407,0.290,0
+centred,-2.104,0.060,0
+centred,2.566,-0.069,0
+centred,8.919,1.278,0
+centred,3.262,0.231,0
+centred,4.833,0.725,0
+centred,8.657,-0.100,0
+centred,9.597,-0.332,0
+centred,9.597,-0.332,0
+centred,10.024,-0.300,0
+centred,8.776,-0.464,1
+centred,9.452,-0.289,0
+centred,9.452,-0.289,0
+centred,-0.247,0.262,0
+centred,8.949,1.112,0
+centred,19.462,1.952,0
+centred,7.615,1.252,0
+centred,6.648,1.011,0
+centred,16.167,1.649,0
+centred,16.042,2.600,0
+centred,2.468,0.346,0
+centred,11.010,1.882,0
+centred,16.329,2.398,0
+centred,7.534,0.843,0
+centred,0.428,1.588,0
+centred,7.813,1.916,0
+centred,12.115,0.553,0
+centred,-0.073,1.601,0
+centred,6.737,1.736,0
+centred,20.217,2.505,0
+centred,13.369,1.419,0
+centred,0.782,1.256,0
+centred,10.517,-0.086,0
+centred,0.495,0.675,0
+centred,12.124,1.254,0
+centred,6.804,0.546,0
+centred,10.691,1.533,0
+centred,0.104,0.280,0
+centred,0.852,1.505,0
+centred,4.872,1.443,0
+centred,10.273,0.347,0
+centred,10.804,0.056,0
+centred,2.350,1.926,0
+centred,6.880,0.945,0
+centred,13.036,1.128,0
+centred,8.174,0.976,0
+centred,0.575,0.811,0
+centred,3.903,0.334,0
+centred,21.278,2.573,0
+centred,-2.716,1.183,0
+centred,5.084,0.940,0
+centred,0.549,0.022,0
+centred,5.892,1.331,0
+centred,12.158,-0.230,0
+centred,12.475,2.207,0
+centred,3.823,1.502,0
+centred,6.560,1.074,0
+centred,5.651,0.568,0
+centred,9.034,0.369,0
+centred,8.593,0.281,0
+centred,0.358,0.973,0
+centred,7.135,0.452,0
+centred,12.989,0.282,0
+centred,-1.570,0.634,0
+centred,4.072,1.096,0
+centred,2.736,-0.102,0
+centred,0.528,0.224,0
+centred,-1.318,0.583,0
+centred,9.932,1.536,0
+centred,13.028,1.631,0
+centred,-0.900,1.932,0
+centred,5.375,1.393,0
+centred,3.386,0.056,0
+centred,2.390,-0.295,0
+centred,2.390,-0.295,0
+centred,4.224,-0.310,0
+centred,2.534,0.042,0
+centred,2.954,1.459,0
+centred,-2.945,2.424,0
+centred,4.304,0.862,0
+centred,-1.071,1.436,0
+centred,1.453,0.448,0
+centred,3.259,0.715,0
+centred,7.643,-0.029,0
+centred,7.235,0.976,0
+centred,10.262,1.847,0
+centred,18.741,1.819,0
+centred,7.143,1.739,0
+centred,8.804,1.865,0
+centred,23.135,2.444,0
+centred,2.235,0.999,0
+centred,3.371,1.994,0
+centred,1.779,0.647,0
+centred,8.507,0.866,0
+centred,2.318,1.144,0
+centred,13.856,1.726,0
+centred,7.200,1.693,0
+centred,7.007,0.895,0
+centred,-0.790,2.279,0
+centred,3.400,1.207,0
+centred,1.929,0.769,0
+centred,7.106,1.312,0
+centred,7.402,1.215,0
+centred,0.933,1.828,0
+centred,12.008,1.488,0
+centred,4.588,1.827,0
+centred,11.796,1.463,0
+centred,2.565,0.232,0
+centred,1.297,1.397,0
+centred,4.781,0.309,0
+centred,4.315,0.040,0
+centred,6.464,1.909,0
+centred,7.326,1.493,0
+centred,-6.778,1.604,0
+centred,5.404,1.665,0
+centred,2.881,2.121,0
+centred,2.261,1.383,0
+centred,6.871,0.557,0
+centred,13.332,1.488,0
+centred,6.956,1.178,0
+centred,6.880,-0.019,0
+centred,1.440,0.550,0
+centred,-0.596,0.892,0
+centred,6.680,0.713,0
+centred,8.556,-0.202,1
+centred,9.201,-0.323,1
+centred,8.007,-0.183,0
+centred,2.068,0.070,0
+centred,-3.433,1.040,0
+centred,10.353,1.152,0
+centred,0.135,1.115,0
+centred,10.647,1.318,0
+centred,1.588,0.253,0
+centred,4.161,1.148,0
+centred,13.889,2.856,0
+centred,19.390,1.801,0
+centred,-2.254,1.724,0
+centred,2.011,1.901,0
+centred,8.229,0.641,0
+centred,7.955,1.040,0
+centred,0.823,2.269,0
+centred,10.294,1.667,0
+centred,2.050,1.445,0
+centred,9.069,1.397,0
+centred,1.878,0.624,0
+centred,15.072,2.143,0
+centred,30.576,2.720,0
+centred,1.394,1.559,0
+centred,6.464,-0.247,0
+centred,5.404,-0.003,0
+centred,9.043,1.704,0
+centred,5.396,0.491,0
+centred,7.636,0.473,0
+centred,5.224,1.156,0
+centred,1.097,1.576,0
+centred,2.060,0.698,0
+centred,3.535,1.544,0
+centred,-1.502,1.297,0
+centred,6.253,0.746,0
+centred,1.649,1.401,0
+centred,5.614,0.767,0
+centred,5.269,1.179,0
+centred,6.925,1.810,0
+centred,-0.697,1.158,0
+centred,12.143,0.737,0
+centred,-2.410,0.849,0
+centred,2.930,0.583,0
+centred,2.455,0.839,0
+centred,3.084,1.422,0
+centred,4.190,1.375,0
+centred,2.405,1.903,0
+centred,12.995,1.776,0
+centred,4.825,1.176,0
+centred,15.142,1.880,0
+centred,11.681,0.697,0
+centred,8.604,1.208,0
+centred,23.091,2.201,0
+centred,16.364,1.422,0
+centred,-2.159,0.561,0
+centred,-2.330,1.194,0
+centred,1.293,1.103,0
+centred,3.163,0.782,0
+centred,3.639,1.352,0
+centred,11.626,2.388,0
+centred,9.565,1.543,0
+centred,8.550,1.672,0
+centred,3.321,1.437,0
+centred,3.887,2.240,0
+centred,5.067,1.184,0
+centred,9.602,0.823,0
+centred,1.783,1.130,0
+centred,-3.269,3.009,0
+centred,16.941,1.996,0
+centred,12.356,1.658,0
+centred,9.284,1.343,0
+centred,6.995,0.724,0
+centred,2.069,1.167,0
+centred,0.154,1.240,0
+centred,13.932,2.583,0
+centred,8.563,0.562,0
+centred,7.089,0.413,0
+centred,1.292,2.103,0
+centred,3.632,1.158,0
+centred,26.515,2.295,0
+centred,14.261,1.627,0
+centred,4.426,0.751,0
+centred,7.464,1.502,0
+centred,0.004,0.714,0
+centred,-0.164,1.606,0
+centred,9.265,0.035,0
+centred,-0.128,1.603,0
+centred,0.654,0.964,0
+centred,1.399,2.716,0
+centred,9.329,0.544,0
+centred,4.339,0.816,0
+centred,5.996,1.565,0
+centred,2.832,0.755,0
+centred,14.650,1.183,0
+centred,5.281,1.390,0
+centred,4.936,0.610,0
+centred,-4.416,2.679,0
+centred,8.519,0.569,0
+centred,5.792,1.384,0
+centred,10.391,0.408,0
+centred,8.926,0.720,0
+centred,-7.516,1.797,0
+centred,5.606,2.999,0
+centred,5.628,0.867,0
+centred,8.343,1.634,0
+centred,-1.403,0.588,0
+centred,2.492,0.175,0
+centred,1.339,0.437,0
+centred,19.115,1.781,0
+centred,12.393,1.983,0
+centred,7.453,1.283,0
+centred,8.262,1.028,0
+centred,-3.081,1.534,0
+centred,6.638,0.546,0
+centred,4.439,1.215,0
+centred,3.087,1.216,0
+centred,-1.045,0.621,0
+centred,2.083,1.350,0
+centred,-1.129,2.026,0
+centred,3.763,0.621,0
+centred,9.710,0.908,0
+centred,-1.342,0.448,0
+centred,5.960,0.598,0
+centred,17.832,0.964,0
+centred,17.684,1.922,0
+centred,1.612,1.080,0
+centred,5.405,1.335,0
+centred,-1.001,2.472,0
+centred,5.027,1.237,0
+centred,6.311,1.387,0
+centred,2.229,1.904,0
+centred,-4.450,0.905,0
+centred,8.552,1.262,0
+centred,13.013,0.978,0
+centred,4.451,0.730,0
+centred,23.000,2.073,0
+centred,7.250,1.108,0
+centred,5.826,0.547,0
+centred,1.233,1.695,0
+centred,16.061,1.560,0
+centred,7.280,2.168,0
+centred,5.406,1.764,0
+centred,21.629,2.208,0
+centred,1.625,0.398,0
+centred,3.021,0.605,0
+centred,9.997,0.838,0
+centred,11.419,1.343,0
+centred,-4.629,0.842,0
+centred,1.453,1.241,0
+centred,2.432,0.924,0
+centred,25.327,2.228,0
+centred,2.427,1.222,0
+centred,4.221,0.314,0
+centred,5.860,0.797,0
+centred,15.770,2.180,0
+centred,4.561,0.222,0
+centred,8.487,2.406,0
+centred,8.499,1.055,0
+centred,10.926,0.965,0
+centred,13.042,1.911,0
+centred,0.818,1.514,0
+centred,2.387,1.165,0
+centred,4.573,2.170,0
+centred,10.071,1.702,0
+centred,7.157,1.660,0
+centred,-2.043,1.607,0
+centred,9.695,1.778,0
+centred,7.091,2.061,0
+centred,5.628,1.970,0
+centred,7.606,1.028,0
+centred,10.861,1.152,0
+centred,7.285,0.157,0
+centred,13.556,1.400,0
+centred,2.033,2.002,0
+centred,-0.142,1.683,0
+centred,10.070,0.549,0
+centred,14.038,2.665,0
+centred,9.143,1.334,0
+centred,2.941,1.076,0
+centred,3.925,1.477,0
+centred,2.291,1.536,0
+centred,0.747,1.964,0
+centred,4.691,1.949,0
+centred,8.181,1.404,0
+centred,-7.141,0.911,0
+centred,5.674,2.113,0
+centred,3.860,1.093,0
+centred,5.721,1.014,0
+centred,7.209,0.380,0
+centred,5.696,0.925,0
+centred,1.192,1.228,0
+centred,-1.556,0.895,0
+centred,-0.452,0.873,1
+centred,6.078,2.696,0
+centred,8.131,0.803,0
+centred,3.145,0.241,0
+centred,9.915,0.742,0
+centred,7.324,1.270,0
+centred,8.892,0.093,0
+centred,7.357,0.187,0
+centred,15.421,1.660,0
+centred,20.013,2.398,0
+centred,7.212,2.227,0
+centred,11.246,2.126,0
+centred,14.181,1.625,0
+centred,4.744,2.200,0
+centred,15.438,2.048,0
+centred,1.584,1.408,0
+centred,14.790,2.167,0
+centred,8.628,0.241,0
+centred,7.828,2.591,0
+centred,7.475,1.239,0
+centred,20.698,2.597,0
+centred,8.497,2.365,0
+centred,6.126,1.149,0
+centred,15.372,1.237,0
+centred,5.107,0.478,0
+centred,9.545,1.899,0
+centred,12.535,0.845,0
+centred,13.258,1.923,0
+centred,3.908,0.922,0
+centred,5.820,1.455,0
+centred,15.220,1.081,0
+centred,7.570,0.538,0
+centred,-6.616,2.751,0
+centred,20.803,2.021,0
+centred,37.857,2.553,0
+centred,5.030,1.513,0
+centred,8.301,1.860,0
+centred,12.767,1.775,0
+centred,-1.272,2.789,0
+centred,9.248,0.108,0
+centred,4.646,0.742,0
+centred,3.275,2.425,0
+centred,4.623,1.856,0
+centred,6.019,1.816,0
+centred,3.212,1.151,0
+centred,4.657,1.995,0
+centred,4.463,1.405,0
+centred,10.942,1.421,0
+centred,8.040,1.604,0
+centred,8.207,0.654,0
+centred,4.230,-0.234,0
+centred,4.905,0.694,0
+centred,2.606,0.737,0
+centred,1.382,0.286,0
+centred,3.914,1.664,0
+centred,5.833,1.354,0
+centred,4.726,0.340,0
+centred,1.856,-0.111,0
+centred,5.104,0.232,0
+centred,8.893,0.396,0
+centred,5.032,1.606,0
+centred,-1.890,1.783,0
+centred,-5.371,1.649,0
+centred,-0.872,0.553,0
+centred,2.088,0.647,0
+centred,7.129,0.375,0
+centred,9.486,1.015,0
+centred,5.415,1.227,0
+centred,20.516,2.468,0
+centred,6.526,1.569,0
+centred,10.554,0.925,0
+centred,5.839,1.668,0
+centred,2.053,1.231,0
+centred,5.868,0.324,0
+centred,4.707,1.249,0
+centred,13.042,1.321,0
+centred,5.398,0.992,0
+centred,0.122,-0.100,0
+centred,5.993,2.226,0
+centred,0.646,1.532,0
+centred,31.770,2.162,0
+centred,-3.172,1.033,0
+centred,-0.731,0.988,0
+centred,20.307,1.501,0
+centred,2.545,2.124,0
+centred,7.721,1.857,0
+centred,11.379,0.721,0
+centred,8.253,1.751,0
+centred,8.889,1.660,0
+centred,10.567,1.984,0
+centred,13.799,2.350,0
+centred,15.270,1.939,0
+centred,9.403,1.956,0
+centred,3.973,1.379,0
+centred,-0.942,-0.361,0
+centred,9.131,0.031,0
+centred,8.844,0.912,0
+centred,5.112,0.724,0
+centred,9.444,0.289,0
+centred,10.303,1.456,0
+centred,-0.291,0.637,0
+centred,1.307,0.415,0
+centred,4.072,0.022,0
+centred,7.967,1.240,0
+centred,1.552,0.723,0
+centred,2.612,-0.040,0
+centred,4.517,-0.204,0
+centred,15.629,1.771,0
+centred,4.169,1.717,0
+centred,3.698,2.222,0
+centred,1.978,1.587,0
+centred,8.455,1.571,0
+centred,8.860,0.951,0
+centred,9.999,1.713,0
+centred,0.221,0.999,0
+centred,2.549,1.404,0
+centred,7.238,2.421,0
+centred,4.982,1.141,0
+centred,11.045,2.077,0
+centred,8.081,1.705,0
+centred,7.654,2.698,0
+centred,6.971,1.495,0
+centred,4.698,0.644,0
+centred,3.380,0.228,0
+centred,6.723,1.597,0
+centred,15.070,1.543,0
+centred,11.766,1.876,0
+centred,-3.334,2.016,0
+centred,15.533,1.701,0
+centred,-0.887,1.962,0
+centred,13.159,1.964,0
+centred,0.776,-0.068,0
+centred,7.385,0.290,0
+centred,2.676,0.087,0
+centred,9.065,1.127,0
+centred,9.674,0.832,0
+centred,4.528,1.665,0
+centred,6.272,0.664,0
+centred,-6.219,0.897,0
+centred,25.490,2.470,0
+centred,11.330,1.221,0
+centred,5.315,1.228,0
+centred,7.853,0.928,0
+centred,8.465,0.710,0
+centred,9.422,0.768,0
+centred,4.902,1.154,0
+centred,13.904,1.171,0
+centred,-0.562,0.874,0
+centred,3.076,0.082,0
+centred,0.603,0.019,0
+centred,-0.132,-0.392,0
+centred,-0.247,-0.180,0
+centred,-2.958,0.528,0
+centred,1.718,-0.555,0
+centred,0.297,-0.602,0
+centred,0.297,-0.602,0
+centred,0.297,-0.602,1
+centred,2.002,-0.552,0
+centred,1.102,-0.296,0
+centred,4.220,1.317,0
+centred,12.117,2.398,0
+centred,8.549,2.082,0
+centred,4.063,1.465,0
+centred,-2.403,2.049,0
+centred,1.621,1.654,0
+centred,14.806,1.888,0
+centred,11.462,1.640,0
+centred,7.441,-0.119,0
+centred,2.239,-0.120,0
+centred,1.921,1.385,0
+centred,6.149,1.885,0
+centred,-3.462,1.735,0
+centred,6.294,1.055,0
+centred,3.326,1.084,0
+centred,5.990,0.935,0
+centred,-3.472,1.453,0
+centred,14.356,2.002,0
+centred,3.035,1.567,0
+centred,27.250,2.350,0
+centred,-1.762,1.197,0
+centred,5.643,0.609,0
+centred,5.637,1.366,0
+centred,2.619,0.041,0
+centred,3.749,0.649,0
+centred,-1.660,1.047,0
+centred,2.941,1.533,0
+centred,1.978,0.414,0
+centred,12.600,1.937,0
+centred,11.525,1.031,0
+centred,3.416,1.770,0
+centred,0.436,1.039,0
+centred,9.727,2.240,0
+centred,6.025,0.820,0
+centred,5.089,-0.191,0
+centred,10.729,1.370,0
+centred,2.373,1.049,0
+centred,-0.493,1.314,0
+centred,9.177,-0.369,0
+centred,7.034,-0.286,0
+centred,5.792,0.018,0
+centred,8.478,1.801,0
+centred,17.546,2.241,0
+centred,10.216,2.009,0
+centred,4.571,2.289,0
+centred,14.266,1.303,0
+centred,2.374,1.378,0
+centred,2.826,0.333,0
+centred,4.434,0.837,0
+centred,8.717,0.642,0
+centred,7.121,-0.176,0
+centred,4.533,1.034,0
+centred,5.260,1.430,0
+centred,6.159,1.207,0
+centred,2.629,0.429,0
+centred,10.303,1.042,0
+centred,2.987,1.272,0
+centred,11.310,1.925,0
+centred,5.699,0.835,0
+centred,14.361,1.626,0
+centred,4.572,1.175,0
+centred,3.483,0.100,0
+centred,3.123,2.397,0
+centred,16.983,1.900,0
+centred,7.313,2.273,0
+centred,13.831,2.414,0
+centred,-2.229,2.552,0
+centred,-2.092,1.364,0
+centred,3.991,0.212,0
+centred,4.946,0.421,0
+centred,4.446,1.598,0
+centred,16.673,2.154,0
+centred,10.107,1.438,0
+centred,18.558,0.612,0
+centred,7.720,0.289,0
+centred,16.374,-0.215,0
+centred,5.902,0.702,0
+centred,6.158,1.507,0
+centred,5.582,0.937,0
+centred,1.849,-0.026,0
+centred,4.264,1.684,0
+centred,7.263,1.838,0
+centred,4.764,1.719,0
+centred,10.363,1.561,0
+centred,7.389,0.648,0
+centred,4.791,0.581,0
+centred,9.227,0.897,0
+centred,9.040,0.299,0
+centred,8.060,1.872,0
+centred,-1.971,0.391,0
+centred,7.515,1.446,0
+centred,10.581,2.027,0
+centred,7.606,1.530,0
+centred,6.798,0.944,0
+centred,13.181,1.943,0
+centred,8.742,1.983,0
+centred,10.719,0.495,0
+centred,-3.305,0.756,0
+centred,15.396,1.557,0
+centred,1.821,1.718,0
+centred,7.587,0.323,0
+centred,4.294,0.391,0
+centred,3.932,0.032,1
+centred,2.881,0.052,0
+centred,3.643,-0.038,0
+centred,3.421,0.082,0
+centred,3.932,-0.291,1
+centred,3.932,-0.291,0
+centred,3.932,-0.291,0
+centred,3.932,-0.291,1
+centred,3.932,-0.291,0
+centred,3.932,-0.291,0
+centred,3.932,-0.291,0
+centred,3.932,-0.291,0
+centred,3.932,-0.291,0
+centred,3.932,-0.291,0
+centred,3.932,-0.291,0
+centred,3.932,-0.291,1
+centred,3.932,-0.291,0
+centred,3.932,-0.291,1
+centred,3.932,-0.291,0
+centred,3.932,-0.291,1
+centred,3.932,-0.291,0
+centred,3.932,-0.291,0
+centred,3.932,-0.291,0
+centred,3.932,-0.291,0
+centred,3.932,-0.291,1
+centred,3.932,-0.291,0
+centred,3.932,-0.291,0
+centred,3.932,-0.291,0
+centred,3.932,-0.291,0
+centred,3.932,-0.291,0
+centred,3.932,-0.291,0
+centred,3.932,-0.291,0
+centred,3.932,-0.291,0
+centred,3.932,-0.291,1
+centred,3.932,-0.291,0
+centred,3.932,-0.291,0
+centred,4.154,-0.120,0
+centred,4.154,-0.120,0
+centred,4.154,-0.120,0
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,0
+centred,4.154,-0.120,0
+centred,4.100,0.049,1
+centred,4.103,0.221,0
+centred,-4.531,0.696,0
+centred,9.629,1.206,0
+centred,13.667,1.922,0
+centred,12.062,1.715,0
+centred,-4.711,0.502,0
+centred,4.314,1.974,0
+centred,3.813,2.310,0
+centred,2.038,0.781,0
+centred,2.725,0.021,0
+centred,-0.686,0.615,0
+centred,0.426,0.980,0
+centred,3.811,0.043,0
+centred,6.126,0.716,0
+centred,0.836,1.694,0
+centred,7.128,1.234,0
+centred,14.433,1.832,0
+centred,7.406,1.094,0
+centred,5.926,0.941,0
+centred,7.781,1.337,0
+centred,5.428,1.362,0
+centred,6.799,0.516,0
+centred,2.594,0.493,0
+centred,1.762,0.311,0
+centred,2.235,-0.086,0
+centred,2.636,-0.100,0
+centred,2.636,-0.100,0
+centred,3.612,-0.163,0
+centred,3.925,-0.047,1
+centred,4.762,0.057,0
+centred,2.255,1.462,0
+centred,6.769,0.487,0
+centred,4.359,1.191,0
+centred,9.967,1.542,0
+centred,15.185,1.789,0
+centred,0.707,1.425,0
+centred,-1.205,1.919,0
+centred,1.164,2.038,0
+centred,-6.846,1.324,0
+centred,1.866,-0.020,0
+centred,1.866,-0.020,0
+centred,10.446,1.809,0
+centred,4.947,1.638,0
+centred,0.805,1.710,0
+centred,4.897,1.356,0
+centred,-0.305,1.849,0
+centred,7.609,1.236,0
+centred,2.961,1.050,0
+centred,-8.019,1.905,0
+centred,4.754,1.057,0
+centred,-1.914,1.254,0
+centred,9.103,2.220,0
+centred,7.377,1.556,0
+centred,3.112,1.283,0
+centred,-1.227,1.856,0
+centred,6.295,0.153,0
+centred,12.218,1.651,0
+centred,6.220,1.493,0
+centred,6.480,0.975,0
+centred,1.230,1.716,0
+centred,12.489,1.049,0
+centred,5.310,0.425,0
+centred,8.206,0.644,0
+centred,6.534,0.302,0
+centred,6.904,0.742,0
+centred,7.683,1.218,0
+centred,2.903,0.876,0
+centred,4.845,2.532,0
+centred,4.457,2.324,0
+centred,13.638,1.562,0
+centred,2.404,2.279,0
+centred,9.079,0.624,0
+centred,3.187,0.448,0
+centred,7.640,0.838,0
+centred,5.627,1.199,0
+centred,-3.924,1.621,0
+centred,12.945,1.610,0
+centred,20.857,2.890,0
+centred,3.818,0.892,0
+centred,4.862,1.167,0
+centred,9.829,0.601,0
+centred,-3.282,2.325,0
+centred,7.556,0.609,0
+centred,1.820,1.390,0
+centred,1.593,0.450,0
+centred,7.456,1.068,0
+centred,-1.524,1.661,0
+centred,8.229,1.447,0
+centred,2.139,1.867,0
+centred,10.673,1.227,0
+centred,3.013,2.447,0
+centred,3.284,1.167,0
+centred,-4.661,0.157,0
+centred,-2.177,0.869,0
+centred,-0.350,0.532,0
+centred,12.112,1.026,0
+centred,4.646,0.886,0
+centred,10.604,1.016,0
+centred,2.055,0.065,0
+centred,5.119,0.249,0
+centred,5.842,1.757,0
+centred,6.037,1.937,0
+centred,12.833,1.604,0
+centred,5.697,0.790,0
+centred,3.359,0.533,0
+centred,12.919,1.964,0
+centred,3.066,0.977,0
+centred,7.460,1.594,0
+centred,-0.249,1.344,0
+centred,28.151,2.376,0
+centred,1.386,1.470,0
+centred,6.798,1.159,0
+centred,3.980,1.771,0
+centred,5.959,0.711,0
+centred,5.416,0.001,0
+centred,7.334,-0.039,0
+centred,7.743,0.387,0
+centred,6.975,1.785,0
+centred,2.933,1.107,0
+centred,0.145,1.311,0
+centred,8.078,1.309,0
+centred,3.621,1.160,0
+centred,-0.042,0.623,0
+centred,3.659,0.299,0
+centred,0.379,1.111,0
+centred,0.341,1.666,0
+centred,7.238,1.458,0
+centred,-2.263,1.110,0
+centred,2.797,1.105,0
+centred,10.325,2.084,0
+centred,19.880,2.394,0
+centred,7.862,0.539,0
+centred,10.321,0.894,0
+centred,5.469,2.171,0
+centred,9.690,1.536,0
+centred,-2.104,0.060,1
+centred,9.597,-0.332,1
+centred,9.597,-0.332,1
+centred,9.597,-0.332,1
+centred,9.597,-0.332,1
+centred,9.597,-0.332,1
+centred,9.597,-0.332,1
+centred,9.597,-0.332,1
+centred,9.597,-0.332,1
+centred,10.024,-0.300,1
+centred,10.024,-0.300,1
+centred,10.024,-0.300,1
+centred,10.024,-0.300,1
+centred,8.684,-0.260,1
+centred,8.684,-0.260,1
+centred,8.862,-0.372,1
+centred,8.776,-0.464,1
+centred,9.452,-0.289,1
+centred,9.452,-0.289,1
+centred,9.452,-0.289,1
+centred,9.452,-0.289,1
+centred,9.452,-0.289,1
+centred,9.452,-0.289,1
+centred,9.452,-0.289,1
+centred,9.452,-0.289,1
+centred,9.452,-0.289,1
+centred,9.352,-0.214,1
+centred,3.198,0.654,1
+centred,10.517,-0.086,1
+centred,10.804,0.056,1
+centred,8.812,-0.093,1
+centred,12.158,-0.230,1
+centred,4.676,0.248,1
+centred,2.390,-0.295,1
+centred,2.390,-0.295,1
+centred,2.390,-0.295,1
+centred,2.390,-0.295,1
+centred,2.390,-0.295,1
+centred,2.390,-0.295,1
+centred,2.390,-0.295,1
+centred,2.390,-0.295,1
+centred,4.224,-0.310,1
+centred,4.224,-0.310,1
+centred,4.224,-0.310,1
+centred,9.141,1.074,1
+centred,6.383,0.301,1
+centred,3.991,0.243,1
+centred,5.561,0.448,1
+centred,6.348,0.099,1
+centred,1.660,0.054,1
+centred,9.201,-0.323,1
+centred,8.007,-0.183,1
+centred,8.007,-0.183,1
+centred,9.246,0.103,1
+centred,1.160,0.476,1
+centred,10.335,0.830,1
+centred,6.464,-0.247,1
+centred,4.111,0.799,1
+centred,3.612,0.846,1
+centred,6.041,-0.255,1
+centred,0.786,1.294,1
+centred,2.103,0.246,1
+centred,-1.202,-0.096,1
+centred,5.134,1.297,1
+centred,2.189,0.075,1
+centred,8.351,0.710,1
+centred,6.861,0.552,1
+centred,6.546,0.629,1
+centred,3.494,0.110,1
+centred,7.492,0.955,1
+centred,4.241,0.806,1
+centred,3.517,0.384,1
+centred,4.549,0.083,1
+centred,8.253,0.181,1
+centred,6.169,-0.181,1
+centred,-0.657,-0.414,1
+centred,8.305,0.326,1
+centred,4.764,0.287,1
+centred,4.046,1.511,1
+centred,3.198,0.258,1
+centred,-0.132,-0.392,1
+centred,-0.132,-0.392,1
+centred,0.351,-0.211,1
+centred,0.297,-0.602,1
+centred,0.297,-0.602,1
+centred,0.297,-0.602,1
+centred,0.297,-0.602,1
+centred,0.297,-0.602,1
+centred,0.297,-0.602,1
+centred,0.297,-0.602,1
+centred,2.002,-0.552,1
+centred,2.002,-0.552,1
+centred,2.002,-0.552,1
+centred,0.968,-0.381,1
+centred,6.513,0.794,1
+centred,7.439,-0.383,1
+centred,7.439,-0.383,1
+centred,5.290,-0.328,1
+centred,4.901,-0.548,1
+centred,3.882,-0.004,1
+centred,9.283,0.179,1
+centred,3.932,0.032,1
+centred,3.932,0.032,1
+centred,3.932,0.032,1
+centred,3.932,0.032,1
+centred,2.881,0.052,1
+centred,2.881,0.052,1
+centred,2.881,0.052,1
+centred,3.643,-0.038,1
+centred,3.643,-0.038,1
+centred,3.643,-0.038,1
+centred,3.421,0.082,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,3.932,-0.291,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.154,-0.120,1
+centred,4.100,0.049,1
+centred,4.100,0.049,1
+centred,4.103,0.221,1
+centred,4.103,0.221,1
+centred,3.465,0.526,1
+centred,3.811,0.043,1
+centred,2.225,0.230,1
+centred,1.934,0.546,1
+centred,7.344,0.726,1
+centred,4.919,0.769,1
+centred,1.436,0.032,1
+centred,5.677,0.343,1
+centred,6.671,0.309,1
+centred,8.483,0.545,1
+centred,2.636,-0.100,1
+centred,2.636,-0.100,1
+centred,3.612,-0.163,1
+centred,3.925,-0.047,1
+centred,3.925,-0.047,1
+centred,3.925,-0.047,1
+centred,3.925,-0.047,1
+centred,3.925,-0.047,1
+centred,3.925,-0.047,1
+centred,3.925,-0.047,1
+centred,3.617,0.208,1
+centred,7.326,1.642,1
+centred,9.423,0.862,1
+centred,5.434,0.473,1
+centred,-0.208,0.903,1
+centred,6.380,0.818,1
+centred,9.076,0.261,1
+centred,-3.378,0.066,1
+centred,2.943,0.418,1
+centred,2.055,0.065,1
+centred,6.182,0.079,1
+centred,7.334,-0.039,1
+centred,8.639,0.470,1
+centred,10.536,0.858,1
+centred,10.523,0.659,1
+not centred,3.012,2.331,0
+not centred,-0.378,2.271,0
+not centred,7.634,-0.161,0
+not centred,8.978,1.396,0
+not centred,0.759,0.540,0
+not centred,23.058,2.171,0
+not centred,6.330,-0.094,0
+not centred,1.839,0.738,0
+not centred,11.457,1.451,0
+not centred,10.630,1.366,0
+not centred,2.231,1.655,0
+not centred,3.887,1.547,0
+not centred,7.817,-0.585,0
+not centred,1.825,1.504,0
+not centred,18.401,1.823,0
+not centred,9.728,1.662,0
+not centred,-0.795,1.089,0
+not centred,1.037,1.203,0
+not centred,6.375,1.329,0
+not centred,3.947,1.376,0
+not centred,5.264,1.138,0
+not centred,-1.426,-0.972,0
+not centred,2.227,0.383,0
+not centred,8.893,1.044,0
+not centred,11.927,1.384,0
+not centred,7.150,1.007,0
+not centred,7.688,1.079,0
+not centred,17.121,1.679,0
+not centred,0.139,1.451,0
+not centred,10.708,1.888,0
+not centred,2.127,0.215,0
+not centred,9.013,1.494,0
+not centred,9.803,2.110,0
+not centred,9.909,-0.936,0
+not centred,5.079,1.419,0
+not centred,17.976,2.085,0
+not centred,7.628,1.887,0
+not centred,14.901,1.573,0
+not centred,12.115,0.059,0
+not centred,5.166,0.531,0
+not centred,0.349,1.344,0
+not centred,-2.312,2.240,0
+not centred,5.332,1.216,0
+not centred,17.309,2.184,0
+not centred,0.320,0.743,0
+not centred,3.496,-0.456,0
+not centred,1.784,1.031,0
+not centred,9.616,-0.688,0
+not centred,0.958,2.127,0
+not centred,4.833,-2.278,0
+not centred,6.325,-0.441,0
+not centred,2.389,1.677,0
+not centred,6.312,2.129,0
+not centred,11.567,2.477,0
+not centred,14.005,2.041,0
+not centred,8.284,0.894,0
+not centred,2.234,0.602,0
+not centred,3.370,0.322,0
+not centred,2.866,0.976,0
+not centred,6.140,-0.155,0
+not centred,7.267,1.143,0
+not centred,3.073,-2.451,0
+not centred,3.077,-0.579,0
+not centred,4.462,-0.408,0
+not centred,9.561,1.558,0
+not centred,13.221,1.619,0
+not centred,11.635,1.212,0
+not centred,-3.218,0.773,0
+not centred,3.591,1.359,0
+not centred,2.198,-1.217,0
+not centred,3.872,-0.169,0
+not centred,25.036,1.931,0
+not centred,6.546,-0.579,0
+not centred,-0.135,1.171,0
+not centred,3.142,-0.137,0
+not centred,11.244,1.750,0
+not centred,5.252,1.933,0
+not centred,4.490,1.124,0
+not centred,29.198,2.363,0
+not centred,15.844,1.719,0
+not centred,1.091,0.220,0
+not centred,10.856,1.142,0
+not centred,9.166,0.941,0
+not centred,4.508,1.861,0
+not centred,2.736,1.803,0
+not centred,2.964,0.653,0
+not centred,10.064,1.085,0
+not centred,-0.311,-0.512,0
+not centred,5.155,-0.414,0
+not centred,5.014,1.535,0
+not centred,2.767,0.945,0
+not centred,12.538,1.505,0
+not centred,9.656,1.649,0
+not centred,15.790,1.794,0
+not centred,7.785,-1.672,0
+not centred,18.588,3.124,0
+not centred,-1.925,2.278,0
+not centred,-0.496,0.964,0
+not centred,6.033,1.451,0
+not centred,5.161,0.050,0
+not centred,0.655,0.598,0
+not centred,-2.766,1.655,0
+not centred,2.472,0.295,0
+not centred,6.341,0.713,0
+not centred,8.582,1.442,0
+not centred,2.652,2.408,0
+not centred,-0.151,0.540,0
+not centred,7.972,0.598,0
+not centred,5.839,-0.324,0
+not centred,16.398,2.855,0
+not centred,2.861,1.026,0
+not centred,2.224,0.105,0
+not centred,6.692,0.709,0
+not centred,-0.386,-2.368,0
+not centred,7.931,1.211,0
+not centred,9.621,0.964,0
+not centred,5.378,1.751,0
+not centred,2.741,1.080,0
+not centred,4.253,1.807,0
+not centred,20.120,2.895,0
+not centred,16.352,2.124,0
+not centred,16.462,1.934,0
+not centred,8.392,-0.671,0
+not centred,4.850,0.987,0
+not centred,8.039,1.488,0
+not centred,3.931,0.612,0
+not centred,0.199,0.454,0
+not centred,11.782,1.496,0
+not centred,4.648,-1.254,0
+not centred,0.706,1.714,0
+not centred,12.832,1.966,0
+not centred,20.352,2.191,0
+not centred,11.339,0.820,0
+not centred,10.863,1.709,0
+not centred,0.406,-2.823,0
+not centred,0.585,0.729,0
+not centred,2.928,0.863,0
+not centred,5.518,0.728,0
+not centred,5.620,1.584,0
+not centred,11.070,1.148,0
+not centred,8.398,1.063,0
+not centred,7.098,1.480,0
+not centred,4.395,0.562,0
+not centred,16.005,2.156,0
+not centred,-3.740,1.327,0
+not centred,2.414,0.779,0
+not centred,1.647,0.134,0
+not centred,10.163,-0.358,0
+not centred,3.777,1.543,0
+not centred,9.689,-0.592,0
+not centred,0.922,0.185,0
+not centred,4.579,-0.164,0
+not centred,9.682,0.918,0
+not centred,0.364,0.627,0
+not centred,8.286,1.952,0
+not centred,21.280,2.138,0
+not centred,8.176,1.319,0
+not centred,11.808,-0.234,0
+not centred,3.286,1.320,0
+not centred,12.311,0.943,0
+not centred,5.959,2.218,0
+not centred,13.388,2.376,0
+not centred,-1.550,0.646,0
+not centred,-0.998,1.508,0
+not centred,-1.178,1.105,0
+not centred,2.113,0.307,0
+not centred,12.193,2.392,0
+not centred,11.005,2.312,0
+not centred,3.159,0.724,0
+not centred,4.144,0.754,0
+not centred,9.706,0.284,0
+not centred,-1.719,0.615,0
+not centred,3.050,1.017,0
+not centred,11.708,1.664,0
+not centred,-1.000,0.942,0
+not centred,7.589,1.479,0
+not centred,-0.010,2.210,0
+not centred,11.675,1.952,0
+not centred,10.427,1.032,0
+not centred,5.202,-0.182,0
+not centred,-0.320,1.200,0
+not centred,2.355,-0.578,0
+not centred,9.155,1.324,0
+not centred,6.773,2.034,0
+not centred,12.886,1.765,0
+not centred,4.371,1.420,0
+not centred,30.021,3.103,0
+not centred,2.552,-0.053,0
+not centred,15.296,2.331,0
+not centred,12.258,0.932,0
+not centred,10.652,2.021,0
+not centred,6.026,1.155,0
+not centred,-4.803,1.356,0
+not centred,8.724,2.699,0
+not centred,1.948,0.328,0
+not centred,5.337,0.293,0
+not centred,7.445,-0.299,0
+not centred,6.312,-1.319,0
+not centred,5.039,0.788,0
+not centred,3.416,-0.906,0
+not centred,4.227,2.474,0
+not centred,2.029,0.996,0
+not centred,0.899,1.536,0
+not centred,7.150,0.186,0
+not centred,15.799,1.522,0
+not centred,2.013,-0.634,0
+not centred,19.080,1.828,0
+not centred,7.094,0.933,0
+not centred,7.859,1.432,0
+not centred,8.336,1.476,0
+not centred,2.838,-0.087,0
+not centred,8.030,-0.231,0
+not centred,-0.245,1.239,0
+not centred,8.110,1.141,0
+not centred,3.937,1.265,0
+not centred,5.025,0.479,0
+not centred,4.643,-1.095,0
+not centred,-0.462,1.834,0
+not centred,8.504,0.715,0
+not centred,8.599,1.421,0
+not centred,-1.287,0.957,0
+not centred,7.630,-1.799,0
+not centred,4.489,1.333,0
+not centred,6.888,-2.042,0
+not centred,-4.239,0.133,0
+not centred,0.668,-0.541,0
+not centred,16.435,1.499,0
+not centred,8.043,1.360,0
+not centred,9.241,1.402,0
+not centred,7.105,1.184,0
+not centred,9.692,1.303,0
+not centred,10.132,1.191,0
+not centred,8.557,-0.261,0
+not centred,0.172,-1.873,0
+not centred,2.114,0.050,0
+not centred,12.412,1.335,0
+not centred,0.112,0.626,0
+not centred,3.407,-1.519,0
+not centred,3.016,1.054,0
+not centred,10.203,1.853,0
+not centred,3.661,0.291,0
+not centred,13.537,1.677,0
+not centred,11.654,1.863,0
+not centred,1.294,0.621,0
+not centred,5.909,1.875,0
+not centred,16.025,2.126,0
+not centred,2.293,-1.306,0
+not centred,4.510,1.767,0
+not centred,1.848,1.245,0
+not centred,-3.417,2.855,0
+not centred,1.650,1.517,0
+not centred,2.108,2.070,0
+not centred,9.014,1.850,0
+not centred,1.570,1.280,0
+not centred,13.122,1.797,0
+not centred,3.057,1.113,0
+not centred,7.150,-0.651,0
+not centred,6.266,2.161,0
+not centred,4.327,1.462,0
+not centred,-1.048,1.598,0
+not centred,1.375,0.542,0
+not centred,5.227,1.002,0
+not centred,1.257,-0.710,0
+not centred,2.658,-0.325,0
+not centred,4.524,-0.138,0
+not centred,4.886,-1.837,0
+not centred,7.745,1.692,0
+not centred,-0.610,0.806,0
+not centred,8.010,0.435,0
+not centred,3.513,-0.028,0
+not centred,4.030,-1.746,0
+not centred,4.060,-0.084,0
+not centred,4.458,0.720,0
+not centred,5.074,-2.044,0
+not centred,5.707,-0.949,0
+not centred,9.174,1.141,0
+not centred,8.737,1.216,0
+not centred,5.008,0.676,0
+not centred,3.160,-0.121,0
+not centred,11.622,1.870,0
+not centred,2.244,0.148,0
+not centred,5.463,-1.640,0
+not centred,7.977,1.722,0
+not centred,5.133,1.661,0
+not centred,12.229,1.966,0
+not centred,4.392,1.491,0
+not centred,5.613,-0.613,0
+not centred,-1.195,0.872,0
+not centred,9.145,1.438,0
+not centred,1.242,0.930,0
+not centred,7.366,0.635,0
+not centred,6.335,0.694,0
+not centred,20.534,1.922,0
+not centred,5.458,0.611,0
+not centred,3.408,1.279,0
+not centred,9.509,0.441,0
+not centred,4.299,1.750,0
+not centred,23.123,2.741,0
+not centred,6.783,1.292,0
+not centred,9.825,1.368,0
+not centred,6.259,1.880,0
+not centred,6.921,0.861,0
+not centred,5.065,-0.021,0
+not centred,32.733,2.084,0
+not centred,-0.053,1.186,0
+not centred,8.674,0.747,0
+not centred,0.781,1.611,0
+not centred,3.573,1.100,0
+not centred,5.869,0.326,0
+not centred,2.318,0.612,0
+not centred,6.890,1.773,0
+not centred,5.271,-0.517,0
+not centred,9.190,1.013,0
+not centred,20.639,2.048,0
+not centred,3.301,-0.822,0
+not centred,10.932,0.289,0
+not centred,5.905,-0.168,0
+not centred,3.224,1.261,0
+not centred,10.287,0.736,0
+not centred,1.658,0.566,0
+not centred,5.325,1.220,0
+not centred,2.881,1.313,0
+not centred,6.668,-0.220,0
+not centred,-0.259,0.840,0
+not centred,8.860,1.566,0
+not centred,-0.819,0.590,0
+not centred,5.259,0.545,0
+not centred,5.185,0.654,0
+not centred,2.486,2.279,0
+not centred,-0.424,1.533,0
+not centred,6.769,1.658,0
+not centred,4.539,0.704,0
+not centred,8.521,1.325,0
+not centred,6.469,2.090,0
+not centred,3.579,0.966,0
+not centred,-4.201,1.521,0
+not centred,6.278,-1.623,0
+not centred,6.408,2.225,0
+not centred,1.443,1.377,0
+not centred,6.245,0.538,0
+not centred,10.722,0.762,0
+not centred,10.520,0.535,0
+not centred,5.591,1.463,0
+not centred,12.152,1.889,0
+not centred,-3.216,0.714,0
+not centred,4.268,0.665,0
+not centred,10.283,1.575,0
+not centred,-1.272,1.502,0
+not centred,-1.278,2.296,0
+not centred,14.742,2.196,0
+not centred,0.266,0.902,0
+not centred,6.967,1.723,0
+not centred,5.101,1.386,0
+not centred,3.630,1.181,0
+not centred,9.753,0.713,0
+not centred,9.660,-0.702,0
+not centred,-1.220,1.262,0
+not centred,11.336,0.752,0
+not centred,6.873,1.049,0
+not centred,19.489,2.441,0
+not centred,9.509,0.272,0
+not centred,3.196,-0.349,0
+not centred,11.010,0.517,0
+not centred,6.243,0.047,0
+not centred,3.838,0.165,0
+not centred,12.096,2.404,0
+not centred,5.616,-1.643,0
+not centred,5.254,0.939,0
+not centred,4.184,0.753,0
+not centred,3.009,0.402,0
+not centred,2.105,0.090,0
+not centred,6.163,1.365,0
+not centred,3.739,1.532,0
+not centred,15.458,2.244,0
+not centred,8.330,1.771,0
+not centred,5.817,-1.115,0
+not centred,4.087,1.430,0
+not centred,4.795,1.194,0
+not centred,1.971,1.244,0
+not centred,2.033,0.577,0
+not centred,3.807,-0.357,0
+not centred,16.698,2.563,0
+not centred,9.055,0.446,0
+not centred,0.052,-0.229,0
+not centred,8.272,0.688,0
+not centred,12.057,2.433,0
+not centred,7.957,-0.511,0
+not centred,10.407,1.924,0
+not centred,3.630,-0.288,0
+not centred,7.475,1.263,0
+not centred,2.192,0.930,0
+not centred,2.282,-3.604,0
+not centred,25.688,2.195,0
+not centred,6.741,-0.106,0
+not centred,-7.852,1.809,0
+not centred,8.770,1.613,0
+not centred,2.069,2.011,0
+not centred,5.615,2.133,0
+not centred,2.648,0.590,0
+not centred,5.775,0.961,0
+not centred,8.374,0.285,0
+not centred,8.532,1.386,0
+not centred,7.116,0.424,0
+not centred,13.314,2.413,0
+not centred,4.707,-0.674,0
+not centred,0.238,0.880,0
+not centred,1.230,1.562,0
+not centred,6.365,1.818,0
+not centred,3.706,-2.843,0
+not centred,-0.187,1.514,0
+not centred,7.790,-0.138,0
+not centred,5.222,0.727,0
+not centred,11.117,1.779,0
+not centred,-2.268,-0.966,0
+not centred,6.566,-0.903,0
+not centred,-3.332,0.601,0
+not centred,15.447,2.178,0
+not centred,5.134,0.652,0
+not centred,7.877,1.227,0
+not centred,3.483,-1.366,0
+not centred,7.285,1.047,0
+not centred,8.348,0.114,0
+not centred,5.153,0.019,0
+not centred,18.150,1.722,0
+not centred,4.728,1.409,0
+not centred,4.664,1.852,0
+not centred,3.118,2.290,0
+not centred,5.206,0.243,0
+not centred,6.064,-1.582,0
+not centred,14.085,2.181,0
+not centred,9.762,1.250,0
+not centred,6.453,0.731,0
+not centred,10.790,2.466,0
+not centred,13.572,1.676,0
+not centred,1.344,0.240,0
+not centred,8.377,-0.078,0
+not centred,20.949,2.358,0
+not centred,5.199,1.423,0
+not centred,9.267,0.391,0
+not centred,-2.013,0.600,0
+not centred,8.468,0.901,0
+not centred,3.481,-2.013,0
+not centred,1.263,-1.096,0
+not centred,10.485,0.990,0
+not centred,9.115,2.182,0
+not centred,4.227,0.766,0
+not centred,8.616,1.835,0
+not centred,5.157,0.558,0
+not centred,5.830,1.660,0
+not centred,7.980,3.163,0
+not centred,2.180,1.180,0
+not centred,5.567,0.566,0
+not centred,1.829,0.383,0
+not centred,0.069,-0.975,0
+not centred,1.098,1.320,0
+not centred,9.923,0.702,0
+not centred,4.143,1.271,0
+not centred,34.594,2.766,0
+not centred,-1.518,1.014,0
+not centred,2.202,-1.800,0
+not centred,3.030,0.634,0
+not centred,-3.804,1.577,0
+not centred,13.821,2.380,0
+not centred,1.848,0.811,0
+not centred,0.605,1.673,0
+not centred,13.713,0.558,0
+not centred,6.514,0.600,0
+not centred,10.647,0.639,0
+not centred,0.808,-0.359,0
+not centred,3.460,0.194,0
+not centred,7.100,2.692,0
+not centred,4.590,1.254,0
+not centred,9.064,-0.109,0
+not centred,1.487,-1.403,0
+not centred,10.839,1.277,0
+not centred,-1.489,1.678,0
+not centred,8.199,2.059,0
+not centred,3.648,-0.543,0
+not centred,1.576,1.360,0
+not centred,3.674,2.312,0
+not centred,12.649,1.426,0
+not centred,7.304,0.672,0
+not centred,7.967,1.075,0
+not centred,3.197,-0.365,0
+not centred,14.388,1.303,0
+not centred,14.703,1.768,0
+not centred,6.923,0.810,0
+not centred,-1.157,-0.293,0
+not centred,4.500,1.140,0
+not centred,4.157,-0.721,0
+not centred,4.301,0.425,0
+not centred,15.225,1.924,0
+not centred,9.373,1.776,0
+not centred,0.044,0.872,0
+not centred,-1.036,-0.016,0
+not centred,0.834,-0.287,0
+not centred,5.681,1.640,0
+not centred,11.757,1.228,0
+not centred,9.299,-0.029,0
+not centred,5.011,-2.810,0
+not centred,13.535,0.878,0
+not centred,5.085,0.093,0
+not centred,13.441,2.017,0
+not centred,12.047,2.172,0
+not centred,14.977,1.961,0
+not centred,20.270,2.141,0
+not centred,5.818,-0.023,0
+not centred,-0.184,1.729,0
+not centred,9.030,1.100,0
+not centred,5.752,0.871,0
+not centred,-1.226,1.195,0
+not centred,2.302,0.356,0
+not centred,12.519,2.678,0
+not centred,24.612,2.587,0
+not centred,1.031,0.809,0
+not centred,6.222,0.084,0
+not centred,2.766,1.962,0
+not centred,1.399,1.775,0
+not centred,-2.990,1.401,0
+not centred,4.538,1.213,0
+not centred,2.568,1.894,0
+not centred,1.692,1.403,0
+not centred,3.845,2.294,0
+not centred,14.627,1.129,0
+not centred,9.895,0.893,0
+not centred,7.853,-0.085,0
+not centred,17.811,1.897,0
+not centred,21.389,2.030,0
+not centred,3.465,-0.874,0
+not centred,-4.253,1.287,0
+not centred,9.255,2.123,0
+not centred,2.604,1.830,0
+not centred,5.495,-0.474,0
+not centred,8.324,-1.050,0
+not centred,7.260,1.547,0
+not centred,3.806,1.657,0
+not centred,2.864,1.237,0
+not centred,10.326,0.394,0
+not centred,2.131,1.593,0
+not centred,3.536,0.934,0
+not centred,3.416,-0.271,0
+not centred,0.018,-0.503,0
+not centred,6.287,1.672,0
+not centred,7.981,1.466,0
+not centred,2.867,1.142,0
+not centred,8.360,0.862,0
+not centred,3.562,1.516,0
+not centred,2.546,1.499,0
+not centred,12.161,0.037,0
+not centred,5.141,0.487,0
+not centred,0.189,0.309,0
+not centred,3.772,0.452,0
+not centred,5.705,1.157,0
+not centred,1.153,0.683,0
+not centred,5.790,1.914,0
+not centred,4.504,-0.663,0
+not centred,6.918,1.846,0
+not centred,27.164,2.489,0
+not centred,13.684,2.039,0
+not centred,8.861,1.508,0
+not centred,10.603,1.116,0
+not centred,11.244,-0.196,0
+not centred,19.239,2.848,0
+not centred,0.772,-2.424,0
+not centred,3.753,1.392,0
+not centred,0.770,-0.057,0
+not centred,5.071,-0.007,0
+not centred,16.161,2.537,0
+not centred,9.057,1.345,0
+not centred,11.090,1.501,0
+not centred,9.671,1.517,0
+not centred,2.891,0.887,0
+not centred,2.426,1.064,0
+not centred,12.709,2.364,0
+not centred,1.608,1.242,0
+not centred,8.970,-0.348,0
+not centred,1.885,0.519,0
+not centred,4.503,0.988,0
+not centred,1.918,-3.098,0
+not centred,3.829,1.620,0
+not centred,19.748,2.128,0
+not centred,7.842,1.263,0
+not centred,5.743,-1.229,0
+not centred,-3.608,1.564,0
+not centred,7.343,0.924,0
+not centred,17.507,1.865,0
+not centred,27.313,2.496,0
+not centred,6.846,0.241,0
+not centred,5.884,0.590,0
+not centred,-6.661,1.624,0
+not centred,6.905,0.426,0
+not centred,8.310,0.490,0
+not centred,10.010,0.754,0
+not centred,3.714,0.588,0
+not centred,2.070,0.783,0
+not centred,8.568,1.680,0
+not centred,9.039,-0.494,0
+not centred,5.132,0.486,0
+not centred,-0.408,2.258,0
+not centred,-0.344,0.311,0
+not centred,3.910,-0.315,0
+not centred,0.621,1.028,0
+not centred,6.283,0.206,0
+not centred,-4.313,1.537,0
+not centred,-2.560,2.013,0
+not centred,5.957,-1.898,0
+not centred,-3.293,0.870,0
+not centred,-0.219,0.451,0
+not centred,9.928,1.780,0
+not centred,5.580,1.442,0
+not centred,3.243,0.929,0
+not centred,2.286,0.793,0
+not centred,1.308,-0.593,0
+not centred,6.544,-1.002,0
+not centred,12.800,2.595,0
+not centred,1.318,-0.686,0
+not centred,11.713,-0.894,0
+not centred,4.389,0.925,0
+not centred,9.585,0.948,0
+not centred,5.176,-1.715,0
+not centred,1.460,0.470,0
+not centred,8.076,-2.151,0
+not centred,8.124,0.828,0
+not centred,-0.479,1.169,0
+not centred,4.095,-1.389,0
+not centred,2.088,-1.044,0
+not centred,7.575,1.420,0
+not centred,4.788,1.707,0
+not centred,1.618,-0.347,0
+not centred,6.762,0.737,0
+not centred,13.158,1.127,0
+not centred,6.081,2.142,0
+not centred,5.184,1.806,0
+not centred,5.742,-1.056,0
+not centred,0.265,1.199,0
+not centred,5.970,-0.198,0
+not centred,12.888,0.733,0
+not centred,7.595,0.860,0
+not centred,4.583,-1.569,0
+not centred,4.867,1.070,0
+not centred,4.169,-0.395,0
+not centred,5.960,-0.239,0
+not centred,-2.120,1.457,0
+not centred,3.654,1.150,0
+not centred,4.633,-2.089,0
+not centred,3.979,0.213,0
+not centred,6.426,2.088,0
+not centred,9.516,1.306,0
+not centred,8.755,2.809,0
+not centred,8.452,0.705,0
+not centred,0.468,1.185,0
+not centred,1.048,1.150,0
+not centred,9.605,0.976,0
+not centred,4.443,1.588,0
+not centred,10.846,-0.922,0
+not centred,5.451,1.359,0
+not centred,10.139,1.852,0
+not centred,12.277,1.621,0
+not centred,7.633,0.656,0
+not centred,1.562,0.893,0
+not centred,6.458,0.776,0
+not centred,14.464,2.363,0
+not centred,0.509,-2.420,0
+not centred,10.567,1.909,0
+not centred,8.087,1.686,0
+not centred,3.203,-0.045,0
+not centred,8.086,0.858,0
+not centred,4.444,1.623,0
+not centred,7.697,1.208,0
+not centred,12.082,2.071,0
+not centred,3.646,0.535,0
+not centred,4.156,-0.678,0
+not centred,24.159,2.528,0
+not centred,5.837,0.340,0
+not centred,8.509,-0.995,0
+not centred,2.531,0.176,0
+not centred,2.456,1.577,0
+not centred,-0.817,2.236,0
+not centred,2.658,0.887,0
+not centred,2.521,-0.652,0
+not centred,6.531,-0.623,0
+not centred,3.421,1.417,0
+not centred,7.726,0.713,0
+not centred,6.767,0.783,0
+not centred,1.745,-0.358,0
+not centred,3.975,2.001,0
+not centred,1.687,-0.911,0
+not centred,2.992,0.824,0
+not centred,0.812,1.139,0
+not centred,6.302,1.395,0
+not centred,6.271,0.412,0
+not centred,1.782,1.798,0
+not centred,10.887,2.007,0
+not centred,3.015,-2.531,0
+not centred,10.924,0.306,0
+not centred,12.433,1.947,0
+not centred,6.252,-0.074,0
+not centred,7.114,1.908,0
+not centred,20.388,2.137,0
+not centred,14.690,2.016,0
+not centred,3.413,-1.082,0
+not centred,-0.445,0.170,0
+not centred,1.298,0.923,0
+not centred,6.448,1.321,0
+not centred,2.336,1.813,0
+not centred,8.615,1.081,0
+not centred,5.738,0.170,0
+not centred,5.620,0.733,0
+not centred,-0.250,1.627,0
+not centred,-0.045,-2.857,0
+not centred,4.234,0.376,0
+not centred,-1.797,0.439,0
+not centred,9.187,1.685,0
+not centred,4.346,1.046,0
+not centred,15.341,2.371,0
+not centred,-0.223,-1.789,0
+not centred,2.420,-4.722,0
+not centred,9.232,1.434,0
+not centred,2.164,0.423,0
+not centred,0.055,1.061,0
+not centred,14.384,1.722,0
+not centred,7.021,1.698,0
+not centred,12.822,1.980,0
+not centred,1.254,0.456,0
+not centred,1.976,1.054,0
+not centred,5.675,-1.675,0
+not centred,9.249,0.532,0
+not centred,10.063,1.405,0
+not centred,10.304,1.805,0
+not centred,12.371,0.359,0
+not centred,12.877,1.247,0
+not centred,6.005,-1.400,0
+not centred,11.086,2.234,0
+not centred,2.313,1.213,0
+not centred,3.882,-0.281,0
+not centred,8.255,-3.930,0
+not centred,4.749,0.341,0
+not centred,10.793,1.112,0
+not centred,7.457,0.749,0
+not centred,10.240,0.808,0
+not centred,10.971,1.159,0
+not centred,-0.703,0.717,0
+not centred,4.214,2.010,0
+not centred,-2.597,2.376,0
+not centred,3.408,-1.281,0
+not centred,1.031,2.324,0
+not centred,6.597,1.184,0
+not centred,5.245,-1.593,0
+not centred,5.207,0.900,0
+not centred,12.586,2.176,0
+not centred,3.182,2.750,0
+not centred,4.581,1.475,0
+not centred,9.940,1.319,0
+not centred,1.180,1.003,0
+not centred,-1.383,0.509,0
+not centred,6.398,0.513,0
+not centred,7.886,-0.771,0
+not centred,9.730,1.428,0
+not centred,8.841,1.021,0
+not centred,2.807,-1.006,0
+not centred,2.263,1.851,0
+not centred,14.684,1.253,0
+not centred,14.226,1.462,0
+not centred,7.565,0.989,0
+not centred,2.190,-0.366,0
+not centred,7.554,1.598,0
+not centred,21.240,2.096,0
+not centred,6.462,-0.936,0
+not centred,4.716,1.190,0
+not centred,2.450,0.796,0
+not centred,-2.623,1.185,0
+not centred,0.815,2.297,0
+not centred,-2.806,0.808,0
+not centred,5.814,0.516,0
+not centred,1.289,1.783,0
+not centred,-0.257,0.415,0
+not centred,-0.874,0.694,0
+not centred,5.406,0.094,0
+not centred,-0.410,1.527,0
+not centred,8.966,1.361,0
+not centred,5.377,-0.927,0
+not centred,5.082,0.787,0
+not centred,5.680,0.849,0
+not centred,6.809,2.021,0
+not centred,3.813,0.951,0
+not centred,7.097,0.786,0
+not centred,11.178,1.563,0
+not centred,1.549,1.281,0
+not centred,10.944,1.872,0
+not centred,-1.987,0.731,0
+not centred,-1.172,1.219,0
+not centred,4.889,0.705,0
+not centred,5.439,-0.561,0
+not centred,8.097,-1.741,0
+not centred,4.997,-1.303,0
+not centred,27.540,2.510,0
+not centred,3.709,1.876,0
+not centred,8.951,1.722,0
+not centred,5.593,1.364,0
+not centred,3.877,-2.386,0
+not centred,9.164,1.860,1
+not centred,1.031,2.324,1
+not centred,3.597,0.868,1

@@ -1,0 +1,19 @@
+First stage: 100 books for every reader
+  70 to 80%  NDCG 0.1024   hits 0.66   books shown  1,017   among the 100: 25.5% of the liked books
+  80 to 90%  NDCG 0.1241   hits 0.76   books shown  1,062   among the 100: 26.0% of the liked books
+  90 to 100% NDCG 0.1235   hits 0.89   books shown  1,190   among the 100: 23.5% of the liked books
+
+Second stage. Trees chosen on the period after the first training period,
+then learned from 80 to 90%, tested on 90 to 100%
+  Gradient of swaps, from scratch    57 trees   NDCG 0.1417   hits 1.00   books shown  1,941
+  XGBoost, rank:ndcg                118 trees   NDCG 0.1451   hits 1.01   books shown  2,066
+  Chance of a like, logistic         99 trees   NDCG 0.1428   hits 1.01   books shown  1,835
+
+What the ranker needs (gradient of swaps, the same number of trees)
+  only the first stage                       NDCG 0.1235   hits 0.89   books shown  1,193
+  no author, no series                       NDCG 0.1233   hits 0.87   books shown  1,199
+
+What a wrong test promises
+  other readers, same weeks: 0.1257 -> 0.1592 (+27%)
+  the weeks after:           0.1235 -> 0.1415 (+15%)
+  books counted up to the end of the test: promised 0.1603, real 0.1325

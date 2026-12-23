@@ -1,0 +1,4 @@
+digits: cost 1165160.378841 after 16 rounds
+penguins: mixture log-likelihood -1119.8363, sizes [67, 119, 147]
+moons: DBSCAN 2 clusters and 1 noise points, HDBSCAN 2 and 13
+points of timings.py: blobs.f64 and plane_*.f64

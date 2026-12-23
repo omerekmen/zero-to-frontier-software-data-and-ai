@@ -1,0 +1,115 @@
+== timings: 4 runs (run1, run2, run3, run4)
+PCA to 50 components of 70,000 x 784
+time pca covariance_eigh  0.49..0.65 s   variance kept 0.86254
+time pca randomized       1.90..2.48 s   variance kept 0.86253
+time pca arpack           4.50..5.62 s   variance kept 0.86257
+time pca full             4.82..6.15 s   variance kept 0.86257
+time pca in batches       13.34..15.70 s   variance kept 0.86219
+
+PCA to 50 components of 2,000 x 20,000, rank 50 and noise
+time wide randomized      1.11..1.33 s   variance kept 0.98095
+time wide arpack          2.69..3.15 s   variance kept 0.98095
+time wide full            13.80..15.03 s   variance kept 0.98095
+
+Maps, from 50 principal components
+time map t-SNE, scikit-learn    1000   2.21..3.30 s
+time map t-SNE, openTSNE        1000   1.98..2.52 s
+time map UMAP, 0.5              1000   1.03..1.38 s
+time map UMAP, 0.6              1000   0.66..0.81 s
+time map PaCMAP                 1000   0.27..0.38 s
+time map t-SNE, scikit-learn    3000   8.64..12.63 s
+time map t-SNE, openTSNE        3000   7.04..9.22 s
+time map UMAP, 0.5              3000   3.23..3.43 s
+time map UMAP, 0.6              3000   1.08..1.34 s
+time map PaCMAP                 3000   0.76..1.14 s
+time map t-SNE, scikit-learn   10000   49.59..52.85 s
+time map t-SNE, openTSNE       10000   53.08..66.24 s
+time map UMAP, 0.5             10000   8.21..9.39 s
+time map UMAP, 0.6             10000   1.59..1.74 s
+time map PaCMAP                10000   3.39..3.86 s
+time map t-SNE, openTSNE       30000   91.34..98.96 s
+time map UMAP, 0.5             30000   12.16..13.52 s
+time map UMAP, 0.6             30000   1.85..2.25 s
+time map PaCMAP                30000   8.88..11.14 s
+time map t-SNE, openTSNE       70000   123.57..153.88 s
+time map UMAP, 0.5             70000   33.44..41.14 s
+time map UMAP, 0.6             70000   4.07..6.03 s
+time map PaCMAP                70000   20.64..34.28 s
+
+A place for 10,000 pictures on the maps of 70,000
+time new PCA, 784 to 50   0.016..0.020 s
+time new UMAP, 0.6        0.36..0.51 s
+time new UMAP, 0.5        1.16..1.44 s
+time new t-SNE, openTSNE  2.71..3.83 s
+
+== before_a_model: 4 runs (run1, run2, run3, run4)
+components for 50, 80, 90, 95 and 99% of the variance: [3, 24, 84, 187, 459]
+
+1. Fitted on 50,000 pictures, checked on 10,000 others: share right
+   components   variance   5 neighbours   seconds   logistic   seconds to fit
+            2      46.8%         0.5092      0.46..0.72     0.5133        1.3..2.0
+            5      61.6%         0.7382      0.44..0.71     0.7044        1.8..2.7
+           10      72.0%         0.8129      0.50..0.77     0.7651        2.3..3.3
+           20      78.5%         0.8458      0.68..0.87     0.8072        2.4..3.2
+           50      86.3%         0.8564      0.97..1.19     0.8342        3.0..4.1
+          100      91.2%         0.8606      1.40..1.70     0.8485        4.7..5.4
+          200      95.4%         0.8618      2.08..3.20     0.8556        5.2..7.9
+          784     100.0%         0.8520     7.47..10.63     0.8556       16.9..22.8
+
+2. The best number of components, 200, on the 10,000 test pictures
+   200 components           0.8622
+   all 784 pixels           0.8554
+
+3. Nine numbers per picture, 5 neighbours, the same test
+   principal components     0.8004
+   discriminant directions  0.8221
+
+4. Classes that differ in the direction with the least variance
+   PCA, 19 of 20 (99.7% of the variance)      0.534
+   one discriminant direction                 0.994
+
+== reduce-rs: 4 runs (run1, run2, run3, run4)
+the digits, 10 components: variance kept 73.8%
+largest gap to scikit-learn's scores 1.1e-10
+three signals: 7 rounds, largest gap to scikit-learn's sources 1.0e-8
+
+t-SNE of the digits, 1,000 steps: divergence, neighbours kept
+time digits, theta 0   9.35..10.18 s   0.7382   0.585
+time digits, theta 0.5   1.89..1.94 s   0.7644   0.585
+
+70,000 pictures of clothes, 784 features, 50 components
+time PCA, 1 threads   5.49..7.55 s   variance kept 0.86257
+time PCA, 2 threads   3.81..5.52 s   variance kept 0.86257
+
+t-SNE from these components, two threads: seconds for the neighbours and for 1,000
+steps, divergence, neighbours kept
+time t-SNE   1000   0.05..0.07 s   0.85..1.06 s   0.697   0.599
+time t-SNE   3000   0.19..0.26 s   3.28..3.44 s   1.036   0.527
+time t-SNE  10000   1.36..1.60 s   15.00..16.03 s   1.489   0.476
+time t-SNE  30000   8.81..10.47 s   61.55..66.80 s   2.017   0.430
+time t-SNE  70000   40.42..54.16 s   188.53..200.27 s   2.494   0.391
+
+== reduce-ext: 4 runs (run1, run2, run3, run4)
+1. linfa-reduction: PCA of the digits, 10 components
+   largest relative gap between the variances 1.1e-13
+2. linfa-ica: correlation with scikit-learn's sources, by the seed
+   seed 0: 1.0000  1.0000  1.0000
+   seed 1: 1.0000  1.0000  1.0000
+   seed 2: 1.0000  1.0000  1.0000
+3. Maps, perplexity 30, 1,000 steps: neighbours kept, seconds
+time digits     1797 linfa-tsne               0.582..0.589   6.47..7.22 s
+time digits     1797 bhtsne, Barnes-Hut       0.536..0.539   1.16..1.49 s
+time digits     1797 bhtsne, FFT              0.537..0.542   1.58..2.15 s
+time digits     1797 manifolds-rs, t-SNE bh   0.589   1.65..2.06 s
+time digits     1797 manifolds-rs, t-SNE fft  0.586   2.89..3.52 s
+time digits     1797 manifolds-rs, UMAP       0.387   0.15..0.22 s
+time clothes   10000 linfa-tsne               0.458..0.463   43.53..49.30 s
+time clothes   10000 bhtsne, Barnes-Hut       0.319..0.325   8.59..10.05 s
+time clothes   10000 bhtsne, FFT              0.322..0.324   5.52..6.51 s
+time clothes   10000 manifolds-rs, t-SNE bh   0.475   14.17..15.59 s
+time clothes   10000 manifolds-rs, t-SNE fft  0.472   7.62..8.55 s
+time clothes   10000 manifolds-rs, UMAP       0.264   0.74..0.79 s
+time clothes   70000 bhtsne, FFT              0.148..0.152   69.90..81.55 s
+time clothes   70000 manifolds-rs, t-SNE fft  0.372   29.90..37.91 s
+time clothes   70000 manifolds-rs, UMAP       0.120   3.33..4.19 s
+

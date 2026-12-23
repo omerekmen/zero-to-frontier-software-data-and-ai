@@ -1,0 +1,22 @@
+Breast cancer: 569 tumours, 30 features, 0.627 benign
+
+1. Choosing k, the weighting and the distance inside cross-validation
+   best on all data: k = 9, uniform, p = 2; its inner CV accuracy 0.9701
+   nested CV accuracy (search repeated inside each outer fold): 0.9701
+   64 settings searched
+   fixed k =  1: outer CV accuracy 0.9508
+   fixed k =  5: outer CV accuracy 0.9614
+   fixed k = 15: outer CV accuracy 0.9561
+   fixed k = 31: outer CV accuracy 0.9543
+
+2. Naive Bayes probabilities: 50 random 70/30 splits, mean over splits
+   model                    accuracy  log loss   Brier     ECE   share p<0.001 or >0.999
+   GaussianNB                 0.9380    0.6289  0.0574  0.0605     0.932
+   GaussianNB + sigmoid       0.9374    0.1583  0.0437  0.0514     0.000
+   GaussianNB + isotonic      0.9371    0.2615  0.0448  0.0396     0.515
+   logistic (a = 1)           0.9763    0.0790  0.0203  0.0286     0.510
+   15-NN                      0.9592    0.1927  0.0330  0.0406     0.678
+
+3. Why naive Bayes is overconfident: correlated features count twice
+   |correlation| between feature pairs: median 0.35, 21 of 435 pairs above 0.9
+   most correlated pair: mean radius and mean perimeter, r = 0.9979

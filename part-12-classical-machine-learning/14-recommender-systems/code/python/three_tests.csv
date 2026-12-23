@@ -1,0 +1,19 @@
+test,model,ndcg
+at random,Highest predicted stars,0.0226
+at random,Bestsellers of all time,0.0572
+at random,Bestsellers of the last 1%,0.0054
+at random,Matrix factorization,0.2042
+at random,Neighbours,0.2314
+at random,Item regression,0.3346
+the last of each reader,Highest predicted stars,0.0095
+the last of each reader,Bestsellers of all time,0.0227
+the last of each reader,Bestsellers of the last 1%,0.0282
+the last of each reader,Matrix factorization,0.0382
+the last of each reader,Neighbours,0.0484
+the last of each reader,Item regression,0.0515
+all after one moment,Highest predicted stars,0.0102
+all after one moment,Bestsellers of all time,0.0296
+all after one moment,Bestsellers of the last 1%,0.0611
+all after one moment,Matrix factorization,0.0469
+all after one moment,Neighbours,0.0461
+all after one moment,Item regression,0.0504
