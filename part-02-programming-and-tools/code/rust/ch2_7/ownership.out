@@ -1,0 +1,7 @@
+1. b = Lisbon
+2. x = 5, y = 5
+3. b = Lisbon, c = Lisbon, different buffers: true
+4. total length 11
+   after shout: ["Madrid!", "Porto"]
+5. first three letters of Porto: Por
+6. consumed 2 names; `cities` can no longer be used

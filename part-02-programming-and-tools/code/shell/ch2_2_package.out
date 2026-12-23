@@ -1,0 +1,47 @@
+$ find . -type f | sort
+./README.md
+./pyproject.toml
+./src/tinyfit/__init__.py
+./src/tinyfit/cli.py
+./src/tinyfit/fit.py
+./src/tinyfit/py.typed
+./tests/test_fit.py
+
+$ uv build --quiet && ls dist
+tinyfit-0.1.0-py3-none-any.whl
+tinyfit-0.1.0.tar.gz
+
+$ python3 -m zipfile -l dist/tinyfit-0.1.0-py3-none-any.whl
+File Name                                             Modified             Size
+tinyfit/                                       1980-01-01 00:00:00            0
+tinyfit/__init__.py                            1980-01-01 00:00:00          122
+tinyfit/cli.py                                 1980-01-01 00:00:00          781
+tinyfit/fit.py                                 1980-01-01 00:00:00          772
+tinyfit/py.typed                               1980-01-01 00:00:00            0
+tinyfit-0.1.0.dist-info/                       1980-01-01 00:00:00            0
+tinyfit-0.1.0.dist-info/WHEEL                  1980-01-01 00:00:00           81
+tinyfit-0.1.0.dist-info/entry_points.txt       1980-01-01 00:00:00           46
+tinyfit-0.1.0.dist-info/METADATA               1980-01-01 00:00:00          301
+tinyfit-0.1.0.dist-info/RECORD                 1980-01-01 00:00:00          585
+
+$ uv build --quiet --wheel --out-dir dist2 && sha256sum dist/*.whl dist2/*.whl | cut -c1-16
+6581e07afb9f02cb
+6581e07afb9f02cb
+
+$ uv run --quiet --group dev pytest -q
+...                                                                      [100%]
+3 passed in 0.01s
+
+$ uv venv --quiet fresh && VIRTUAL_ENV=fresh uv pip install --quiet tinyfit/dist/tinyfit-0.1.0-py3-none-any.whl
+
+$ fresh/bin/tinyfit 0,32 100,212 37,98.6
+y = 1.8000 * x + 32.0000
+
+$ fresh/bin/python -c "import tinyfit; print(tinyfit.__version__, tinyfit.fit_line([0, 1], [1, 3]))"
+0.1.0 (2.0, 1.0)
+
+$ fresh/bin/tinyfit 5,1 || echo "exit code $?"
+usage: tinyfit [-h] [--version] points [points ...]
+tinyfit: error: need at least two points to fit a line
+exit code 2
+

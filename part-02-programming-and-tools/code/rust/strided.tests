@@ -1,0 +1,6 @@
+test tests::contiguous_copy_of_transpose ... ok
+test tests::both_orders_give_the_same_sum ... ok
+test tests::strides_match_numpy ... ok
+test tests::transpose_reads_the_same_memory ... ok
+test tests::out_of_bounds_panics - should panic ... ok
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s

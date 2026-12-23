@@ -1,0 +1,16 @@
+[build-system]
+requires = ["maturin>=1.16,<2"]
+build-backend = "maturin"
+
+[project]
+name = "ridekit"
+version = "0.1.0"
+description = "Chapter 2.10: ride-data functions written in Rust, called from Python"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2"]
+
+[tool.maturin]
+# The Python part of the package lives in python/ridekit; the compiled module becomes
+# ridekit._ridekit inside it.
+python-source = "python"
+module-name = "ridekit._ridekit"

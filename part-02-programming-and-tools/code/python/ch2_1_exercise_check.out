@@ -1,0 +1,12 @@
+Limit: largest rate 0.00193, curvature ratio 917
+1. [1, 2] [1, 2, 3]
+2. 2
+3. [5, 10, 15, 20]
+4. rate 0.0019:  after 10000 steps: loss 1.33e-16, w = 1.8000, b = 32.0000
+4. rate 0.00195: diverged at step 585
+5. unsupported operand type(s) for +: 'int' and 'str'
+6. inputs / 10: largest rate 0.177, curvature ratio 10.9
+6. raw inputs, rate 0.001: loss below 1e-06 at step 8936: w = 1.8000, b = 31.9987
+6. inputs / 10, rate 0.1:  loss below 1e-06 at step 90: w = 18.0004, b = 31.9987
+7. ZeroDivisionError division by zero
+IQ. [1, 2] [1, 2] True

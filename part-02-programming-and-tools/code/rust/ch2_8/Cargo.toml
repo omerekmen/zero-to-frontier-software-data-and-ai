@@ -1,0 +1,19 @@
+[package]
+name = "ch2_8"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+nalgebra = "0.35.0"
+ndarray = { version = "0.17.2", features = ["rayon", "matrixmultiply-threading"] }
+rayon = "1.12.0"
+
+[dev-dependencies]
+criterion = "0.8.2"
+
+[[bench]]
+name = "dot"
+harness = false
+
+[profile.release]
+debug = 1 # line tables, so profilers and objdump can name the source lines

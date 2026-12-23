@@ -1,0 +1,8 @@
+1. axis from 0.0: Madrid bar  1.25x Seville's, lie factor   1.0
+1. axis from 5.0: Madrid bar  3.10x Seville's, lie factor   8.5
+1. axis from 5.5: Madrid bar  9.29x Seville's, lie factor  33.4
+2. viridis: L* from  14.9 to  90.9, peak  90.9, direction changes 0
+2. jet    : L* from  12.9 to  25.4, peak  95.9, direction changes 5
+2. gray   : L* from   0.0 to 100.0, peak 100.0, direction changes 0
+3. okabe_ito has 8 colours; first three: ['#000000', '#e69f00', '#56b4e9']
+4. saved figures/ch2_5_honest.png and ch2_5_lightness.csv

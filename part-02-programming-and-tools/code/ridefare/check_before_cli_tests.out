@@ -1,0 +1,27 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+13 files already formatted
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+All checks passed!
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+Success: no issues found in 13 source files
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+......................                                                   [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.15.2-final-0 ________________
+
+Name                       Stmts   Miss  Cover   Missing
+--------------------------------------------------------
+src/ridefare/__init__.py       1      0   100%
+src/ridefare/cli.py           41     41     0%   3-49
+src/ridefare/config.py        15      3    80%   27-29
+src/ridefare/data.py          22      0   100%
+src/ridefare/features.py      11      0   100%
+src/ridefare/model.py         35      0   100%
+src/ridefare/train.py         45      2    96%   33-34
+--------------------------------------------------------
+TOTAL                        170     46    73%
+22 passed in 4.63s
+
+real	0m25.262s
+user	0m7.152s
+sys	0m1.118s

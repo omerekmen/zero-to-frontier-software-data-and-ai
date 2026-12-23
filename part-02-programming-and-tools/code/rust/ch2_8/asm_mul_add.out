@@ -1,0 +1,9 @@
+== default build: dot_fma calls through a register; the binary's fmaf symbols:
+indirect calls in dot_fma: 16
+00000000000973d0 <fmaf>:
+00000000000973f0 <compiler_builtins::math::libm_math::arch::x86::fma::fmaf_fallback>:
+00000000000974b0 <compiler_builtins::math::libm_math::arch::x86::fma::fmaf_with_fma>:
+00000000000974c0 <compiler_builtins::math::libm_math::arch::x86::fma::fmaf_with_fma4>:
+00000000000974d0 <compiler_builtins::math::libm_math::arch::x86::fma::fmaf::initializer>:
+== native build: vfmadd instructions in dot_fma:
+9

@@ -1,0 +1,13 @@
+compiled for: native
+kernel             n = 2^12 (in L1)           2^16 (in L2)          2^26 (512 MB)
+naive             2127 ns    3.9 GF/s     34171 ns    3.8 GF/s  70719666 ns    1.9 GF/s
+lanes::<8>         254 ns   32.3 GF/s      4296 ns   30.5 GF/s  29479515 ns    4.6 GF/s
+lanes::<32>        160 ns   51.3 GF/s      3095 ns   42.4 GF/s  32512866 ns    4.1 GF/s
+ndarray dot        242 ns   33.9 GF/s      4271 ns   30.7 GF/s  30053300 ns    4.5 GF/s
+avx2 + fma         130 ns   63.2 GF/s      3351 ns   39.1 GF/s  28694482 ns    4.7 GF/s
+avx-512             89 ns   91.7 GF/s      3117 ns   42.1 GF/s  31944752 ns    4.2 GF/s
+results at 2^16: exact 183.9826, kernels 183.9835 183.9826 183.9826 183.9826 183.9826 183.9826
+alignment at 2^16, ns per dot:   0 B     4 B    16 B    32 B
+  lanes::<32>                      3079    5136    5135    5133
+  avx2 + fma                       3342    4782    4781    3338
+  avx-512                          3095    4901    4900    4896

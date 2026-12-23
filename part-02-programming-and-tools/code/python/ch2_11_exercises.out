@@ -1,0 +1,11 @@
+1. rides over 20 km: 473 (0.05%); longest 45.72 km
+   their mean fare per km, 1.120 euros, is close to the tariff's prices per km
+2. a model with NaN coefficients is written as NaN and loads unequal: True
+3. test RMSE over seeds 0-9: min 0.498682, max 0.500610, spread 0.001928
+4. validation problems: []; test RMSE 0.49961 -> 0.499613
+   change in price per km against the previous model: {'Lisbon': 0.0, 'Porto': -0.0, 'Madrid': 0.11, 'Seville': 0.0, 'Valencia': 0.0}
+5. run ids d5287381a631 and 3c6d46d7b755; metrics equal: True
+   config entries that differ: ['out_dir']
+6. outside a repository: 'not a git repository'
+   with git missing from PATH: 'no git'
+   in the project: 'e9c28f9'; git status clean: True

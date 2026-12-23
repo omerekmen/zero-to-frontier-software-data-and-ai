@@ -1,0 +1,20 @@
+Learning rate 0.001
+   step      0: loss           4426   w =   0.00000   b =   0.00000
+   step      1: loss        578.413   w =   2.82000   b =   0.11800
+   step     10: loss        562.365   w =   2.71733   b =   0.43755
+   step    100: loss        458.969   w =   2.62872   b =   3.48633
+   step   1000: loss         60.177   w =   2.10008   b =  21.67531
+   step   2000: loss        6.29564   w =   1.89706   b =  28.66050
+   step   5000: loss     0.00720885   w =   1.80328   b =  31.88700
+   step  10000: loss    9.03461e-08   w =   1.80001   b =  31.99960
+   learned rule: F = 1.8000 * C + 31.9996
+   37 C is 98.60 F (the exact answer is 98.60)
+Learning rate 0.002
+   step      0: loss           4426   w =   0.00000   b =   0.00000
+   step      1: loss         4968.3   w =   5.64000   b =   0.23600
+   step      2: loss        5587.71   w =  -0.39016   b =   0.13266
+   step      3: loss        6295.15   w =   6.04821   b =   0.39153
+   step     10: loss        15014.6   w =  -2.57968   b =   0.63854
+   step     50: loss    2.88028e+06   w = -71.96655   b =   1.32011
+   step    100: loss    2.15368e+09   w = -2037.40504   b = -52.75596
+   step    147: loss    1.08285e+12   too large, stopping

@@ -1,0 +1,5 @@
+1. np.sum, float32:  1000000.1250  error 1.10e-01
+   math.fsum:        1000000.0149  error 0.00e+00
+2. shift 0e+00: np.var 4.977475
+2. shift 1e+06: np.var 4.977475
+2. shift 1e+09: np.var 4.977475

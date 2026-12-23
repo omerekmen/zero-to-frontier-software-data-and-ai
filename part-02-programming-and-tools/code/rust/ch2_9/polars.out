@@ -1,0 +1,27 @@
+0. allocator: system
+1. optimized plan:
+SORT BY [col("city")]
+  AGGREGATE[maintain_order: false]
+    [len().alias("rides"), col("fare_eur").mean().alias("mean_fare")] BY [col("city")]
+    FROM
+    simple π 2/2 ["city", "fare_eur"]
+      Csv SCAN [../../python/data/rides.csv]
+      PROJECT 5/8 COLUMNS
+      SELECTION: ((col("distance_km") > 5.0) & (col("payment") == "card")) & (col("start").dt.month() == 3)
+      ESTIMATED ROWS: 1109058
+2. result:
+shape: (5, 3)
+┌──────────┬───────┬───────────┐
+│ city     ┆ rides ┆ mean_fare │
+│ ---      ┆ ---   ┆ ---       │
+│ str      ┆ u32   ┆ f64       │
+╞══════════╪═══════╪═══════════╡
+│ Lisbon   ┆ 12849 ┆ 10.035811 │
+│ Madrid   ┆ 14978 ┆ 11.341931 │
+│ Porto    ┆ 6334  ┆ 9.438151  │
+│ Seville  ┆ 4274  ┆ 8.985323  │
+│ Valencia ┆ 4315  ┆ 9.666549  │
+└──────────┴───────┴───────────┘
+3. best of 5: lazy 886 ms, lazy with the date format 189 ms,
+   read everything then query 965 ms, by hand 146 ms
+   by hand, Madrid: 14978 rides, mean fare 11.34

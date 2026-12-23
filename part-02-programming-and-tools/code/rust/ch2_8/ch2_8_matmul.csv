@@ -1,0 +1,335 @@
+ijk,64,3.211
+ikj,64,11.157
+tiled 64,64,9.937
+ndarray,64,63.341
+nalgebra,64,62.866
+ijk,128,2.023
+ikj,128,9.522
+tiled 64,128,8.962
+ndarray,128,55.295
+nalgebra,128,57.862
+ijk,256,2.071
+ikj,256,9.482
+tiled 64,256,8.697
+ndarray,256,67.282
+nalgebra,256,72.160
+ijk,512,0.860
+ikj,512,7.910
+tiled 64,512,8.144
+ndarray,512,68.342
+nalgebra,512,65.751
+ijk,1024,0.532
+ikj,1024,6.552
+tiled 64,1024,7.736
+ndarray,1024,63.143
+nalgebra,1024,68.312
+ndarray (2 threads),64,56.774
+nalgebra (2 threads),64,55.361
+ndarray (2 threads),128,58.237
+nalgebra (2 threads),128,76.198
+ndarray (2 threads),256,108.606
+nalgebra (2 threads),256,113.234
+ndarray (2 threads),512,115.180
+nalgebra (2 threads),512,116.902
+ndarray (2 threads),1024,112.042
+nalgebra (2 threads),1024,120.378
+ijk,64,3.410
+ikj,64,12.559
+tiled 64,64,11.957
+ndarray,64,64.553
+nalgebra,64,64.848
+ijk,128,2.510
+ikj,128,9.279
+tiled 64,128,10.623
+ndarray,128,69.612
+nalgebra,128,77.325
+ijk,256,2.458
+ikj,256,9.729
+tiled 64,256,7.966
+ndarray,256,51.884
+nalgebra,256,51.838
+ijk,512,0.626
+ikj,512,6.162
+tiled 64,512,8.639
+ndarray,512,65.857
+nalgebra,512,63.210
+ijk,1024,0.240
+ikj,1024,5.499
+tiled 64,1024,8.918
+ndarray,1024,44.826
+nalgebra,1024,46.372
+ndarray (2 threads),64,48.080
+nalgebra (2 threads),64,47.112
+ndarray (2 threads),128,50.545
+nalgebra (2 threads),128,49.387
+ndarray (2 threads),256,70.565
+nalgebra (2 threads),256,75.018
+ndarray (2 threads),512,80.170
+nalgebra (2 threads),512,89.354
+ndarray (2 threads),1024,77.102
+nalgebra (2 threads),1024,93.258
+ijk,64,2.578
+ikj,64,14.530
+tiled 64,64,13.613
+ndarray,64,47.434
+nalgebra,64,48.870
+ijk,128,2.077
+ikj,128,13.145
+tiled 64,128,11.292
+ndarray,128,64.560
+nalgebra,128,64.627
+ijk,256,2.523
+ikj,256,10.479
+tiled 64,256,9.671
+ndarray,256,50.198
+nalgebra,256,50.446
+ijk,512,0.546
+ikj,512,7.504
+tiled 64,512,9.430
+ndarray,512,51.550
+nalgebra,512,61.533
+ijk,1024,0.246
+ikj,1024,6.263
+tiled 64,1024,9.148
+ndarray,1024,57.971
+nalgebra,1024,63.087
+ijk,64,3.359
+ikj,64,12.033
+tiled 64,64,11.706
+ndarray,64,61.000
+nalgebra,64,58.938
+ijk,128,2.431
+ikj,128,9.913
+tiled 64,128,9.862
+ndarray,128,63.845
+nalgebra,128,64.859
+ijk,256,2.623
+ikj,256,10.472
+tiled 64,256,9.587
+ndarray,256,66.618
+nalgebra,256,65.013
+ijk,512,1.105
+ikj,512,8.288
+tiled 64,512,9.054
+ndarray,512,56.537
+nalgebra,512,58.673
+ijk,1024,0.397
+ikj,1024,5.627
+tiled 64,1024,8.306
+ndarray,1024,56.988
+nalgebra,1024,58.519
+ndarray (2 threads),64,60.332
+nalgebra (2 threads),64,61.061
+ndarray (2 threads),128,58.006
+nalgebra (2 threads),128,57.070
+ndarray (2 threads),256,87.316
+nalgebra (2 threads),256,89.142
+ndarray (2 threads),512,84.461
+nalgebra (2 threads),512,83.785
+ndarray (2 threads),1024,79.127
+nalgebra (2 threads),1024,88.026
+ijk,64,3.108
+ikj,64,18.024
+tiled 64,64,16.912
+ndarray,64,60.957
+nalgebra,64,58.019
+ijk,128,2.473
+ikj,128,12.979
+tiled 64,128,12.160
+ndarray,128,66.455
+nalgebra,128,67.186
+ijk,256,2.734
+ikj,256,12.197
+tiled 64,256,11.687
+ndarray,256,61.286
+nalgebra,256,59.016
+ijk,512,0.901
+ikj,512,10.307
+tiled 64,512,11.269
+ndarray,512,62.555
+nalgebra,512,62.344
+ijk,1024,0.267
+ikj,1024,7.057
+tiled 64,1024,10.048
+ndarray,1024,58.695
+nalgebra,1024,59.981
+ijk,64,3.375
+ikj,64,12.353
+tiled 64,64,12.040
+ndarray,64,60.937
+nalgebra,64,61.379
+ijk,128,2.457
+ikj,128,9.866
+tiled 64,128,9.593
+ndarray,128,65.064
+nalgebra,128,67.411
+ijk,256,2.639
+ikj,256,10.651
+tiled 64,256,9.402
+ndarray,256,65.324
+nalgebra,256,66.305
+ijk,512,0.672
+ikj,512,7.474
+tiled 64,512,8.969
+ndarray,512,63.120
+nalgebra,512,63.560
+ijk,1024,0.268
+ikj,1024,7.230
+tiled 64,1024,8.139
+ndarray,1024,50.200
+nalgebra,1024,52.756
+ndarray (2 threads),64,59.678
+nalgebra (2 threads),64,58.301
+ndarray (2 threads),128,49.664
+nalgebra (2 threads),128,50.254
+ndarray (2 threads),256,76.714
+nalgebra (2 threads),256,77.859
+ndarray (2 threads),512,75.312
+nalgebra (2 threads),512,60.848
+ndarray (2 threads),1024,79.082
+nalgebra (2 threads),1024,86.023
+ijk,64,2.165
+ikj,64,16.149
+tiled 64,64,11.436
+ndarray,64,47.083
+nalgebra,64,60.825
+ijk,128,2.469
+ikj,128,13.009
+tiled 64,128,12.108
+ndarray,128,65.155
+nalgebra,128,67.896
+ijk,256,2.761
+ikj,256,12.588
+tiled 64,256,11.861
+ndarray,256,66.197
+nalgebra,256,66.100
+ijk,512,0.895
+ikj,512,7.244
+tiled 64,512,11.102
+ndarray,512,54.598
+nalgebra,512,55.295
+ijk,1024,0.364
+ikj,1024,7.519
+tiled 64,1024,10.256
+ndarray,1024,56.751
+nalgebra,1024,61.446
+ijk,64,3.354
+ikj,64,12.352
+tiled 64,64,11.898
+ndarray,64,58.239
+nalgebra,64,61.173
+ijk,128,2.484
+ikj,128,9.778
+tiled 64,128,9.385
+ndarray,128,65.172
+nalgebra,128,67.121
+ijk,256,2.669
+ikj,256,10.596
+tiled 64,256,9.444
+ndarray,256,65.933
+nalgebra,256,66.623
+ijk,512,1.021
+ikj,512,8.468
+tiled 64,512,9.094
+ndarray,512,63.463
+nalgebra,512,63.210
+ijk,1024,0.335
+ikj,1024,7.206
+tiled 64,1024,8.542
+ndarray,1024,58.246
+nalgebra,1024,61.562
+ndarray (2 threads),64,58.476
+nalgebra (2 threads),64,61.328
+ndarray (2 threads),128,64.017
+nalgebra (2 threads),128,62.843
+ndarray (2 threads),256,82.891
+nalgebra (2 threads),256,84.831
+ndarray (2 threads),512,84.684
+nalgebra (2 threads),512,96.352
+ndarray (2 threads),1024,91.942
+nalgebra (2 threads),1024,101.249
+ijk,64,3.109
+ikj,64,17.884
+tiled 64,64,16.090
+ndarray,64,57.582
+nalgebra,64,59.129
+ijk,128,2.470
+ikj,128,13.025
+tiled 64,128,12.143
+ndarray,128,64.802
+nalgebra,128,66.775
+ijk,256,2.707
+ikj,256,12.253
+tiled 64,256,10.742
+ndarray,256,66.461
+nalgebra,256,66.980
+ijk,512,0.940
+ikj,512,9.884
+tiled 64,512,10.473
+ndarray,512,62.967
+nalgebra,512,62.661
+ijk,1024,0.208
+ikj,1024,6.808
+tiled 64,1024,9.396
+ndarray,1024,59.687
+nalgebra,1024,61.805
+ijk,64,3.361
+ikj,64,12.319
+tiled 64,64,11.791
+ndarray,64,61.013
+nalgebra,64,61.191
+ijk,128,2.505
+ikj,128,9.820
+tiled 64,128,9.905
+ndarray,128,65.422
+nalgebra,128,67.729
+ijk,256,2.670
+ikj,256,10.515
+tiled 64,256,9.365
+ndarray,256,65.040
+nalgebra,256,68.266
+ijk,512,1.080
+ikj,512,8.737
+tiled 64,512,9.236
+ndarray,512,63.813
+nalgebra,512,64.335
+ijk,1024,0.248
+ikj,1024,4.273
+tiled 64,1024,8.191
+ndarray,1024,51.784
+nalgebra,1024,53.538
+ndarray (2 threads),64,60.851
+nalgebra (2 threads),64,61.266
+ndarray (2 threads),128,51.555
+nalgebra (2 threads),128,52.074
+ndarray (2 threads),256,73.963
+nalgebra (2 threads),256,79.192
+ndarray (2 threads),512,89.490
+nalgebra (2 threads),512,97.538
+ndarray (2 threads),1024,97.196
+nalgebra (2 threads),1024,109.933
+ijk,64,3.131
+ikj,64,18.021
+tiled 64,64,16.936
+ndarray,64,61.667
+nalgebra,64,60.925
+ijk,128,2.485
+ikj,128,13.012
+tiled 64,128,12.113
+ndarray,128,66.081
+nalgebra,128,66.127
+ijk,256,2.798
+ikj,256,12.574
+tiled 64,256,11.881
+ndarray,256,67.928
+nalgebra,256,67.787
+ijk,512,1.043
+ikj,512,10.855
+tiled 64,512,11.357
+ndarray,512,64.798
+nalgebra,512,64.359
+ijk,1024,0.321
+ikj,1024,6.060
+tiled 64,1024,9.946
+ndarray,1024,55.536
+nalgebra,1024,57.089

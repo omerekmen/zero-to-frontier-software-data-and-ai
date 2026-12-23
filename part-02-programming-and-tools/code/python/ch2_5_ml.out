@@ -1,0 +1,9 @@
+1. best validation loss 0.605 after 30 epochs
+   after 3000 epochs: train 0.0039, validation 1.202
+2. confusion matrix [[TN FP] [FN TP]] = [[687, 338], [292, 683]]
+   accuracy 0.685, precision 0.669, recall 0.701
+   test accuracy after 3000 epochs 0.689; true weights 0.851
+3. distance only    : residual std 0.752 euros
+3. distance and city: residual std 0.500 euros
+   mean residual by city, distance-only model: {'Lisbon': -0.1, 'Madrid': 0.66, 'Porto': -0.54, 'Seville': -0.78, 'Valencia': -0.36}
+4. saved figures/ch2_5_ml.png

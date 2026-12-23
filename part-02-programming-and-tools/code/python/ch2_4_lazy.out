@@ -1,0 +1,32 @@
+1. optimized plan:
+AGGREGATE[maintain_order: false]
+  [len().alias("rides"), col("fare_eur").mean().round().alias("mean_fare")] BY [col("city")]
+  FROM
+  simple π 2/2 ["city", "fare_eur"]
+    Parquet SCAN [data/rides.parquet]
+    PROJECT 5/8 COLUMNS
+    SELECTION: ((col("distance_km") > 5.0) & (col("payment") == "card")) & (col("start").dt.month() == 3)
+    ESTIMATED ROWS: 1000000
+2. result:
+shape: (5, 3)
+┌──────────┬───────┬───────────┐
+│ city     ┆ rides ┆ mean_fare │
+│ ---      ┆ ---   ┆ ---       │
+│ str      ┆ u32   ┆ f64       │
+╞══════════╪═══════╪═══════════╡
+│ Lisbon   ┆ 12849 ┆ 10.04     │
+│ Madrid   ┆ 14978 ┆ 11.34     │
+│ Porto    ┆ 6334  ┆ 9.44      │
+│ Seville  ┆ 4274  ┆ 8.99      │
+│ Valencia ┆ 4315  ┆ 9.67      │
+└──────────┴───────┴───────────┘
+3. every approach counts the same rides: {42750}
+4. best of 5 runs, ms:
+   pandas, CSV                       190.9
+   pandas, CSV, pyarrow engine       163.2
+   pandas, Parquet                    83.3
+   pandas, Parquet, 5 columns         67.4
+   Polars eager, Parquet              29.9
+   Polars lazy, CSV, date format      54.6
+   Polars lazy, Parquet               19.6
+5. Polars CSV read, date format guessed 376 ms, given 103 ms

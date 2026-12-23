@@ -1,0 +1,6 @@
+# Settings for one training run. Every run records a copy of this, with the data's checksum.
+data = "../../python/data/rides.csv"  # relative to this file
+seed = 0
+test_fraction = 0.2
+max_test_rmse = 0.55   # the run fails if the model is worse than this on the test rows
+out_dir = "runs"

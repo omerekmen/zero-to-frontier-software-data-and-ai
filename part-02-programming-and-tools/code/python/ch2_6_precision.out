@@ -1,0 +1,13 @@
+1. default threads: 2
+   float32 matmul 2048 x 2048, 1 thread(s):    174 GFLOP/s
+   float32 matmul 2048 x 2048, 2 thread(s):    322 GFLOP/s
+2. torch.float32   bits 32, eps 1.2e-07, max 3.4e+38, matmul    296 GFLOP/s
+2. torch.bfloat16  bits 16, eps 7.8e-03, max 3.4e+38, matmul   1803 GFLOP/s
+2. torch.float16   bits 16, eps 9.8e-04, max 6.6e+04, matmul   2219 GFLOP/s
+3. torch.float32   largest matmul error, relative to the largest entry: 4.5e-07
+3. torch.bfloat16  largest matmul error, relative to the largest entry: 3.6e-03
+3. torch.float16   largest matmul error, relative to the largest entry: 4.1e-04
+   70000 in float16: inf | 1 + 1/512 in bfloat16: 1.0
+4. weights stay torch.float32; output under autocast is torch.bfloat16
+   autocast forward 11.3 ms vs float32 61.0 ms
+   relative difference of the outputs: 3.8e-03

@@ -1,0 +1,19 @@
+shape: (5, 3)
+┌──────────┬───────┬───────────┐
+│ city     ┆ rides ┆ mean_fare │
+│ ---      ┆ ---   ┆ ---       │
+│ str      ┆ u32   ┆ f64       │
+╞══════════╪═══════╪═══════════╡
+│ Lisbon   ┆ 12849 ┆ 10.035811 │
+│ Madrid   ┆ 14978 ┆ 11.341931 │
+│ Porto    ┆ 6334  ┆ 9.438151  │
+│ Seville  ┆ 4274  ┆ 8.985323  │
+│ Valencia ┆ 4315  ┆ 9.666549  │
+└──────────┴───────┴───────────┘
+best of 5, auto engine, dates guessed: 376 ms
+best of 5, auto engine, date format given: 60 ms
+best of 5, in-memory engine, dates guessed: 366 ms
+best of 5, in-memory engine, date format given: 66 ms
+best of 5, streaming engine, dates guessed: 358 ms
+best of 5, streaming engine, date format given: 59 ms
+Polars 2.2.0, 2 threads

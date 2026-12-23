@@ -1,0 +1,11 @@
+1. PNG size in pixels: (1200, 800)
+2. fewest rides: ('Seville', 99963) | most: ('Madrid', 349767)
+3. BarContainer of 5 Rectangle objects
+4. sturges: 21 bins of 8.638 minutes
+4. fd     : 1260 bins of 0.144 minutes
+   FD counts, bins 100-107: [7397, 3494, 6964, 3440, 6726, 3278, 6188, 3115]
+   0.3-minute bins aligned to the rounding, bins 30-37: [24276, 23337, 22935, 21969, 21009, 20221, 19318, 18530]
+5. data change 0.117, shown 2.176, lie factor 18.6
+6. majority class in training: 1 | test accuracy 0.4875, recall 1.000
+7. CreationDate entries: ["D:20261211000811+03'00'", "D:20261211000812+03'00'"]
+8. 106 bytes per point -> about 106 MB for 1,000,000 points

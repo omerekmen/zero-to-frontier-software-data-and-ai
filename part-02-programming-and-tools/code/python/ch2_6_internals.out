@@ -1,0 +1,8 @@
+1. x: shape (2, 3), strides (3, 1), storage 24 bytes
+   x[:, 1]: shape (2,), strides (3,), offset 1, same storage: True
+2. batch  256: 16 graph nodes, 8 saved tensors, 4.5 MiB of them activations
+2. batch 1024: 16 graph nodes, 8 saved tensors, 18.0 MiB of them activations
+   the parameters themselves: 6.0 MiB
+3. naive float32 at x=100: value inf, gradient nan
+   StableSoftplus at x=100: value 100.0, gradient 1.0
+   gradcheck against finite differences: True

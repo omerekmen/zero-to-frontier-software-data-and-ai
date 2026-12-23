@@ -1,0 +1,6 @@
+wheel: ridekit-0.1.0-cp311-abi3-manylinux_2_34_x86_64.whl
+3.11.15  fare 14.5, ema [10.0, 15.0], numpy 2.4.6
+3.12.13  fare 14.5, ema [10.0, 15.0], numpy 2.5.5
+3.13.18  fare 14.5, ema [10.0, 15.0], numpy 2.5.5
+3.14.6   fare 14.5, ema [10.0, 15.0], numpy 2.5.5
+3.14t: install refused: hint: You're using free-threaded CPython 3.14 (`cp314t`), but the wheel was built for the stable ABI (`abi3`), which requires a GIL-enabled interpreter

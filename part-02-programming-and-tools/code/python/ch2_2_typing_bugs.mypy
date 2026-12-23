@@ -1,0 +1,5 @@
+ch2_2_typing_bugs.py:8: error: Incompatible return value type (got "None", expected "float")  [return-value]
+ch2_2_typing_bugs.py:16: error: Argument "learning_rate" to "TrainConfig" has incompatible type "str"; expected "float"  [arg-type]
+ch2_2_typing_bugs.py:17: error: Argument 2 to "scale" has incompatible type "str"; expected "float"  [arg-type]
+ch2_2_typing_bugs.py:20: error: "Linear" has no attribute "predcit"; maybe "predict"?  [attr-defined]
+Found 4 errors in 1 file (checked 1 source file)

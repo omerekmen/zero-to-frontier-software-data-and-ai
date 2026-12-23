@@ -1,0 +1,14 @@
+     Running unittests src/lib.rs (target/debug/build/ch2_7/97c1b5c9c33a3623/out/ch2_7-97c1b5c9c33a3623)
+running 5 tests
+test rides::tests::missing_rating_is_none ... ok
+test rides::tests::parses_a_good_line ... ok
+test rides::tests::reports_what_went_wrong ... ok
+test stats::tests::mean_of_one_value_is_that_value ... ok
+test stats::tests::std_dev_needs_two_values ... ok
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+   Doc-tests ch2_7
+running 2 tests
+test src/stats.rs - stats::mean (line 5) ... ok
+test src/stats.rs - stats::std_dev (line 19) ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+all doctests ran in 0.32s; merged doctests compilation took 0.31s

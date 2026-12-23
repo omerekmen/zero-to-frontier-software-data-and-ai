@@ -1,0 +1,8 @@
+1. 20,000 items; item 0: x (6,) [1.1699999570846558, 0.0, 1.0, 0.0, 0.0, 0.0], y 4.139999866485596
+2. batch shapes: x (64, 6), y (64,), 313 batches per epoch
+3. seed 0: [6.37, 7.24, 6.92, 12.17] | seed 0 again: [6.37, 7.24, 6.92, 12.17] | seed 1: [4.44, 5.28, 7.14, 5.89]
+4. one epoch: per-item loader 84 ms, preloaded batch slicing 1.9 ms
+5. first epoch with a worker, forkserver start included: 2.25 s
+5. per-item work, num_workers=0: 1.12 s
+5. per-item work, num_workers=1: 1.29 s
+5. per-item work, num_workers=2: 0.67 s

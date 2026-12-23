@@ -1,0 +1,18 @@
+    Checking ch2_7 v0.1.0 (/home/claude/part2/rust/ch2_7)
+warning: the loop variable `i` is only used to index `xs`
+  --> src/bin/perf.rs:10:14
+   |
+10 |     for i in 0..xs.len() {
+   |              ^^^^^^^^^^^
+   |
+note: for this index operation
+  --> src/bin/perf.rs:11:22
+   |
+11 |         s += xs[i] * xs[i]; // checked: panics if i were out of range
+   |                      ^^^^^
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#needless_range_loop
+   = note: `#[warn(clippy::needless_range_loop)]` on by default
+help: consider using an iterator
+   |
+10 -     for i in 0..xs.len() {
+10 +     for <item> in &xs {

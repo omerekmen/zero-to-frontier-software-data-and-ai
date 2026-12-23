@@ -1,0 +1,13 @@
+1. size on disk: CSV 55.5 MB, Parquet 17.1 MB
+2. read all 8 columns of 1,000,000 rows (best of 3):
+   pandas read_csv             97 ms
+   pandas read_parquet         57 ms
+   Polars read_csv             68 ms
+   Polars read_parquet         20 ms
+3. read 2 columns only:
+   pandas read_parquet         18 ms
+   Polars read_parquet          5 ms
+   pandas read_csv             71 ms
+4. what each format remembers about types (pandas):
+   start   CSV -> str      Parquet -> datetime64[us]
+   rating  CSV -> float64  Parquet -> Int64

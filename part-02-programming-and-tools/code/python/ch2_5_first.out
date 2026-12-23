@@ -1,0 +1,4 @@
+1. rate 0.001: 220 logged points, last step 10000, loss 4426 -> 9.03e-08
+1. rate 0.002: 23 logged points, last step 147, loss 4426 -> 1.08e+12
+2. linear axis top 1.14e+12; log axis 1e-08 to 1e+13
+3. figures/ch2_5_first.png: 1350 x 540 pixels (1350 x 540 expected)

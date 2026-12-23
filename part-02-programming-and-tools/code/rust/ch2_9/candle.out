@@ -1,0 +1,19 @@
+1. a: shape [2, 3], dtype F32, device Cpu
+   a + b, broadcast:
+[[11., 22., 33.],
+ [14., 25., 36.]]
+Tensor[[2, 3], f32]
+   a @ a.T:
+[[14., 32.],
+ [32., 77.]]
+Tensor[[2, 2], f32]
+   a @ a: Err(shape mismatch in matmul, lhs: [2, 3], rhs: [2, 3])
+2. gradient of sum(w^2) at w = [1, -2, 3]: [ 2., -4.,  6.]
+Tensor[[3], f32]
+3. 50000 training rows, 10000 validation rows, 1377 parameters
+   dev.set_seed(0) succeeded: false; starting from PyTorch's seed-0 weights
+   epoch  1: train RMSE 0.560, validation RMSE 0.565 euros
+   epoch  5: train RMSE 0.505, validation RMSE 0.510 euros
+   epoch 10: train RMSE 0.505, validation RMSE 0.512 euros
+   epoch 20: train RMSE 0.503, validation RMSE 0.511 euros
+   training for 20 epochs took 1.41 s

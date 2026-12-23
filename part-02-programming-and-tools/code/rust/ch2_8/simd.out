@@ -1,0 +1,13 @@
+compiled for: x86-64 baseline
+kernel             n = 2^12 (in L1)           2^16 (in L2)          2^26 (512 MB)
+naive             2120 ns    3.9 GF/s     34187 ns    3.8 GF/s  74756050 ns    1.8 GF/s
+lanes::<8>         271 ns   30.2 GF/s      6041 ns   21.7 GF/s  50233864 ns    2.7 GF/s
+lanes::<32>        227 ns   36.1 GF/s      6013 ns   21.8 GF/s  49503838 ns    2.7 GF/s
+ndarray dot        274 ns   29.9 GF/s      6063 ns   21.6 GF/s  49493037 ns    2.7 GF/s
+avx2 + fma         135 ns   60.8 GF/s      3325 ns   39.4 GF/s  39928453 ns    3.4 GF/s
+avx-512             92 ns   89.1 GF/s      3126 ns   41.9 GF/s  38908521 ns    3.4 GF/s
+results at 2^16: exact 183.9826, kernels 183.9835 183.9826 183.9826 183.9826 183.9826 183.9826
+alignment at 2^16, ns per dot:   0 B     4 B    16 B    32 B
+  lanes::<32>                      6020    7235    6025    5914
+  avx2 + fma                       3244    6341    6628    3305
+  avx-512                          3065    5595    5543    5579

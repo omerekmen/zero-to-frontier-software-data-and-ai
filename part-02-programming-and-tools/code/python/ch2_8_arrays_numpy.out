@@ -1,0 +1,10 @@
+6. (1000000, 3) array, C-contiguous: False
+   mean [ 3.2553 13.7635  6.4467]
+   std  [2.1451 6.9107 2.231 ]
+7. standardized in 12.9 ms (the column-major array Polars returned)
+   row-major copy: standardized in 62.4 ms, max difference 2e-11
+8. correlation matrix in 5.7 ms:
+[[1.     0.9306 0.9435]
+ [0.9306 1.     0.8779]
+ [0.9435 0.8779 1.    ]]
+9. Madrid: 349767 rides, mean fare 7.0808

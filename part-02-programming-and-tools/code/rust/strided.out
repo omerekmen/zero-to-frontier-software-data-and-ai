@@ -1,0 +1,6 @@
+4000 x 4000 f64 matrix, 128 MB, strides (4000, 1) (elements)
+sum, row order:       24.5 ms  (total 7992000.0)
+sum, column order:   143.0 ms  (total 7992000.0), 5.8x slower
+contiguous copy of the transpose: 152.4 ms
+sum of squares, one total:     12.14 ms = 1.21 ns per element (total 3328335.0)
+sum of squares, eight totals:  7.73 ms = 0.77 ns per element (total 3328335.0)

@@ -1,0 +1,85 @@
+Gnuplot not found, using plotters backend
+Benchmarking dot/naive/1024
+Benchmarking dot/naive/1024: Warming up for 1.0000 s
+Benchmarking dot/naive/1024: Collecting 100 samples in estimated 3.0011 s (5.7M iterations)
+Benchmarking dot/naive/1024: Analyzing
+dot/naive/1024          time:   [521.10 ns 523.43 ns 525.93 ns]
+                        thrpt:  [1.9470 Gelem/s 1.9563 Gelem/s 1.9651 Gelem/s]
+Found 10 outliers among 100 measurements (10.00%)
+  5 (5.00%) high mild
+  5 (5.00%) high severe
+Benchmarking dot/lanes16/1024
+Benchmarking dot/lanes16/1024: Warming up for 1.0000 s
+Benchmarking dot/lanes16/1024: Collecting 100 samples in estimated 3.0000 s (47M iterations)
+Benchmarking dot/lanes16/1024: Analyzing
+dot/lanes16/1024        time:   [63.678 ns 64.107 ns 64.608 ns]
+                        thrpt:  [15.850 Gelem/s 15.973 Gelem/s 16.081 Gelem/s]
+Found 10 outliers among 100 measurements (10.00%)
+  10 (10.00%) high mild
+Benchmarking dot/best/1024
+Benchmarking dot/best/1024: Warming up for 1.0000 s
+Benchmarking dot/best/1024: Collecting 100 samples in estimated 3.0001 s (109M iterations)
+Benchmarking dot/best/1024: Analyzing
+dot/best/1024           time:   [27.591 ns 28.066 ns 28.544 ns]
+                        thrpt:  [35.874 Gelem/s 36.485 Gelem/s 37.113 Gelem/s]
+Found 12 outliers among 100 measurements (12.00%)
+  6 (6.00%) high mild
+  6 (6.00%) high severe
+Benchmarking dot/naive/65536
+Benchmarking dot/naive/65536: Warming up for 1.0000 s
+Benchmarking dot/naive/65536: Collecting 100 samples in estimated 3.1678 s (91k iterations)
+Benchmarking dot/naive/65536: Analyzing
+dot/naive/65536         time:   [34.699 µs 35.065 µs 35.500 µs]
+                        thrpt:  [1.8461 Gelem/s 1.8690 Gelem/s 1.8887 Gelem/s]
+Found 19 outliers among 100 measurements (19.00%)
+  1 (1.00%) high mild
+  18 (18.00%) high severe
+Benchmarking dot/lanes16/65536
+Benchmarking dot/lanes16/65536: Warming up for 1.0000 s
+Benchmarking dot/lanes16/65536: Collecting 100 samples in estimated 3.0084 s (500k iterations)
+Benchmarking dot/lanes16/65536: Analyzing
+dot/lanes16/65536       time:   [6.1232 µs 6.2294 µs 6.3559 µs]
+                        thrpt:  [10.311 Gelem/s 10.520 Gelem/s 10.703 Gelem/s]
+Found 14 outliers among 100 measurements (14.00%)
+  14 (14.00%) high severe
+Benchmarking dot/best/65536
+Benchmarking dot/best/65536: Warming up for 1.0000 s
+Benchmarking dot/best/65536: Collecting 100 samples in estimated 3.0000 s (965k iterations)
+Benchmarking dot/best/65536: Analyzing
+dot/best/65536          time:   [3.0824 µs 3.1006 µs 3.1224 µs]
+                        thrpt:  [20.989 Gelem/s 21.136 Gelem/s 21.261 Gelem/s]
+Found 11 outliers among 100 measurements (11.00%)
+  2 (2.00%) low mild
+  3 (3.00%) high mild
+  6 (6.00%) high severe
+Benchmarking dot/naive/4194304
+Benchmarking dot/naive/4194304: Warming up for 1.0000 s
+Benchmarking dot/naive/4194304: Collecting 100 samples in estimated 3.0475 s (1200 iterations)
+Benchmarking dot/naive/4194304: Analyzing
+dot/naive/4194304       time:   [2.3008 ms 2.3055 ms 2.3115 ms]
+                        thrpt:  [1.8145 Gelem/s 1.8193 Gelem/s 1.8230 Gelem/s]
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) low severe
+  2 (2.00%) low mild
+  1 (1.00%) high severe
+Benchmarking dot/lanes16/4194304
+Benchmarking dot/lanes16/4194304: Warming up for 1.0000 s
+
+Warning: Unable to complete 100 samples in 3.0s. You may wish to increase target time to 6.0s, enable flat sampling, or reduce sample count to 40.
+Benchmarking dot/lanes16/4194304: Collecting 100 samples in estimated 5.9631 s (5050 iterations)
+Benchmarking dot/lanes16/4194304: Analyzing
+dot/lanes16/4194304     time:   [1.1591 ms 1.1631 ms 1.1678 ms]
+                        thrpt:  [3.5917 Gelem/s 3.6063 Gelem/s 3.6185 Gelem/s]
+Benchmarking dot/best/4194304
+Benchmarking dot/best/4194304: Warming up for 1.0000 s
+
+Warning: Unable to complete 100 samples in 3.0s. You may wish to increase target time to 5.9s, enable flat sampling, or reduce sample count to 50.
+Benchmarking dot/best/4194304: Collecting 100 samples in estimated 5.8863 s (5050 iterations)
+Benchmarking dot/best/4194304: Analyzing
+dot/best/4194304        time:   [1.1383 ms 1.1643 ms 1.1991 ms]
+                        thrpt:  [3.4979 Gelem/s 3.6024 Gelem/s 3.6847 Gelem/s]
+Found 8 outliers among 100 measurements (8.00%)
+  1 (1.00%) low severe
+  3 (3.00%) high mild
+  4 (4.00%) high severe
+

@@ -1,0 +1,33 @@
+1. a: shape [2, 3]
+Tensor {
+  data:
+[[14.0, 32.0],
+ [32.0, 77.0]],
+  shape:  [2, 2],
+  device:  Device<Autodiff { device: Flex(Cpu), checkpointing: Disabled }>,
+  kind:  "Float",
+  dtype:  "f32",
+}
+
+thread 'main' (4508) panicked at /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/burn-tensor-0.22.1/src/tensor/api/numeric.rs:842:9:
+=== Tensor Operation Error ===
+  Operation: 'Matmul'
+  Reason:
+    1. The inner dimension of matmul should be the same, but got 3 and 2. Lhs shape Shape { dims: [2, 3] }, rhs shape Shape { dims: [2, 3] }. 
+
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+   a @ a with shapes [2, 3] and [2, 3] panicked: true
+2. gradient of sum(w^2) at w = [1, -2, 3]: Tensor {
+  data:
+[2.0, -4.0, 6.0],
+  shape:  [3],
+  device:  Device<Flex(Cpu)>,
+  kind:  "Float",
+  dtype:  "f32",
+}
+3. 50000 training rows, 10000 validation rows, 1377 parameters
+   epoch  1: train RMSE 0.598, validation RMSE 0.599 euros
+   epoch  5: train RMSE 0.508, validation RMSE 0.514 euros
+   epoch 10: train RMSE 0.506, validation RMSE 0.514 euros
+   epoch 20: train RMSE 0.502, validation RMSE 0.510 euros
+   training for 20 epochs took 0.53 s

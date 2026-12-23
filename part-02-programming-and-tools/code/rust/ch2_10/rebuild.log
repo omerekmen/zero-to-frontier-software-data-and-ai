@@ -1,0 +1,10 @@
+🍹 Building a mixed python/rust project
+🐍 Found CPython 3.15 at /home/claude/env315/bin/python
+🔗 Found pyo3 bindings with abi3-py3.11 support
+   Compiling ridekit v0.1.0 (/home/claude/part2/rust/ch2_10)
+    Finished `release` profile [optimized] target(s) in 1.08s
+📦 Built wheel for abi3 Python ≥ 3.11 to dist/ridekit-0.1.0-cp311-abi3-manylinux_2_34_x86_64.whl
+
+real	0m1.611s
+user	0m1.815s
+sys	0m0.255s

@@ -1,0 +1,7 @@
+1. median Some(2.0) Some(2.5) None
+4. MSE line 0.5467, quadratic with c=0 0.5467, with c=0.01 0.6462
+5. argmax Some(1) Some(1) None
+6. zero-copy parse 102 ms vs owned load 251 ms; Madrid mean 7.0808, 1000000 rides vs 1000000
+7. parallel per-city means equal the sequential ones: true (11.4 ms)
+8. push 10,000,000 values, with_capacity=false: 42.4 ms
+8. push 10,000,000 values, with_capacity=true: 32.7 ms

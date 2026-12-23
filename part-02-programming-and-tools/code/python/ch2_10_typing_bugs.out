@@ -1,0 +1,5 @@
+ch2_10_typing_bugs.py:8: error: Incompatible types in assignment (expression has type "float", variable has type "str")  [assignment]
+ch2_10_typing_bugs.py:9: error: Argument 2 to "fare" has incompatible type "str"; expected "float"  [arg-type]
+ch2_10_typing_bugs.py:10: error: Property "count" defined in "RunningStats" is read-only  [misc]
+ch2_10_typing_bugs.py:11: error: Argument 1 to "ema" has incompatible type "list[float]"; expected "ndarray[tuple[Any, ...], dtype[float64]]"  [arg-type]
+Found 4 errors in 1 file (checked 1 source file)

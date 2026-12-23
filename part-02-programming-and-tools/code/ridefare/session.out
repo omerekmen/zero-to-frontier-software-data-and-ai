@@ -1,0 +1,50 @@
+$ uv run ridefare validate ../python/data/rides.csv
+ok
+(exit code 0)
+$ uv run ridefare validate ../python/data/rides_corrupt.csv
+FAIL ride_id is unique: 2 rows
+FAIL city is one of the five: 2 rows
+FAIL start is in the first quarter of 2026: 1 rows
+FAIL distance_km is between 0 and 200: 3 rows
+FAIL rating is empty or 1 to 5: 4 rows
+5 rules broken
+(exit code 1)
+$ uv run ridefare train --config configs/base.toml
+{"run_id": "d5287381a631", "metrics": {"train_rmse": 0.500257, "test_rmse": 0.49961, "test_rows": 200117}, "data_sha256": "8115506115445bdcd220ad4da520e7ac0f8f568904bc38a7070a905c91d268ce"}
+(exit code 0)
+$ uv run ridefare train --config configs/base.toml
+{"run_id": "d5287381a631", "metrics": {"train_rmse": 0.500257, "test_rmse": 0.49961, "test_rows": 200117}, "data_sha256": "8115506115445bdcd220ad4da520e7ac0f8f568904bc38a7070a905c91d268ce"}
+(exit code 0)
+$ uv run ridefare train --config configs/base.toml --seed 1
+{"run_id": "b65a242be2ff", "metrics": {"train_rmse": 0.500099, "test_rmse": 0.500241, "test_rows": 199915}, "data_sha256": "8115506115445bdcd220ad4da520e7ac0f8f568904bc38a7070a905c91d268ce"}
+(exit code 0)
+$ uv run ridefare predict --model runs/d5287381a631/model.json --city Madrid --km 10
+14.51
+(exit code 0)
+$ cat runs/d5287381a631/run.json
+{
+  "code": {
+    "git": "e9c28f9",
+    "ridefare": "0.1.0"
+  },
+  "config": {
+    "data": "/home/claude/part2/python/data/rides.csv",
+    "max_test_rmse": 0.55,
+    "out_dir": "/home/claude/part2/ridefare/runs",
+    "seed": 0,
+    "test_fraction": 0.2
+  },
+  "data_sha256": "8115506115445bdcd220ad4da520e7ac0f8f568904bc38a7070a905c91d268ce",
+  "metrics": {
+    "test_rmse": 0.49961,
+    "test_rows": 200117,
+    "train_rmse": 0.500257
+  },
+  "model_sha256": "016df10cdd10ed4c7b57d6e680e8c104246dede2c4c93ad2e91217ac406fa671",
+  "run_id": "d5287381a631",
+  "versions": {
+    "numpy": "2.5.5",
+    "polars": "2.2.0",
+    "python": "3.15.2"
+  }
+}

@@ -1,0 +1,25 @@
+compiled for: x86-64 baseline
+1. normalize_rows: largest |row length - 1| = 3.3e-16
+2. Madrid    base 3.500, per km 1.1012, per minute -0.00021
+2. Porto     base 3.003, per km 0.8996, per minute -0.00014
+2. Seville   base 2.891, per km 0.8475, per minute +0.00114
+2. Lisbon    base 3.251, per km 0.9507, per minute -0.00026
+2. Valencia  base 3.103, per km 0.9201, per minute -0.00014
+3. softmax rows: [[0.0900, 0.2447, 0.6652],
+ [0.0900, 0.2447, 0.6652],
+ [0.0000, 0.0000, 1.0000]]
+   row sums [1.0000, 1.0000, 1.0000]
+4. sequential normal equations: 2.2 ms
+   fold per row, 1 thread(s): 16.4 ms, largest gap to sequential 1.2e-12
+   fold per row, 2 thread(s): 9.3 ms, largest gap to sequential 1.5e-12
+   chunks of 65,536 rows, 1 thread(s): 3.7 ms, largest gap to sequential 1.7e-12
+   chunks of 65,536 rows, 2 thread(s): 1.2 ms, largest gap to sequential 1.7e-12
+5. 2^12 dot: lanes::<16> 226 ns, with mul_add 9179 ns, results 8.1913 8.1913
+6. fixed-chunk k-means sums bit-identical for 1 and 2 threads: true
+7. pointer chase, one slot per 128 B: fully random vs grouped by 4 KiB page
+     8 MiB: random   87.8 ns, by page   64.8 ns
+    32 MiB: random  203.3 ns, by page   58.5 ns
+    64 MiB: random  149.6 ns, by page   72.4 ns
+   128 MiB: random  154.3 ns, by page   75.2 ns
+   256 MiB: random  161.7 ns, by page  110.2 ns
+8. GFLOP/s, ikj vs ikj4:  n=256: 10.4 vs 7.3 (same: true)  n=512: 8.3 vs 10.7 (same: true)  n=1024: 4.1 vs 5.6 (same: true)

@@ -1,0 +1,9 @@
+1. linear regression: 172 ms, test R^2 0.9491
+   Madrid    base 3.500, per km 1.1005
+   Porto     base 3.003, per km 0.8994
+   Seville   base 2.896, per km 0.8508
+   Lisbon    base 3.250, per km 0.9501
+   Valencia  base 3.103, per km 0.9198
+2. logistic regression: 415 ms, test accuracy 0.8187, base rate 0.3496
+3. k-means: 460 ms, 46 iterations, inertia 203262.1
+4. decision tree, depth 8: 1768 ms, test accuracy 0.4836

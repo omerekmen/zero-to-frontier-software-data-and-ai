@@ -1,0 +1,6 @@
+1. Madrid: 1 ride of 2.5 km costs 7.00 euros
+2. km rounded and converted to an integer: 3
+3. a long ride: more
+4. total 24.73 (loop) = 24.73 (iterator)
+5. mean Some(4.946), std Some(0.584), mean of nothing None
+6. 250u8 + 10: checked None, wrapping 4, saturating 255

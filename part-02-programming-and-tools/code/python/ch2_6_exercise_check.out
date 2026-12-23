@@ -1,0 +1,10 @@
+1. float64 * float32 -> torch.float64; after .float(): torch.float32
+2. autograd 2.223244275484, formula 2.223244275484
+3. Linear(784, 128): 100,480; whole MLP: 109,386
+4. largest difference between the two gradients: 8.9e-08
+5. AdamW state per parameter tensor: ['exp_avg', 'exp_avg_sq', 'step']
+   weights 28 GB + gradients 28 GB + two moments 56 GB = 112 GB
+6. tiny training step with 1 thread(s): 280 us
+6. tiny training step with 2 thread(s): 361 us
+7. gradient through torch.round: [0.0, 0.0, 0.0]; through RoundSTE: [1.0, 1.0, 1.0]
+8. graph breaks: 0; same result: True

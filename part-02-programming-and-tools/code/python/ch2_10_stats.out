@@ -1,0 +1,9 @@
+1. RunningStats(count=1000000, mean=6.4467, variance=4.9775)
+   NumPy on all at once: mean 6.4467, variance 4.9775
+2. card 799,854 rides, mean 6.4482; cash 200,146, mean 6.4408
+   merged: RunningStats(count=1000000, mean=6.4467, variance=4.9775)
+   gaps to step 1: mean 1.1e-13, variance 9.4e-14
+3. push() per value: 69 ms; extend() once: 6.0 ms; same mean: True
+4. stats.count = 0: AttributeError: attribute 'count' of 'ridekit.RunningStats' objects is not writable
+4. stats.merge(stats): RuntimeError: Already mutably borrowed
+4. stats.extend([1.0, 2.0]): TypeError: 'list' object is not an instance of 'ndarray'

@@ -1,0 +1,6 @@
+1. line: fare = 3.252 + 0.981 * km
+   MSE: constant 4.977, line 0.547
+2. constant predicts 6.45 euros for 10 km
+2. line     predicts 13.07 euros for 10 km
+3. static 0.56 ms, dynamic 2.14 ms
+4. fares over 5 km: chain 1582039.13, loop 1582039.13; chain 2.09 ms, loop 2.52 ms

@@ -1,0 +1,14 @@
+1. one call per ride, 1,000,000 rides, best of 5:
+   loop doing nothing                    15.0 ms    15.0 ns per ride
+   Python function                       72.2 ms    72.2 ns per ride
+   Rust function (ridekit.fare)          79.0 ms    79.0 ns per ride
+2. one call for all rides:
+   NumPy indexing and arithmetic          5.5 ms     5.5 ns per ride
+   Rust (ridekit.fares)                   1.8 ms     1.8 ns per ride
+   largest difference between the two: 0.0
+3. summing the distances:
+   Python sum(list)                       8.1 ms     8.1 ns per ride
+   Rust total_list(list), copies         12.6 ms    12.6 ns per ride
+   NumPy km.sum()                         0.5 ms     0.5 ns per ride
+   Rust total_numpy(array), no copy       0.6 ms     0.6 ns per ride
+   sums: 3255266.15, 3255266.15, 3255266.15, 3255266.15

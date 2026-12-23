@@ -1,0 +1,20 @@
+1. read 200 MB with x.sum():        10.6 ms =  18.8 GB/s
+   read 200 MB with np.dot(x, x):   11.5 ms =  17.5 GB/s
+   copy 200 MB (read + write):      30.1 ms =  13.3 GB/s
+2. 2.0 * x + 1.0 (one temporary):   85.3 ms
+   multiply and add with out=y:     38.9 ms
+3. matrix multiply A @ B, n x n:
+   n =  128, float64, 1 thread(s):    0.08 ms =   55.7 GFLOP/s
+   n =  128, float64, 2 thread(s):    0.05 ms =   80.3 GFLOP/s
+   n =  512, float64, 1 thread(s):    3.94 ms =   68.2 GFLOP/s
+   n =  512, float64, 2 thread(s):    2.00 ms =  134.1 GFLOP/s
+   n = 2000, float64, 1 thread(s):  202.07 ms =   79.2 GFLOP/s
+   n = 2000, float64, 2 thread(s):  102.75 ms =  155.7 GFLOP/s
+   n = 2000, float32, 1 thread(s):   95.45 ms =  167.6 GFLOP/s
+4. one-core roof: 18.8 GB/s x intensity, capped at 79.2 GFLOP/s
+   x.sum()           0.125 flop/byte    2.35 GFLOP/s  (100% of roof)
+   np.dot(x, x)      0.250 flop/byte    4.36 GFLOP/s  ( 93% of roof)
+   2.0 * x + 1.0     0.062 flop/byte    0.59 GFLOP/s  ( 50% of roof)
+   matmul n=128     10.667 flop/byte   55.67 GFLOP/s  ( 70% of roof)
+   matmul n=512     42.667 flop/byte   68.22 GFLOP/s  ( 86% of roof)
+   matmul n=2000   166.667 flop/byte   79.18 GFLOP/s  (100% of roof)

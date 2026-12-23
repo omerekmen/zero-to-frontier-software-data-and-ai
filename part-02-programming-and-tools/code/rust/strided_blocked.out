@@ -1,0 +1,4 @@
+       naive:  153.7 ms
+ tiles of 16:  131.9 ms
+ tiles of 64:  123.4 ms
+tiles of 256:  127.2 ms

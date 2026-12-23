@@ -1,0 +1,3 @@
+1. Candle: first predictions [6.6319036, 8.301821, 7.661426], validation RMSE 0.5072
+2. tract: loaded and optimized in 2 ms, first predictions [6.6319036, 8.30182, 7.6614256], RMSE 0.5072, largest gap to Candle 3.8e-6
+3. one ride: Candle 2.4 us, tract 6.7 us; 10000 rides: Candle 0.77 ms, tract 1.90 ms

@@ -1,0 +1,7 @@
+1. after b[:] = 0: [0, 1, 0, 0, 0, 5, 6, 7, 8, 9]
+   after c[:] = 7: [0, 1, 0, 0, 0, 5, 6, 7, 8, 9]
+2. equal: True | loop 52 ms, np.where 9.9 ms
+3. (pred - y).shape = (1000, 1000) | wrong MSE 2.0635 | right MSE 0.0105
+4. row sums: [1. 1. 1. 1.] | shape (4, 5)
+5. strides (2400, 120, 4) | t[:, ::2, :] strides (2400, 240, 4)
+7. sum of 1e9 float32 at 50 GB/s: 80 ms | 8192^3 matmul at 160 GFLOP/s: 6.9 s

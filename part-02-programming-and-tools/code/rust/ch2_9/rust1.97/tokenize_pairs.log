@@ -1,0 +1,14 @@
+Eight alternating runs: python ch2_9_tokenizers.py, then target/release/tokenize (train time | encode_batch best of 3)
+1 py 1.05 s in 1101 ms | rs 1.11 s in 1062 ms
+2 py 1.32 s in 1209 ms | rs 1.15 s in 1052 ms
+3 py 1.29 s in 1238 ms | rs 1.22 s in 1079 ms
+4 py 1.26 s in 1315 ms | rs 1.20 s in 860 ms
+5 py 1.16 s in 1189 ms | rs 1.26 s in 1081 ms
+6 py 1.37 s in 1277 ms | rs 1.37 s in 1014 ms
+7 py 1.17 s in 1252 ms | rs 1.31 s in 1022 ms
+8 py 1.24 s in 1439 ms | rs 1.23 s in 930 ms
+With TOKENIZERS_PARALLELISM=false (one thread), encode_batch, four alternating runs:
+python 2542 ms rust 1694 ms
+python 2193 ms rust 1639 ms
+python 2202 ms rust 1568 ms
+python 2245 ms rust 1983 ms

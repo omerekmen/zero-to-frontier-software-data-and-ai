@@ -1,0 +1,29 @@
+[project]
+name = "ridefare"
+version = "0.1.0"
+description = "Chapter 2.11: a small ML project with tests, data validation and reproducible runs"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.2", "polars>=2.0"]
+
+[project.scripts]
+ridefare = "ridefare.cli:main"
+
+[dependency-groups]
+dev = ["hypothesis>=6.100", "mypy>=2.0", "pytest>=9.0", "pytest-cov>=7.0", "ruff>=0.16"]
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "N", "SIM", "PT", "RUF"]
+
+[tool.mypy]
+strict = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers"

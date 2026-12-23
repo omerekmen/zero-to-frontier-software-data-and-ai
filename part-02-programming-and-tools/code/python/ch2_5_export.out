@@ -1,0 +1,11 @@
+1. this machine's defaults: ['sans-serif'] | dpi 100.0
+   width of a 12-point label: 253.5 pt here, 253.5 pt in DejaVu Sans
+3. png default:   82.8 KiB, identical: True
+3. png pinned :   82.5 KiB, identical: True
+3. pdf default:   19.1 KiB, identical: False
+3. pdf pinned :   19.0 KiB, identical: True
+3. svg default:   70.7 KiB, identical: False
+3. svg pinned :   69.2 KiB, identical: True
+4. PNG at 100 dpi:   51.2 KiB
+4. PNG at 300 dpi:  182.1 KiB
+   saved figures/ch2_5_dashboard.png

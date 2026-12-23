@@ -1,0 +1,6 @@
+1. bytecode per element (8 instructions): FOR_ITER STORE_FAST LOAD_FAST_BORROW_LOAD_FAST_BORROW LOAD_FAST_BORROW BINARY_OP BINARY_OP STORE_FAST JUMP_BACKWARD
+2. empty loop       4.14 ns per element =   9.5 cycles at 2.3 GHz
+   sum of squares  15.14 ns per element =  34.8 cycles
+   np.dot           0.35 ns per element =  0.81 cycles
+3. list: 8-byte pointer + 24-byte float object = 32 bytes per number
+   array: 8 bytes per number, side by side (8 MB for 1,000,000)

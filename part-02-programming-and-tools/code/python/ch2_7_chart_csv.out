@@ -1,0 +1,1 @@
+[('Python loop', 179.46), ('NumPy (a * a).sum()', 25.69), ('Rust debug, index loop', 65.25), ('Rust release, index loop', 13.14), ('Rust release, 8 accumulators', 8.74), ('Rust release, native CPU, 8 accumulators', 3.41), ('NumPy dot(a, a)', 4.26)]

@@ -1,0 +1,6 @@
+1. first value: 0 | the rest: [1, 4, 9] | again: []
+2. sum of squares below 5,000,000: equal = True
+   list comprehension: peak   199,164 KiB, 0.28 s
+   generator         : peak         0 KiB, 0.20 s
+3. pipeline over 1,000,000 lines: 495,049 rows kept in 121 batches
+   mean kept value 7.5500, peak 1,031 KiB

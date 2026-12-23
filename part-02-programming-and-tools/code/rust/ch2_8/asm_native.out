@@ -1,0 +1,5 @@
+naive        vaddss 9, vmulss 9, | registers: xmm 57, 
+lanes8       vaddps 9, vaddss 8, vmulps 9, | registers: xmm 50, ymm 55, 
+lanes32      vaddps 10, vaddss 32, vmulps 10, | registers: xmm 181, ymm 2, zmm 64, 
+avx2         vaddps 3, vaddss 17, vfmadd132ps 12, vfmadd231ps 8, vmulss 9, | registers: xmm 125, ymm 70, 
+avx512       vaddps 6, vaddss 11, vfmadd132ps 12, vfmadd231ps 8, vmulss 9, | registers: xmm 102, ymm 5, zmm 70, 

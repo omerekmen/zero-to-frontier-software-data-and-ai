@@ -1,0 +1,33 @@
+1. long: (270, 3)
+shape: (6, 3)
+┌────────────┬────────┬─────────┐
+│ day        ┆ city   ┆ revenue │
+│ ---        ┆ ---    ┆ ---     │
+│ date       ┆ str    ┆ f64     │
+╞════════════╪════════╪═════════╡
+│ 2026-01-01 ┆ Lisbon ┆ 20307.0 │
+│ 2026-01-01 ┆ Madrid ┆ 27102.0 │
+│ 2026-01-01 ┆ Porto  ┆ 9307.0  │
+│ 2026-01-02 ┆ Lisbon ┆ 21274.0 │
+│ 2026-01-02 ┆ Madrid ┆ 28088.0 │
+│ 2026-01-02 ┆ Porto  ┆ 9930.0  │
+└────────────┴────────┴─────────┘
+2. wide: (90, 4)
+shape: (2, 4)
+┌────────────┬─────────┬─────────┬────────┐
+│ day        ┆ Lisbon  ┆ Madrid  ┆ Porto  │
+│ ---        ┆ ---     ┆ ---     ┆ ---    │
+│ date       ┆ f64     ┆ f64     ┆ f64    │
+╞════════════╪═════════╪═════════╪════════╡
+│ 2026-01-01 ┆ 20307.0 ┆ 27102.0 ┆ 9307.0 │
+│ 2026-01-02 ┆ 21274.0 ┆ 28088.0 ┆ 9930.0 │
+└────────────┴─────────┴─────────┴────────┘
+3. unpivot gives back the long table: True
+4. pandas pivot shape (90, 3) | melt shape (270, 3)
+   wide is handy for comparing cities day by day; correlation of daily revenue:
+city    Lisbon  Madrid  Porto
+city                         
+Lisbon   1.000   0.106  0.064
+Madrid   0.106   1.000 -0.071
+Porto    0.064  -0.071  1.000
+5. pandas types after the round trip: {'day': 'datetime64[ms]', 'city': 'str', 'revenue': 'float64'}

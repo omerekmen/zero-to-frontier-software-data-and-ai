@@ -1,0 +1,22 @@
+kernel,size,gflops
+naive,2^12 (L1),3.9
+naive,2^16 (L2),3.8
+naive,2^26 (512 MB),1.8
+lanes::<8>,2^12 (L1),30.2
+lanes::<8>,2^16 (L2),21.7
+lanes::<8>,2^26 (512 MB),2.7
+lanes::<32>,2^12 (L1),36.1
+lanes::<32>,2^16 (L2),21.8
+lanes::<32>,2^26 (512 MB),2.7
+ndarray dot,2^12 (L1),29.9
+ndarray dot,2^16 (L2),21.6
+ndarray dot,2^26 (512 MB),2.7
+avx2 + fma,2^12 (L1),60.8
+avx2 + fma,2^16 (L2),39.4
+avx2 + fma,2^26 (512 MB),3.4
+avx-512,2^12 (L1),89.1
+avx-512,2^16 (L2),41.9
+avx-512,2^26 (512 MB),3.4
+NumPy (OpenBLAS),2^12 (L1),14.6
+NumPy (OpenBLAS),2^16 (L2),21.9
+NumPy (OpenBLAS),2^26 (512 MB),4.1

@@ -1,0 +1,4 @@
+1. longest name: Valencia
+2. first ride: city Madrid, fare 4.14 (both slices of the line)
+3. fields counted: 8000000, 8000000, 8000000
+   Vec<String> 221 ms | Vec<&str> 85 ms | no Vec 51 ms

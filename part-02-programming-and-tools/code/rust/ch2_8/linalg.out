@@ -1,0 +1,18 @@
+1. per-city fits from 2x2 normal equations, in 1.9 ms
+   city       base  (true)  per km (true)
+   Lisbon    3.250 (3.25)   0.9499 (0.95)
+   Porto     3.002 (3.00)   0.8992 (0.90)
+   Madrid    3.500 (3.50)   1.1006 (1.10)
+   Seville   2.895 (2.90)   0.8509 (0.85)
+   Valencia  3.103 (3.10)   0.9196 (0.92)
+2. design matrix 1000000 x 10 built in 76 ms
+   normal equations + Cholesky: 83 ms
+   QR (Householder):            286 ms
+   SVD:                         557 ms
+   largest gap between solutions: normal vs QR 6.4e-12, QR vs SVD 5.3e-12
+   Madrid from the joint model: base 3.500, per km 1.1006 (same as the per-city fit: true)
+   condition number of X: 13.8, of X^T X: 190.6
+3. a million 3x3 products: Matrix3 3.2 ms, DMatrix 16.1 ms, same result: true
+4. from_vec fills columns: first row [1.0, 3.0, 5.0]
+   from_row_slice fills rows: first row [1.0, 2.0, 3.0]
+5. 3x3 DMatrix times a 2-vector panicked at run time: true

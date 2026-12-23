@@ -1,0 +1,15 @@
+1. sturges:   21 bins of 2.078 euros
+1. fd     :  917 bins of 0.048 euros
+1. auto   :  917 bins of 0.048 euros
+2.  5 bins: 1 peak(s)
+2. 10 bins: 2 peak(s)
+2. 20 bins: 2 peak(s)
+2. 40 bins: 4 peak(s)
+2. 80 bins: 13 peak(s)
+   the 'fd' rule picks 41 bins
+3. Madrid: box 5.48 to 8.04, median 6.53, whiskers 2.50 to 11.87
+   points drawn as outliers: 15,366 of 349,767 (4.4%)
+4. share of rides up to  2 km: 0.306
+4. share of rides up to  5 km: 0.846
+4. share of rides up to 10 km: 0.985
+5. saved figures/ch2_5_distributions.png

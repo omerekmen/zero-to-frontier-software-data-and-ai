@@ -1,0 +1,4 @@
+test tests::tariff_knows_the_five_cities ... ok
+test tests::ema_starts_at_the_first_value_and_follows_the_recurrence ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

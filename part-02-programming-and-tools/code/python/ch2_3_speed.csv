@@ -1,0 +1,29 @@
+method,n,ns_per_element
+Python loop,10,19.726
+generator,10,34.087
+(a * a).sum(),10,64.038
+"np.dot(a, a)",10,40.051
+Python loop,100,14.869
+generator,100,19.521
+(a * a).sum(),100,6.456
+"np.dot(a, a)",100,4.330
+Python loop,1000,14.305
+generator,1000,18.036
+(a * a).sum(),1000,1.058
+"np.dot(a, a)",1000,0.513
+Python loop,10000,14.318
+generator,10000,17.731
+(a * a).sum(),10000,0.400
+"np.dot(a, a)",10000,0.119
+Python loop,100000,14.678
+generator,100000,18.264
+(a * a).sum(),100000,0.629
+"np.dot(a, a)",100000,0.060
+Python loop,1000000,16.505
+generator,1000000,19.211
+(a * a).sum(),1000000,1.230
+"np.dot(a, a)",1000000,0.128
+Python loop,10000000,15.911
+generator,10000000,18.440
+(a * a).sum(),10000000,2.221
+"np.dot(a, a)",10000000,0.152

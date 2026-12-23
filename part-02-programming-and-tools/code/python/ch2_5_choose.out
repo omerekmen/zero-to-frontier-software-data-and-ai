@@ -1,0 +1,4 @@
+1. mean fare by city: {'Seville': 5.67, 'Porto': 5.93, 'Valencia': 6.09, 'Lisbon': 6.34, 'Madrid': 7.08}
+2. days plotted: 90, from 2026-01-01 to 2026-03-31
+3. distance median 2.72 km, 99th percentile 11.01, max 45.72
+4. correlation of fare and distance in the sample: 0.942

@@ -1,0 +1,79 @@
+   Compiling ch2_8 v0.1.0 (/home/claude/part2/rust/ch2_8)
+    Finished `bench` profile [optimized + debuginfo] target(s) in 7.77s
+     Running benches/dot.rs (target/release/deps/dot-34dbd46c91c52596)
+Gnuplot not found, using plotters backend
+Benchmarking dot/naive/1024
+Benchmarking dot/naive/1024: Warming up for 1.0000 s
+Benchmarking dot/naive/1024: Collecting 100 samples in estimated 3.0016 s (4.6M iterations)
+Benchmarking dot/naive/1024: Analyzing
+dot/naive/1024          time:   [621.92 ns 628.42 ns 635.84 ns]
+                        thrpt:  [1.6105 Gelem/s 1.6295 Gelem/s 1.6465 Gelem/s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+Benchmarking dot/lanes16/1024
+Benchmarking dot/lanes16/1024: Warming up for 1.0000 s
+Benchmarking dot/lanes16/1024: Collecting 100 samples in estimated 3.0003 s (43M iterations)
+Benchmarking dot/lanes16/1024: Analyzing
+dot/lanes16/1024        time:   [76.045 ns 80.291 ns 84.945 ns]
+                        thrpt:  [12.055 Gelem/s 12.754 Gelem/s 13.466 Gelem/s]
+Found 14 outliers among 100 measurements (14.00%)
+  4 (4.00%) high mild
+  10 (10.00%) high severe
+Benchmarking dot/best/1024
+Benchmarking dot/best/1024: Warming up for 1.0000 s
+Benchmarking dot/best/1024: Collecting 100 samples in estimated 3.0002 s (63M iterations)
+Benchmarking dot/best/1024: Analyzing
+dot/best/1024           time:   [51.904 ns 53.619 ns 55.460 ns]
+                        thrpt:  [18.464 Gelem/s 19.098 Gelem/s 19.729 Gelem/s]
+Found 14 outliers among 100 measurements (14.00%)
+  6 (6.00%) high mild
+  8 (8.00%) high severe
+Benchmarking dot/naive/65536
+Benchmarking dot/naive/65536: Warming up for 1.0000 s
+Benchmarking dot/naive/65536: Collecting 100 samples in estimated 3.1063 s (76k iterations)
+Benchmarking dot/naive/65536: Analyzing
+dot/naive/65536         time:   [41.208 µs 41.472 µs 41.753 µs]
+                        thrpt:  [1.5696 Gelem/s 1.5802 Gelem/s 1.5904 Gelem/s]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+Benchmarking dot/lanes16/65536
+Benchmarking dot/lanes16/65536: Warming up for 1.0000 s
+Benchmarking dot/lanes16/65536: Collecting 100 samples in estimated 3.0350 s (434k iterations)
+Benchmarking dot/lanes16/65536: Analyzing
+dot/lanes16/65536       time:   [8.2155 µs 8.5095 µs 8.7668 µs]
+                        thrpt:  [7.4754 Gelem/s 7.7015 Gelem/s 7.9772 Gelem/s]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+Benchmarking dot/best/65536
+Benchmarking dot/best/65536: Warming up for 1.0000 s
+Benchmarking dot/best/65536: Collecting 100 samples in estimated 3.0027 s (460k iterations)
+Benchmarking dot/best/65536: Analyzing
+dot/best/65536          time:   [6.7770 µs 6.8533 µs 6.9267 µs]
+                        thrpt:  [9.4614 Gelem/s 9.5627 Gelem/s 9.6703 Gelem/s]
+Benchmarking dot/naive/4194304
+Benchmarking dot/naive/4194304: Warming up for 1.0000 s
+Benchmarking dot/naive/4194304: Collecting 100 samples in estimated 3.0817 s (1100 iterations)
+Benchmarking dot/naive/4194304: Analyzing
+dot/naive/4194304       time:   [2.7283 ms 2.7586 ms 2.7975 ms]
+                        thrpt:  [1.4993 Gelem/s 1.5205 Gelem/s 1.5373 Gelem/s]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+Benchmarking dot/lanes16/4194304
+Benchmarking dot/lanes16/4194304: Warming up for 1.0000 s
+Benchmarking dot/lanes16/4194304: Collecting 100 samples in estimated 3.0695 s (2400 iterations)
+Benchmarking dot/lanes16/4194304: Analyzing
+dot/lanes16/4194304     time:   [1.1115 ms 1.1333 ms 1.1589 ms]
+                        thrpt:  [3.6191 Gelem/s 3.7011 Gelem/s 3.7734 Gelem/s]
+Found 10 outliers among 100 measurements (10.00%)
+  4 (4.00%) high mild
+  6 (6.00%) high severe
+Benchmarking dot/best/4194304
+Benchmarking dot/best/4194304: Warming up for 1.0000 s
+
+Warning: Unable to complete 100 samples in 3.0s. You may wish to increase target time to 5.9s, enable flat sampling, or reduce sample count to 50.
+Benchmarking dot/best/4194304: Collecting 100 samples in estimated 5.9148 s (5050 iterations)
+Benchmarking dot/best/4194304: Analyzing
+dot/best/4194304        time:   [1.1304 ms 1.1355 ms 1.1406 ms]
+                        thrpt:  [3.6773 Gelem/s 3.6937 Gelem/s 3.7104 Gelem/s]
+

@@ -1,0 +1,41 @@
+1. shape: (1000000, 8) | (1000000, 8)
+   pandas dtypes: {'ride_id': 'int64', 'city': 'str', 'start': 'datetime64[us]', 'distance_km': 'float64', 'duration_min': 'float64', 'fare_eur': 'float64', 'payment': 'str', 'rating': 'Int64'}
+   Polars schema: {'ride_id': Int64, 'city': String, 'start': Datetime(time_unit='us', time_zone=None), 'distance_km': Float64, 'duration_min': Float64, 'fare_eur': Float64, 'payment': String, 'rating': Int64}
+2. pandas:
+ ride_id  distance_km  duration_min  speed_kmh
+  243784        20.13          42.9  28.153846
+   86516        22.68          49.3  27.602434
+  564585        17.30          37.8  27.460317
+   Polars:
+shape: (3, 4)
+┌─────────┬─────────────┬──────────────┬───────────┐
+│ ride_id ┆ distance_km ┆ duration_min ┆ speed_kmh │
+│ ---     ┆ ---         ┆ ---          ┆ ---       │
+│ i64     ┆ f64         ┆ f64          ┆ f64       │
+╞═════════╪═════════════╪══════════════╪═══════════╡
+│ 243784  ┆ 20.13       ┆ 42.9         ┆ 28.153846 │
+│ 86516   ┆ 22.68       ┆ 49.3         ┆ 27.602434 │
+│ 564585  ┆ 17.3        ┆ 37.8         ┆ 27.460317 │
+└─────────┴─────────────┴──────────────┴───────────┘
+3. fare_eur, pandas describe():
+count    1000000.00
+mean           6.45
+std            2.23
+min            2.50
+25%            4.97
+50%            5.96
+75%            7.35
+max           46.13
+   rides per city, Polars:
+shape: (5, 2)
+┌──────────┬────────┐
+│ city     ┆ count  │
+│ ---      ┆ ---    │
+│ str      ┆ u32    │
+╞══════════╪════════╡
+│ Lisbon   ┆ 299855 │
+│ Madrid   ┆ 349767 │
+│ Porto    ┆ 150235 │
+│ Seville  ┆ 99963  │
+│ Valencia ┆ 100180 │
+└──────────┴────────┘

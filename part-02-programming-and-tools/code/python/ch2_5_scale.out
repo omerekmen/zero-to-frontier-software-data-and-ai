@@ -1,0 +1,10 @@
+1. points: 1,000,000
+2. scatter                     0.197 s to draw and save a PNG
+2. plot with ',' markers       0.100 s to draw and save a PNG
+2. hexbin                      0.130 s to draw and save a PNG
+2. histogram2d + pcolormesh    0.167 s to draw and save a PNG
+3. 100,000 points as svg, vector    :  14.26 MB in 0.95 s
+3. 100,000 points as svg, rasterized:   0.04 MB in 0.05 s
+3. 100,000 points as pdf, vector    :   0.60 MB in 1.07 s
+3. 100,000 points as pdf, rasterized:   0.02 MB in 0.05 s
+4. saved figures/ch2_5_scale.png

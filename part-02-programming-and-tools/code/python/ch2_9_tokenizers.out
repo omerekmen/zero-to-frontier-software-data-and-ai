@@ -1,0 +1,4 @@
+1. trained on 152 files (4.9 MB) in 1.07 s, vocabulary 8000
+2. 'def fare(distance_km: float) -> float:' -> 14 tokens: ['Ġdef', 'Ġfa', 're', '(', 'distance', '_', 'k', 'm', ':', 'Ġfloat', ')', 'Ġ->', 'Ġfloat', ':']
+   ids [326, 1297, 264, 8, 6531, 63, 75, 77, 26, 1528, 9, 1189, 1528, 26], decoded back: ' def fare(distance_km: float) -> float:'
+3. encode_batch: 1,371,700 tokens in 1144 ms, 4.3 MB/s, 3.57 bytes per token

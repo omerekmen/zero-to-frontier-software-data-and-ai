@@ -1,0 +1,43 @@
+    Finished `bench` profile [optimized + debuginfo] target(s) in 0.07s
+     Running benches/dot.rs (target/release/deps/dot-34dbd46c91c52596)
+Gnuplot not found, using plotters backend
+Benchmarking dot/best/1024
+Benchmarking dot/best/1024: Warming up for 1.0000 s
+Benchmarking dot/best/1024: Collecting 100 samples in estimated 3.0001 s (79M iterations)
+Benchmarking dot/best/1024: Analyzing
+dot/best/1024           time:   [41.042 ns 42.753 ns 44.434 ns]
+                        thrpt:  [23.046 Gelem/s 23.952 Gelem/s 24.950 Gelem/s]
+                 change:
+                        time:   [−20.671% −18.402% −15.699%] (p = 0.00 < 0.05)
+                        thrpt:  [+18.623% +22.551% +26.057%]
+                        Performance has improved.
+Found 15 outliers among 100 measurements (15.00%)
+  11 (11.00%) high mild
+  4 (4.00%) high severe
+Benchmarking dot/best/65536
+Benchmarking dot/best/65536: Warming up for 1.0000 s
+Benchmarking dot/best/65536: Collecting 100 samples in estimated 3.0095 s (596k iterations)
+Benchmarking dot/best/65536: Analyzing
+dot/best/65536          time:   [4.7904 µs 4.8621 µs 4.9443 µs]
+                        thrpt:  [13.255 Gelem/s 13.479 Gelem/s 13.681 Gelem/s]
+                 change:
+                        time:   [−36.126% −34.044% −31.921%] (p = 0.00 < 0.05)
+                        thrpt:  [+46.888% +51.617% +56.558%]
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+Benchmarking dot/best/4194304
+Benchmarking dot/best/4194304: Warming up for 1.0000 s
+
+Warning: Unable to complete 100 samples in 3.0s. You may wish to increase target time to 6.0s, enable flat sampling, or reduce sample count to 40.
+Benchmarking dot/best/4194304: Collecting 100 samples in estimated 5.9506 s (5050 iterations)
+Benchmarking dot/best/4194304: Analyzing
+dot/best/4194304        time:   [1.0838 ms 1.0940 ms 1.1046 ms]
+                        thrpt:  [3.7970 Gelem/s 3.8338 Gelem/s 3.8701 Gelem/s]
+                 change:
+                        time:   [−7.3427% −4.2337% −1.4248%] (p = 0.01 < 0.05)
+                        thrpt:  [+1.4454% +4.4208% +7.9246%]
+                        Change within noise threshold.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+

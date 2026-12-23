@@ -1,0 +1,4 @@
+2. design matrix (1000000, 10)
+   normal equations    25 ms  Madrid base 3.500, per km 1.1006
+   lstsq (SVD)        186 ms  Madrid base 3.500, per km 1.1006
+   condition number of X: 13.8

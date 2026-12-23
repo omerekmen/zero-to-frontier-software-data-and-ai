@@ -1,0 +1,16 @@
+1. inner join: 3 rows, cities ['Lisbon', 'Madrid', 'Madrid']
+1. left  join: 4 rows, cities ['Faro', 'Lisbon', 'Madrid', 'Madrid']
+1. full  join: 7 rows, cities ['Faro', 'Lisbon', 'Madrid', 'Madrid', 'Porto', 'Seville', 'Valencia']
+1. semi  join: 3 rows, cities ['Lisbon', 'Madrid', 'Madrid']
+1. anti  join: 1 rows, cities ['Faro']
+2. joined 1,000,000 rows x 11 columns
+   fare minus tariff: mean 0.000, std 0.500 euros
+3. with Madrid listed twice: 1,349,767 rows instead of 1,000,000
+   Polars validate='m:1': join keys did not fulfill m:1 validation
+   pandas validate='many_to_one': Merge keys are not unique in right dataset; not a many-to-one merge
+4. pandas left merge with indicator:
+ ride_id   city  base_fare_eur    _merge
+       1 Lisbon           3.25      both
+       2 Madrid           3.50      both
+       3   Faro            NaN left_only
+       4 Madrid           3.50      both

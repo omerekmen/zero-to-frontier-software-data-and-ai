@@ -1,0 +1,9 @@
+1. Polars: ('Madrid', 1019) | pandas: ('Madrid', 1019)
+2. missing rating share: {'Lisbon': 0.1504, 'Madrid': 0.1513, 'Porto': 0.1489, 'Seville': 0.1491, 'Valencia': 0.1488}
+3. ratings [4, 4, 5, 2, 5, 1] -> fares [4.14, 4.65, 5.69, 5.19, 5.06, 0.0]
+4. naive join 1,299,855 rows | one row per city first: 1,000,000
+5. best Madrid day: (datetime.date(2026, 3, 7), 28545.0) | unpivot round trip equal: True
+6. Lisbon 2026-01-10 prev_7d 20926 | mean of 3-9 Jan 20926
+7. plan line: SELECTION: (col("start").dt.weekday() >= 6)
+8. pandas in memory 75 MB for a 55.5 MB CSV (1.4x)
+   CSV read rate 599 MB/s -> 50 GB in 1 min

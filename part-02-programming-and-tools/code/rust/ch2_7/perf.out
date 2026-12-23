@@ -1,0 +1,8 @@
+debug   index loop          sum 3328335.0    67.62 ms
+debug   iterator            sum 3328335.0    80.85 ms
+debug   get_unchecked       sum 3328335.0    88.26 ms
+debug   eight accumulators  sum 3328335.0    63.21 ms
+release index loop          sum 3328335.0    13.29 ms
+release iterator            sum 3328335.0    13.80 ms
+release get_unchecked       sum 3328335.0    13.41 ms
+release eight accumulators  sum 3328335.0     5.96 ms

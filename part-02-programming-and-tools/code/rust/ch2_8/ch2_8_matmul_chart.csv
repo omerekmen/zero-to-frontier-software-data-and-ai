@@ -1,0 +1,41 @@
+method,n,gflops
+ijk loops,64,3.36
+ijk loops,128,2.5
+ijk loops,256,2.67
+ijk loops,512,1.08
+ijk loops,1024,0.25
+ikj loops,64,12.32
+ikj loops,128,9.82
+ikj loops,256,10.52
+ikj loops,512,8.74
+ikj loops,1024,4.27
+tiled loops,64,11.79
+tiled loops,128,9.9
+tiled loops,256,9.37
+tiled loops,512,9.24
+tiled loops,1024,8.19
+ndarray (1 thread),64,61.01
+ndarray (1 thread),128,65.42
+ndarray (1 thread),256,65.04
+ndarray (1 thread),512,63.81
+ndarray (1 thread),1024,51.78
+nalgebra (1 thread),64,61.19
+nalgebra (1 thread),128,67.73
+nalgebra (1 thread),256,68.27
+nalgebra (1 thread),512,64.34
+nalgebra (1 thread),1024,53.54
+NumPy (1 thread),64,67.55
+NumPy (1 thread),128,56.42
+NumPy (1 thread),256,63.02
+NumPy (1 thread),512,68.91
+NumPy (1 thread),1024,69.61
+ndarray (2 threads),64,60.85
+ndarray (2 threads),128,51.55
+ndarray (2 threads),256,73.96
+ndarray (2 threads),512,89.49
+ndarray (2 threads),1024,97.2
+NumPy (2 threads),64,74.79
+NumPy (2 threads),128,52.24
+NumPy (2 threads),256,89.69
+NumPy (2 threads),512,119.94
+NumPy (2 threads),1024,140.15

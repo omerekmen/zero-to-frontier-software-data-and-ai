@@ -1,0 +1,13 @@
+1. float: [4.0, nan, 5.0] float64 | Int64: [4, <NA>, 5] Int64
+   str: ['card', nan, 'cash'] str | object-free strings: True
+   Polars: [4, None, 5] Int64 | null count 1
+2. pandas mean skips NA: 4.5 | sum: 9 | NA + 1 -> [5, <NA>, 6]
+   NaN == NaN: False | use isna(): [False, True, False]
+3. ratings missing: 150,208 of 1,000,000 (15.0%)
+   mean rating, missing skipped: 2.9974
+   missing share by payment: {'card': 0.1501, 'cash': 0.1508}
+   after median fill: missing 0 | flag column keeps the information: 150208
+4. city as str: 14.2 MB | as category: 1.0 MB
+   int64 ids: 8 MB | downcast to int32: 4 MB
+5. after chained assignment: [4.14, 4.65, 5.69, 5.19, 5.06]
+   after .loc assignment:      [0.0, 4.65, 5.69, 0.0, 5.06]

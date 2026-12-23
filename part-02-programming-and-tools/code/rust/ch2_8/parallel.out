@@ -1,0 +1,12 @@
+1. rayon sees 2 threads by default
+2. sum of squares, 2^25 values: iter 50.2 ms, par_iter 1 thread 47.6 ms, 2 threads 24.0 ms
+   sequential 11186456.190117, parallel 11186456.190116
+3. exp(sin(x)), 10^7 values: Zip::for_each 112.1 ms, par_for_each 2 threads 61.7 ms, same: true
+4. sort 10^7 values: sort_unstable 343 ms, par_sort_unstable 2 threads 228 ms
+5. k-means, 10^6 points, k = 6, 10 steps: 1 thread 61 ms, 2 threads 29 ms
+   inertia 1 thread 244358.102807, 2 threads 244358.102807
+   centres: 1.5 km/8.1 min, 2.7 km/12.1 min, 4.1 km/18.4 min, 4.7 km/15.4 min, 6.8 km/25.2 min, 11.6 km/40.9 min
+   centres bit-identical across thread counts: false
+6. f32 sum of 10^7 values: f64 reference 1103.4506, sequential 1103.5166
+   par_iter: 1t 1103.4956, 1t 1103.4956, 1t 1103.4956, 2t 1103.4462, 2t 1103.4462, 2t 1103.4462
+   fixed 65,536-value chunks: 1 thread 1103.4574, 2 threads 1103.4574

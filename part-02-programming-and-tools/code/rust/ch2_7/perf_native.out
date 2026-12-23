@@ -1,0 +1,4 @@
+release index loop          sum 3328335.0    11.69 ms
+release iterator            sum 3328335.0    11.60 ms
+release get_unchecked       sum 3328335.0    11.80 ms
+release eight accumulators  sum 3328335.0     4.04 ms

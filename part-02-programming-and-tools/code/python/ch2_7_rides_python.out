@@ -1,0 +1,7 @@
+1. parsed 1000000 rides in 1.07 s
+2. Lisbon     299855 rides, mean fare 6.34
+2. Madrid     349767 rides, mean fare 7.08
+2. Porto      150235 rides, mean fare 5.93
+2. Seville     99963 rides, mean fare 5.67
+2. Valencia   100180 rides, mean fare 6.09
+   aggregation took 126.4 ms

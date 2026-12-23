@@ -1,0 +1,19 @@
+working set      latency    bandwidth
+     4 KiB      1.31 ns    94.9 GB/s
+     8 KiB      1.30 ns    87.2 GB/s
+    16 KiB      1.30 ns    83.7 GB/s
+    32 KiB      1.31 ns    81.3 GB/s
+    64 KiB      2.16 ns    77.8 GB/s
+   128 KiB      3.38 ns    76.6 GB/s
+   256 KiB      4.11 ns    78.4 GB/s
+   512 KiB      4.71 ns    77.0 GB/s
+     1 MiB      5.22 ns    75.6 GB/s
+     2 MiB     13.22 ns    54.3 GB/s
+     4 MiB     52.35 ns    18.9 GB/s
+     8 MiB     54.26 ns    18.1 GB/s
+    16 MiB    100.15 ns    21.6 GB/s
+    32 MiB    131.48 ns    28.6 GB/s
+    64 MiB    145.79 ns    24.2 GB/s
+   128 MiB    152.58 ns    13.9 GB/s
+   256 MiB    172.48 ns    11.7 GB/s
+   512 MiB    209.99 ns    10.4 GB/s

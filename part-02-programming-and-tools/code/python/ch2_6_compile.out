@@ -1,0 +1,16 @@
+1. relu_chain n=     1,000: eager       62.8 us, compiled       11.8 us, speedup  5.32x (first call 10.8 s)
+1. relu_chain n=   100,000: eager      441.5 us, compiled       45.6 us, speedup  9.68x (first call 0.8 s)
+1. relu_chain n= 1,000,000: eager    12979.5 us, compiled      428.2 us, speedup 30.31x (first call 0.8 s)
+1. relu_chain n=16,000,000: eager   306397.8 us, compiled     9626.2 us, speedup 31.83x (first call 0.7 s)
+1. gelu_chain n=     1,000: eager       83.9 us, compiled       18.8 us, speedup  4.46x (first call 0.9 s)
+1. gelu_chain n=   100,000: eager      259.9 us, compiled      272.6 us, speedup  0.95x (first call 0.9 s)
+1. gelu_chain n= 1,000,000: eager     4764.6 us, compiled     2341.1 us, speedup  2.04x (first call 0.8 s)
+1. gelu_chain n=16,000,000: eager   177216.5 us, compiled    39044.8 us, speedup  4.54x (first call 0.8 s)
+1. tanh_chain n=     1,000: eager       71.9 us, compiled       32.9 us, speedup  2.18x (first call 0.9 s)
+1. tanh_chain n=   100,000: eager      429.0 us, compiled     1154.4 us, speedup  0.37x (first call 0.9 s)
+1. tanh_chain n= 1,000,000: eager     8295.7 us, compiled    11624.1 us, speedup  0.71x (first call 0.8 s)
+1. tanh_chain n=16,000,000: eager   292537.3 us, compiled   184253.7 us, speedup  1.59x (first call 1.1 s)
+2. training step, eager   :  314.1 us
+2. training step, compiled:  538.2 us
+3. graphs 2, graph breaks 1
+   reason: generic_jump TensorVariable()

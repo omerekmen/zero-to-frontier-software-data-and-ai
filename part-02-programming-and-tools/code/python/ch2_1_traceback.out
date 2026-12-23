@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/claude/part2/python/ch2_1_traceback.py", line 15, in <module>
+    report("model A", [0.91, 0.88, 0.93])
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/part2/python/ch2_1_traceback.py", line 12, in report
+    print(name, "averaged", average(scores))
+                            ~~~~~~~^^^^^^^^
+  File "/home/claude/part2/python/ch2_1_traceback.py", line 8, in average
+    return totl / len(numbers)  # typo: totl should be total
+           ^^^^
+NameError: name 'totl' is not defined. Did you mean: 'total'?

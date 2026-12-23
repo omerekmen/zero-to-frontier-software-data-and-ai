@@ -1,0 +1,7 @@
+Python 3.15.2, free-threaded build: False, GIL on: True
+1. sizes in bytes: int 28 float 24
+   x is y: True | references added by `y = x`: 1
+   change after `del y`: 0
+2. objects freed by gc.collect(): 1
+3. CPU-bound, 4 jobs, best of 3: serial 0.51 s | 2 threads 0.60 s | 2 processes 0.33 s
+4. I/O-bound, 4 waits of 0.2 s: serial 0.80 s | 4 threads 0.20 s

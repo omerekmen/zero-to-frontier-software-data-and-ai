@@ -1,0 +1,114 @@
+    Finished `bench` profile [optimized + debuginfo] target(s) in 0.05s
+     Running benches/dot.rs (target/release/deps/dot-34dbd46c91c52596)
+Gnuplot not found, using plotters backend
+Benchmarking dot/naive/1024
+Benchmarking dot/naive/1024: Warming up for 1.0000 s
+Benchmarking dot/naive/1024: Collecting 100 samples in estimated 3.0018 s (4.6M iterations)
+Benchmarking dot/naive/1024: Analyzing
+dot/naive/1024          time:   [648.56 ns 667.09 ns 692.38 ns]
+                        thrpt:  [1.4790 Gelem/s 1.5350 Gelem/s 1.5789 Gelem/s]
+                 change:
+                        time:   [−1.2587% +1.5740% +4.6701%] (p = 0.32 > 0.05)
+                        thrpt:  [−4.4618% −1.5496% +1.2747%]
+                        No change in performance detected.
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+Benchmarking dot/lanes16/1024
+Benchmarking dot/lanes16/1024: Warming up for 1.0000 s
+Benchmarking dot/lanes16/1024: Collecting 100 samples in estimated 3.0001 s (31M iterations)
+Benchmarking dot/lanes16/1024: Analyzing
+dot/lanes16/1024        time:   [103.43 ns 111.33 ns 118.17 ns]
+                        thrpt:  [8.6653 Gelem/s 9.1982 Gelem/s 9.9003 Gelem/s]
+                 change:
+                        time:   [+3.9765% +12.919% +22.643%] (p = 0.00 < 0.05)
+                        thrpt:  [−18.463% −11.441% −3.8245%]
+                        Performance has regressed.
+Benchmarking dot/best/1024
+Benchmarking dot/best/1024: Warming up for 1.0000 s
+Benchmarking dot/best/1024: Collecting 100 samples in estimated 3.0001 s (96M iterations)
+Benchmarking dot/best/1024: Analyzing
+dot/best/1024           time:   [28.970 ns 30.415 ns 32.077 ns]
+                        thrpt:  [31.923 Gelem/s 33.668 Gelem/s 35.347 Gelem/s]
+                 change:
+                        time:   [−11.859% −7.9567% −4.1063%] (p = 0.00 < 0.05)
+                        thrpt:  [+4.2821% +8.6445% +13.455%]
+                        Performance has improved.
+Found 9 outliers among 100 measurements (9.00%)
+  2 (2.00%) high mild
+  7 (7.00%) high severe
+Benchmarking dot/naive/65536
+Benchmarking dot/naive/65536: Warming up for 1.0000 s
+Benchmarking dot/naive/65536: Collecting 100 samples in estimated 3.0951 s (71k iterations)
+Benchmarking dot/naive/65536: Analyzing
+dot/naive/65536         time:   [41.959 µs 42.373 µs 42.809 µs]
+                        thrpt:  [1.5309 Gelem/s 1.5466 Gelem/s 1.5619 Gelem/s]
+                 change:
+                        time:   [−2.0013% −0.5150% +0.8506%] (p = 0.47 > 0.05)
+                        thrpt:  [−0.8434% +0.5176% +2.0422%]
+                        No change in performance detected.
+Benchmarking dot/lanes16/65536
+Benchmarking dot/lanes16/65536: Warming up for 1.0000 s
+Benchmarking dot/lanes16/65536: Collecting 100 samples in estimated 3.0327 s (379k iterations)
+Benchmarking dot/lanes16/65536: Analyzing
+dot/lanes16/65536       time:   [7.7049 µs 7.8688 µs 8.0382 µs]
+                        thrpt:  [8.1531 Gelem/s 8.3286 Gelem/s 8.5057 Gelem/s]
+                 change:
+                        time:   [−5.0907% −2.1425% +0.9234%] (p = 0.17 > 0.05)
+                        thrpt:  [−0.9149% +2.1894% +5.3637%]
+                        No change in performance detected.
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+Benchmarking dot/best/65536
+Benchmarking dot/best/65536: Warming up for 1.0000 s
+Benchmarking dot/best/65536: Collecting 100 samples in estimated 3.0170 s (853k iterations)
+Benchmarking dot/best/65536: Analyzing
+dot/best/65536          time:   [3.4084 µs 3.4390 µs 3.4750 µs]
+                        thrpt:  [18.859 Gelem/s 19.057 Gelem/s 19.228 Gelem/s]
+                 change:
+                        time:   [+1.7022% +4.3740% +7.0536%] (p = 0.00 < 0.05)
+                        thrpt:  [−6.5888% −4.1907% −1.6737%]
+                        Performance has regressed.
+Found 17 outliers among 100 measurements (17.00%)
+  6 (6.00%) high mild
+  11 (11.00%) high severe
+Benchmarking dot/naive/4194304
+Benchmarking dot/naive/4194304: Warming up for 1.0000 s
+Benchmarking dot/naive/4194304: Collecting 100 samples in estimated 3.1017 s (1100 iterations)
+Benchmarking dot/naive/4194304: Analyzing
+dot/naive/4194304       time:   [2.6905 ms 2.7239 ms 2.7648 ms]
+                        thrpt:  [1.5170 Gelem/s 1.5398 Gelem/s 1.5590 Gelem/s]
+                 change:
+                        time:   [−8.1741% −5.8374% −3.3748%] (p = 0.00 < 0.05)
+                        thrpt:  [+3.4926% +6.1993% +8.9018%]
+                        Performance has improved.
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+Benchmarking dot/lanes16/4194304
+Benchmarking dot/lanes16/4194304: Warming up for 1.0000 s
+
+Warning: Unable to complete 100 samples in 3.0s. You may wish to increase target time to 5.8s, enable flat sampling, or reduce sample count to 50.
+Benchmarking dot/lanes16/4194304: Collecting 100 samples in estimated 5.7867 s (5050 iterations)
+Benchmarking dot/lanes16/4194304: Analyzing
+dot/lanes16/4194304     time:   [1.0348 ms 1.0404 ms 1.0466 ms]
+                        thrpt:  [4.0076 Gelem/s 4.0314 Gelem/s 4.0531 Gelem/s]
+                 change:
+                        time:   [−6.7092% −5.4613% −4.2390%] (p = 0.00 < 0.05)
+                        thrpt:  [+4.4266% +5.7768% +7.1917%]
+                        Performance has improved.
+Found 5 outliers among 100 measurements (5.00%)
+  5 (5.00%) high mild
+Benchmarking dot/best/4194304
+Benchmarking dot/best/4194304: Warming up for 1.0000 s
+
+Warning: Unable to complete 100 samples in 3.0s. You may wish to increase target time to 5.6s, enable flat sampling, or reduce sample count to 50.
+Benchmarking dot/best/4194304: Collecting 100 samples in estimated 5.5679 s (5050 iterations)
+Benchmarking dot/best/4194304: Analyzing
+dot/best/4194304        time:   [1.0180 ms 1.0309 ms 1.0456 ms]
+                        thrpt:  [4.0115 Gelem/s 4.0684 Gelem/s 4.1202 Gelem/s]
+                 change:
+                        time:   [−3.7892% −2.8733% −1.9219%] (p = 0.00 < 0.05)
+                        thrpt:  [+1.9596% +2.9582% +3.9384%]
+                        Performance has improved.
+

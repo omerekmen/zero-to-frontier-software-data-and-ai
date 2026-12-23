@@ -1,0 +1,8 @@
+approach,ms
+Python loop,164.63
+NumPy (a * a).sum(),28.73
+"Rust debug, index loop",67.62
+"Rust release, index loop",13.29
+"Rust release, 8 accumulators",5.96
+"Rust release, native CPU, 8 accumulators",4.04
+"NumPy dot(a, a)",2.17

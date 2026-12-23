@@ -1,0 +1,24 @@
+[package]
+name = "ch2_9"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+burn = { version = "0.22.1", features = ["flex", "rayon", "simd"] }
+candle-core = "0.11.1"
+candle-nn = "0.11.1"
+linfa = "0.9.0"
+linfa-clustering = "0.9.0"
+linfa-linear = "0.9.0"
+linfa-logistic = "0.9.0"
+linfa-trees = "0.9.0"
+ndarray = "0.16.1"
+polars = { version = "0.55.2", features = ["lazy", "csv", "temporal", "dtype-datetime", "round_series", "parquet", "strings"] }
+serde_json = "1.0.154"
+tikv-jemallocator = { version = "0.8", optional = true }
+tokenizers = { version = "0.23.2", default-features = false, features = ["onig"] }
+tract-onnx = "0.23.11"
+
+[features]
+# Use jemalloc as the memory allocator in the polars program, as Polars recommends.
+jemalloc = ["dep:tikv-jemallocator"]

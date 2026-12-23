@@ -1,0 +1,104 @@
+== errors/e1_use_after_move.rs
+error[E0382]: borrow of moved value: `a`
+ --> errors/e1_use_after_move.rs:4:16
+  |
+2 |     let a = String::from("Lisbon");
+  |         - move occurs because `a` has type `String`, which does not implement the `Copy` trait
+3 |     let b = a;
+  |             - value moved here
+4 |     println!("{a} {b}");
+  |                ^ value borrowed here after move
+  |
+help: consider cloning the value if the performance cost is acceptable
+  |
+3 |     let b = a.clone();
+  |              ++++++++
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0382`.
+== errors/e2_two_mutable_borrows.rs
+error[E0499]: cannot borrow `v` as mutable more than once at a time
+ --> errors/e2_two_mutable_borrows.rs:4:23
+  |
+3 |     let first = &mut v[0];
+  |                      - first mutable borrow occurs here
+4 |     let second = &mut v[1];
+  |                       ^ second mutable borrow occurs here
+5 |     *first += *second;
+  |     ----------------- first borrow later used here
+  |
+  = help: use `.split_at_mut(position)` to obtain two mutable non-overlapping sub-slices
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0499`.
+== errors/e3_borrow_while_growing.rs
+error[E0502]: cannot borrow `v` as mutable because it is also borrowed as immutable
+ --> errors/e3_borrow_while_growing.rs:4:5
+  |
+3 |     let first = &v[0];
+  |                  - immutable borrow occurs here
+4 |     v.push(4);
+  |     ^^^^^^^^^ mutable borrow occurs here
+5 |     println!("{first}");
+  |                ----- immutable borrow later used here
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0502`.
+== errors/e4_missing_lifetime.rs
+error[E0106]: missing lifetime specifier
+ --> errors/e4_missing_lifetime.rs:1:33
+  |
+1 | fn longest(a: &str, b: &str) -> &str {
+  |               ----     ----     ^ expected named lifetime parameter
+  |
+  = help: this function's return type contains a borrowed value, but the signature does not say whether it is borrowed from `a` or `b`
+help: consider introducing a named lifetime parameter
+  |
+1 | fn longest<'a>(a: &'a str, b: &'a str) -> &'a str {
+  |           ++++     ++          ++          ++
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0106`.
+== errors/e5_rc_across_threads.rs
+error[E0277]: `Rc<Vec<i32>>` cannot be sent between threads safely
+ --> errors/e5_rc_across_threads.rs:5:37
+  |
+5 |     let handle = std::thread::spawn(move || shared.len());
+  |                  ------------------ -------^^^^^^^^^^^^^
+  |                  |                  |
+  |                  |                  `Rc<Vec<i32>>` cannot be sent between threads safely
+  |                  |                  within this `{closure@errors/e5_rc_across_threads.rs:5:37: 5:44}`
+  |                  required by a bound introduced by this call
+  |
+  = help: within `{closure@errors/e5_rc_across_threads.rs:5:37: 5:44}`, the trait `Send` is not implemented for `Rc<Vec<i32>>`
+note: required because `shared` is used within this closure
+ --> errors/e5_rc_across_threads.rs:5:45
+  |
+5 |     let handle = std::thread::spawn(move || shared.len());
+  |                                             ^^^^^^
+note: required by a bound in `spawn`
+ --> /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std/src/thread/functions.rs:125:0
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0277`.
+== errors/e6_dangling.rs
+error[E0597]: `s` does not live long enough
+ --> errors/e6_dangling.rs:5:13
+  |
+4 |         let s = String::from("Faro");
+  |             - binding `s` declared here
+5 |         r = &s;
+  |             ^^ borrowed value does not live long enough
+6 |     }
+  |     - `s` dropped here while still borrowed
+7 |     println!("{r}");
+  |                - borrow later used here
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0597`.

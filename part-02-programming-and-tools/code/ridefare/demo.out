@@ -1,0 +1,37 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_______________________ test_each_row_marks_its_own_city _______________________
+
+    @given(st.lists(st.sampled_from(CITIES), min_size=1, max_size=50))
+>   def test_each_row_marks_its_own_city(names: list[str]) -> None:
+                   ^^^
+
+demo/test_buggy_features.py:25: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+names = ['Porto']
+
+    @given(st.lists(st.sampled_from(CITIES), min_size=1, max_size=50))
+    def test_each_row_marks_its_own_city(names: list[str]) -> None:
+        x = design_matrix_buggy(pl.Series(names), pl.Series([1.0] * len(names)))
+>       np.testing.assert_array_equal(
+            x[:, : len(CITIES)].argmax(axis=1), [CITIES.index(c) for c in names]
+        )
+E       AssertionError: 
+E       Arrays are not equal
+E       
+E       Mismatched elements: 1 / 1 (100%)
+E       Mismatch at index:
+E        [0]: 0 (ACTUAL), 1 (DESIRED)
+E       Max absolute difference among violations: 1
+E       Max relative difference among violations: 1.
+E        ACTUAL: array([0])
+E        DESIRED: array([1])
+E       Failing test case: test_each_row_marks_its_own_city(
+E           names=['Porto'],
+E       )
+
+demo/test_buggy_features.py:27: AssertionError
+=========================== short test summary info ============================
+FAILED demo/test_buggy_features.py::test_each_row_marks_its_own_city - Assert...
+1 failed in 0.33s

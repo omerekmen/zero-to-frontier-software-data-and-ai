@@ -1,0 +1,11 @@
+1. sum of 10,000,000 x 0.1f32; exact 1000000.0149
+   naive running sum     1087937.0000  error    8.79e4    9.1 ms
+   pairwise               999999.3750  error  -6.40e-1    5.6 ms
+   Kahan                 1000000.0000  error  -1.49e-2   25.0 ms
+   f64 running sum       1000000.0149  error    0.00e0   17.2 ms
+2. shift      0e0: Welford variance 4.977475, E[x^2]-E[x]^2 4.977475
+2. shift      1e6: Welford variance 4.977475, E[x^2]-E[x]^2 4.444580
+2. shift      1e9: Welford variance 4.977475, E[x^2]-E[x]^2 -111616.000000
+3. logsumexp [1000.0, 1001.0, 1002.0]: naive inf, stable 1002.4076
+   softmax [0.0900, 0.2447, 0.6652], sums to 1.0000
+4. rolling mean, window 1000: windows() 478 ms, running sum 2.7 ms, largest difference 3.5e-13

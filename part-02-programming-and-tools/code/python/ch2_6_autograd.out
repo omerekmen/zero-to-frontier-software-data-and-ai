@@ -1,0 +1,7 @@
+1. y = 12.0, dy/dx = 14.0
+2. graph from y backwards: AddBackward0 <- PowBackward0 <- AccumulateGrad
+3. after two backward calls without zeroing: 28.0
+4. autograd: [-2.517895  4.515204 -0.734826]
+   largest gap: formula 1.1e-16, finite differences 5.1e-10
+5. inside no_grad: requires_grad=False | detach(): False
+6. grad can be implicitly created only for scalar outputs

@@ -1,0 +1,9 @@
+1. ridekit._ridekit loaded from _ridekit.abi3.so
+   ridekit.fare is builtin_function_or_method; its doc: 'The expected fare of one ride.'
+   signature from the compiled module: fare(city, distance_km)
+2. fare('Madrid', 10.0) = 14.5, Python: 14.5
+   fare('Paris', 3.0): ValueError: unknown city "Paris"
+   fare('Porto', -1.0): ValueError: distance_km must be zero or more, got -1
+   fare('Porto', nan): ValueError: distance_km must be zero or more, got NaN
+   fare('Porto', '3 km'): TypeError: must be real number, not str
+3. 1,000,000 rides: mean gap +0.0005, standard deviation 0.5001 euros

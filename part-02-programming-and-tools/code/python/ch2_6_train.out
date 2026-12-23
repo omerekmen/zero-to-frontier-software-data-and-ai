@@ -1,0 +1,10 @@
+1. features (60000, 8): 2 numeric, 5 city flags, 1 payment flag
+2. 1,377 parameters in ['Linear', 'ReLU', 'Linear', 'ReLU', 'Linear']
+3. epoch  1: train RMSE 0.571, validation RMSE 0.575 euros
+3. epoch  5: train RMSE 0.505, validation RMSE 0.511 euros
+3. epoch 10: train RMSE 0.501, validation RMSE 0.508 euros
+3. epoch 20: train RMSE 0.501, validation RMSE 0.507 euros
+   20 epochs took 5.5 s
+4. per-city linear model, validation RMSE 0.507 euros
+5. reloaded model gives identical predictions: True
+   loading a pickled module: UnpicklingError: Weights only load failed. This file can still be loaded, to do so you have two options, do those steps only if you trust the source of the checkpoint. 

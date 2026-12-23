@@ -1,0 +1,5 @@
+method,seconds
+scatter,0.197
+"plot with ',' markers",0.1
+hexbin,0.13
+histogram2d + pcolormesh,0.167

@@ -1,0 +1,9 @@
+1. ['the', 'cat', 'mat', 'on'] | set loses the order: 4 items
+2. tuple round trip: {'shape': [150, 4]}
+   set: Object of type set is not JSON serializable
+3. call fit() before transform()
+   after fit: 1.0
+4. reused generator: [3, 0] batches per epoch
+   fresh each epoch: [3, 3] batches per epoch
+5. ex5.py:2: error: Incompatible return value type (got "int", expected "str")  [return-value]
+7. two threads: time 0.85 of serial, speed-up 1.18x

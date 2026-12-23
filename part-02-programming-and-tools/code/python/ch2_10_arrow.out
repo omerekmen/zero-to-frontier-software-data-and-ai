@@ -1,0 +1,11 @@
+1. Polars exports the city column as Arrow type string_view
+   fare_arrow returned ChunkedArray; as a Series: Float64, 1,000,000 values
+   largest gap to the same fare as a Polars expression: 0.0
+2. address of the distances: Polars via NumPy view 0x7f2ad9c00840
+                             seen by Rust          0x7f2ad9c00840
+   through PyArrow: buffer 0x7f2ad9c00840, seen by Rust 0x7f2ad9c00840
+3. with nulls: [4.2, None, None]
+   PyArrow input with an unknown city: ValueError: unknown city "Paris"
+4. best of 5:
+   Polars expression (replace_strict)     28.0 ms
+   Rust fare_arrow, back to a Series      19.1 ms

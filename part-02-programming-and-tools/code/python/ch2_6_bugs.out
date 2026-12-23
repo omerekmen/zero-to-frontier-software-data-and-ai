@@ -1,0 +1,7 @@
+1. seed 0: 0.0504993908 | seed 0 again: 0.0504993908 | seed 1: 0.0375120007
+2. final loss with zero_grad 5.05e-02, without 1.58e+01
+3. train mode: 0.3195 then -0.0821 | eval mode: 0.4528 then 0.4528
+4. loss with shapes (512, 1) vs (512,): 28.904; after squeeze: 0.010
+   warning: Using a target size (torch.Size([512])) that is different to the input size (torch.Size([512, 1]))
+5. one of the variables needed for gradient computation has been modified by an inplace operation: [torch.FloatTensor [3]], which is output 0 of Exp, is at version 1
+6. running total still tracks gradients: True; use loss.item() for logging

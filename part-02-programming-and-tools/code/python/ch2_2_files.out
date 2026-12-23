@@ -1,0 +1,9 @@
+1. Wrote project/data/iris_sample.csv (145 bytes)
+   first two lines: ['sepal_length,petal_length,species', '5.1,1.4,setosa']
+2. Read 6 rows; first row: {'sepal_length': '5.1', 'petal_length': '1.4', 'species': 'setosa'}
+3. Mean petal length: {'setosa': 1.4, 'versicolor': 4.6, 'virginica': 5.55}
+4. JSON round trip equal: True
+   keys: ['model', 'features', 'means']
+5. Files under project/:
+   data/iris_sample.csv   stem=iris_sample  suffix=.csv
+   run.json               stem=run          suffix=.json

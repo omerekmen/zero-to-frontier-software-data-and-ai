@@ -1,0 +1,42 @@
+    Finished `bench` profile [optimized + debuginfo] target(s) in 0.06s
+     Running benches/dot.rs (target/release/deps/dot-34dbd46c91c52596)
+Gnuplot not found, using plotters backend
+Benchmarking dot/lanes16/1024
+Benchmarking dot/lanes16/1024: Warming up for 1.0000 s
+Benchmarking dot/lanes16/1024: Collecting 100 samples in estimated 3.0001 s (9.4M iterations)
+Benchmarking dot/lanes16/1024: Analyzing
+dot/lanes16/1024        time:   [293.16 ns 295.32 ns 297.65 ns]
+                        thrpt:  [3.4403 Gelem/s 3.4674 Gelem/s 3.4930 Gelem/s]
+                 change:
+                        time:   [+329.54% +333.98% +338.62%] (p = 0.00 < 0.05)
+                        thrpt:  [−77.201% −76.957% −76.719%]
+                        Performance has regressed.
+Found 5 outliers among 100 measurements (5.00%)
+  5 (5.00%) high mild
+Benchmarking dot/lanes16/65536
+Benchmarking dot/lanes16/65536: Warming up for 1.0000 s
+Benchmarking dot/lanes16/65536: Collecting 100 samples in estimated 3.0217 s (146k iterations)
+Benchmarking dot/lanes16/65536: Analyzing
+dot/lanes16/65536       time:   [21.143 µs 21.643 µs 22.455 µs]
+                        thrpt:  [2.9186 Gelem/s 3.0280 Gelem/s 3.0996 Gelem/s]
+                 change:
+                        time:   [+196.87% +201.69% +208.22%] (p = 0.00 < 0.05)
+                        thrpt:  [−67.556% −66.854% −66.315%]
+                        Performance has regressed.
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+Benchmarking dot/lanes16/4194304
+Benchmarking dot/lanes16/4194304: Warming up for 1.0000 s
+Benchmarking dot/lanes16/4194304: Collecting 100 samples in estimated 3.0035 s (2100 iterations)
+Benchmarking dot/lanes16/4194304: Analyzing
+dot/lanes16/4194304     time:   [1.4006 ms 1.4168 ms 1.4345 ms]
+                        thrpt:  [2.9238 Gelem/s 2.9604 Gelem/s 2.9947 Gelem/s]
+                 change:
+                        time:   [+29.468% +32.386% +34.979%] (p = 0.00 < 0.05)
+                        thrpt:  [−25.914% −24.463% −22.761%]
+                        Performance has regressed.
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+

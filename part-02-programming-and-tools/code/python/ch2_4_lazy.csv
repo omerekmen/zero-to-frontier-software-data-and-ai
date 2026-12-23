@@ -1,0 +1,8 @@
+approach,ms
+"pandas, CSV",190.9
+"pandas, CSV, pyarrow engine",163.2
+"pandas, Parquet",83.3
+"pandas, Parquet, 5 columns",67.4
+"Polars eager, Parquet",29.9
+"Polars lazy, CSV, date format",54.6
+"Polars lazy, Parquet",19.6

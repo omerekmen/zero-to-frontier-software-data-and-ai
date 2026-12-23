@@ -1,0 +1,13 @@
+1. TrainConfig(learning_rate=0.1, batch_size=16, epochs=20, seed=0)
+   rejected: learning_rate must be in (0, 1), got 5.0
+   rejected: batch_size must be at least 1, got 0
+   frozen: cannot assign to field 'epochs'
+2. TemperatureDataset(n=200) | len: 200 | data[0] = (30.665, 87.198)
+3. Standardizer: mean 11.218, std 16.932
+4. Baseline MSE 928.893
+   epoch  1: MSE 1.017e+01
+   epoch  2: MSE 2.873e-02
+   epoch  5: MSE 5.955e-10
+   epoch 10: MSE 9.989e-23
+   epoch 20: MSE 5.983e-29
+5. In Celsius units: F = 1.8000 * C + 32.0000

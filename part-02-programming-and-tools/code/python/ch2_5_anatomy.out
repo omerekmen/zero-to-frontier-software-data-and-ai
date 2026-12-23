@@ -1,0 +1,11 @@
+1. figure children: ['Rectangle', 'Axes']
+   axes children: {'Legend': 1, 'Line2D': 1, 'PathCollection': 1, 'Rectangle': 1, 'Spine': 4, 'Text': 3, 'XAxis': 1, 'YAxis': 1}
+   x tick labels: ['−2', '0', '2', '4', '6', '8', '10', '12']
+2. data (5, 2.24) -> pixel [325.6 261.9]
+   axes (1, 1), the top-right of the plot area -> pixel [595.8 374.5]
+   figure (0.5, 0.5), the page centre -> pixel [300. 200.]
+   and back to data: [5.    2.236]
+3. dpi  72: 432 x 288 pixels; 10-point text is 10.0 px tall
+3. dpi 150: 900 x 600 pixels; 10-point text is 20.8 px tall
+3. dpi 300: 1800 x 1200 pixels; 10-point text is 41.7 px tall
+4. saved figures/ch2_5_anatomy.png

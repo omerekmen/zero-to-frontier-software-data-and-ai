@@ -1,0 +1,5 @@
+naive        addss 5, mulss 5, | registers: xmm 23, 
+lanes8       addps 6, addss 8, mulps 6, | registers: xmm 91, 
+lanes32      addps 8, addss 32, mulps 8, | registers: xmm 211, 
+avx2         vaddps 3, vaddss 13, vfmadd231ps 4, vmulss 5, | registers: xmm 89, ymm 22, 
+avx512       vaddps 6, vaddss 7, vfmadd231ps 4, vmulss 5, | registers: xmm 66, ymm 5, zmm 22, 

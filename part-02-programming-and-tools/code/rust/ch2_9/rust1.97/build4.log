@@ -1,0 +1,7 @@
+ Downloading crates ...
+  Downloaded tikv-jemalloc-sys v0.7.1+5.3.1-0-g81034ce1f1373e37dc865038e1bc8eeecf559ce8
+  Downloaded tikv-jemallocator v0.7.0
+   Compiling tikv-jemalloc-sys v0.7.1+5.3.1-0-g81034ce1f1373e37dc865038e1bc8eeecf559ce8
+   Compiling tikv-jemallocator v0.7.0
+   Compiling ch2_9 v0.1.0 (/home/claude/part2/rust/ch2_9)
+    Finished `release` profile [optimized] target(s) in 54.49s

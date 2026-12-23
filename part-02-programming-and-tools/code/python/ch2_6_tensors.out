@@ -1,0 +1,12 @@
+1. a torch.int64 (2, 2) | b torch.float32 | c torch.float32
+   NumPy's default float is float64; torch's is torch.float32
+   c = tensor([[ 1.5410, -0.2934, -2.1788],
+        [ 0.5684, -1.0845, -1.3986]])
+2. after v[0, 0] = 100, x[0] = 100 (same storage)
+   v.T contiguous: False | strides (4, 1) -> (1, 4)
+   t.view(12) fails: view size is not compatible with input tensor's size and stride (at least one dimension spans across two contiguous subspaces)
+   t.reshape(12) works, copying: True
+3. (3, 1) + (4,) -> (3, 4)
+4. after arr[0] = -1: shared[0] = -1.0, copied[0] = 0.0
+   dtype kept from NumPy: torch.float64
+5. accelerator available: False | y is on cpu

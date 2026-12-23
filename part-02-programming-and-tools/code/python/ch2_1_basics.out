@@ -1,0 +1,37 @@
+1. Values and types
+              42 is a int
+             3.5 is a float
+         'hello' is a str
+            True is a bool
+            None is a NoneType
+       [1, 2, 3] is a list
+    {'lr': 0.01} is a dict
+2. Arithmetic
+   7 / 2    = 3.5
+   7 // 2   = 3
+   7 % 2    = 1
+   2 ** 10  = 1024
+   2 ** 100 = 1267650600228229401496703205376
+   0.1 + 0.2 = 0.30000000000000004
+   0.1 + 0.2 == 0.3: False
+   abs((0.1 + 0.2) - 0.3) < 1e-9: True
+3. Names and values
+   a = [1, 2, 3]  b = [1, 2, 3]  c = [1, 2]
+   a == c: False   a is b: True   a is c: False
+   x = 10  y = 11
+4. Control flow
+   score 0.95: excellent
+   score 0.72: good
+   score 0.40: needs work
+   1 + 2 + ... + 14 = 105, the first such sum to reach 100
+5. Functions
+   mean([2, 4, 9]) = 5.0
+   mse([1, 2, 3], [1, 2, 5]) = 1.3333333333333333
+6. Errors
+   ZeroDivisionError: division by zero
+   IndexError: list index out of range
+   KeyError: 'epochs'
+   TypeError: can only concatenate str (not "int") to str
+   ValueError: invalid literal for int() with base 10: 'three'
+   AttributeError: 'list' object has no attribute 'lenght'
+   IndentationError: unexpected indent

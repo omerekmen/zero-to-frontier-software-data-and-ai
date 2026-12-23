@@ -1,0 +1,15 @@
+1. a = [[1.0, 2.0, 3.0], [4.0, 5.0, 6.0]]
+   shape (2, 3) | ndim 2 | dtype float64 | itemsize 8 bytes | nbytes 48
+   int array: [0 1 2 3 4] dtype int64
+   zeros [0. 0. 0.] | ones [[1.0, 1.0], [1.0, 1.0]] | linspace [0.   0.25 0.5  0.75 1.  ]
+   random normal: [ 0.1257 -0.1321  0.6404]
+2. a[1, 2] = 6.0 | a[0] = [1. 2. 3.] | a[:, 1] = [2. 5.] | a[-1, ::-1] = [6. 5. 4.]
+3. after row[0] = 100: [[100.0, 2.0, 3.0], [4.0, 5.0, 6.0]] | shares memory: True
+4. mask: [1 0 1 0 1 0 1 1] | x[mask] = [3 4 5 2 6] | count: 5
+   fancy-indexed copy changed, x unchanged: [ 3 -1  4] | shares memory: False
+   x[x < 0] = 0 writes in place: [3 0 4 0 5 0 2 6]
+5. b.reshape(3, 4): [[0, 1, 2, 3], [4, 5, 6, 7], [8, 9, 10, 11]] | shares memory: True
+   m.T shape (4, 3) | m.ravel() is a view: True | m.T.ravel() is a view: False
+6. uint8 pixels + 10 = [  4 210] (wrapped silently past 255)
+   as int64: [260 210]
+   float32(0.1) = 0.1000000015 | float64(0.1) = 0.1000000000

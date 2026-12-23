@@ -1,0 +1,11 @@
+1. m.shape (3, 4) strides (32, 8) | C-contiguous True
+   m.T.shape (4, 3) strides (8, 32) | same memory: True
+   Fortran order strides (8, 24) | F-contiguous True
+   m[:, ::2] strides (32, 16) | contiguous: False
+   memory order of m:   [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+   memory order of m.T: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+2. 4000 x 4000 float64 array, 128 MB
+   sum each row (contiguous):             15.8 ms
+   sum each column (stride 32000 bytes):    60.1 ms
+   a.sum(axis=1):  12.6 ms | a.sum(axis=0):  11.3 ms
+3. a.T: 0.1 us | np.ascontiguousarray(a.T): 71 ms | a.copy(): 35 ms

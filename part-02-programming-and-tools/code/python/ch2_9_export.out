@@ -1,0 +1,7 @@
+1. wrote data/fare_features.csv: (60000, 10), columns ['distance_z', 'duration_z', 'city_Lisbon', 'city_Madrid', 'city_Porto', 'city_Seville', 'city_Valencia', 'card', 'fare', 'train']
+2. safetensors: [('0.weight', (32, 8)), ('0.bias', (32,)), ('2.weight', (32, 32)), ('2.bias', (32,)), ('4.weight', (1, 32)), ('4.bias', (1,))]
+   ONNX: models/fare_mlp.onnx
+3. validation RMSE 0.5072; first predictions [6.631904125213623, 8.301820755004883, 7.661425590515137]
+4. PyTorch, 1 thread: 16.1 us per single ride, 0.74 ms for 10,000
+5. PyTorch training, 1 thread(s): 20 epochs in 1.88 s, validation RMSE 0.5079
+5. PyTorch training, 2 thread(s): 20 epochs in 2.42 s, validation RMSE 0.5077

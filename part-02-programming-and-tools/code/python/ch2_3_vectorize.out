@@ -1,0 +1,7 @@
+1. m * 10 = [[10.0, 20.0, 30.0], [40.0, 50.0, 60.0]] | np.sqrt(m)[0] = [1.    1.414 1.732]
+   sum all: 21.0 | axis=0 (down columns): [5. 7. 9.] | axis=1 (along rows): [ 6. 15.]
+   mean per column: [2.5 3.5 4.5] | argmax per row: [2 2]
+2. one step on 1,000,000 examples: loop 0.063 s, numpy 7.0 ms
+   same result: w 6.237926 vs 6.237926, b 10.003440 vs 10.003440
+3. 100 full-batch steps in 0.29 s: MSE 1.44e-16
+   in Celsius units: F = 1.8000 * C + 32.0000

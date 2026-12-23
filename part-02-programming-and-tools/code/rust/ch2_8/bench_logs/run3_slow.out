@@ -1,0 +1,43 @@
+Gnuplot not found, using plotters backend
+Benchmarking dot/lanes16/1024
+Benchmarking dot/lanes16/1024: Warming up for 1.0000 s
+Benchmarking dot/lanes16/1024: Collecting 100 samples in estimated 3.0003 s (12M iterations)
+Benchmarking dot/lanes16/1024: Analyzing
+dot/lanes16/1024        time:   [255.69 ns 256.31 ns 257.07 ns]
+                        thrpt:  [3.9834 Gelem/s 3.9951 Gelem/s 4.0049 Gelem/s]
+                 change:
+                        time:   [+297.66% +300.68% +303.56%] (p = 0.00 < 0.05)
+                        thrpt:  [−75.221% −75.042% −74.853%]
+                        Performance has regressed.
+Found 15 outliers among 100 measurements (15.00%)
+  2 (2.00%) low mild
+  7 (7.00%) high mild
+  6 (6.00%) high severe
+Benchmarking dot/lanes16/65536
+Benchmarking dot/lanes16/65536: Warming up for 1.0000 s
+Benchmarking dot/lanes16/65536: Collecting 100 samples in estimated 3.0199 s (177k iterations)
+Benchmarking dot/lanes16/65536: Analyzing
+dot/lanes16/65536       time:   [17.089 µs 17.162 µs 17.239 µs]
+                        thrpt:  [3.8017 Gelem/s 3.8187 Gelem/s 3.8349 Gelem/s]
+                 change:
+                        time:   [+173.79% +176.74% +179.25%] (p = 0.00 < 0.05)
+                        thrpt:  [−64.190% −63.865% −63.476%]
+                        Performance has regressed.
+Found 21 outliers among 100 measurements (21.00%)
+  6 (6.00%) low severe
+  10 (10.00%) low mild
+  2 (2.00%) high mild
+  3 (3.00%) high severe
+Benchmarking dot/lanes16/4194304
+Benchmarking dot/lanes16/4194304: Warming up for 1.0000 s
+Benchmarking dot/lanes16/4194304: Collecting 100 samples in estimated 3.1103 s (2400 iterations)
+Benchmarking dot/lanes16/4194304: Analyzing
+dot/lanes16/4194304     time:   [1.5999 ms 1.6343 ms 1.6689 ms]
+                        thrpt:  [2.5132 Gelem/s 2.5665 Gelem/s 2.6216 Gelem/s]
+                 change:
+                        time:   [+16.331% +20.206% +24.064%] (p = 0.00 < 0.05)
+                        thrpt:  [−19.397% −16.809% −14.039%]
+                        Performance has regressed.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+

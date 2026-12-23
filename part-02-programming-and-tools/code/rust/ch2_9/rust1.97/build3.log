@@ -1,0 +1,18 @@
+   Compiling polars-arrow v0.55.2
+   Compiling polars-core v0.55.2
+   Compiling polars-ops v0.55.2
+   Compiling polars-plan v0.55.2
+   Compiling polars-expr v0.55.2
+   Compiling polars-stream v0.55.2
+   Compiling polars-lazy v0.55.2
+   Compiling polars v0.55.2
+   Compiling polars-compute v0.55.2
+   Compiling polars-dtype v0.55.2
+   Compiling polars-row v0.55.2
+   Compiling polars-parquet v0.55.2
+   Compiling polars-time v0.55.2
+   Compiling polars-io v0.55.2
+   Compiling polars-mem-engine v0.55.2
+   Compiling polars-ooc v0.55.2
+   Compiling ch2_9 v0.1.0 (/home/claude/part2/rust/ch2_9)
+    Finished `release` profile [optimized] target(s) in 9m 42s

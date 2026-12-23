@@ -1,0 +1,8 @@
+1. EMA of 1,000,000 fares, alpha 0.001: last value 6.3880
+   largest gap to Rust: Python loop 0.0e+00, SciPy 0.0e+00
+   Python loop           54.2 ms
+   SciPy lfilter          4.9 ms
+   Rust ridekit.ema       3.0 ms
+2. 20,000,000 values; one call on all of it: 121 ms
+   two threads, one half each, release_gil=False: 148 ms
+   two threads, one half each, release_gil=True: 89 ms

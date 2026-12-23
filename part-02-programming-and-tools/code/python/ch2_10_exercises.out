@@ -1,0 +1,11 @@
+1. count_by_city agrees with Counter: True; Madrid 349,767
+   best of 5: Rust 71 ms, Counter 27 ms, Polars value_counts 11.3 ms
+2. pyo3_runtime.PanicException: index out of bounds: the len is 5 but the index is 7; classes ['PanicException', 'BaseException', 'object']
+3. 20 rows of 1,000,000, row 7 the same in all three: True
+   one call per row 81 ms, ema_rows_collect 104 ms, ema_rows 34 ms
+4. ridekit.RunningStats: TypeError: cannot pickle 'ridekit.RunningStats' object
+   ridekit_exercises.RunningStats: 78 bytes pickled, same count and mean: True
+   four chunks in two processes: counts [250000, 250000, 250000, 250000], total 1,000,000
+5. fare_table on a Polars DataFrame equals fare_arrow: True; on a PyArrow table: True
+6. ema on 10 values, release_gil=False: 502 ns per call
+6. ema on 10 values, release_gil=True: 515 ns per call
