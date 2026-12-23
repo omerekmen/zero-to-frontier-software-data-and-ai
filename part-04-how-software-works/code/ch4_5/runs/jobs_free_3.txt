@@ -1,0 +1,6 @@
+free-threaded
+one_after_another  2.77 s
+tasks              2.78 s
+threads            2.05 s
+interpreters       1.87 s
+processes          2.71 s

@@ -1,0 +1,31 @@
+--- src/lock.rs
++++ src/lock.rs
+@@ -59,7 +59,7 @@
+ 
+     pub fn lock(&self) -> Guard<'_, T> {
+         let first = self.state.compare_exchange(OPEN, CLOSED, Acquire, Relaxed);
+-        if first.is_err() {
++        if first.is_err() && !self.try_for_a_moment() {
+             // Somebody is inside. Say that we are waiting, and sleep until it opens.
+             while self.state.swap(WANTED, Acquire) != OPEN {
+                 sleep_while(&self.state, WANTED);
+@@ -69,6 +69,19 @@
+     }
+ }
+ 
++impl<T> Lock<T> {
++    /// Asks some more times, because the other one may be ready soon.
++    fn try_for_a_moment(&self) -> bool {
++        for _ in 0..100 {
++            if self.state.load(Relaxed) != CLOSED {
++                break;
++            }
++            std::hint::spin_loop();
++        }
++        self.state.compare_exchange(OPEN, CLOSED, Acquire, Relaxed).is_ok()
++    }
++}
++
+ impl<T> Drop for Guard<'_, T> {
+     fn drop(&mut self) {
+         if self.lock.state.swap(OPEN, Release) == WANTED {

@@ -1,0 +1,16 @@
+second 1:   162,986 swaps
+second 2:         0 swaps
+Stack dump for PID 1143, thread 1146 (idle; most recent call last):
+  File "swap.py", line 37, in work
+    swap(one, other)
+  File "swap.py", line 19, in crosswise
+    with other.lock:
+Stack dump, thread 1145 (idle; most recent call last):
+  File "swap.py", line 37, in work
+    swap(one, other)
+  File "swap.py", line 19, in crosswise
+    with other.lock:
+Stack dump, thread 1143 (main thread, idle; most recent call last):
+  File "swap.py", line 44, in <module>
+    time.sleep(1)
+second 3:         0 swaps

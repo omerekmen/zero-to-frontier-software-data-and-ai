@@ -1,0 +1,9 @@
+└── (T) Task-1
+    └──  main hang.py:18
+        └── (T) page
+            └──  page hang.py:12
+                └──  TaskGroup.__aexit__ taskgroups.py:75
+                    └──  TaskGroup._aexit taskgroups.py:125
+                        └── (T) weather
+                            └──  ask hang.py:7
+                                └──  sleep tasks.py:725

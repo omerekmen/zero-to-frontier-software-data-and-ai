@@ -239,7 +239,7 @@ a second thread    process 9419, address 0x7f7a4d10ab80, rides [1]
 afterwards         process 9419, address 0x7f7a4d10ab80, rides [1]
 ```
 
-The second process has a copy of everything. It counts to 1, but only for itself, and the first process still sees 0. The second thread works on the same list, so its change stays. This makes threads practical, and dangerous (chapter 4.5).
+The second process has a copy of everything. It counts to 1, but only for itself, and the first process still sees 0. The second thread works on the same list, so its change stays. This makes threads practical, and dangerous (chapter [4.5](05-concurrency.md)).
 
 One thing in this output should worry you. Both processes print the same address, and yet they find different values there. How can this be? The layer about virtual memory gives the answer.
 
@@ -516,7 +516,7 @@ D: three programs wait for others    0   0        0       56    0    0  100    0
 - **A: not enough cores.** Six threads want two cores, and all time goes into the programs. Find the expensive function with a profiler (chapter [4.2](02-how-a-computer-runs-a-program.md)), or add cores.
 - **B: too many requests.** The kernel works more than the programs do. Count the system calls with `strace -c`, and ask for larger pieces.
 - **C: the disk is too slow.** The cores have time, but they wait for data. Read less, keep more in memory, or buy a faster disk.
-- **D: the machine is healthy, and still nobody gets an answer.** The programs wait for somebody else: for a database, a network, or a lock. More cores or a faster disk will not help. Look at the logs and at the other side (chapters 4.5 and 6.14).
+- **D: the machine is healthy, and still nobody gets an answer.** The programs wait for somebody else: for a database, a network, or a lock. More cores or a faster disk will not help. Look at the logs and at the other side (chapters [4.5](05-concurrency.md) and 6.14).
 
 A cure for one illness is useless for the other three. Many teams have bought larger machines for illness D.
 
@@ -618,7 +618,7 @@ memory:                9.6 KiB for each
 kernel, its stack:    16.0 KiB for each
 ```
 
-Each thread is promised a stack of 2 MiB, together more than 20 GiB on a machine with 8. This is no problem, because it is only a promise. In reality, a waiting thread needs about 26 KiB, and all of them 250 MiB. So one thread for each connection is a good and simple design for some thousands of users. For hundreds of thousands, you need something lighter: tasks that share a few threads (chapters 4.5 and 6.2).
+Each thread is promised a stack of 2 MiB, together more than 20 GiB on a machine with 8. This is no problem, because it is only a promise. In reality, a waiting thread needs about 26 KiB, and all of them 250 MiB. So one thread for each connection is a good and simple design for some thousands of users. For hundreds of thousands, you need something lighter: tasks that share a few threads (chapters [4.5](05-concurrency.md) and 6.2).
 
 ## [L4] Guarantees and limits
 
@@ -760,7 +760,7 @@ For Rides, the answers could look like this:
 
 ### Processes inside a service
 
-The same question returns inside a single service: what stands behind each connection? PostgreSQL starts a process for each one. This keeps their memory apart, but a thousand processes are expensive, and so there are connection pools in front of it (chapter 6.6). Many servers use a thread for each connection, which is simpler and lighter. Nginx serves thousands of connections with a single thread for each core, which never waits and always asks the kernel who is ready. This is the lightest way, and one mistake in the program stops all of them. Chapters 4.5 and 4.10 build all three.
+The same question returns inside a single service: what stands behind each connection? PostgreSQL starts a process for each one. This keeps their memory apart, but a thousand processes are expensive, and so there are connection pools in front of it (chapter 6.6). Many servers use a thread for each connection, which is simpler and lighter. Nginx serves thousands of connections with a single thread for each core, which never waits and always asks the kernel who is ready. This is the lightest way, and one mistake in the program stops all of them. Chapters [4.5](05-concurrency.md) and 4.10 build all three.
 
 ### When the kernel itself is too slow
 

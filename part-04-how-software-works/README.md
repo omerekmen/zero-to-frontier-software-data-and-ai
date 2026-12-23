@@ -12,7 +12,7 @@ Every program in this series runs on a computer, and most of them talk to other 
 | 4.2 | [How a computer runs a program](02-how-a-computer-runs-a-program.md) | The processor and its instructions, the memory hierarchy, compilers and interpreters, the stack and the heap | L1–L4 | In review |
 | 4.3 | [Operating systems](03-operating-systems.md) | Processes and threads, scheduling, virtual memory, system calls, file systems, input and output | L2–L5 | In review |
 | 4.4 | [Linux and the shell](04-linux-and-the-shell.md) | Files and permissions, processes and signals, pipes, package managers, shell scripts, SSH | L1–L3 | In review |
-| 4.5 | Concurrency | Threads, locks and atomics, race conditions and deadlocks, event loops and async I/O, in Python and Rust | L2–L5 | Planned |
+| 4.5 | [Concurrency](05-concurrency.md) | Threads, locks and atomics, race conditions and deadlocks, event loops and async I/O, in Python and Rust | L2–L5 | In review |
 | 4.6 | Networks | Packets, IP addresses and subnets, TCP and UDP, ports and sockets, the OSI and TCP/IP models | L1–L4 | Planned |
 | 4.7 | DNS, domains and hosting | Domain names, resolution and records, registrars, data centres, what hosting means | L1–L3 | Planned |
 | 4.8 | HTTP and the web | Requests and responses, methods, status codes, headers, cookies, HTTP/1.1 to HTTP/3, how a browser loads a page | L1–L4 | Planned |

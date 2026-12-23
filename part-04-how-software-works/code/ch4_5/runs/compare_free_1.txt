@@ -1,0 +1,11 @@
+          visitors  first    round  answers  memory
+                   answer          per sec.    each
+processes     10    15 ms   10.4 ms    960
+threads       10    13 ms   10.4 ms    960
+loop          10    11 ms   10.4 ms    959
+processes   1000   353 ms   31.3 ms  31945 677.3 KiB
+threads     1000   269 ms   20.3 ms  49280 251.4 KiB
+loop        1000    35 ms   28.2 ms  35407   1.5 KiB
+processes   4000  1473 ms  141.0 ms  28378 673.9 KiB
+threads     4000  1100 ms   86.2 ms  46392 249.8 KiB
+loop        4000   145 ms   78.4 ms  51030   1.4 KiB

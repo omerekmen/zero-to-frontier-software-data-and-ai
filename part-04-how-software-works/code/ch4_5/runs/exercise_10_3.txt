@@ -1,0 +1,6 @@
+2 threads, asks again and again    89 ms   2.0 cores busy
+2 threads, sleeps, made by hand   101 ms   2.0 cores busy
+2 threads, std::sync::Mutex        87 ms   1.9 cores busy
+16 threads, asks again and again   362 ms   2.0 cores busy
+16 threads, sleeps, made by hand   103 ms   1.9 cores busy
+16 threads, std::sync::Mutex        97 ms   1.8 cores busy

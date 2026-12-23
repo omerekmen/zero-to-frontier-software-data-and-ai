@@ -1,0 +1,6 @@
+standard
+one_after_another  3.06 s
+tasks              4.23 s
+threads            2.64 s
+interpreters       1.48 s
+processes          1.37 s

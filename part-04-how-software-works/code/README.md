@@ -145,10 +145,50 @@ The two machines can reach only each other: no port is open to your computer or 
 `patch -p0 < ../exercise_12.patch` there, and then `cargo test`. `bash run_all.sh python3.15 /tmp/out` takes one minute.
 It needs Docker, Rust, pytest, and Linux on a processor of the family x86-64.
 
+## 4.5 Concurrency: `ch4_5/`
+
+| File | What it is |
+| --- | --- |
+| `lost.py`, `visits.py` | Four threads that count together, and the server of 4.1 with eight visitors. The files with `free` in their names are from the free-threaded Python |
+| `dispatch.py`, `test_dispatch.py` | Twenty riders, twenty drivers and three ways to bring them together; a test that forces the bad order |
+| `together.py` | One page that waits for three services, in three ways |
+| `orders.py` | Tries every order in which several threads can take their steps |
+| `swap.py`, `stuck.sh` | A deadlock, and a look into the program that stands still. With the word `careful`, the program never stops |
+| `loop.py`, `heartbeat.py` | An event loop made by hand; what happens when a task does not step back |
+| `servers.py`, `compare.py` | One server with processes, with threads and with a loop, and the comparison of the three |
+| `jobs.py` | The same calculations for tasks, threads, interpreters and processes |
+| `limits.py` | A slow service, and one that fails |
+| `hang.py`, `tree.sh` | Which task waits for which |
+| `provoke.py` | How a short test finds a race |
+| `two_servers.py` | Two processes, each with a lock of its own, and one database |
+| `refused.rs`, `refused.out` | A program that Rust does not accept, and what the compiler says |
+| `threads/` | A Rust crate with a lock, a pool and tasks made by hand (`src/`, five tests), and eight programs |
+| `exercises.py`, `confirm_bad.py`, `exercise_10.patch` | The answers of the exercises 2, 3, 4, 5, 7 and 9; the function with the mistakes of exercise 8; the answer of exercise 10 |
+| `run_all.sh`, `runs/` | Runs everything, and keeps the four rounds of every program with times; `runs/ranges.txt` holds the ranges of the text |
+
+The programs of `threads/`:
+
+| Program | What it shows |
+| --- | --- |
+| `allowed` | A race condition that the compiler lets pass |
+| `locks` | Three locks with the same work |
+| `crowd` | A million tasks, and ten thousand threads |
+| `reorder` | A processor that changes the order of two steps |
+| `counters` | What it costs when two threads share a number, on two cores and on two halves of one |
+| `pool_size`, `rush` | How many threads a pool needs; a queue with a limit and one without. They write the data of the two charts |
+| `visitors` | The client for `compare.py` |
+
+Start one of them in the folder `threads/` with `cargo run --release --bin reorder`. For exercise 10, run
+`patch -p0 < ../exercise_10.patch` there, and then `cargo run --release --bin locks`. The lock made by hand and the
+comparison of the servers need Linux. The free-threaded Python comes with `uv python install 3.15t`.
+`sh run_all.sh python3.15 python3.15t /tmp/out` repeats everything in 15 minutes. It needs pytest for the first of the
+two Pythons. To look into another program, as `stuck.sh` and `tree.sh` do, many systems want the rights of the
+administrator (`sudo`).
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.30 GHz).
 The practice machine of 4.4 has Ubuntu 26.04.1 with bash 5.3, OpenSSH 10.2, apt 3.2 and Python 3.14. No program needs
 a package; only the tests need pytest, and two measurements need NumPy. The Python files pass `ruff format`,
 `ruff check` and `mypy --strict`, the Rust files pass `cargo fmt` and `cargo clippy`, and the scripts of 4.4 pass
-ShellCheck 0.11. Only `backup_bad.sh` and `compress_bad.sh` do not, and this is their purpose.
+ShellCheck 0.11. Only `backup_bad.sh`, `compress_bad.sh` and `confirm_bad.py` do not, and this is their purpose.

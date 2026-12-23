@@ -1,0 +1,12 @@
+one after another
+    prices     0 to  80 ms
+    drivers   80 to 200 ms
+    weather  201 to 401 ms
+three threads
+    prices     0 to  81 ms
+    drivers    1 to 121 ms
+    weather    1 to 201 ms
+three tasks in one thread
+    prices     0 to  81 ms
+    drivers    0 to 121 ms
+    weather    0 to 201 ms

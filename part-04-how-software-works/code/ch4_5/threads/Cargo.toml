@@ -1,0 +1,8 @@
+[package]
+name = "threads"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lints.clippy]
+undocumented_unsafe_blocks = "warn"

@@ -1,0 +1,22 @@
+two_visitors: 6 orders
+    answered 1    4 times, for example ABAB
+    answered 2    2 times, for example AABB
+three_visits_each: 924 orders
+    answered 2    8 times, for example ABAAABABBBBA
+    answered 3  300 times, for example AAAAABBBBBBA
+    answered 4  416 times, for example AAAAABBBBABB
+    answered 5  180 times, for example AAAAABABBBBB
+    answered 6   20 times, for example AAAAAABBBBBB
+signs: 142 orders
+    answered 1   72 times, for example ABAABBAABB
+    answered 2   70 times, for example AAAAABBBBB
+locks: 2 orders
+    answered 2    2 times, for example AAAABBBB
+crosswise: 4 orders
+    stuck         2 times, for example AB
+    swaps 2       2 times, for example AAABBB
+in_one_order: 2 orders
+    swaps 2       2 times, for example AAABBB
+hands: 6 orders
+    seen 1        2 times, for example AABB
+    seen 2        4 times, for example ABAB

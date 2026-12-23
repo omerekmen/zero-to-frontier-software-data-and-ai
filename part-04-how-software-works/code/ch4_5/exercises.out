@@ -1,0 +1,10 @@
+2. [2, 11, 12, 22]
+3. threads with (3, 3) steps: 20 orders
+3. threads with (2, 2, 2) steps: 90 orders
+4. careless: loaded 8 times
+4. load: loaded 8 times
+4. locked: loaded 1 times
+5. own lock first: stuck in 6 of 48 orders
+5. smaller number first: stuck in 0 of 30 orders
+7. 83 swaps, and 117 times given up
+9. 1.01 s

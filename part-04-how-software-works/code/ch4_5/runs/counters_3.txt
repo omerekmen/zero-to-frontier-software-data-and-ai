@@ -1,0 +1,9 @@
+                                       2 real cores     2 halves
+1 thread, a number of its own               0.26 ns      0.28 ns
+1 thread, an atomic number                  4.73 ns      4.79 ns
+1 thread, a number behind a lock           11.37 ns     11.47 ns
+2 threads, one number behind a lock       106.32 ns     23.48 ns
+2 threads, one atomic number               21.96 ns      6.61 ns
+2 threads, two of them side by side        20.73 ns      6.64 ns
+2 threads, two of them far apart            2.38 ns      6.56 ns
+2 threads, added up at the end              0.13 ns      0.20 ns

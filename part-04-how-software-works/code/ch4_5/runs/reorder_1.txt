@@ -1,0 +1,4 @@
+Neither saw the other, in 1000000 rounds:
+Relaxed             303404
+Release, Acquire    329810
+SeqCst                   0

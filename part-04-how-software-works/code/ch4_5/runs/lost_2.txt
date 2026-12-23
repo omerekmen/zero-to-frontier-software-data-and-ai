@@ -1,0 +1,4 @@
+Python 3.15.2, standard
+plus    4,000,000 counted   0% lost   61 ns each
+get     2,592,031 counted  35% lost   50 ns each
+locked  4,000,000 counted   0% lost   93 ns each

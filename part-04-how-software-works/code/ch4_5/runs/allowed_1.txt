@@ -1,0 +1,2 @@
+two locks: both got Rui 20 times
+one lock:  both got Rui 0 times

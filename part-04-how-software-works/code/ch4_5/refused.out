@@ -1,0 +1,22 @@
+error[E0499]: cannot borrow `answered` as mutable more than once at a time
+ --> refused.rs:7:19
+  |
+5 |     thread::scope(|all| {
+  |                    --- has type `&'1 Scope<'1, '_>`
+6 |         all.spawn(|| answered += 1);
+  |         ---------------------------
+  |         |         |  |
+  |         |         |  first borrow occurs due to use of `answered` in closure
+  |         |         first mutable borrow occurs here
+  |         argument requires that `answered` is borrowed for `'1`
+7 |         all.spawn(|| answered += 1);
+  |                   ^^ -------- second borrow occurs due to use of `answered` in closure
+  |                   |
+  |                   second mutable borrow occurs here
+  |
+note: requirement that the value outlives `'1` introduced here
+ --> /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/std/src/thread/scoped.rs:203:34
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0499`.

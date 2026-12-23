@@ -1,0 +1,5 @@
+A task as the compiler builds it: 56 bytes
+  10000 tasks       6 ms more than one pause    0.2 KiB each
+ 100000 tasks      71 ms more than one pause    0.2 KiB each
+1000000 tasks    1029 ms more than one pause    0.3 KiB each
+  10000 threads   216 ms more than one pause   36.1 KiB each

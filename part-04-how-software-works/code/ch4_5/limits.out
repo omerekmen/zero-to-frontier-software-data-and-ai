@@ -1,0 +1,8 @@
+   81 ms  prices has answered
+  121 ms  drivers has answered
+  151 ms  weather was called off
+  151 ms  page with: prices of today, drivers of today, None
+
+   81 ms  drivers was called off
+   81 ms  weather was called off
+   82 ms  no page: prices cannot be reached

@@ -1,0 +1,5 @@
+test lock::tests::eight_threads_lose_nothing ... ok
+test lock::tests::whoever_spins_loses_nothing_either ... ok
+test pool::tests::a_full_queue_says_no ... ok
+test pool::tests::every_job_is_done_before_the_pool_goes_home ... ok
+test tasks::tests::a_thousand_pauses_take_as_long_as_one ... ok

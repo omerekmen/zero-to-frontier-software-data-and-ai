@@ -1,0 +1,5 @@
+nothing         11 ms
+sleeping       509 ms
+calculating    510 ms
+in_a_thread     16 ms
+in_a_process    10 ms

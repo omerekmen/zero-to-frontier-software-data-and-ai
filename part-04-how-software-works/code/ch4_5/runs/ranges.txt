@@ -1,0 +1,191 @@
+lost
+  Python 3.15.2, standard
+  plus    4,000,000 counted   0% lost   60-63 ns each
+  get     2,308,135-2,975,429 counted  26-42% lost   49-52 ns each
+  locked  4,000,000 counted   0% lost   93-100 ns each
+lost_free
+  Python 3.15.2, free-threaded
+  plus    1,057,672-1,117,191 counted  72-74% lost   97-101 ns each
+  get     1,247,800-1,859,092 counted  54-69% lost   71-87 ns each
+  locked  4,000,000 counted   0% lost  179-226 ns each
+visits
+  standard: 40000 answers, 40000 counted
+visits_free
+  free-threaded: 40000 answers, 15405-29999 counted
+dispatch
+  careless   2 different drivers,  4.6-5.0 ms
+  patient   20 different drivers, 43.5-44.4 ms
+  quick     20 different drivers,  3.7-4.3 ms
+  careless tasks: 1 different driver
+together
+  one after another
+      prices     0 to  80 ms
+      drivers   80 to 200-201 ms
+      weather  200-201 to 401 ms
+  three threads
+      prices     0 to  81 ms
+      drivers    1 to 121 ms
+      weather    1 to 201 ms
+  three tasks in one thread
+      prices     0 to  81 ms
+      drivers    0 to 121 ms
+      weather    0 to 201 ms
+heartbeat
+  nothing         10-12 ms
+  sleeping       508-510 ms
+  calculating    508-510 ms
+  in_a_thread     16-21 ms
+  in_a_process    10-11 ms
+jobs
+  standard
+  one_after_another  2.56-3.06 s
+  tasks              2.55-4.23 s
+  threads            2.64-2.74 s
+  interpreters       1.38-2.45 s
+  processes          1.37-2.51 s
+jobs_free
+  free-threaded
+  one_after_another  2.75-2.87 s
+  tasks              2.74-2.95 s
+  threads            1.51-2.05 s
+  interpreters       1.46-1.87 s
+  processes          1.49-2.71 s
+two_servers
+  look_and_act  475-481 of 500 drivers given away twice
+  in_one_step     0 of 500 drivers given away twice
+compare
+            visitors  first    round  answers  memory
+                     answer          per sec.    each
+  processes     10    14-16 ms   10.3-10.5 ms    956-969
+  threads       10    11-12 ms   10.4-10.5 ms    951-961
+  loop          10    11 ms   10.4-10.5 ms    954-962
+  processes   1000   382-411 ms   27.6-34.0 ms  29391-36215 778.5-786.6 KiB
+  threads     1000   175-229 ms   38.9-48.7 ms  20521-25738  47.0-51.2 KiB
+  loop        1000    29-35 ms   26.7-28.7 ms  34806-37392   1.4-1.5 KiB
+  processes   4000  1359-1506 ms  128.7-137.3 ms  29123-31068 748.4-756.4 KiB
+  threads     4000   559-620 ms  441.4-1103.2 ms   3626-9061  44.9-45.2 KiB
+  loop        4000   126-143 ms   73.3-86.3 ms  46336-54561   1.2-1.3 KiB
+compare_free
+            visitors  first    round  answers  memory
+                     answer          per sec.    each
+  processes     10    14-15 ms   10.3-10.4 ms    960-969
+  threads       10    12-14 ms   10.3-10.4 ms    960-969
+  loop          10    11 ms   10.4-10.5 ms    950-959
+  processes   1000   350-386 ms   27.1-32.5 ms  30793-36920 673.7-682.2 KiB
+  threads     1000   246-288 ms   18.2-20.7 ms  48255-54958 251.2-251.4 KiB
+  loop        1000    35-42 ms   27.5-29.6 ms  33825-36336   1.3-1.5 KiB
+  processes   4000  1337-1556 ms  123.4-141.0 ms  28378-32425 653.8-673.9 KiB
+  threads     4000  913-1100 ms   81.5-88.0 ms  45480-49055 249.8 KiB
+  loop        4000   142-199 ms   72.7-109.7 ms  36477-55009   1.3-1.4 KiB
+counters
+                                         2 real cores     2 halves
+  1 thread, a number of its own               0.26 ns      0.26-0.28 ns
+  1 thread, an atomic number                  4.73-4.76 ns      4.77-4.79 ns
+  1 thread, a number behind a lock           11.37-11.49 ns     11.43-11.47 ns
+  2 threads, one number behind a lock       102.52-113.80 ns     23.38-23.59 ns
+  2 threads, one atomic number               18.20-21.96 ns      6.61-6.66 ns
+  2 threads, two of them side by side        19.31-20.73 ns      6.60-6.64 ns
+  2 threads, two of them far apart            2.37-2.78 ns      6.49-6.56 ns
+  2 threads, added up at the end              0.13-0.14 ns      0.20 ns
+locks
+  2 threads, asks again and again    79-102 ms   1.9-2.0 cores busy
+  2 threads, sleeps, made by hand   129-200 ms   1.4-1.6 cores busy
+  2 threads, std::sync::Mutex        78-100 ms   1.9-2.0 cores busy
+  16 threads, asks again and again   303-430 ms   2.0 cores busy
+  16 threads, sleeps, made by hand   107-125 ms   1.5-1.8 cores busy
+  16 threads, std::sync::Mutex        83-92 ms   1.8 cores busy
+exercise_10
+  2 threads, asks again and again    82-89 ms   1.9-2.0 cores busy
+  2 threads, sleeps, made by hand    82-102 ms   2.0 cores busy
+  2 threads, std::sync::Mutex        82-92 ms   1.6-2.0 cores busy
+  16 threads, asks again and again   263-452 ms   2.0 cores busy
+  16 threads, sleeps, made by hand    86-103 ms   1.7-1.9 cores busy
+  16 threads, std::sync::Mutex        82-98 ms   1.6-1.9 cores busy
+reorder
+  Neither saw the other, in 1000000 rounds:
+  Relaxed             231853-303404
+  Release, Acquire    225560-351668
+  SeqCst                   0
+allowed
+  two locks: both got Rui 10-20 times
+  one lock:  both got Rui 0 times
+pool_size
+  threads | per_second | typical_ms | slow_ms
+  1 | 99 | 10.1 | 10.2-10.3
+  2 | 197-198 | 10.1 | 10.2-10.3
+  5 | 493-494 | 10.1 | 11.0-11.1
+  10 | 980-985 | 10.1 | 11.1-11.2
+  15 | 1386-1397 | 10.1 | 13.1-14.1
+  20 | 1665-1687 | 11.1 | 16.0-16.9
+  30 | 1759-1795 | 14.1-14.4 | 22.5-24.9
+  50 | 1792-1810 | 19.8-20.6 | 37.9-41.9
+  100 | 1833-1867 | 35.4-44.0 | 75.9-81.1
+  200 | 1884-1899 | 51.3-77.3 | 145.1-266.1
+rush
+  second | without_limit_ms | with_limit_ms | sent_away
+  0 | 0 | 0 | 0
+  0.5 | 0 | 0 | 0
+  1 | 0 | 0 | 0
+  1.5 | 0 | 0 | 0
+  2 | 0 | 0 | 0
+  2.5 | 0 | 0 | 0
+  3 | 0 | 0 | 0
+  3.5 | 0 | 0 | 0
+  4 | 0 | 0 | 0
+  4.5 | 0 | 0 | 0
+  5 | 61-62 | 38 | 29-30
+  5.5 | 185-187 | 48-49 | 50-51
+  6 | 309-313 | 48-49 | 50
+  6.5 | 434-439 | 47-49 | 50-51
+  7 | 560-566 | 48-49 | 50
+  7.5 | 685-691 | 48-49 | 50-51
+  8 | 810-818 | 47-49 | 50
+  8.5 | 935-945 | 47-48 | 50-51
+  9 | 1059-1071 | 47-49 | 50-51
+  9.5 | 1184-1197 | 47-49 | 50-51
+  10 | 1308-1323 | 47-49 | 49-51
+  10.5 | 1433-1450 | 48-49 | 50
+  11 | 1558-1576 | 47-48 | 50-51
+  11.5 | 1682-1701 | 47-49 | 50
+  12 | 1806-1827 | 47-49 | 50-51
+  12.5 | 1931-1953 | 47-49 | 50
+  13 | 2056-2080 | 47-49 | 49-51
+  13.5 | 2181-2205 | 47-49 | 50-51
+  14 | 2306-2331 | 46-49 | 50
+  14.5 | 2430-2457 | 47-49 | 50-51
+  15 | 2431-2457 | 9 | 0-1
+  15.5 | 2306-2332 | 0 | 0
+  16 | 2181-2207 | 0 | 0
+  16.5 | 2055-2082 | 0 | 0
+  17 | 1930-1957 | 0 | 0
+  17.5 | 1805-1832 | 0 | 0
+  18 | 1680-1707 | 0 | 0
+  18.5 | 1556-1582 | 0 | 0
+  19 | 1431-1457 | 0 | 0
+  19.5 | 1306-1332 | 0 | 0
+  20 | 1181-1207 | 0 | 0
+  20.5 | 1056-1082 | 0 | 0
+  21 | 931-958 | 0 | 0
+  21.5 | 806-833 | 0 | 0
+  22 | 681-709 | 0 | 0
+  22.5 | 556-585 | 0 | 0
+  23 | 431-460 | 0 | 0
+  23.5 | 306-335 | 0 | 0
+  24 | 181-210 | 0 | 0
+  24.5 | 56-85 | 0 | 0
+  25 | 0-2 | 0 | 0
+  25.5 | 0 | 0 | 0
+  26 | 0 | 0 | 0
+  26.5 | 0 | 0 | 0
+  27 | 0 | 0 | 0
+  27.5 | 0 | 0 | 0
+  28 | 0 | 0 | 0
+  28.5 | 0 | 0 | 0
+  29 | 0 | 0 | 0
+  29.5 | 0 | 0 | 0
+crowd
+  A task as the compiler builds it: 56 bytes
+    10000 tasks       6 ms more than one pause    0.1-0.2 KiB each
+   100000 tasks      62-104 ms more than one pause    0.2-0.4 KiB each
+  1000000 tasks     627-1029 ms more than one pause    0.3 KiB each
+    10000 threads   211-219 ms more than one pause   36.1-37.1 KiB each

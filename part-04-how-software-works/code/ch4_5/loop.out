@@ -1,0 +1,10 @@
+rice: minute 1
+soup: minute 1
+tea: minute 1
+rice: minute 2
+soup: minute 2
+tea: ready
+rice: minute 3
+soup: ready
+rice: ready
+31 ms instead of 60

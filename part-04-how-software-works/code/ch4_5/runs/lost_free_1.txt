@@ -1,0 +1,4 @@
+Python 3.15.2, free-threaded
+plus    1,058,985 counted  74% lost   98 ns each
+get     1,859,092 counted  54% lost   71 ns each
+locked  4,000,000 counted   0% lost  226 ns each

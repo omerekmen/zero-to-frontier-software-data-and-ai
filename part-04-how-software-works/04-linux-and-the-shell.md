@@ -1,6 +1,6 @@
 # 4.4 Linux and the shell
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.3 Operating systems](03-operating-systems.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.3 Operating systems](03-operating-systems.md) · [4.5 Concurrency →](05-concurrency.md) · [Code](code/)
 
 It is Wednesday evening, and something is wrong with Rides. Customers write that they cannot pay. The server stands in a data centre, two thousand kilometres away. It has no screen, no mouse and no windows. What it has is a line on which you can type. Almost everything that runs the internet stands behind such a line, and this chapter teaches you to use it. You will find your way through a strange machine, put questions to a log of 20,000 lines, and catch somebody who has tried 812 passwords. You will give files the right owners, end programs politely, and watch a backup script destroy what it should protect. You will build a package and attack it, open the door to a second machine, and write a small tool in Rust that works together with programs whose names are fifty years old.
 
@@ -1426,6 +1426,6 @@ You can now work on any Linux machine, near or far. In all of this, many program
 
 ---
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.3 Operating systems](03-operating-systems.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.3 Operating systems](03-operating-systems.md) · [4.5 Concurrency →](05-concurrency.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>
