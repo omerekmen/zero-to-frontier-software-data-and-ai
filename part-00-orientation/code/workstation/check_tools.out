@@ -1,0 +1,9 @@
+now        uv              0.13.13
+now        Git             2.43.0
+Part II    Rust            1.100.1
+Part VI    Docker          29.9.3
+Part VI    Docker Compose  5.7.1
+Part VI    PostgreSQL      running on port 5432
+Part VI    Redis           running on port 6379
+Part VII   Node.js         26.15.1
+Part XIII  NVIDIA GPU      not found

@@ -1,0 +1,38 @@
+1 APP. Ana taps, and her phone sends:
+    {"city": "Lisbon", "from": [3.0, 4.0], "to": [5.0, 6.5]}
+2 SERVICE. It answers with status 201:
+    {"ride": 1, "city": "Lisbon", "km": 4.16, "fare": 7.2, "driver": 1, "promised": 8.3}
+    The phone asks again: status 200, still ride 1
+    A ride in Paris: status 422, Rides does not drive in this city
+    Ana arrives after 15.7 minutes. Promised: 8.3
+3 DATABASE. One row for the ride, and two events in the outbox:
+    {'ride': 1, 'key': 'ana-1', 'city': 'Lisbon', 'km': 4.16, 'fare': 7.2, 'driver': 1, 'promised': 8.3, 'minutes': 15.7}
+4 EVENTS. After 1000 rides the relay sends 2000 events, and crashes
+    It starts again and repeats them: 4000 lines in the log. The first:
+    {"event": 1, "kind": "requested", "ride": 1, "city": "Lisbon", "km": 4.16, "fare": 7.2, "driver": 1, "promised": 8.3}
+    The receipt service writes 1000 receipts. Ride 1: 7.20 euros. Thank you!
+5 DATA PLATFORM. 4000 lines hold 2000 events. Failed tests: []
+    {"ride":1,"city_key":1,"km":4.16,"fare":7.2,"promised":8.3,"minutes":15.7}
+6 ANALYTICS. The dashboard of the next morning:
+┌──────────┬───────┬─────────┬──────────────┐
+│   city   │ rides │  euros  │ minutes_late │
+│ varchar  │ int64 │ double  │    double    │
+├──────────┼───────┼─────────┼──────────────┤
+│ Madrid   │   360 │ 4441.35 │         11.6 │
+│ Lisbon   │   294 │ 3139.46 │         11.8 │
+│ Porto    │   149 │  1517.2 │         11.7 │
+│ Valencia │   100 │ 1047.22 │         13.0 │
+│ Seville  │    97 │  975.49 │         12.6 │
+└──────────┴───────┴─────────┴──────────────┘
+
+7 MODEL. How long does a ride take?
+    Learned: 4.31 minutes + 2.94 per km
+    30 km/h is off by 12.8 minutes on average
+    eta-1   is off by 4.2 minutes on average
+8 BACK TO THE APP. Ana takes the same ride again:
+    Promised: 16.5 minutes, not 8.3
+9 OPERATIONS. 2003 requests, 1 refused
+    The service needs 1.21 ms for a typical request
+    The phone waits 43.97 ms
+
+The whole tour took 88.4 seconds

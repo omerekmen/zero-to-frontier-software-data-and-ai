@@ -1,0 +1,20 @@
+services:
+  db:
+    image: postgres:19
+    environment:
+      POSTGRES_PASSWORD: rides            # fine on your own computer, never on a server
+    ports: ["127.0.0.1:5432:5432"]        # reachable from this computer only
+    volumes: ["db:/var/lib/postgresql"]   # the data outlives the container
+    healthcheck:
+      test: pg_isready --host localhost --username postgres
+      interval: 2s
+      retries: 30
+  cache:
+    image: redis:8.12
+    ports: ["127.0.0.1:6379:6379"]
+    healthcheck:
+      test: redis-cli ping
+      interval: 2s
+      retries: 30
+volumes:
+  db:

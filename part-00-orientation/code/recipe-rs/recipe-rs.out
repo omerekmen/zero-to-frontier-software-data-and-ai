@@ -1,0 +1,3 @@
+squared loss + SGD     intercept = -0.003, slope = 2.978, test MSE = 0.9981
+Huber loss + SGD       intercept = -0.951, slope = 2.998, test MSE = 0.0055
+Huber loss + momentum  intercept = -0.951, slope = 2.998, test MSE = 0.0055

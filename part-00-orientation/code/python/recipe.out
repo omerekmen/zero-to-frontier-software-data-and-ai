@@ -1,0 +1,5 @@
+lambda=0.0   train loss=0.427  val acc=0.770
+lambda=0.01  train loss=0.469  val acc=0.760
+lambda=0.1   train loss=0.580  val acc=0.760
+lambda=1.0   train loss=0.668  val acc=0.580
+chosen lambda=0.0: w=[ 2.24 -0.93], b=0.51, test acc=0.800

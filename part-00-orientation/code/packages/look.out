@@ -1,0 +1,17 @@
+$ python look.py crates thiserror
+thiserror on crates: 95 versions
+  first release, 1.0.0, is 7 years old
+  last release, 2.0.24, is 0.8 hours old
+  code: https://github.com/dtolnay/thiserror
+  downloads in 90 days: 696,274,955
+
+$ python look.py pypi pillow
+pillow on pypi: 105 versions
+  first release, 1.0, is 16 years old
+  last release, 13.0.0, is 68 days old
+  code: https://github.com/python-pillow/Pillow
+  known problems: GHSA-rr9w-vmjp-9cg9
+
+$ python look.py pypi numppy
+pypi gives no page for numppy: error 404
+

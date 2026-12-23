@@ -1,0 +1,5 @@
+Python       3.15.2 on Linux x86_64
+NumPy        2.5.5
+scikit-learn 1.10.0
+Linear algebra works: fitted y = 0 + 1 * x
+PyTorch      2.15.0+cpu; CUDA GPU available: False
