@@ -1,0 +1,8 @@
+lost packets       cubic         bbr
+         0 %   96.5 Mbit   94.2 Mbit
+      0.01 %   50.8 Mbit   94.2 Mbit
+      0.03 %   28.1 Mbit   94.2 Mbit
+       0.1 %   12.3 Mbit   93.9 Mbit
+       0.3 %    6.7 Mbit   93.5 Mbit
+         1 %    4.0 Mbit   93.2 Mbit
+         3 %    1.9 Mbit   91.7 Mbit

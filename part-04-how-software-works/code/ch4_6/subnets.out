@@ -1,0 +1,11 @@
+11000000.10101000.00000001.00010100  192.168.1.20 asks
+11111111.11111111.11111111.00000000  the first 24 bits decide
+11000000.10101000.00000001.00011110  192.168.1.30 is a neighbour
+11000110.00110011.01100100.00001010  198.51.100.10 is far away
+
+10.20.5.64/26: 10.20.5.64 to 10.20.5.127, 64 addresses
+
+10.20.5.70    4 entries fit, 10.20.5.64/26 wins: to the databases
+10.20.5.130   3 entries fit, 10.20.0.0/16 wins: to the data centre
+10.9.9.9      2 entries fit, 10.0.0.0/8 wins: to the office
+198.51.100.10 1 entries fit, 0.0.0.0/0 wins: out into the internet

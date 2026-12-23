@@ -253,7 +253,7 @@ Python’s web server normally sends an answer in two pieces, first the header a
         wbufsize = -1 if one_piece else 0  # waiting.py shows why
 ```
 
-The details belong to chapter 4.6. The lesson belongs here: **measure where the user is**. A service that looks only at itself reports that everything is fine while its users wait. Part IX is built on this idea.
+The details belong to chapter [4.6](../part-04-how-software-works/06-networks.md). The lesson belongs here: **measure where the user is**. A service that looks only at itself reports that everything is fine while its users wait. Part IX is built on this idea.
 
 ## [L2] One ride in seven shapes
 

@@ -1,0 +1,8 @@
+0 percent of all packets get lost
+    our cards  0.37 s, 715 cards, and 0 of them again
+    the text   is complete
+    TCP        0.41 s
+2 percent of all packets get lost
+    our cards  0.92 s, 715 cards, and 25 of them again
+    the text   is complete
+    TCP        3.65 s

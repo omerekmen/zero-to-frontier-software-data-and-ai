@@ -1,0 +1,5 @@
+test cards::tests::cards_in_the_wrong_order_and_twice ... ok
+test cards::tests::never_runs_ahead_of_a_lost_card_by_more_than_the_window ... ok
+test cards::tests::nonsense_from_the_network_does_no_harm ... ok
+test routes::tests::all_three_ways_agree ... ok
+test world::tests::a_text_survives_a_thousand_bad_worlds ... ok

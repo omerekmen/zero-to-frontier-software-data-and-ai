@@ -1,0 +1,5 @@
+ports for our own connections: 32768 to 60999, which is 28232
+now we allow only 100 of them
+after 100 connections: [Errno 99] Cannot assign requested address
+closed, but still waiting: 100
+so with all ports: 471 new connections per second

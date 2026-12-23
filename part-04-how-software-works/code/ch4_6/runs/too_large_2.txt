@@ -1,0 +1,5 @@
+                                               500 bytes   50000 bytes
+all wires take 1500 bytes                          84 ms        165 ms
+one takes 1400, and its router complains           83 ms        167 ms
+the same, but the router says nothing              83 ms    nothing
+the server tries smaller packets by itself         84 ms       4234 ms

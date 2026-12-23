@@ -1,0 +1,15 @@
+ 0  45             version 4, the header has 5 times 4 bytes
+ 2  00 35          53 bytes in all
+ 4  b5 9c          packet number 46492
+ 6  40 00          never cut it into pieces
+ 8  40             64 steps left
+ 9  11             the content is UDP
+10  99 21          checksum of the header
+12  c0 a8 01 14    from 192.168.1.20
+16  c6 33 64 0a    to 198.51.100.10
+20  e2 4c          from port 57932
+22  23 28          to port 9000
+24  00 21          33 bytes for UDP
+26  df 52          checksum of everything from the addresses on
+28  41 6e 61 20 …  Ana is at 38.7139 -9.1394
+our own checksum of the header: 99 21

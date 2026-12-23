@@ -1,0 +1,3 @@
+in two pieces                 43.05 ms for each order
+in two pieces, TCP_NODELAY     0.04 ms
+in one piece                   0.04 ms

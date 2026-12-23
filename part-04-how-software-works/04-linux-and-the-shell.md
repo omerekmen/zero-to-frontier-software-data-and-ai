@@ -1094,7 +1094,7 @@ Madrid,350,110
 Porto,300,90
 ```
 
-`-L 9000:localhost:8000` opens the port 9000 on the laptop. What goes in there travels through the encrypted connection, and comes out on the server at port 8000. Chapter 4.6 explains ports.
+`-L 9000:localhost:8000` opens the port 9000 on the laptop. What goes in there travels through the encrypted connection, and comes out on the server at port 8000. Chapter [4.6](06-networks.md) explains ports.
 
 ### When the server has changed
 

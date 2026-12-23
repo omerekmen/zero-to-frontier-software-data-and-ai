@@ -1,0 +1,13 @@
+2.  a film of 4 GB at 50 Mbit per second: 11 minutes
+3.  172.16.32.0/20 from 172.16.32.0 to 172.16.47.255 4096
+    172.16.40.1 is a neighbour: True
+    172.16.50.1 is a neighbour: False
+4.  10.1.2.3 goes to D
+4.  10.1.200.3 goes to C
+4.  10.2.2.3 goes to A
+4.  8.8.8.8 goes to nobody
+8.  in 3 ms, light travels 899 km, which is 559 miles
+11. 14.3 MB per second, 19.4 hours; the wire alone would need 13 minutes
+    on its way: 350 MB
+12. Router   sends the packet by lisbon > porto
+12. Careful  sends the packet by lisbon > centre

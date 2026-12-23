@@ -1,0 +1,148 @@
+look
+  $ ping -c 3 server
+  PING server (198.51.100.10) 56(84) bytes of data.
+  64 bytes from server (198.51.100.10): icmp_seq=1 ttl=59 time=40.6-43.8 ms
+  64 bytes from server (198.51.100.10): icmp_seq=2 ttl=59 time=40.6-42.4 ms
+  64 bytes from server (198.51.100.10): icmp_seq=3 ttl=59 time=40.6-40.8 ms
+  
+  --- server ping statistics ---
+  3 packets transmitted, 3 received, 0% packet loss, time 2001-2004ms
+  rtt min/avg/max/mdev = 40.594-40.632/40.648-42.290/40.744-43.831/0.067-1.313 ms
+  
+  $ traceroute -q 1 server
+  traceroute to server (198.51.100.10), 30 hops max, 60 byte packets
+   1  home (192.168.1.1)  2.166-2.259 ms
+   2  lisbon (203.0.113.1)  6.128-7.313 ms
+   3  madrid (192.0.2.1)  18.167-19.498 ms
+   4  paris (192.0.2.2)  38.147-39.420 ms
+   5  centre (198.51.100.1)  40.106-41.413 ms
+   6  server (198.51.100.10)  40.342-41.676 ms
+  
+  In the Pyrenees, a digger cuts the cable. The routers tell each other.
+  
+  $ traceroute -q 1 server
+  traceroute to server (198.51.100.10), 30 hops max, 60 byte packets
+   1  home (192.168.1.1)  2.225-2.370 ms
+   2  lisbon (203.0.113.1)  6.162-6.298 ms
+   3  porto (192.0.2.3)  12.167-12.386 ms
+   4  london (192.0.2.4)  36.150-36.335 ms
+   5  paris (192.0.2.2)  44.198-44.385 ms
+   6  centre (198.51.100.1)  46.182-46.377 ms
+   7  server (198.51.100.10)  46.574-46.717 ms
+  
+trace
+   1  home    192.168.1.1      2.6-3.3 ms
+   2  lisbon  203.0.113.1      6.3-6.4 ms
+   3  madrid  192.0.2.1       18.3-18.4 ms
+   4  paris   192.0.2.2       38.4-38.7 ms
+   5  centre  198.51.100.1    40.3-40.5 ms
+   6  server  198.51.100.10   40.7-41.0 ms
+ten
+  message       1    2    3    4    5    6    7    8    9   10
+  UDP ms       20-21   20-21   20-21    –   20-21   20-21   20-21   20-21   20-21   21
+  TCP ms       21   20-21   20-21   81-82   61-62   41-42   21   21-22   21-22   20-21
+visit
+  the rounds have different numbers of lines
+doors
+  a program is waiting            connected after 42-50 ms, answer after 83-93 ms
+  nobody is waiting               ConnectionRefusedError: Connection refused after 40-41 ms
+  waiting, but only at localhost  ConnectionRefusedError: Connection refused after 41 ms
+  a program that hangs            connected after 40-41 ms, TimeoutError: timed out after 3042-3044 ms
+  a firewall that says nothing    TimeoutError: timed out after 3001-3003 ms
+  no such computer                OSError: No route to host after 40-41 ms
+  no such network                 OSError: Network is unreachable after 6 ms
+  the firewall, without a limit   TimeoutError: Connection timed out after 135 s
+stairs
+       KB       ms
+        1      101
+        2      101
+        3      101-102
+        4      101-102
+        6      101
+        8      101
+       10      101
+       12      101-102
+       14      101-102
+       15      201-202
+       17      201-202
+       20      202
+       25      202-203
+       30      202
+       35      202
+       40      202-203
+       43      202
+       44      302-303
+       50      302-303
+       60      303
+       70      302-303
+       80      302-303
+       90      303
+      100      303
+      102      403-404
+      120      403-404
+      150      403-404
+      180      403-404
+      215      504-505
+      220      504-505
+      260      504-505
+      320      506-507
+      380      506-608
+      440      607-608
+      455      606-608
+      540      606-609
+      640      606-608
+      760      609-610
+      900      610-712
+      920      708-815
+     1000      707-713
+lossy
+  lost packets       cubic         bbr
+           0 %   96.5 Mbit   94.2 Mbit
+        0.01 %   50.8-65.1 Mbit   94.1-94.2 Mbit
+        0.03 %   23.1-31.7 Mbit   94.2-96.5 Mbit
+         0.1 %   12.3-13.5 Mbit   93.7-94.3 Mbit
+         0.3 %    6.0-6.7 Mbit   93.5-94.1 Mbit
+           1 %    3.9-4.1 Mbit   92.5-93.3 Mbit
+           3 %    1.6-1.9 Mbit   91.3-91.7 Mbit
+stall
+  in two pieces                 43.05-43.14 ms for each order
+  in two pieces, TCP_NODELAY     0.04-0.05 ms
+  in one piece                   0.03-0.04 ms
+by_post
+  0 percent of all packets get lost
+      our cards  0.36-0.38 s, 715 cards, and 0 of them again
+      the text   is complete
+      TCP        0.40-0.44 s
+  2 percent of all packets get lost
+      our cards  0.91-0.92 s, 715 cards, and 25 of them again
+      the text   is complete
+      TCP        2.15-3.65 s
+too_large
+                                                 500 bytes   50000 bytes
+  all wires take 1500 bytes                          84 ms        165-166 ms
+  one takes 1400, and its router complains           83-84 ms        167-168 ms
+  the same, but the router says nothing              83-84 ms    nothing
+  the server tries smaller packets by itself         83-84 ms       4208-4234 ms
+cut
+  The wire is cut for 10 seconds, and the phone sends a message.
+      sendall returns after 0.1 ms
+      the message arrives after 15.9-16.5 s
+  The wire is cut for ever. What does the phone notice?
+      only waits, with signs of life  Connection timed out after 6 s
+      sends, with a limit of 10 s     Connection timed out after 11 s
+      sends                           Connection timed out after 973-974 s
+      only waits                      no error yet after 1050 s
+unread
+  1.8 MB are sent, and no program has read a single byte
+  order 1: sent without an error
+  order 2: [Errno 32] Broken pipe
+ports
+  ports for our own connections: 32768 to 60999, which is 28232
+  now we allow only 100 of them
+  after 100 connections: [Errno 99] Cannot assign requested address
+  closed, but still waiting: 100
+  so with all ports: 471 new connections per second
+routes
+  one by one     1642956.1-5448468.9 ns       8 MB
+  tree              815.9-1002.4 ns      52 MB
+  big table           15.5-18.0 ns      67 MB

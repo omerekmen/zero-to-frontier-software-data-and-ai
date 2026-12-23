@@ -1,0 +1,31 @@
+$ ping -c 3 server
+PING server (198.51.100.10) 56(84) bytes of data.
+64 bytes from server (198.51.100.10): icmp_seq=1 ttl=59 time=40.6 ms
+64 bytes from server (198.51.100.10): icmp_seq=2 ttl=59 time=40.8 ms
+64 bytes from server (198.51.100.10): icmp_seq=3 ttl=59 time=40.8 ms
+
+--- server ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2004ms
+rtt min/avg/max/mdev = 40.632/40.730/40.790/0.069 ms
+
+$ traceroute -q 1 server
+traceroute to server (198.51.100.10), 30 hops max, 60 byte packets
+ 1  home (192.168.1.1)  2.233 ms
+ 2  lisbon (203.0.113.1)  6.128 ms
+ 3  madrid (192.0.2.1)  18.167 ms
+ 4  paris (192.0.2.2)  38.147 ms
+ 5  centre (198.51.100.1)  40.118 ms
+ 6  server (198.51.100.10)  40.380 ms
+
+In the Pyrenees, a digger cuts the cable. The routers tell each other.
+
+$ traceroute -q 1 server
+traceroute to server (198.51.100.10), 30 hops max, 60 byte packets
+ 1  home (192.168.1.1)  2.225 ms
+ 2  lisbon (203.0.113.1)  6.281 ms
+ 3  porto (192.0.2.3)  12.184 ms
+ 4  london (192.0.2.4)  36.177 ms
+ 5  paris (192.0.2.2)  44.240 ms
+ 6  centre (198.51.100.1)  46.182 ms
+ 7  server (198.51.100.10)  46.604 ms
+

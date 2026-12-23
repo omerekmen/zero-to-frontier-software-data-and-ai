@@ -185,10 +185,62 @@ comparison of the servers need Linux. The free-threaded Python comes with `uv py
 two Pythons. To look into another program, as `stuck.sh` and `tree.sh` do, many systems want the rights of the
 administrator (`sudo`).
 
+## 4.6 Networks: `ch4_6/`
+
+Most programs run in a small internet inside of one computer. Its phone, laptop and servers are network namespaces of
+Linux, and its wires and routers are made by hand in `internet.py`. These programs are marked with (r): they need Linux
+and the rights of the administrator (`sudo`). They clean up after themselves. `python3.15 internet.py` alone keeps the
+small internet running, so that you can sit down at the phone in another terminal: `sudo ip netns exec phone bash`.
+
+| File | What it is |
+| --- | --- |
+| `internet.py` (r) | Wires with a length, a width and a queue; routers; the router at home with its NAT; the gossip that fills their tables |
+| `look.py` (r) | `ping` and `traceroute` on the phone, before and after a cable breaks |
+| `subnets.py` | Which addresses are neighbours, and which entry of a table wins |
+| `order.py`, `positions.py` | Two programs that talk, with TCP and with UDP |
+| `ten.py` (r) | Ten messages, of which the fourth one gets lost; `ten.csv` holds the data of the picture |
+| `glued.py` | Messages that stick together, and how the length in front keeps them apart |
+| `doors.py` (r) | Seven doors, and what happens when somebody knocks |
+| `packet.py` | A packet, byte by byte |
+| `trace.py`, `trace_all.py` (r) | Our own `traceroute` (needs only Linux), and the program that runs it on the phone |
+| `neighbours.py` (r) | Three computers and a switch made by hand |
+| `home.py` (r) | Two devices behind one address |
+| `visit.py` (r) | Every packet of a visit, and what happens when one gets lost |
+| `stairs.py` (r) | How the time of a download grows with its size; `stairs.csv` |
+| `tools.py` (r) | `ss`, `nc` and `tcpdump` at work |
+| `stall.py` | 40 milliseconds out of nowhere |
+| `postcards/` | A Rust crate: a reliable protocol made by hand, an artificial world for its tests, and a routing table with a million entries (five tests) |
+| `by_post.py` (r) | The same protocol on the small internet, next to TCP |
+| `unread.py` | What it means that `sendall` has returned |
+| `cut.py` (r) | Who notices that a cable is cut? Takes 18 minutes |
+| `too_large.py` (r) | Small things work, and large ones hang |
+| `lossy.py` (r) | The speed of a wide wire that loses a packet now and then; `lossy.csv` |
+| `ports.py` (r) | How a computer runs out of ports |
+| `stolen.py` (r) | A router in Porto claims a part of our network |
+| `test_internet.py` | Six tests of the routers, the home router and the messages, without special rights |
+| `exercises.py`, `exercise_10.patch` | The answers of the exercises 2, 3, 4, 8, 11 and 12; the answer of exercise 10 |
+| `run_all.sh`, `runs/` | Runs everything, and keeps the four rounds of every program with times; `runs/ranges.txt` holds the ranges of the text |
+
+The programs of `postcards/`:
+
+| Program | What it shows |
+| --- | --- |
+| `windows` | How long 10 MB need with different windows. The time is computed, so nobody has to wait |
+| `patience` | How often a card is sent when nothing gets lost (exercise 10) |
+| `post` | The two ends with real sockets: `post receive`, and on another computer `post send ADDRESS` |
+| `routes` | Three ways to find the longest entry that fits |
+
+Start one of them in the folder `postcards/` with `cargo run --release --bin windows`. For exercise 10, run
+`patch -p0 < ../exercise_10.patch` there, and then `cargo run --release --bin patience`.
+`sudo sh run_all.sh python3.15 /tmp/out` repeats everything in 20 minutes. It needs pytest, `ping`, `traceroute`,
+`nc` and `tcpdump`. The comparison with BBR in `lossy.py` needs this method in the kernel (`sudo modprobe tcp_bbr`).
+
 ## Versions
 
-Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.30 GHz).
-The practice machine of 4.4 has Ubuntu 26.04.1 with bash 5.3, OpenSSH 10.2, apt 3.2 and Python 3.14. No program needs
-a package; only the tests need pytest, and two measurements need NumPy. The Python files pass `ruff format`,
-`ruff check` and `mypy --strict`, the Rust files pass `cargo fmt` and `cargo clippy`, and the scripts of 4.4 pass
-ShellCheck 0.11. Only `backup_bad.sh`, `compress_bad.sh` and `confirm_bad.py` do not, and this is their purpose.
+Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.30 GHz). The
+practice machine of 4.4 has Ubuntu 26.04.1 with bash 5.3, OpenSSH 10.2, apt 3.2 and Python 3.14. The outputs of 4.6
+come from Linux 6.18 with ping (iputils 20240117), traceroute 2.1.5, tcpdump 4.99.4, netcat-openbsd 1.226 and `ss` of
+iproute2 6.1. No program needs a package; only the tests need pytest, and two measurements need NumPy. The Python files
+pass `ruff format`, `ruff check` and `mypy --strict`, the Rust files pass `cargo fmt` and `cargo clippy`, and the
+scripts of 4.4 pass ShellCheck 0.11. Only `backup_bad.sh`, `compress_bad.sh` and `confirm_bad.py` do not, and this is
+their purpose.

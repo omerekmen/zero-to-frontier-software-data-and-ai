@@ -1,0 +1,12 @@
+The table in Lisbon, and what the phone hears:
+    198.51.100.0/24  by madrid > paris > centre
+    198.51.100.10 says: I am the server of Rides
+Porto claims one half of our network:
+    198.51.100.0/24  by madrid > paris > centre
+    198.51.100.0/25  by porto
+    198.51.100.10 says: I am the server of Rides, really!
+We claim a quarter of it, which is even more precise:
+    198.51.100.0/24  by madrid > paris > centre
+    198.51.100.0/25  by porto
+    198.51.100.0/26  by madrid > paris > centre
+    198.51.100.10 says: I am the server of Rides

@@ -1,0 +1,12 @@
+the phone  believes    192.168.1.20:5000
+the server sees        203.0.113.7:40000
+the laptop believes    192.168.1.30:5000
+the server sees        203.0.113.7:40001
+
+the table of the home router
+    192.168.1.20:5000     <->  port 40000
+    192.168.1.30:5000     <->  port 40001
+
+a stranger wants to come in
+    to 203.0.113.7     TimeoutError: timed out
+    to 192.168.1.20    OSError: [Errno 101] Network is unreachable

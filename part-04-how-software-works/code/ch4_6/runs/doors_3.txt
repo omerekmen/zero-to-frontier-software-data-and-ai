@@ -1,0 +1,8 @@
+a program is waiting            connected after 46 ms, answer after 87 ms
+nobody is waiting               ConnectionRefusedError: Connection refused after 40 ms
+waiting, but only at localhost  ConnectionRefusedError: Connection refused after 41 ms
+a program that hangs            connected after 40 ms, TimeoutError: timed out after 3043 ms
+a firewall that says nothing    TimeoutError: timed out after 3001 ms
+no such computer                OSError: No route to host after 40 ms
+no such network                 OSError: Network is unreachable after 6 ms
+the firewall, without a limit   TimeoutError: Connection timed out after 135 s

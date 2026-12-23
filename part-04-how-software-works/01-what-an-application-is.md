@@ -377,7 +377,7 @@ Count the pieces of the bars. To open the page, three messages travel to the ser
 - **Shorter trips help.** Large applications put copies of their pages, and sometimes of their servers, near their users (chapters 4.7 and 8.3).
 - **Fewer trips help as well.** The second trip of a tap only fetches the list again, although the first answer already contains the new ride. Exercise 5 saves this trip, and the time for a tap falls by half.
 
-For a real phone, more is added: the mobile network, the search for the address of the server (chapter 4.7), and the start of an encrypted connection (chapter 4.9). Chapter 4.6 explains what happens on the wire.
+For a real phone, more is added: the mobile network, the search for the address of the server (chapter 4.7), and the start of an encrypted connection (chapter 4.9). Chapter [4.6](06-networks.md) explains what happens on the wire.
 
 ## [L2] What is left when a program stops
 
@@ -473,7 +473,7 @@ The answers to 5 to 8 were tried out. The output for 6 to 8 is in `exercises.out
    Seven taps now make seven requests instead of fourteen. The page no longer notices rides from other windows, and the number of answered requests stands still.
 6. `curl` reports an empty reply, because the server closes the connection without a word. The server prints a long error that ends with `JSONDecodeError`. It keeps running, because only the thread of this one request has ended. Put `json.loads` into a `try`, and answer with 400 and a short explanation when it fails.
 7. The server sells a ride of one kilometre for 4.20 euros. In Python, `True` counts as the number 1. Add `if not isinstance(km, bool)` to the `case`. A language with stricter types, such as Rust, refuses this order without extra work.
-8. The second program stops with *Address already in use*. The number 8000 is a **port**, like the number of a door in a large building: behind each door, only one program can wait (chapter 4.6).
+8. The second program stops with *Address already in use*. The number 8000 is a **port**, like the number of a door in a large building: behind each door, only one program can wait (chapter [4.6](06-networks.md)).
 
 ## Interview questions
 

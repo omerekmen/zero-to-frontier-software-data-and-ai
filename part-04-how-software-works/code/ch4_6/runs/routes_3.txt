@@ -1,0 +1,3 @@
+one by one     5448468.9 ns       8 MB
+tree               861.9 ns      52 MB
+big table           15.5 ns      67 MB

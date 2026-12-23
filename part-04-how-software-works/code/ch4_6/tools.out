@@ -1,0 +1,29 @@
+# on the server: who is waiting for visitors?
+$ ss -tln
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+LISTEN 0      128          0.0.0.0:8000      0.0.0.0:*          
+
+# on the phone: is this door open?
+$ nc -v -z -w 3 server 8000
+Connection to server (198.51.100.10) 8000 port [tcp/*] succeeded!
+$ nc -v -z -w 3 server 8001
+nc: connect to server (198.51.100.10) port 8001 (tcp) failed: Connection refused
+$ nc -v -z -w 3 server 5432
+nc: connect to server (198.51.100.10) port 5432 (tcp) timed out: Operation now in progress
+
+# on the server: what passes the card?
+$ tcpdump -n -c 9 port 8000
+23:56:13.692330 IP 203.0.113.7.40003 > 198.51.100.10.8000: Flags [S], seq 3554231385, length 0
+23:56:13.692380 IP 198.51.100.10.8000 > 203.0.113.7.40003: Flags [S.], seq 3985788924, ack 3554231386, length 0
+23:56:13.732863 IP 203.0.113.7.40003 > 198.51.100.10.8000: Flags [.], ack 1, length 0
+23:56:13.732981 IP 203.0.113.7.40003 > 198.51.100.10.8000: Flags [P.], seq 1:12, ack 1, length 11
+23:56:13.732999 IP 198.51.100.10.8000 > 203.0.113.7.40003: Flags [.], ack 12, length 0
+23:56:13.733273 IP 198.51.100.10.8000 > 203.0.113.7.40003: Flags [P.], seq 1:19, ack 12, length 18
+23:56:13.733307 IP 198.51.100.10.8000 > 203.0.113.7.40003: Flags [F.], seq 19, ack 12, length 0
+23:56:13.773662 IP 203.0.113.7.40003 > 198.51.100.10.8000: Flags [.], ack 19, length 0
+23:56:13.777349 IP 203.0.113.7.40003 > 198.51.100.10.8000: Flags [F.], seq 12, ack 20, length 0
+
+# on the server, during a long download: how is this connection?
+$ ss -tin
+    cubic rto:244 rtt:40.781/0.339 mss:1448 cwnd:14 retrans:0/27 minrtt:40
+    send 3976754bps

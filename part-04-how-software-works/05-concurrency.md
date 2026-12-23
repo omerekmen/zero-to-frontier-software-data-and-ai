@@ -1,6 +1,6 @@
 # 4.5 Concurrency
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.4 Linux and the shell](04-linux-and-the-shell.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.4 Linux and the shell](04-linux-and-the-shell.md) · [4.6 Networks →](06-networks.md) · [Code](code/)
 
 It is Friday evening. Near the station, only one driver is still free, and in the same second two people order a ride. Both phones answer: “Your driver is Rui.” One of the two will stand in the rain. The developer reads the program for hours and finds no mistake, because every single line is right. The mistake lies between the lines, where something else can happen at the same time. This chapter is about programs that do several things at once: why we want them, what goes wrong when they share something, and how to build them so that it cannot go wrong. You will see a server lose count of its own visitors, write a program that tries every possible order, catch two threads that wait for each other for ever, build a lock and an event loop by hand, and watch a processor change the order of your own lines.
 
@@ -1290,6 +1290,6 @@ All programs of this chapter have lived on a single machine. The next chapter fo
 
 ---
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.4 Linux and the shell](04-linux-and-the-shell.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.4 Linux and the shell](04-linux-and-the-shell.md) · [4.6 Networks →](06-networks.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

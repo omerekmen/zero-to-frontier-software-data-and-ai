@@ -236,7 +236,7 @@ Part IV is the fourth foundation, read beside Parts I, II and III. It goes from 
 | 4.3 | [Operating systems](part-04-how-software-works/03-operating-systems.md) | Processes and threads, scheduling, virtual memory, system calls, file systems, I/O | L2–L5 |
 | 4.4 | [Linux and the shell](part-04-how-software-works/04-linux-and-the-shell.md) | Files and permissions, processes and signals, pipes, package managers, shell scripts, SSH | L1–L3 |
 | 4.5 | [Concurrency](part-04-how-software-works/05-concurrency.md) | Threads, locks and atomics, race conditions and deadlocks, event loops and async I/O, in Python and Rust | L2–L5 |
-| 4.6 | Networks | Packets, IP addresses and subnets, TCP and UDP, ports and sockets, the OSI and TCP/IP models | L1–L4 |
+| 4.6 | [Networks](part-04-how-software-works/06-networks.md) | Packets, IP addresses and subnets, TCP and UDP, ports and sockets, the OSI and TCP/IP models | L1–L4 |
 | 4.7 | DNS, domains and hosting | Domain names, resolution and records, registrars, data centers, what hosting means | L1–L3 |
 | 4.8 | HTTP and the web | Requests and responses, methods, status codes, headers, cookies, HTTP/1.1 to HTTP/3, how a browser loads a page | L1–L4 |
 | 4.9 | Cryptography and HTTPS | Hashing, symmetric and public-key encryption, signatures, certificates, the TLS handshake | L2–L5 |
@@ -665,7 +665,7 @@ Parts 0 to III are drafted and in review: all ten chapters of [Part 0](part-00-o
 
 Writing continues in this order, the backend before the data parts because their capstones ingest from it:
 
-1. Part IV, How software works: the foundation every new track needs. Five of its twelve chapters are written and in review, in [Part IV](part-04-how-software-works/README.md): 4.1, What an application is, 4.2, How a computer runs a program, 4.3, Operating systems, 4.4, Linux and the shell, and 4.5, Concurrency. The next one is 4.6, Networks.
+1. Part IV, How software works: the foundation every new track needs. Six of its twelve chapters are written and in review, in [Part IV](part-04-how-software-works/README.md): 4.1, What an application is, 4.2, How a computer runs a program, 4.3, Operating systems, 4.4, Linux and the shell, 4.5, Concurrency, and 4.6, Networks. The next one is 4.7, DNS, domains and hosting.
 2. Parts V, VI and VII: software design, the Rides backend, then its web apps.
 3. Part X: data engineering on top of the running backend.
 4. Parts XIII to XVI: deep learning and LLMs.

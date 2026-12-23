@@ -1,0 +1,107 @@
+--- src/cards.rs
++++ src/cards.rs
+@@ -1,7 +1,7 @@
+ //! The two ends. They know nothing of sockets and clocks: somebody tells them what has arrived
+ //! and what time it is, and asks them what to send.
+ 
+-use std::collections::BTreeMap;
++use std::collections::{BTreeMap, BTreeSet};
+ 
+ /// Microseconds since the beginning.
+ pub type Time = u64;
+@@ -14,21 +14,40 @@
+     cards: Vec<Vec<u8>>,
+     next: usize,                       // the first card that was never sent
+     on_the_way: BTreeMap<usize, Time>, // cards without a receipt, and when they left
++    repeated: BTreeSet<usize>,         // cards that were sent more than once
+     window: usize,                     // so far it may run ahead of the oldest of them
+     patience: Time,                    // so long it waits for a receipt
++    average: f64,                      // how long a receipt takes
++    spread: f64,                       // and how far it is usually away from the average
++    slower_since: Time,                // when it has doubled its patience
+ }
+ 
+ impl Sender {
+     pub fn new(text: &[u8], window: usize, patience: Time) -> Self {
+         let cards = text.chunks(CARD).map(<[u8]>::to_vec).collect();
+-        Self { cards, next: 0, on_the_way: BTreeMap::new(), window, patience }
++        Self {
++            cards,
++            next: 0,
++            on_the_way: BTreeMap::new(),
++            repeated: BTreeSet::new(),
++            window,
++            patience,
++            average: 0.0,
++            spread: 0.0,
++            slower_since: 0,
++        }
+     }
+ 
+     /// The card that should leave now, if there is one.
+     pub fn card(&mut self, now: Time) -> Option<(usize, &[u8])> {
+         let late = |(_, left): &(&usize, &Time)| **left + self.patience <= now;
+         let oldest = self.on_the_way.keys().next().copied().unwrap_or(self.next);
+-        let number = if let Some((&number, _)) = self.on_the_way.iter().find(late) {
++        let number = if let Some((&number, &left)) = self.on_the_way.iter().find(late) {
++            self.repeated.insert(number);
++            if left >= self.slower_since {
++                self.patience *= 2; // perhaps nothing is lost, and the way is only long
++                self.slower_since = now;
++            }
+             number // no receipt has come, so send it again
+         } else if self.next < self.cards.len() && self.next < oldest + self.window {
+             self.next += 1;
+@@ -41,8 +60,19 @@
+     }
+ 
+     /// Somebody has confirmed a card.
+-    pub fn receipt(&mut self, number: usize) {
+-        self.on_the_way.remove(&number);
++    pub fn receipt(&mut self, number: usize, now: Time) {
++        let Some(left) = self.on_the_way.remove(&number) else { return };
++        if self.repeated.contains(&number) {
++            return; // which of the two copies does this receipt mean? Nobody knows
++        }
++        let took = (now - left) as f64;
++        if self.average == 0.0 {
++            (self.average, self.spread) = (took, took / 2.0);
++        } else {
++            self.spread += ((took - self.average).abs() - self.spread) / 4.0;
++            self.average += (took - self.average) / 8.0;
++        }
++        self.patience = (self.average + (4.0 * self.spread).max(1_000.0)) as Time;
+     }
+ 
+     pub fn done(&self) -> bool {
+@@ -120,7 +150,7 @@
+         let mut sender = Sender::new(&[0; 100 * CARD], 10, 1_000);
+         while let Some((number, _)) = sender.card(0) {
+             if number > 0 {
+-                sender.receipt(number); // only the first one gets lost
++                sender.receipt(number, 0); // only the first one gets lost
+             }
+         }
+         assert_eq!(sender.next, 10);
+--- src/world.rs
++++ src/world.rs
+@@ -70,7 +70,7 @@
+                 && *time <= now
+             {
+                 match under_way.pop().unwrap().0.1 {
+-                    Arrival::Receipt(number) => sender.receipt(number),
++                    Arrival::Receipt(number) => sender.receipt(number, now),
+                     Arrival::Card(number, content) => {
+                         receiver.take(number, &content);
+                         for time in self.fate(now) {
+--- src/bin/post.rs
++++ src/bin/post.rs
+@@ -44,7 +44,7 @@
+         if let Ok(size) = socket.recv(&mut receipt)
+             && let Some((number, _, _)) = read(&receipt[..size])
+         {
+-            sender.receipt(number);
++            sender.receipt(number, start.elapsed().as_micros() as Time);
+         }
+     }
+     let seconds = start.elapsed().as_secs_f64();

@@ -1,0 +1,65 @@
+One question, one answer
+   0.0 ms  phone   SYN
+  40.3 ms  server  SYN, ACK 1
+  40.6 ms  phone   ACK 1
+  40.7 ms  phone   bytes 1 to 5, ACK 1           "ride"
+  81.0 ms  server  ACK 6
+  81.4 ms  server  bytes 1 to 10, ACK 6          "724 cents"
+  81.5 ms  server  FIN, ACK 6
+  81.7 ms  phone   ACK 11
+  81.8 ms  phone   FIN, ACK 12
+ 121.9 ms  server  ACK 7
+
+A map of 8 packets, and one of them gets lost
+   0.0 ms  phone   SYN
+  40.2 ms  server  SYN, ACK 1
+  40.4 ms  phone   ACK 1
+  40.7 ms  phone   bytes 1 to 4, ACK 1           "map"
+  80.8 ms  server  ACK 5
+  80.9 ms  server  bytes 1 to 1448, ACK 5
+  80.9 ms  server  bytes 1449 to 2896, ACK 5
+  81.0 ms  phone   ACK 1449
+  81.0 ms  server  bytes 4345 to 5792, ACK 5
+  81.0 ms  phone   ACK 2897
+  81.0 ms  server  bytes 5793 to 7240, ACK 5
+  81.0 ms  phone   ACK 2897
+  81.0 ms  server  bytes 7241 to 8688, ACK 5
+  81.1 ms  server  bytes 8689 to 10136, ACK 5
+  81.1 ms  server  bytes 10137 to 11584, ACK 5
+  81.1 ms  server  FIN, ACK 5
+  81.3 ms  phone   ACK 2897
+  81.3 ms  phone   ACK 2897
+  81.3 ms  phone   ACK 2897
+  81.3 ms  phone   ACK 2897
+  81.3 ms  phone   ACK 2897
+ 121.5 ms  server  bytes 2897 to 4344, ACK 5
+ 121.7 ms  phone   ACK 11586
+ 121.9 ms  phone   FIN, ACK 11586
+ 162.0 ms  server  ACK 6
+
+For exercise 7
+   0.0 ms  phone   SYN
+  46.2 ms  server  SYN, ACK 1
+  46.4 ms  phone   ACK 1
+  46.5 ms  phone   bytes 1 to 4, ACK 1           "map"
+  92.7 ms  server  ACK 5
+  93.0 ms  server  bytes 1 to 1448, ACK 5
+  93.0 ms  server  bytes 1449 to 2896, ACK 5
+  93.0 ms  server  bytes 2897 to 4344, ACK 5
+  93.1 ms  server  bytes 4345 to 5792, ACK 5
+  93.1 ms  server  bytes 5793 to 7240, ACK 5
+  93.1 ms  server  bytes 8689 to 10136, ACK 5
+  93.1 ms  server  bytes 10137 to 11584, ACK 5
+  93.1 ms  server  FIN, ACK 5
+  93.3 ms  phone   ACK 1449
+  93.3 ms  phone   ACK 2897
+  93.4 ms  phone   ACK 4345
+  93.4 ms  phone   ACK 5793
+  93.4 ms  phone   ACK 7241
+  93.4 ms  phone   ACK 7241
+  93.4 ms  phone   ACK 7241
+  93.4 ms  phone   ACK 7241
+ 139.6 ms  server  bytes 7241 to 8688, ACK 5
+ 139.8 ms  phone   ACK 11586
+ 140.0 ms  phone   FIN, ACK 11586
+ 186.1 ms  server  ACK 6
