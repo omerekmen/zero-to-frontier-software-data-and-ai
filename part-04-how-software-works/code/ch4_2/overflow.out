@@ -1,0 +1,9 @@
+debug:
+checked: None
+
+thread 'main' (6842) panicked at src/bin/overflow.rs:8:30:
+attempt to multiply with overflow
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+release:
+checked: None
+95 * km = 553255926290448384

@@ -1,0 +1,6 @@
+Text:    300 + 25 + 95 * km
+Words:   ["300", "+", "25", "+", "95", "*", "km"]
+Tree:    Add(Add(Number(300), Number(25)), Multiply(Number(95), Km))
+Simpler: Add(Number(325), Multiply(Number(95), Km))
+Orders:  [Push(325), Push(95), PushKm, Multiply, Add]
+Price for 4 km: 705

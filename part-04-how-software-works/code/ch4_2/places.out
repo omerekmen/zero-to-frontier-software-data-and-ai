@@ -1,0 +1,8 @@
+  0x55efcd93f180  the machine code of main
+  0x55efcd932395  the text "Lisbon"
+  0x55effadddd60  a small box on the heap
+  0x55effadddd80  another one
+  0x7f4a44fff010  a vector of 10 MiB
+  0x7fffaa3cfe98  a variable of main
+  0x7fffaa3cfdc0  a variable of a called function
+                                               216 bytes below main's variable

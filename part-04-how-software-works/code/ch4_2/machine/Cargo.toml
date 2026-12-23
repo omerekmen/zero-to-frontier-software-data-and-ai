@@ -1,0 +1,7 @@
+[package]
+name = "machine"
+version = "0.1.0"
+edition = "2024"
+
+[profile.release]
+debug = true # keeps the names of the functions for the tools of this chapter

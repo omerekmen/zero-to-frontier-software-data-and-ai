@@ -1,0 +1,8 @@
+release  walk through the tree           8.43 ns
+release  orders for a small machine      4.03 ns
+release  machine code                    0.53 ns
+debug    walk through the tree          22.48 ns
+debug    orders for a small machine     37.32 ns
+debug    machine code                    7.36 ns
+         Python                         30.44 ns
+         Python with its new compiler   24.97 ns

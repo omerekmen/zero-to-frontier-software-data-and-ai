@@ -1,6 +1,6 @@
 # 4.1 What an application is
 
-[Contents](../README.md) · [Part IV](README.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [4.2 How a computer runs a program →](02-how-a-computer-runs-a-program.md) · [Code](code/)
 
 Ana taps *Request ride*, and less than a second later her phone shows a price. Chapter [0.10](../part-00-orientation/10-from-app-to-model.md) followed this tap through the whole company. This chapter stays with the first second and looks at it closely. Which programs take part? Where do they run? What do they say to each other, word by word? And what is Ana waiting for? To answer these questions, we build the smallest Rides that deserves the name: one page, one program and one file. You can run it on your computer and use it from your phone.
 
@@ -503,6 +503,6 @@ The next chapter leaves the network for a while and looks into the machine: what
 
 ---
 
-[Contents](../README.md) · [Part IV](README.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [4.2 How a computer runs a program →](02-how-a-computer-runs-a-program.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

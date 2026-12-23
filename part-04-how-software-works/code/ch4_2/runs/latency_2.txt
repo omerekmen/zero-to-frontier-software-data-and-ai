@@ -1,0 +1,22 @@
+One tick: 0.263 ns
+     memory   one step
+       4 KiB     1.3 ns
+       8 KiB     1.3 ns
+      16 KiB     1.3 ns
+      32 KiB     1.3 ns
+      64 KiB     4.4 ns
+     128 KiB     4.8 ns
+     256 KiB     4.7 ns
+     512 KiB     5.0 ns
+    1024 KiB     5.5 ns
+    2048 KiB    20.7 ns
+    4096 KiB    36.3 ns
+    8192 KiB    41.7 ns
+   16384 KiB   134.9 ns
+   32768 KiB   151.9 ns
+   65536 KiB   160.4 ns
+  131072 KiB   166.2 ns
+  262144 KiB   199.2 ns
+  524288 KiB   193.4 ns
+In order: 0.60 ns for each of 67108864 numbers
+Disk: 35656 ns for a page

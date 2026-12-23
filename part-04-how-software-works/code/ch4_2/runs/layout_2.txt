@@ -1,0 +1,9 @@
+bool 1, u8 1, u64 8
+Small: 16 bytes
+SmallInOrder: 24 bytes
+Box<u64>: 8, Option<Box<u64>>: 8
+String: 24, Ride: 64
+only the prices, one by one          0.29 ns for each ride, sum 20110000000
+a linked list of prices              2.36 ns for each ride, sum 20110000000
+whole rides, one by one              4.08 ns for each ride, sum 20110000000
+whole rides, somewhere in memory    14.33 ns for each ride, sum 20110000000

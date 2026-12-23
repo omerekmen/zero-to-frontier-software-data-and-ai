@@ -1,0 +1,8 @@
+0  Python: all went well
+1  Python: a division by zero
+101  Rust: a panic, because a number was too large
+132  a program meets an instruction that it does not know
+134  Rust: the stack is full
+137  somebody ends a program by force
+139  Python reads the address 0
+143  somebody asks a program to end

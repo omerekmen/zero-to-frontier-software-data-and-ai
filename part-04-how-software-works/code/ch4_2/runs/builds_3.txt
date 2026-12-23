@@ -1,0 +1,8 @@
+debug         4388 KiB
+release       4387 KiB
+cargo          434 KiB
+stripped       329 KiB
+smallest       276 KiB
+Rust                    1.2 ms
+Python                 13.6 ms
+Python with NumPy      65.6 ms

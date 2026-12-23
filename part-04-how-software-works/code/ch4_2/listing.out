@@ -1,0 +1,12 @@
+fare, x86-64:
+   0:	48 6b c7 5f          	imul   rax,rdi,0x5f
+   4:	48 05 45 01 00 00    	add    rax,0x145
+   a:	c3                   	ret
+fare, ARM64:
+       0: 52800be8     	mov	w8, #0x5f               // =95
+       4: d28028a9     	mov	x9, #0x145              // =325
+       8: 9b082400     	madd	x0, x0, x8, x9
+       c: d65f03c0     	ret
+sum_to_100, x86-64:
+   0:	b8 ba 13 00 00       	mov    eax,0x13ba
+   5:	c3                   	ret

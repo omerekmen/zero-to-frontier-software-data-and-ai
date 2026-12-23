@@ -1,0 +1,19 @@
+800903.19 euros
+Captured 930 samples in 0.93 seconds
+Sample rate: 1000.00 samples/sec
+Error rate: 28.28
+Profile Stats:
+       nsamples   sample%  tottime (ms)    cumul%  cumtime (ms)  filename:lineno(function)
+        417/629      62.5       417.000      94.3       629.000  slow.py:11(nearest)
+        204/204      30.6       204.000      30.6       204.000  slow.py:11(nearest.<locals>.<lambda>)
+         24/667       3.6        24.000     100.0       667.000  slow.py:23(<module>)
+         11/643       1.6        11.000      96.4       643.000  slow.py:15(answer)
+            8/8       1.2         8.000       1.2         8.000  slow.py:-1(nearest.<locals>.<lambda>)
+
+Legend:
+  nsamples: Direct/Cumulative samples (direct executing / on call stack)
+  sample%: Percentage of total samples this function was directly executing
+  tottime: Estimated total time spent directly in this function
+  cumul%: Percentage of total samples when this function was on the call stack
+  cumtime: Estimated cumulative time (including time in called functions)
+  filename:lineno(function): Function location and name

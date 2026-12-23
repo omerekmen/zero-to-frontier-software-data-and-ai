@@ -1,0 +1,9 @@
+   20000 calls,  1562 KiB
+   40000 calls,  3125 KiB
+   60000 calls,  4687 KiB
+   80000 calls,  6250 KiB
+  100000 calls,  7812 KiB
+
+thread 'main' (6841) has overflowed its stack
+fatal runtime error: stack overflow, aborting
+Aborted

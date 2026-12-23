@@ -1,0 +1,2 @@
+x86-64      0.180 ns for each price, the highest is 9822
+x86-64-v3   0.034 ns for each price, the highest is 9822

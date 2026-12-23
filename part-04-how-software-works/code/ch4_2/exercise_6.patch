@@ -1,0 +1,93 @@
+--- src/lib.rs
++++ src/lib.rs
+@@ -8,6 +8,7 @@
+     Number(i64),
+     Km,
+     Add(Box<Tree>, Box<Tree>),
++    Subtract(Box<Tree>, Box<Tree>),
+     Multiply(Box<Tree>, Box<Tree>),
+ }
+ 
+@@ -17,6 +18,7 @@
+     Push(i64),
+     PushKm,
+     Add,
++    Subtract,
+     Multiply,
+ }
+ 
+@@ -25,7 +27,7 @@
+     let mut spaced = String::new();
+     for c in text.chars() {
+         match c {
+-            '+' | '*' | '(' | ')' => spaced.extend([' ', c, ' ']),
++            '+' | '-' | '*' | '(' | ')' => spaced.extend([' ', c, ' ']),
+             _ => spaced.push(c),
+         }
+     }
+@@ -45,8 +47,12 @@
+ /// A sum of products: `*` binds more tightly than `+`, because it is handled deeper.
+ fn sum<'a>(rest: &mut Peekable<impl Iterator<Item = &'a str>>) -> Result<Tree, String> {
+     let mut left = product(rest)?;
+-    while rest.next_if_eq(&"+").is_some() {
+-        left = Tree::Add(Box::new(left), Box::new(product(rest)?));
++    while let Some(sign) = rest.next_if(|word| ["+", "-"].contains(word)) {
++        let right = Box::new(product(rest)?);
++        left = match sign {
++            "+" => Tree::Add(Box::new(left), right),
++            _ => Tree::Subtract(Box::new(left), right),
++        };
+     }
+     Ok(left)
+ }
+@@ -82,6 +88,10 @@
+             (Tree::Number(a), Tree::Number(b)) => Tree::Number(a + b),
+             (a, b) => Tree::Add(Box::new(a), Box::new(b)),
+         },
++        Tree::Subtract(a, b) => match (simplify(*a), simplify(*b)) {
++            (Tree::Number(a), Tree::Number(b)) => Tree::Number(a - b),
++            (a, b) => Tree::Subtract(Box::new(a), Box::new(b)),
++        },
+         Tree::Multiply(a, b) => match (simplify(*a), simplify(*b)) {
+             (Tree::Number(a), Tree::Number(b)) => Tree::Number(a * b),
+             (a, b) => Tree::Multiply(Box::new(a), Box::new(b)),
+@@ -97,6 +107,7 @@
+         Tree::Number(n) => vec![Order::Push(*n)],
+         Tree::Km => vec![Order::PushKm],
+         Tree::Add(a, b) => two(a, b, Order::Add),
++        Tree::Subtract(a, b) => two(a, b, Order::Subtract),
+         Tree::Multiply(a, b) => two(a, b, Order::Multiply),
+     }
+ }
+@@ -124,6 +135,10 @@
+                 height -= 1;
+                 pile[height - 1] += pile[height];
+             }
++            Order::Subtract => {
++                height -= 1;
++                pile[height - 1] -= pile[height];
++            }
+             Order::Multiply => {
+                 height -= 1;
+                 pile[height - 1] *= pile[height];
+@@ -139,6 +154,7 @@
+         Tree::Number(n) => *n,
+         Tree::Km => km,
+         Tree::Add(a, b) => walk(a, km) + walk(b, km),
++        Tree::Subtract(a, b) => walk(a, km) - walk(b, km),
+         Tree::Multiply(a, b) => walk(a, km) * walk(b, km),
+     }
+ }
+@@ -174,6 +190,12 @@
+     }
+ 
+     #[test]
++    fn subtraction_goes_from_left_to_right() {
++        assert_eq!(price("10 - 3 - 2", 0), Ok(5));
++        assert_eq!(price("km - 2 * 3 + 1", 9), Ok(4));
++    }
++
++    #[test]
+     fn mistakes_are_explained() {
+         assert_eq!(price("325 +", 1), Err("the formula ends too early".into()));
+         assert_eq!(price("(1 + km", 1), Err("a bracket is still open".into()));

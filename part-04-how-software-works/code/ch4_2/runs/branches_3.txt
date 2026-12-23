@@ -1,0 +1,2 @@
+random order    3.87 ns for each ride, 4996594 expensive ones
+sorted          1.13 ns for each ride, 4996594 expensive ones
