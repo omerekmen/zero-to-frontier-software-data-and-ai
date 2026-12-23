@@ -1,0 +1,9 @@
+program 1, nice  0:  33.2 % of the core,  250 turns, typical 4.0 ms
+program 2, nice  0:  33.2 % of the core,  251 turns, typical 4.0 ms
+program 3, nice  0:  33.2 % of the core,  254 turns, typical 4.0 ms
+program 1, nice  0:  75.2 % of the core,  191 turns, typical 12.0 ms
+program 2, nice  5:  24.5 % of the core,  187 turns, typical 4.0 ms
+program 1, nice  0:  90.1 % of the core,   78 turns, typical 36.0 ms
+program 2, nice 10:   9.6 % of the core,   74 turns, typical 4.0 ms
+program 1, nice  0:  98.5 % of the core,   15 turns, typical 272.0 ms
+program 2, nice 19:   1.5 % of the core,   12 turns, typical 4.0 ms

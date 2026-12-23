@@ -58,8 +58,46 @@ repeats everything in a few minutes. It needs a Python with NumPy, Valgrind, `ll
 and the second processor family for Rust: `rustup target add aarch64-unknown-linux-gnu`. Your times will be
 different, because they depend on the machine.
 
+## 4.3 Operating systems: `ch4_3/`
+
+| File | What it is |
+| --- | --- |
+| `bare.rs`, `hello.rs`, `calls.sh` | A program without any library, and how often programs ask the kernel before they have printed one line |
+| `shell.py`, `test_shell.py` | The smallest shell, with pipes, and its seven tests; `shell.txt` are the commands for `shell.out` |
+| `share.py` | A second process has a copy of everything, a second thread shares it |
+| `schedule.py` | The worked example: three jobs, three rules |
+| `fair.py` | A fair scheduler in a few lines |
+| `turns.sh`, `late.sh` | Who runs when on one core, and how late a sleeping program wakes up; `runs/slices_*.csv` is the data of the chart |
+| `address.py` | One virtual address, two processes, two places in the real memory |
+| `fork.py` | How long it takes to copy a process |
+| `hungry.py`, `killed.sh` | A greedy program, and how Linux ends it |
+| `files.py` | What happens to a file when its names are deleted |
+| `replace.py` | Two ways to write a new version of a file while others read it |
+| `cold.sh`, `sick.sh`, `quota.sh`, `walls.py` | The page cache, four slow machines, a limit for the processor, and the price of a wall |
+| `system/` | A Rust crate with ten programs and three tests |
+| `exercises.py` | The answers of the exercises 2, 3, 4, 7, 8 and 9 |
+| `run_all.sh`, `runs/` | Runs everything, and keeps the four rounds of every program with times; `runs/ranges.txt` holds the ranges of the text |
+
+The programs of `system/`:
+
+| Program | What it shows |
+| --- | --- |
+| `slices`, `late` | Who has the core; how long a sleep of one millisecond really is |
+| `costs` | What it costs to ask the kernel, from a function call to a new process |
+| `pages`, `crowd` | When memory is really there; how much 10,000 waiting threads need |
+| `buffer`, `durable`, `cold` | Writing with and without a buffer; waiting for the disk; reading a file |
+| `lend` | How Rust gives back what the kernel has lent |
+| `requests` | Answers 200 requests, for `quota.sh` |
+
+All of this needs Linux. The programs `address.py`, `killed.sh`, `cold.sh`, `quota.sh`, `late.sh`, `walls.py` and
+`run_all.sh` also need the rights of the administrator (`sudo`), because they look at the real memory, set limits and
+priorities, or empty the page cache. Run them on a machine for experiments, such as a virtual machine or the Linux of
+WSL (chapter 0.9), and not on a server that others use. `bare.rs` is for processors of the family x86-64. `run_all.sh`
+takes three minutes and needs strace, lsof, vmstat, 6 GB of memory and 1 GB on the disk. The shell reads commands from its input:
+`python3.15 shell.py < shell.txt`.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.30 GHz).
-No program needs a package; only the tests need pytest, and one measurement needs NumPy. The Python files pass
+No program needs a package; only the tests need pytest, and two measurements need NumPy. The Python files pass
 `ruff format`, `ruff check` and `mypy --strict`, and the Rust files pass `cargo fmt` and `cargo clippy`.

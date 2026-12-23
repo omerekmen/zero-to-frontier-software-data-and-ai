@@ -1,6 +1,6 @@
 # 4.2 How a computer runs a program
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.1 What an application is](01-what-an-application-is.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.1 What an application is](01-what-an-application-is.md) · [4.3 Operating systems →](03-operating-systems.md) · [Code](code/)
 
 In chapter [4.1](01-what-an-application-is.md), the server of Rides computes a price: 325 cents, and 95 more for every kilometre. In the program this is one short line. This chapter follows that line down to the place where it really happens. What can a processor do? How does text that people write become something that a machine obeys? Why does the same line take half a nanosecond in one language, and thirty in another? And why does a fast processor spend so much of its time waiting? You will follow a tiny computer by hand, build a tiny compiler, look at real machine code, and measure how far away the memory is.
 
@@ -666,7 +666,7 @@ For the search, p is 0.943. If it becomes ten times as fast, the program becomes
 | --- | --- | --- |
 | A Rust program is ten times slower than you expected | It is a debug build | `cargo build --release` |
 | Twice as much data needs much more than twice the time | The data does not fit into a cache any more, or the method looks at everything again and again | Smaller items, reading in order, a better method (chapter 4.11) |
-| The program is slow, but the processor has nothing to do | It does not compute, it waits: for a disk, a network, or another program | Fewer and shorter waits (chapters [4.1](01-what-an-application-is.md), 4.3 and 4.5) |
+| The program is slow, but the processor has nothing to do | It does not compute, it waits: for a disk, a network, or another program | Fewer and shorter waits (chapters [4.1](01-what-an-application-is.md), [4.3](03-operating-systems.md) and 4.5) |
 | “attempt to multiply with overflow” | A number is too large for its type | `checked_mul`, or a larger type |
 | “Segmentation fault” | The program touched an address that is not its own | Look into `unsafe` code, and into libraries written in C |
 | “Illegal instruction” | The program was built for a newer processor | Build it for an older family of processors, as shown below |
@@ -854,7 +854,7 @@ Every program leaves a number behind when it ends, its **exit status**. In produ
 143  somebody asks a program to end
 ```
 
-Zero means success, and everything else is a kind of failure. Numbers above 128 usually mean that the operating system has ended the program with a **signal**. Subtract 128, and you have the number of the signal: 137 is signal 9, KILL. If you see 137 and nobody has pressed a button, the machine was probably out of memory, and Linux has ended the program to save the others (chapter 4.3).
+Zero means success, and everything else is a kind of failure. Numbers above 128 usually mean that the operating system has ended the program with a **signal**. Subtract 128, and you have the number of the signal: 137 is signal 9, KILL. If you see 137 and nobody has pressed a button, the machine was probably out of memory, and Linux has ended the program to save the others (chapter [4.3](03-operating-systems.md)).
 
 The line with 139 shows that even a Python program can crash like this. Python itself does not touch foreign memory, but the libraries underneath are written in C, C++ or Rust.
 
@@ -927,7 +927,7 @@ Before you change the language or buy larger machines, find out whether your pro
 The answers to 3, 4, 6, 9 and 11 were tried out, and their programs lie next to those of the chapter. The output for 3, 4 and 8 is in `exercises.out`, and the solution of 6 in `exercise_6.patch`.
 
 1. The clock really ticks 4 billion times per second. But in one tick, a processor can finish several instructions, so it may do more. And while it waits for the main memory, hundreds of ticks pass without any result, so it may do much less. What counts is the program.
-2. The laptop has an x86-64 processor and the phone has an ARM64 one, so the instructions are different. And the program asks Windows for windows, files and connections, which a phone does not know (chapter 4.3). A web page arrives as text, and the browser of each device translates it for its own processor.
+2. The laptop has an x86-64 processor and the phone has an ARM64 one, so the instructions are different. And the program asks Windows for windows, files and connections, which a phone does not know (chapter [4.3](03-operating-systems.md)). A web page arrives as text, and the browser of each device translates it for its own processor.
 3. The program never ends. It adds one kilometre before it checks, and then goes from 0 to −1, which is not zero either. After 1,000 steps, the price stands at 13,910 cents. The check must come before the work: load the kilometres first, and jump to the work only if some are left. The repaired program in `exercises.py` needs 3 steps for 0 kilometres and 33 steps for 3.
 4. 7 × 100 + 1 = 701 steps, and the price is 9,825 cents. With additions alone, the work grows with the number. A real processor has a part of its own for multiplication, and it needs the same few ticks for 3 kilometres and for 3 million.
 5. 610 = 2 × 256 + 6 × 16 + 2, so it is `0x262`. The lowest byte comes first: `62 02 00 00`.
@@ -986,6 +986,6 @@ In this chapter, one program had the whole computer for itself. In reality, hund
 
 ---
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.1 What an application is](01-what-an-application-is.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.1 What an application is](01-what-an-application-is.md) · [4.3 Operating systems →](03-operating-systems.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

@@ -1,0 +1,63 @@
+costs
+  call a function                                    0.5-0.6 ns
+  look at the clock                                 21.7-22.0 ns
+  ask the kernel something simple                   68.6-69.8 ns
+  touch a page of memory for the first time        434.1-691.5 ns
+  hand over to another thread                      798.2-830.0 ns
+  hand over to another process                     866.0-876.1 ns
+  start a thread, and wait for its end           10217.0-11244.2 ns
+  start a program, and wait for its end         720781.5-739988.3 ns
+pages
+                                 promised        there          time
+  at the start                      3 MiB        2 MiB       0.00 ms
+  asked for 1 GiB                1027 MiB        2 MiB       0.00-0.01 ms
+  wrote into the first half      1027 MiB      514 MiB      84.52-90.24 ms
+  and into the second            1027 MiB     1026 MiB      84.10-91.18 ms
+  wrote everywhere again         1027 MiB     1026 MiB       5.29-5.67 ms
+  gave it back                      3 MiB        2 MiB      11.62-12.33 ms
+buffer
+  direct     610.3-616.3 ms
+  buffer      27.4-28.1 ms
+  large       24.2-25.2 ms
+durable
+  only written                       0.2 us for each order
+  on the disk after each            98.8-111.5 us for each order
+  on the disk after every 10        11.3-13.1 us for each order
+  on the disk after every 100        1.5-1.7 us for each order
+  on the disk once, at the end       0.4-0.6 us for each order
+cold
+  first time:  256 MiB in  100.1-114.5 ms:   2.3-2.7 GB/s
+  second time: 256 MiB in   25.1-31.7 ms:  8.5-10.7 GB/s
+turns
+  program 1, nice  0:  33.1-33.3 % of the core,  249-251 turns, typical 4.0 ms
+  program 2, nice  0:  33.1-33.3 % of the core,  251-254 turns, typical 4.0 ms
+  program 3, nice  0:  33.1-33.2 % of the core,  250-255 turns, typical 4.0 ms
+  program 1, nice  0:  75.2-75.3 % of the core,  187-191 turns, typical 12.0 ms
+  program 2, nice  5:  24.4-24.6 % of the core,  186-187 turns, typical 4.0 ms
+  program 1, nice  0:  90.1-90.3 % of the core,   74-91 turns, typical 36.0 ms
+  program 2, nice 10:   9.6-9.7 % of the core,   74-76 turns, typical 4.0 ms
+  program 1, nice  0:  98.4-98.5 % of the core,   12-28 turns, typical 47.8-272.0 ms
+  program 2, nice 19:   1.5 % of the core,   12 turns, typical 4.0 ms
+late
+  alone                             shortest 1.03-1.05 ms, typical 1.07-1.11 ms, 1 of 100 above 1.15-1.28 ms, longest 1.92-2.98 ms
+  next to two busy programs         shortest 1.00-1.01 ms, typical 1.06 ms, 1 of 100 above 1.07-1.15 ms, longest 7.39-9.20 ms
+  the busy ones are nice (19)       shortest 1.00-1.01 ms, typical 1.06 ms, 1 of 100 above 1.07-1.12 ms, longest 1.10-1.53 ms
+  with real-time priority           shortest 1.00-1.01 ms, typical 1.01 ms, 1 of 100 above 1.02-1.04 ms, longest 1.09-1.73 ms
+quota
+  without a limit: typical   9.6-10.0 ms, 9 of 10 below   9.7-10.4 ms, longest  10.4-11.2 ms
+  half a core:     typical  10.0-10.1 ms, 9 of 10 below  58.7-61.0 ms, longest  61.1-69.7 ms
+crowd
+  10000 threads started in 249-356 ms
+  addresses:            2167 KiB for each
+  memory:                9.6 KiB for each
+  kernel, its stack:    16.0 KiB for each
+fork
+      0 MiB:   0.13-0.17 ms
+    256 MiB:   1.58-1.64 ms
+    512 MiB:   3.06-3.20 ms
+   1024 MiB:   6.04-6.24 ms
+   2048 MiB:  12.02-12.96 ms
+walls
+  a process                           0.86-0.90 ms
+  a process, started by unshare       1.73-1.76 ms
+  with its own view of the system     2.36-2.48 ms

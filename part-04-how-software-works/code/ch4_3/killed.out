@@ -1,0 +1,10 @@
+At most 200 MiB of addresses (the kernel refuses to promise more):
+10 20 30 40 50 60 70 80 90 100 110 120 130 140 150 160 MiB, and then: MemoryError
+
+exit status 1
+
+At most 100 MiB of real memory (the kernel has promised too much):
+10 20 30 40 50 60 70 80 90 Killed
+
+exit status 137
+Memory cgroup out of memory: Killed process 4242 (python) total-vm:140840kB, anon-rss:102056kB, file-rss:8768kB, shmem-rss:0kB

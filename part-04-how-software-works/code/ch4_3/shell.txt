@@ -1,0 +1,6 @@
+echo Hello
+cat rides.csv | grep Lisbon | sort | head -2
+cut -d , -f 1 rides.csv | sort | uniq -c
+ls no-such-file
+drive Lisbon
+sh -c 'kill -9 $$'

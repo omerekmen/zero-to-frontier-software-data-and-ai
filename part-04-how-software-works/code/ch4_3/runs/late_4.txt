@@ -1,0 +1,4 @@
+alone                             shortest 1.05 ms, typical 1.11 ms, 1 of 100 above 1.27 ms, longest 2.71 ms
+next to two busy programs         shortest 1.01 ms, typical 1.06 ms, 1 of 100 above 1.15 ms, longest 9.20 ms
+the busy ones are nice (19)       shortest 1.01 ms, typical 1.06 ms, 1 of 100 above 1.12 ms, longest 1.52 ms
+with real-time priority           shortest 1.00 ms, typical 1.01 ms, 1 of 100 above 1.04 ms, longest 1.73 ms

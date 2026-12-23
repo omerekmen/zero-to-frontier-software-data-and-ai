@@ -1,0 +1,8 @@
+call a function                                    0.5 ns
+look at the clock                                 22.0 ns
+ask the kernel something simple                   69.2 ns
+touch a page of memory for the first time        681.5 ns
+hand over to another thread                      830.0 ns
+hand over to another process                     873.1 ns
+start a thread, and wait for its end           10734.1 ns
+start a program, and wait for its end         720781.5 ns

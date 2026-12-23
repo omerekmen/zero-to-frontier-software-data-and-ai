@@ -1,0 +1,4 @@
+10000 threads started in 282 ms
+addresses:            2167 KiB for each
+memory:                9.6 KiB for each
+kernel, its stack:    16.0 KiB for each

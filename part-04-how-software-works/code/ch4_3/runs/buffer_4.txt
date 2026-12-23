@@ -1,0 +1,3 @@
+direct     616.3 ms
+buffer      28.1 ms
+large       25.2 ms

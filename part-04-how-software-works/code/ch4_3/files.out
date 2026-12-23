@@ -1,0 +1,6 @@
+written           file 2360287, 1 names,  200 MiB more in use
+a second name     file 2360287, 2 names,  200 MiB more in use
+one name deleted  file 2360287, 1 names,  200 MiB more in use
+both deleted      file 2360287, 0 names,  200 MiB more in use
+  still open:     trips.log (deleted)
+closed            file 2360287, 0 names,    0 MiB more in use

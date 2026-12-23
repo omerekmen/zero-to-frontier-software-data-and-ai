@@ -1,0 +1,7 @@
+                               promised        there          time
+at the start                      3 MiB        2 MiB       0.00 ms
+asked for 1 GiB                1027 MiB        2 MiB       0.01 ms
+wrote into the first half      1027 MiB      514 MiB      84.52 ms
+and into the second            1027 MiB     1026 MiB      84.10 ms
+wrote everywhere again         1027 MiB     1026 MiB       5.67 ms
+gave it back                      3 MiB        2 MiB      11.98 ms

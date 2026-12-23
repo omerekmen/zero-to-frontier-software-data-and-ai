@@ -1,0 +1,3 @@
+in_order        R R R R R R R R O O P   {'report': 8, 'order': 10, 'price': 11}, on average 9.67
+shortest_first  P O O R R R R R R R R   {'report': 11, 'order': 3, 'price': 1}, on average 5.00
+in_turns        R O P R O R R R R R R   {'report': 11, 'order': 5, 'price': 3}, on average 6.33

@@ -1,0 +1,2 @@
+first time:  256 MiB in  104.0 ms:   2.6 GB/s
+second time: 256 MiB in   31.7 ms:   8.5 GB/s

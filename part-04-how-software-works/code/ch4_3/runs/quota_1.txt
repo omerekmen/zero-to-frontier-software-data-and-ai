@@ -1,0 +1,2 @@
+without a limit: typical   9.6 ms, 9 of 10 below   9.7 ms, longest  10.4 ms
+half a core:     typical  10.0 ms, 9 of 10 below  61.0 ms, longest  61.1 ms

@@ -1,0 +1,5 @@
+at the start       process 9419, address 0x7f7a4d10ab80, rides [0]
+a second process   process 9420, address 0x7f7a4d10ab80, rides [1]
+afterwards         process 9419, address 0x7f7a4d10ab80, rides [0]
+a second thread    process 9419, address 0x7f7a4d10ab80, rides [1]
+afterwards         process 9419, address 0x7f7a4d10ab80, rides [1]

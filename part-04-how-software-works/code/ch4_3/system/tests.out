@@ -1,0 +1,3 @@
+test tests::quantiles_of_a_hundred_times ... ok
+test tests::a_vector_that_is_used_needs_real_memory ... ok
+test tests::waiting_costs_time ... ok

@@ -1,0 +1,5 @@
+only written                       0.2 us for each order
+on the disk after each           104.1 us for each order
+on the disk after every 10        11.3 us for each order
+on the disk after every 100        1.6 us for each order
+on the disk once, at the end       0.4 us for each order

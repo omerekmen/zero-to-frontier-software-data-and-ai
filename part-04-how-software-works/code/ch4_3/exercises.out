@@ -1,0 +1,18 @@
+2.
+in_order        A A A A B C C C   {'a': 4, 'b': 5, 'c': 8}, on average 5.67
+shortest_first  B C C C A A A A   {'a': 8, 'b': 1, 'c': 4}, on average 4.33
+in_turns        A B C A C A C A   {'a': 8, 'b': 2, 'c': 7}, on average 5.67
+3. and 4.
+5
+4
+7.
+   6 GiB: promised
+   6 GiB: promised
+   6 GiB: promised
+   100 GiB: Cannot allocate memory
+8.
+   COMMAND PID USER FD TYPE DEVICE SIZE/OFF NLINK NODE NAME
+   python 9430 root 3w REG 254,0 1048576 0 2360189 .../trips.log (deleted)
+9.
+   before waiting: Z python, Z python, Z python
+   afterwards:     none

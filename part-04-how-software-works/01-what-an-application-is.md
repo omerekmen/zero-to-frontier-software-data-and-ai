@@ -15,7 +15,7 @@ The L1 layers need nothing. For the L2 layers, chapters [2.1](../part-02-program
 
 ## [L1] Programs, processes and applications
 
-A **program** is a file with instructions for a computer. As long as nobody starts it, it does nothing, like a recipe on a shelf. A program that is running is called a **process**: now somebody cooks from the recipe. The same recipe can be cooked in two kitchens at the same time, and the same program can run as two processes, each with its own pots. Chapter 4.3 looks into these kitchens.
+A **program** is a file with instructions for a computer. As long as nobody starts it, it does nothing, like a recipe on a shelf. A program that is running is called a **process**: now somebody cooks from the recipe. The same recipe can be cooked in two kitchens at the same time, and the same program can run as two processes, each with its own pots. Chapter [4.3](03-operating-systems.md) looks into these kitchens.
 
 An **application**, or app, is software that helps a person with one purpose, such as writing a letter, sending money or ordering a ride. It can be a single program. Often it is several programs that work together, and the data that they share. The app on Ana’s phone is only the part of Rides that she can see.
 

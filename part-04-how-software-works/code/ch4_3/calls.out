@@ -1,0 +1,19 @@
+The program bare has 1616 bytes. Everything that it asks for:
+execve("./bare", ["./bare"], 0x7ffeff922220 /* 0 vars */) = 0
+write(1, "610 cents\n", 10)             = 10
+exit(0)                                 = ?
++++ exited with 0 +++
+
+Requests until one line is printed:
+bare.rs                   3 requests, 610 cents
+Rust                     62 requests, 610 cents
+Python                  407 requests, 610 cents
+Python with NumPy      1820 requests, 610 cents
+
+The most frequent ones of Python:
+66 stat
+66 rt_sigaction
+44 openat
+39 read
+38 mmap
+33 fstat
