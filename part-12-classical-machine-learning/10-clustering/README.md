@@ -1728,7 +1728,7 @@ The points of the big cluster only moved closer together, and k-means broke it u
 Take two equally large groups with means +μ and −μ and noise of variance 1 in each of p features. Only one direction tells the groups apart; with s = ‖μ‖² fixed, every further feature adds only noise. Split n points by the sign of their first principal component. When n and p grow with the ratio γ = p/n, random matrix theory (Benaych-Georges and Nadakuditi, 2012) gives the angle between that component and the true direction, and from it the share of points on the wrong side:
 
 ```math
-\text{error} \to \Phi\!\left( -\sqrt{\frac{s^2 - \gamma}{s + \gamma}} \right) \;\; \text{if } \gamma < s^2, \qquad \text{error} \to \tfrac12 \;\; \text{if } \gamma \ge s^2
+\text{error} \to \Phi\!\left( -\sqrt{\frac{s^2 - \gamma}{s + \gamma}} \right) \;\; \text{if } \gamma \lt s^2, \qquad \text{error} \to \tfrac12 \;\; \text{if } \gamma \ge s^2
 ```
 
 The loss is gradual up to γ = s² and total beyond it. With s = 2 and n = 400, someone who knows the two means makes 7.9% errors at any p, and the groups vanish at 1,600 features.

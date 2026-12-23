@@ -94,7 +94,7 @@ The width σ\_i is chosen for every point, so that the entropy of its choice is 
 **UMAP** (McInnes, Healy and Melville, 2018) starts from the k nearest neighbours of every point. With ρ\_i the distance to the nearest one, neighbour j gets the weight w\_{j|i} = exp(−(d\_ij − ρ\_i)/σ\_i), with σ\_i such that the weights of a point add up to log₂ k. Two points that hold each other with the weights a and b are tied by a + b − ab. On the map, points at the distance d are tied by v = 1/(1 + a d^{2b}), where the numbers a and b follow from the setting min\_dist. UMAP makes the ties of the map match those of the data in the sense of
 
 ```math
--\sum_{i<j} \Bigl[ w_{ij} \log v_{ij} + (1 - w_{ij}) \log (1 - v_{ij}) \Bigr]
+-\sum_{i \lt j} \Bigl[ w_{ij} \log v_{ij} + (1 - w_{ij}) \log (1 - v_{ij}) \Bigr]
 ```
 
 and does so by sampling: a tie pulls its two ends together, and each time a few points drawn at random are pushed away.
@@ -647,7 +647,7 @@ Let X hold the centred points in its rows, with the decomposition X = USVᵀ. Th
 The model says that x is normal with the covariance C = WWᵀ + σ²I. Its eigenvalues are σ² in all but k directions. For n points with the covariance S, the log-likelihood is −n/2 times p ln 2π + ln |C| + tr(C⁻¹S). At the maximum, C has the eigenvectors of S (Tipping and Bishop, 1999), and then each direction with the variance λ in the data and c in the model adds ln c + λ/c. This is smallest at c = λ: the k kept directions get their own variances. The other p − k share one number, and
 
 ```math
-(p - k) \ln \sigma^2 + \frac{1}{\sigma^2} \sum_{j > k} \lambda_j \quad \text{is smallest at} \quad \sigma^2 = \frac{1}{p - k} \sum_{j > k} \lambda_j
+(p - k) \ln \sigma^2 + \frac{1}{\sigma^2} \sum_{j \gt k} \lambda_j \quad \text{is smallest at} \quad \sigma^2 = \frac{1}{p - k} \sum_{j \gt k} \lambda_j
 ```
 
 The model also corrects the reconstruction. Along a kept direction, the part σ² of the variance λ\_j is noise, so the best guess of the noise-free point multiplies the score by (λ\_j − σ²)/λ\_j. Plain PCA keeps the score as it is, noise included.
@@ -694,7 +694,7 @@ Pairs that are a little less similar than others may stand much farther apart on
 In the formula, a pair without a tie has the weight 1 − w = 1 on its repulsion, and there are about n²/2 such pairs. The program never visits them all. It uses each tie in proportion to its weight and then draws m random points, 5 by default. If the ties of point i add up to d\_i, any other point is drawn against it with the expected weight m d\_i/n in each epoch. For 70,000 points and ties that add up to 6, that is 0.0004 instead of 1. So the loss that is really minimized is
 
 ```math
--\sum_{i<j} \Bigl[ w_{ij} \log v_{ij} + \frac{m\,(d_i + d_j)}{2n} \log(1 - v_{ij}) \Bigr]
+-\sum_{i \lt j} \Bigl[ w_{ij} \log v_{ij} + \frac{m\,(d_i + d_j)}{2n} \log(1 - v_{ij}) \Bigr]
 ```
 
 up to a constant factor (Damrich and Hamprecht, 2021). The repulsion is far weaker than the formula says, and the groups on a UMAP map are tighter for this reason, not because of the theory from which the formula was derived.
@@ -1688,7 +1688,7 @@ Six results about what these methods can promise. Each one comes with an experim
 PCA always returns components, also from pure noise. How strong must a true direction be before it shows? Take noise of variance 1 in p features and one direction with the extra variance s. When n and p grow together with the ratio γ = p/n, the first component has a sharp threshold at s = √γ (Baik, Ben Arous and Péché, 2005; Paul, 2007). Its variance λ₁ and its angle θ to the true direction tend to
 
 ```math
-\lambda_1 \to (1 + s)\Bigl(1 + \frac{\gamma}{s}\Bigr), \qquad \cos^2\theta \to \frac{1 - \gamma/s^2}{1 + \gamma/s} \qquad (s > \sqrt{\gamma})
+\lambda_1 \to (1 + s)\Bigl(1 + \frac{\gamma}{s}\Bigr), \qquad \cos^2\theta \to \frac{1 - \gamma/s^2}{1 + \gamma/s} \qquad (s \gt \sqrt{\gamma})
 ```
 
 ```math

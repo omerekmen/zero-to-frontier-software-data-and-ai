@@ -21,7 +21,7 @@ Read up to your level, then skim the next one. Each layer assumes the ones befor
 
 | Chapter | Used in | From level |
 | --- | --- | --- |
-| 1.8 Statistics | Standard errors, tests, intervals | L2 |
+| [1.8 Statistics](../../part-01-mathematical-foundations/08-statistics-and-inference.md) | Standard errors, tests, intervals | L2 |
 | [1.7 Probability](../../part-01-mathematical-foundations/07-probability.md) | Conditional probability and expectation | L2 |
 | [12.1 Linear regression](../01-linear-regression/README.md) | Holding columns fixed | L2 |
 | [12.3 Logistic regression and GLMs](../03-logistic-regression-and-glms/README.md) | The chance of being treated | L2 |
@@ -1339,7 +1339,7 @@ M_n = \sqrt{\frac{a}{n + a}}\;\exp\left(\frac{S^2}{2(n + a)}\right), \qquad M_0 
 A fair game that starts with 1 and never becomes negative reaches 20 with a probability of at most 1/20 (Ville, 1939). For the proof, stop as soon as it reaches 20. On average one still holds at most 1, so this can happen in at most one of 20 games. With 1/α in the place of 20, the following holds for **all n at the same time**, with a probability of at least 1 − α:
 
 ```math
-S^2 < (n + a)\,\ln\frac{1 + n/a}{\alpha^2}
+S^2 \lt (n + a)\,\ln\frac{1 + n/a}{\alpha^2}
 ```
 
 Divide by n², take the root, and the function anytime stands there, with a as its start. Real data are not normal, but large groups make means that behave like it. Waudby-Smith and others (2024) made this exact.

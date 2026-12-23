@@ -21,7 +21,7 @@ Read up to your level, then skim the next one. Each layer assumes the ones befor
 
 | Chapter | Used in | From level |
 | --- | --- | --- |
-| 1.8 Statistics | Mean, median, standard deviation, p-values | L2 |
+| [1.8 Statistics](../../part-01-mathematical-foundations/08-statistics-and-inference.md) | Mean, median, standard deviation, p-values | L2 |
 | [12.4 Evaluation and metrics](../04-evaluation-and-metrics/README.md) | AUC, precision, average precision | L2 |
 | [12.6 k-NN and naive Bayes](../06-k-nn-and-naive-bayes/README.md) | Neighbours and distances | L2 |
 | [12.8 Decision trees](../08-decision-trees/README.md) | Cuts and depth, for isolation forests | L2 |
@@ -659,7 +659,7 @@ Take one column with the sorted values x\_1 < … < x\_n. How many cuts are need
 Look at one gap to its right, between x\_{j−1} and x\_j. A cut in this gap counts for x\_i only if x\_i is still in the same group. That is the case exactly if no cut has fallen between x\_i and x\_{j−1} before. In other words, the first cut between x\_i and x\_j must hit this last gap. Cuts fall with equal chance everywhere, so the probability is the length of the gap divided by the whole distance. The gaps on the left work the same way. Expected values add up:
 
 ```math
-\mathbb{E}[h(x_i)] = \sum_{j>i}\frac{x_j-x_{j-1}}{x_j-x_i} + \sum_{j<i}\frac{x_{j+1}-x_j}{x_i-x_j}
+\mathbb{E}[h(x_i)] = \sum_{j \gt i}\frac{x_j-x_{j-1}}{x_j-x_i} + \sum_{j \lt i}\frac{x_{j+1}-x_j}{x_i-x_j}
 ```
 
 For the point 10 among 0, 1, 2 and 10 this is 1/10 + 1/9 + 8/8 = 1.21. In 20,000 random trees, the mean was 1.209. A row is alone early if the gap next to it is large compared with its distance to all others.
@@ -691,7 +691,7 @@ It is solved in pairs. Move a weight t from row j to row i, and write f\_i for �
 Few values lie above a high start u. How far they reach follows, for almost all distributions, the same pattern (Theory, result 6): the excess x − u is larger than y with probability (1 + ξy/σ)^(−1/ξ). If a share τ of all values lies above u, then
 
 ```math
-P(x > u+y) = \tau\left(1+\frac{\xi y}{\sigma}\right)^{-1/\xi} = p \quad\Longrightarrow\quad \text{limit} = u+\frac{\sigma}{\xi}\left[\left(\frac{\tau}{p}\right)^{\xi}-1\right]
+P(x \gt u+y) = \tau\left(1+\frac{\xi y}{\sigma}\right)^{-1/\xi} = p \quad\Longrightarrow\quad \text{limit} = u+\frac{\sigma}{\xi}\left[\left(\frac{\tau}{p}\right)^{\xi}-1\right]
 ```
 
 For ξ = 0 the limit is u + σ ln(τ/p). The two unknowns come from two means: the plain mean b₀ = σ/(1 − ξ), and the mean b₁ = σ/(2(2 − ξ)) of the values, each weighted with the share of values above it. Solving for the unknowns gives

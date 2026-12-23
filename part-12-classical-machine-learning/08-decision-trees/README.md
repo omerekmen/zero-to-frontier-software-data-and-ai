@@ -696,8 +696,8 @@ For squared error, the constant c minimizing Σ(yᵢ − c)² over a leaf has de
 Compare keeping the branch T\_t below an internal node t with cutting it to a single leaf. Keeping it costs R(T\_t) + α|T̃\_t|, cutting it costs R(t) + α, so the branch is worth keeping exactly when
 
 ```math
-R(T_t) + \alpha \, |\tilde{T}_t| < R(t) + \alpha
-\iff \alpha < \frac{R(t) - R(T_t)}{|\tilde{T}_t| - 1} = g(t)
+R(T_t) + \alpha \, |\tilde{T}_t| \lt R(t) + \alpha
+\iff \alpha \lt \frac{R(t) - R(T_t)}{|\tilde{T}_t| - 1} = g(t)
 ```
 
 The right-hand side is positive, because by derivation 1 every split lowers the weighted impurity, R(T\_t) < R(t). Start from α = 0, where nothing is cut, and raise α: the first branch to fail the test is the one with the smallest g(t), the weakest link. Cutting it changes g only for its ancestors, so recompute along that path and repeat. Breiman et al. (1984, ch. 3) prove that this produces, for every α, the smallest subtree minimizing R\_α, and that the subtrees are nested: T(α₁) contains T(α₂) when α₁ < α₂. The whole path therefore has at most as many steps as the tree has internal nodes, and choosing α by cross-validation means trying only those breakpoints.

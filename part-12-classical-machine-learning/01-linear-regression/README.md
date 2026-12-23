@@ -23,11 +23,11 @@ Read up to your level and stop there. The L1 layer needs no background at all; e
 | --- | --- | --- |
 | [1.2 Vectors and matrices](../../part-01-mathematical-foundations/02-vectors-and-matrices.md) | Formal setup, Python | L2 |
 | [2.3 NumPy and vectorization](../../part-02-programming-and-tools/03-numpy-and-vectorization.md) | Python | L2 |
-| 1.4 Calculus and 1.5 Matrix calculus | Derivations | L3 |
-| 1.3 Linear algebra in depth (projections, SVD) | Geometric view, numerical solvers | L3 |
+| [1.4 Calculus](../../part-01-mathematical-foundations/04-calculus.md) and [1.5 Matrix calculus](../../part-01-mathematical-foundations/05-matrix-calculus.md) | Derivations | L3 |
+| [1.3 Linear algebra in depth](../../part-01-mathematical-foundations/03-linear-algebra-in-depth.md) (projections, SVD) | Geometric view, numerical solvers | L3 |
 | [1.9 Optimization](../../part-01-mathematical-foundations/09-optimization.md) | Gradient descent | L3 |
 | [2.7 Rust from zero](../../part-02-programming-and-tools/07-rust-from-zero.md) | Rust | L3 |
-| 1.7 Probability and 1.8 Statistics | Probabilistic view, theory and proofs | L3–L4 |
+| [1.7 Probability](../../part-01-mathematical-foundations/07-probability.md) and [1.8 Statistics](../../part-01-mathematical-foundations/08-statistics-and-inference.md) | Probabilistic view, theory and proofs | L3–L4 |
 
 ## [L1] The big idea
 
@@ -1305,7 +1305,7 @@ Linear regression fits the weighted sum of features that minimizes squared error
 &\text{One feature:} && \hat{w}_1 = \frac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sum (x_i - \bar{x})^2}, \qquad \hat{w}_0 = \bar{y} - \hat{w}_1\bar{x} \\
 &\text{Hat matrix:} && H = X(X^\top X)^{-1}X^\top, \qquad \mathop{\mathrm{tr}}(H) = p \\
 &\text{Fit quality:} && R^2 = 1 - \text{SSE}/\text{SST} \\
-&\text{Gradient step:} && \mathbf{w} \leftarrow \mathbf{w} - \tfrac{2\eta}{n} X^\top(X\mathbf{w} - \mathbf{y}), \qquad 0 < \eta < 2/\lambda_{\max}\big(\tfrac{2}{n}X^\top X\big) \\
+&\text{Gradient step:} && \mathbf{w} \leftarrow \mathbf{w} - \tfrac{2\eta}{n} X^\top(X\mathbf{w} - \mathbf{y}), \qquad 0 \lt \eta \lt 2/\lambda_{\max}\big(\tfrac{2}{n}X^\top X\big) \\
 &\text{Uncertainty:} && \mathop{\mathrm{Cov}}(\hat{\boldsymbol\beta}) = \sigma^2 (X^\top X)^{-1}, \qquad s^2 = \text{SSE}/(n - p) \\
 &\text{Generalization:} && \mathbb{E}[\text{test MSE}] - \sigma^2 = \sigma^2 p/(n - p - 1) \quad \text{(Gaussian design)}
 \end{aligned}

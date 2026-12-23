@@ -22,11 +22,11 @@ Read up to your level and stop there. The L1 layer assumes only the big idea of 
 | Chapter | Used in | From level |
 | --- | --- | --- |
 | [12.1 Linear regression](../01-linear-regression/README.md) | Everything; its five students return in the worked example | L1 |
-| 0.5 The ML recipe (bias and variance) | The big idea, theory and proofs | L1 |
-| 1.2 Vectors and matrices (norms) | Formal setup, Python | L2 |
-| 1.3 Linear algebra in depth (SVD, eigenvalues) | Derivations, theory and proofs | L3 |
-| 1.9 Optimization (convexity, KKT conditions, proximal methods) | Derivations, Rust | L3 |
-| 1.7 Probability and 1.8 Statistics (priors, MAP) | The Bayesian view | L3 |
+| [0.5 The ML recipe](../../part-00-orientation/05-the-ml-recipe.md) (bias and variance) | The big idea, theory and proofs | L1 |
+| [1.2 Vectors and matrices](../../part-01-mathematical-foundations/02-vectors-and-matrices.md) (norms) | Formal setup, Python | L2 |
+| [1.3 Linear algebra in depth](../../part-01-mathematical-foundations/03-linear-algebra-in-depth.md) (SVD, eigenvalues) | Derivations, theory and proofs | L3 |
+| [1.9 Optimization](../../part-01-mathematical-foundations/09-optimization.md) (convexity, KKT conditions, proximal methods) | Derivations, Rust | L3 |
+| [1.7 Probability](../../part-01-mathematical-foundations/07-probability.md) and [1.8 Statistics](../../part-01-mathematical-foundations/08-statistics-and-inference.md) (priors, MAP) | The Bayesian view | L3 |
 | [2.7 Rust from zero](../../part-02-programming-and-tools/07-rust-from-zero.md) | Rust | L3 |
 | [1.11 High-dimensional geometry](../../part-01-mathematical-foundations/11-high-dimensional-geometry.md) | Theory and proofs, frontier | L4 |
 
@@ -1565,7 +1565,7 @@ Under a *restricted eigenvalue* condition, which says XᵀX/n is well conditione
 Predicting well and selecting correctly are different goals. Let S be the set of features whose true weights are nonzero, and X\_S its columns. The lasso recovers exactly S, with high probability as n grows, essentially if and only if the *irrepresentable condition* holds (Zhao and Yu, 2006):
 
 ```math
-\Big\lVert X_{S^c}^\top X_S \,\big(X_S^\top X_S\big)^{-1} \mathop{\mathrm{sign}}(\mathbf{w}^*_S) \Big\rVert_\infty \;\le\; 1 - \eta \quad \text{for some } \eta > 0
+\Big\lVert X_{S^c}^\top X_S \,\big(X_S^\top X_S\big)^{-1} \mathop{\mathrm{sign}}(\mathbf{w}^*_S) \Big\rVert_\infty \;\le\; 1 - \eta \quad \text{for some } \eta \gt 0
 ```
 
 In words: no irrelevant feature can be well imitated by a combination of the relevant ones. A second requirement, the *beta-min* condition, asks that the true nonzero weights be large compared with λ, or the lasso cannot tell them from zero. Both fail easily with correlated features, and even when they hold, the λ that predicts best is smaller than the λ that selects exactly. That is why cross-validation keeps too many features: 38 for 10 true ones in Experiment 1. For selection, use a larger λ, refit and threshold, or stability selection.

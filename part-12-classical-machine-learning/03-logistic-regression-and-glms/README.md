@@ -22,9 +22,9 @@ Read up to your level, then skim the next one. Each layer assumes the ones befor
 | Chapter | Used in | From level |
 | --- | --- | --- |
 | [12.1 Linear regression](../01-linear-regression/README.md) | Everything: the linear predictor, normal equations, gradient descent | L2 |
-| 1.7 Probability and 1.8 Statistics | Likelihood, Bernoulli and Poisson distributions, standard errors | L2 |
+| [1.7 Probability](../../part-01-mathematical-foundations/07-probability.md) and [1.8 Statistics](../../part-01-mathematical-foundations/08-statistics-and-inference.md) | Likelihood, Bernoulli and Poisson distributions, standard errors | L2 |
 | [2.3 NumPy and vectorization](../../part-02-programming-and-tools/03-numpy-and-vectorization.md) | Python | L2 |
-| 1.4 Calculus and 1.5 Matrix calculus | Derivations | L3 |
+| [1.4 Calculus](../../part-01-mathematical-foundations/04-calculus.md) and [1.5 Matrix calculus](../../part-01-mathematical-foundations/05-matrix-calculus.md) | Derivations | L3 |
 | [1.9 Optimization](../../part-01-mathematical-foundations/09-optimization.md) | Newton's method, convexity | L3 |
 | [12.2 Regularization](../02-regularization/README.md) | Penalties, separation, choosing α | L3 |
 | [2.7 Rust from zero](../../part-02-programming-and-tools/07-rust-from-zero.md) | Rust | L3 |

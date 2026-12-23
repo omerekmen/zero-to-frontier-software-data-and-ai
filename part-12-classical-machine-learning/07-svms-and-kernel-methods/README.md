@@ -2197,7 +2197,7 @@ From 12.5: a bound on the Rademacher complexity of a class bounds its generaliza
 by the reproducing property, Cauchy–Schwarz and Jensen (Bartlett and Mendelson, 2002). Combined with the margin loss, which counts a point as an error when its margin is below 1, this gives, with probability at least 1 − δ, for every f in the ball (in the form of Mohri, Rostamizadeh and Talwalkar, 2018):
 
 ```math
-P\bigl(y f(x) \le 0\bigr) \;\le\; \frac1n\,\#\{i : y_i f(x_i) < 1\} + \frac{2B}{n}\sqrt{\sum_i k(x_i, x_i)} + 3\sqrt{\frac{\log(2/\delta)}{2n}}
+P\bigl(y f(x) \le 0\bigr) \;\le\; \frac1n\,\#\{i : y_i f(x_i) \lt 1\} + \frac{2B}{n}\sqrt{\sum_i k(x_i, x_i)} + 3\sqrt{\frac{\log(2/\delta)}{2n}}
 ```
 
 The dimension of the feature space appears nowhere, only the norm B and the size of the kernel on the data: for the RBF kernel k(x, x) = 1, and the middle term is 2B/√n. This is the precise sense in which a large margin, a small ‖w‖ for data of a given size, controls overfitting.

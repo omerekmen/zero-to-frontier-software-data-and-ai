@@ -69,8 +69,8 @@ No reader needs to read everything cover to cover. Each role starts in a differe
 | Full-stack engineer | 0, IV | V, VI and VII at L2–L3; 9.4, 9.8 | 6.17, 7.9, IX |
 | Backend engineer (Rust) | IV, 2.7 | V, VI and VIII at L3–L4 | 6.2 async Rust, 8.6 to 8.9, IX |
 | Data engineer | 0, III | X and XI at L3; 4.4 and 4.6 | 6.5 databases, 8.4 to 8.6, 11.3 to 11.5, 19.3 |
-| Analytics engineer | III | 10.3, 10.4, 10.8 and 10.11 at L3 | 12.16 causal inference and A/B tests, 10.12 |
-| AI and data scientist | 0, III | I, III and XII at L2–L3; 4.11; 10.3, 10.4 | 12.13 time series, 12.16 A/B tests with CUPED, XIII and XIV |
+| Analytics engineer | III | 10.3, 10.4, 10.8 and 10.11 at L3 | [12.16 causal inference and A/B tests](part-12-classical-machine-learning/16-causal-inference/README.md), 10.12 |
+| AI and data scientist | 0, III | I, III and XII at L2–L3; 4.11; 10.3, 10.4 | [12.13 time series](part-12-classical-machine-learning/13-time-series/README.md), 12.16 A/B tests with CUPED, XIII and XIV |
 | ML engineer | 0, II | III, XII, XIII, XIV and XVIII at L3; 6.1 to 6.4; 9.4, 9.8 | 16.10, 18.4 to 18.9, XI |
 | DevOps, SRE, platform engineer | IV | IX at L3–L4, 8.11 | VIII, 18.5 to 18.9 |
 | MLOps engineer | XVIII | XVIII, IX and XI at L3–L4 | 18.11, 19.3, 19.7 |

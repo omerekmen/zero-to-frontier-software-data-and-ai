@@ -906,7 +906,7 @@ The split search needs only running sums of g and h, so the sorted scan and the 
 A tempting encoding replaces category c by the mean target of its n\_c training rows. Suppose the category has nothing to do with y. The encoded value of a training row still contains the row’s own label, with weight 1/n\_c, so
 
 ```math
-\mathop{\mathrm{Cov}}(y_i, s_c) = \frac{\mathop{\mathrm{Var}}(y)}{n_c} > 0,
+\mathop{\mathrm{Cov}}(y_i, s_c) = \frac{\mathop{\mathrm{Var}}(y)}{n_c} \gt 0,
 \qquad s_c = \frac{1}{n_c} \sum_{k:\, c_k = c} y_k
 ```
 

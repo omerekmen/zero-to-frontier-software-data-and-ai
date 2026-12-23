@@ -80,7 +80,7 @@ Each paradigm is defined by what data it receives and what objective it optimize
 **Reinforcement learning.** An agent interacts with an environment described as a Markov decision process (states S, actions A, transition probabilities P, rewards R, discount γ), and learns a policy π that maximizes expected discounted reward:
 
 ```math
-\pi^{\ast} = \arg\max_{\pi} \; \mathbb{E}_{\pi}\Big[\sum_{t=0}^{\infty} \gamma^{t} r_t\Big], \qquad 0 \le \gamma < 1
+\pi^{\ast} = \arg\max_{\pi} \; \mathbb{E}_{\pi}\Big[\sum_{t=0}^{\infty} \gamma^{t} r_t\Big], \qquad 0 \le \gamma \lt 1
 ```
 
 The key difference from supervised learning: the agent's own actions determine which data it sees, and rewards can arrive long after the actions that earned them.

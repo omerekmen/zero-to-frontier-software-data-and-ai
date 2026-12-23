@@ -121,7 +121,7 @@ One base is special: e ≈ 2.71828. It comes from compound growth. Grow 1 by 100
 A *logarithm* answers the question “what power?”. log₂ 8 = 3 because 2³ = 8, and log₁₀ 1000 = 3 because 10³ = 1000. In general:
 
 ```math
-\log_b x = y \quad \Longleftrightarrow \quad b^{y} = x \qquad (b > 0,\ b \neq 1,\ x > 0)
+\log_b x = y \quad \Longleftrightarrow \quad b^{y} = x \qquad (b \gt 0,\ b \neq 1,\ x \gt 0)
 ```
 
 In this series, log without a base means the natural logarithm, base e (some books write ln). log₂ appears when information is measured in bits, in chapter [1.10](10-information-theory.md). Every logarithm rule is a power rule read backwards:

@@ -24,7 +24,7 @@ Read up to your level, then skim the next one. Each layer assumes the ones befor
 | [12.3 Logistic regression and GLMs](../03-logistic-regression-and-glms/README.md) | The discriminative partner of naive Bayes; log-odds | L2 |
 | [12.4 Evaluation and metrics](../04-evaluation-and-metrics/README.md) | Cross-validation, log loss, calibration | L2 |
 | [12.5 Statistical learning theory](../05-statistical-learning-theory/README.md) | Bayes error, bias and variance, learning curves | L2 |
-| 1.7 Probability and 1.8 Statistics and inference | Bayes’ rule, the normal distribution, maximum likelihood | L2 |
+| [1.7 Probability](../../part-01-mathematical-foundations/07-probability.md) and [1.8 Statistics and inference](../../part-01-mathematical-foundations/08-statistics-and-inference.md) | Bayes’ rule, the normal distribution, maximum likelihood | L2 |
 | [1.2 Vectors and matrices](../../part-01-mathematical-foundations/02-vectors-and-matrices.md) | Distances and dot products | L2 |
 | [2.3 NumPy and vectorization](../../part-02-programming-and-tools/03-numpy-and-vectorization.md) | Python | L2 |
 | [1.11 High-dimensional geometry](../../part-01-mathematical-foundations/11-high-dimensional-geometry.md) | Concentration of distances | L4 |

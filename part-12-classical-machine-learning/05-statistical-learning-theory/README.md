@@ -24,7 +24,7 @@ Read up to your level, then skim the next one. Each layer assumes the ones befor
 | [12.1 Linear regression](../01-linear-regression/README.md) | Least squares, training and test error | L2 |
 | [12.2 Regularization](../02-regularization/README.md) | Ridge regression, cross-validation | L2 |
 | [12.4 Evaluation and metrics](../04-evaluation-and-metrics/README.md) | Test sets, Hoeffding’s inequality, the winner’s curse | L2 |
-| 1.7 Probability and 1.8 Statistics and inference | Expectation and variance, the union bound, concentration inequalities | L2 |
+| [1.7 Probability](../../part-01-mathematical-foundations/07-probability.md) and [1.8 Statistics and inference](../../part-01-mathematical-foundations/08-statistics-and-inference.md) | Expectation and variance, the union bound, concentration inequalities | L2 |
 | [2.3 NumPy and vectorization](../../part-02-programming-and-tools/03-numpy-and-vectorization.md) | Python | L2 |
 | [1.3 Linear algebra in depth](../../part-01-mathematical-foundations/03-linear-algebra-in-depth.md) | The SVD and the pseudo-inverse | L3 |
 | [2.7 Rust from zero](../../part-02-programming-and-tools/07-rust-from-zero.md) | Rust | L3 |
@@ -482,7 +482,7 @@ Square and take the expectation over the noise and over S. The noise ε has mean
 *Agnostic.* For one fixed h with loss in \[0, 1\], R̂\_S(h) is an average of m independent terms with mean R(h), so Hoeffding’s inequality (chapter [12.4](../04-evaluation-and-metrics/README.md)) gives P(|R̂\_S(h) − R(h)| > ε) ≤ 2e^(−2mε²). The learner chooses h after seeing the data, so the bound must hold for all h at once; the union bound adds the probabilities:
 
 ```math
-P\big(\exists h\in H:\ |\widehat R_S(h) - R(h)| > \varepsilon\big) \le 2|H|\,e^{-2m\varepsilon^2} = \delta \iff \varepsilon = \sqrt{\frac{\ln|H| + \ln(2/\delta)}{2m}}
+P\big(\exists h\in H:\ |\widehat R_S(h) - R(h)| \gt \varepsilon\big) \le 2|H|\,e^{-2m\varepsilon^2} = \delta \iff \varepsilon = \sqrt{\frac{\ln|H| + \ln(2/\delta)}{2m}}
 ```
 
 *Realizable.* A fixed h with R(h) > ε makes no mistake on one example with probability below 1 − ε, and on m independent examples below (1 − ε)^m ≤ e^(−εm). At most |H| such h exist, so the chance that any of them fits the training data perfectly is at most |H|e^(−εm), which is at most δ once m ≥ (ln |H| + ln(1/δ))/ε. The realizable rate 1/ε beats the agnostic 1/ε² because a bad hypothesis is caught by a single mistake instead of by an average.
@@ -1632,7 +1632,7 @@ A model generalizes when what it learned from its sample holds for the populatio
 &\text{VC bound:} && R(h) \le \widehat R_S(h) + \sqrt{\frac{2d\ln(em/d)}{m}} + \sqrt{\frac{\ln(1/\delta)}{2m}} \\
 &\text{Rademacher:} && \widehat{\mathfrak R}_S(G) = \mathbb{E}_\sigma \sup_{g\in G}\tfrac{1}{m}\textstyle\sum_i \sigma_i g(z_i), \qquad R \le \widehat R + 2\mathfrak R_m(G) + \sqrt{\frac{\ln(1/\delta)}{2m}} \\
 &\text{Massart:} && \widehat{\mathfrak R}_S \le \sqrt{2\ln N/m} \ \text{for } N \text{ labelings with values } \pm 1 \\
-&\text{Lower bound:} && \Pr\Big[R(A(S)) - \inf_H R > \sqrt{\tfrac{d}{320m}}\Big] \ge \tfrac{1}{64} \ \text{for some } D \\
+&\text{Lower bound:} && \Pr\Big[R(A(S)) - \inf_H R \gt \sqrt{\tfrac{d}{320m}}\Big] \ge \tfrac{1}{64} \ \text{for some } D \\
 &\text{Stability:} && R \le \widehat R + 2\beta + (4m\beta + M)\sqrt{\frac{\ln(1/\delta)}{2m}} \\
 &\text{Primal = dual:} && (X^\top X + \lambda I)^{-1}X^\top y = X^\top(XX^\top + \lambda I)^{-1}y
 \end{aligned}

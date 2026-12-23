@@ -148,7 +148,7 @@ The condition number measures how much the matrix can amplify relative errors wh
 Inverting the nonzero singular values gives the *Moore–Penrose pseudo-inverse*, defined for every matrix:
 
 ```math
-A^{+} = V \Sigma^{+} U^\top, \qquad \Sigma^{+} \text{ has } 1/\sigma_i \text{ where } \sigma_i > 0 \text{ and } 0 \text{ elsewhere}
+A^{+} = V \Sigma^{+} U^\top, \qquad \Sigma^{+} \text{ has } 1/\sigma_i \text{ where } \sigma_i \gt 0 \text{ and } 0 \text{ elsewhere}
 ```
 
 **x** = *A*⁺**b** is the least-squares solution of *A***x** = **b**, and among all least-squares solutions it is the one with the smallest norm. For the single equation x₁ + x₂ + x₃ = 3 it returns (1, 1, 1), with norm 1.7321; the equally valid solution (3, 0, 0) has norm 3. This minimum-norm choice is what gradient descent started from zero converges to in overparameterized linear models, the link to double descent in chapter [12.1](../part-12-classical-machine-learning/01-linear-regression/README.md).
@@ -209,7 +209,7 @@ A_k = \sum_{i=1}^{k} \sigma_i \, \mathbf{u}_i \mathbf{v}_i^\top
 The *Eckart–Young–Mirsky theorem* says no matrix of rank k is closer to *A*, in either the spectral or the Frobenius norm, and the errors are exactly what was thrown away:
 
 ```math
-\|A - A_k\|_2 = \sigma_{k+1}, \qquad \|A - A_k\|_F^2 = \sum_{i > k} \sigma_i^2
+\|A - A_k\|_2 = \sigma_{k+1}, \qquad \|A - A_k\|_F^2 = \sum_{i \gt k} \sigma_i^2
 ```
 
 The Python layer checks the Frobenius version on the centred digits data:

@@ -404,7 +404,7 @@ Output:
 Jensen's inequality says that for a concave function such as the logarithm, E\[log Z\] ≤ log E\[Z\]. Apply it to Z = q(X)/p(X) with X drawn from p:
 
 ```math
--\mathrm{KL}(p \,\Vert\, q) = \sum_{x:\,p(x)>0} p(x)\log\frac{q(x)}{p(x)} \;\le\; \log \sum_{x:\,p(x)>0} q(x) \;\le\; \log 1 = 0.
+-\mathrm{KL}(p \,\Vert\, q) = \sum_{x:\,p(x) \gt 0} p(x)\log\frac{q(x)}{p(x)} \;\le\; \log \sum_{x:\,p(x) \gt 0} q(x) \;\le\; \log 1 = 0.
 ```
 
 Equality needs q/p constant on the support of p and q to put all its mass there, that is, q = p. Most inequalities of the chapter are this one in disguise:

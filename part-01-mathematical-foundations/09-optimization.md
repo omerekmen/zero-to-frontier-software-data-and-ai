@@ -476,7 +476,7 @@ f(y) \le f(x) + \nabla f(x)^\top (y - x) + \tfrac{L}{2}\,\lVert y - x \rVert^2 .
 Minimizing the right side over y gives the step y = x − ∇f(x)/L and a guaranteed decrease, f(y) ≤ f(x) − ‖∇f(x)‖²/(2L). Summing over k steps and using f ≥ f\*:
 
 ```math
-\min_{t<k} \lVert \nabla f(x_t) \rVert^2 \;\le\; \frac{1}{k}\sum_{t<k} \lVert \nabla f(x_t) \rVert^2 \;\le\; \frac{2L\,\bigl(f(x_0) - f^\star\bigr)}{k}.
+\min_{t \lt k} \lVert \nabla f(x_t) \rVert^2 \;\le\; \frac{1}{k}\sum_{t \lt k} \lVert \nabla f(x_t) \rVert^2 \;\le\; \frac{2L\,\bigl(f(x_0) - f^\star\bigr)}{k}.
 ```
 
 No convexity was used. This is the guarantee for nonconvex problems: gradient descent reaches an approximately stationary point, ‖∇f‖ ≤ ε, within 2L(f(x₀) − f\*)/ε² steps. It says nothing about which stationary point, or whether it is a minimum. From a random start, gradient descent almost surely avoids *strict* saddle points, those with a direction of negative curvature (Lee et al., 2016), and adding small random perturbations makes the escape fast (Jin et al., 2017).

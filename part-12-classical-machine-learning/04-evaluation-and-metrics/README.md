@@ -23,7 +23,7 @@ Read up to your level, then skim the next one. Each layer assumes the ones befor
 | --- | --- | --- |
 | [12.1 Linear regression](../01-linear-regression/README.md) | Squared error, R², train and test splits | L2 |
 | [12.3 Logistic regression and GLMs](../03-logistic-regression-and-glms/README.md) | Predicted probabilities, thresholds from costs, log loss, calibration | L2 |
-| 1.7 Probability and 1.8 Statistics | The binomial distribution, confidence intervals, hypothesis tests | L2 |
+| [1.7 Probability](../../part-01-mathematical-foundations/07-probability.md) and [1.8 Statistics](../../part-01-mathematical-foundations/08-statistics-and-inference.md) | The binomial distribution, confidence intervals, hypothesis tests | L2 |
 | [2.3 NumPy and vectorization](../../part-02-programming-and-tools/03-numpy-and-vectorization.md) | Python | L2 |
 | [12.2 Regularization](../02-regularization/README.md) | Cross-validation | L3 |
 | [2.7 Rust from zero](../../part-02-programming-and-tools/07-rust-from-zero.md) | Rust | L3 |
@@ -577,7 +577,7 @@ Six short derivations explain the behaviour seen in the Python layer: why ROC AU
 Sort the cases by score, highest first, and walk down the list. Each positive moves the ROC curve up by 1/P and each negative moves it right by 1/N, so the curve is a staircase. The area under it is a sum of vertical strips, one per negative: the strip for negative j has width 1/N and height equal to the share of positives that scored above it. Adding up the strips:
 
 ```math
-\text{AUC} = \frac{1}{PN}\sum_{i:\,y_i = 1}\ \sum_{j:\,y_j = 0} \Big( \mathbf{1}[s_i > s_j] + \tfrac{1}{2}\,\mathbf{1}[s_i = s_j] \Big) = P(S^{+} > S^{-}) + \tfrac{1}{2} P(S^{+} = S^{-})
+\text{AUC} = \frac{1}{PN}\sum_{i:\,y_i = 1}\ \sum_{j:\,y_j = 0} \Big( \mathbf{1}[s_i \gt s_j] + \tfrac{1}{2}\,\mathbf{1}[s_i = s_j] \Big) = P(S^{+} \gt S^{-}) + \tfrac{1}{2} P(S^{+} = S^{-})
 ```
 
 A tie between a positive and a negative moves the curve diagonally, which adds half a strip; hence the ½. The double sum counts the (positive, negative) pairs in the right order: it is the Mann–Whitney U statistic divided by PN, as Hanley and McNeil (1982) pointed out for radiology. With Rᵢ the rank of case i among all n scores (average ranks for ties), U = Σ Rᵢ over the positives − P(P + 1)/2, which is how `auc_rank` computes it in one sort.
@@ -603,7 +603,7 @@ Chapter [12.3](../03-logistic-regression-and-glms/README.md) derived it: with ca
 Write F1 = 2TP/(2TP + FP + FN) = 2TP/D with D = TP + FP + P, since FN = P − TP. Now consider flagging one more case, whose calibrated probability of being positive is p. In expectation TP grows by p while D grows by exactly 1, because TP + FP counts every flagged case. The ratio improves when
 
 ```math
-\frac{2(TP + p)}{D + 1} > \frac{2\,TP}{D} \iff D\,p > TP \iff p > \frac{TP}{D} = \frac{F_1}{2}
+\frac{2(TP + p)}{D + 1} \gt \frac{2\,TP}{D} \iff D\,p \gt TP \iff p \gt \frac{TP}{D} = \frac{F_1}{2}
 ```
 
 So at the optimum every case with p above F1\*/2 is flagged and none below it: the best threshold is half the best F1 (Lipton, Elkan and Naryanaswamy, 2014). Two consequences: a model with a low achievable F1, as on rare outcomes, needs a low threshold; and the default threshold of 0.5 is F1-optimal only for a perfect model. On the RAND training folds, the empirical best threshold was 0.078 with F1 0.216, and the threshold F1\*/2 = 0.108 gave F1 0.200: the F1 curve is flat and noisy near its top, and the probabilities are only approximately calibrated.
@@ -1966,7 +1966,7 @@ A model is judged on data it never saw, by a metric that matches the decision it
 &\text{Rates:} && \text{precision} = \frac{TP}{TP + FP}, \quad \text{recall} = \frac{TP}{P}, \quad \text{FPR} = \frac{FP}{N}, \quad F_1 = \frac{2\,TP}{2\,TP + FP + FN}, \quad F_\beta = \frac{(1+\beta^2)\,TP}{(1+\beta^2)\,TP + \beta^2 FN + FP} \\
 &\text{MCC:} && \frac{TP \cdot TN - FP \cdot FN}{\sqrt{(TP+FP)(TP+FN)(TN+FP)(TN+FN)}} \\
 &\text{Prevalence:} && \text{precision} = \frac{\text{TPR}\,\pi}{\text{TPR}\,\pi + \text{FPR}\,(1-\pi)} \\
-&\text{ROC AUC:} && P(S^+ > S^-) + \tfrac12 P(S^+ = S^-) = \frac{\sum_{i:\,y_i = 1} R_i - P(P+1)/2}{P\,N} \\
+&\text{ROC AUC:} && P(S^+ \gt S^-) + \tfrac12 P(S^+ = S^-) = \frac{\sum_{i:\,y_i = 1} R_i - P(P+1)/2}{P\,N} \\
 &\text{AP:} && \sum_k (R_k - R_{k-1})\,P_k \\
 &\text{Probabilities:} && \text{log loss} = -\frac1n\sum_i \big[y_i \log p_i + (1-y_i)\log(1-p_i)\big], \quad \text{Brier} = \frac1n\sum_i (p_i - y_i)^2 = \text{REL} - \text{RES} + \bar o(1-\bar o) \\
 &\text{Regression:} && \text{MAE} = \frac1n\sum_i |y_i - \hat y_i|, \quad \text{RMSE} = \sqrt{\frac1n\sum_i (y_i - \hat y_i)^2}, \quad R^2 = 1 - \frac{\sum_i (y_i - \hat y_i)^2}{\sum_i (y_i - \bar y)^2} \\

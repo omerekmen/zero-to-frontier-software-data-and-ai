@@ -682,7 +682,7 @@ Solved directly, they cost about k³ operations. But a stationary series looks t
 
 ```math
 \begin{aligned}
-\pi_k &= \frac{\rho_k - \sum_{j<k} \varphi_{k-1,j}\,\rho_{k-j}}{v_{k-1}} \\
+\pi_k &= \frac{\rho_k - \sum_{j \lt k} \varphi_{k-1,j}\,\rho_{k-j}}{v_{k-1}} \\
 \varphi_{k,j} &= \varphi_{k-1,j} - \pi_k\,\varphi_{k-1,k-j}, \qquad \varphi_{k,k} = \pi_k \\
 v_k &= v_{k-1}\,(1 - \pi_k^2)
 \end{aligned}
@@ -733,7 +733,7 @@ because the start only travels through the powers of D. So the best x₀ is a le
 Let Y be the future value and q the forecast. The mean pinball loss at τ has the slope
 
 ```math
--\tau\, P(Y > q) + (1 - \tau)\, P(Y < q) = P(Y < q) - \tau
+-\tau\, P(Y \gt q) + (1 - \tau)\, P(Y \lt q) = P(Y \lt q) - \tau
 ```
 
 for a continuous Y. It is 0 where q is the quantile τ. For τ = 1/2 the loss is half the absolute error, so its best forecast is the median. For the squared error the slope is −2E\[Y − q\], which is 0 at the mean.
@@ -1490,7 +1490,7 @@ Seven results about what can be known from one series, and what cannot. Each one
 Wold proved in 1938 that ARMA models are no arbitrary choice. Take any stationary series with mean 0, and leave out the part that could be forecast perfectly from the distant past. What is left can be written as
 
 ```math
-y_t = e_t + \psi_1 e_{t-1} + \psi_2 e_{t-2} + \dots, \qquad \sum_j \psi_j^2 < \infty
+y_t = e_t + \psi_1 e_{t-1} + \psi_2 e_{t-2} + \dots, \qquad \sum_j \psi_j^2 \lt \infty
 ```
 
 where e\_t is the error of the best linear forecast of y\_t from all values before it.
