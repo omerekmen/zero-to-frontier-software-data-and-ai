@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: If you use this guide, please name it as follows.
+title: "From Zero to Frontier: Software, Data and AI"
+authors:
+  - given-names: Ömer
+    family-names: Ekmen
+url: https://github.com/omerekmen/zero-to-frontier-software-data-and-ai
+preferred-citation:
+  type: book
+  title: "From Zero to Frontier: Software, Data and AI"
+  authors:
+    - given-names: Ömer
+      family-names: Ekmen
+  year: 2026
+  url: https://github.com/omerekmen/zero-to-frontier-software-data-and-ai
+  license: CC-BY-NC-SA-4.0

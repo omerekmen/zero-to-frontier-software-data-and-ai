@@ -4,6 +4,9 @@
 # compared with the known problems that PyPI lists. One has one, and no newer version
 # repairs it: pillow (only the module ImageMath).
 #
+# 19 of them were younger than 14 days on that day. With the waiting period of chapter 0.9, uv takes
+# the whole list from January 6, 2027 on.
+#
 # uv add -c python-3.14.txt numpy scikit-learn
 anyio==4.16.0
 arro3-core==0.9.1
