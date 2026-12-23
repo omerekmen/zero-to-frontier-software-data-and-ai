@@ -1,0 +1,26 @@
+place,step,ms
+Same building,connect,0.17
+Same building,page,0.46
+Same building,list,0.32
+Same building,ride,1.02
+Same building,list again,0.33
+Paris,connect,20.75
+Paris,page,21.65
+Paris,list,21.54
+Paris,ride,22.99
+Paris,list again,21.75
+Virginia,connect,81.79
+Virginia,page,82.6
+Virginia,list,82.54
+Virginia,ride,83.87
+Virginia,list again,82.74
+São Paulo,connect,183.91
+São Paulo,page,184.68
+São Paulo,list,184.66
+São Paulo,ride,186.17
+São Paulo,list again,184.73
+Sydney,connect,256.03
+Sydney,page,256.79
+Sydney,list,256.74
+Sydney,ride,258.32
+Sydney,list again,257.0

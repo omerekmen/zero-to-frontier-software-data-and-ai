@@ -1,0 +1,7 @@
+                 there and back by
+server in          light   network   open the page   request a ride
+Same building       0 ms      0 ms          1.1 ms           1.6 ms
+Paris              10 ms     20 ms         63.7 ms          44.5 ms
+Virginia           62 ms     81 ms        247.1 ms         166.5 ms
+São Paulo          84 ms    183 ms        552.9 ms         370.4 ms
+Sydney            177 ms    255 ms        769.1 ms         514.8 ms

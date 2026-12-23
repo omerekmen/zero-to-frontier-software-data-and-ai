@@ -1,0 +1,5 @@
+6. hello:      no answer: Remote end closed connection without response
+   the server: json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+   afterwards: 201 {"ride": 1, "city": "Porto", "km": 1.0, "cents": 390}
+7. km = true:  201 {"ride": 2, "city": "Lisbon", "km": 1.0, "cents": 420}
+8. again:      OSError: [Errno 98] Address already in use

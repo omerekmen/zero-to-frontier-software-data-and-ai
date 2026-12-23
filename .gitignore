@@ -19,6 +19,7 @@ venv/
 **/python/models/
 **/python/for_rust/
 **/tour/data/
+*.db
 
 # Web
 node_modules/

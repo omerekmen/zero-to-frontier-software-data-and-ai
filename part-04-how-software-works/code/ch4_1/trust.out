@@ -1,0 +1,4 @@
+{"ride": 1, "city": "Lisbon", "km": 4.2, "cents": 724}  201
+{"ride": 2, "city": "Lisbon", "km": 4.2, "cents": 724}  201
+{"error": "Rides cannot offer this ride"}  422
+{"error": "Rides cannot offer this ride"}  422

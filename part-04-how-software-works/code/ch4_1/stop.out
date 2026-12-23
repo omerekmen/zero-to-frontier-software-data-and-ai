@@ -1,0 +1,7 @@
+The server starts:   rides stored: 0, requests answered: 1
+A tap:               ride 1
+A tap:               ride 2
+A tap:               ride 3
+Before the crash:    rides stored: 3, requests answered: 5
+A tap in the dark:   no answer: [Errno 111] Connection refused
+The server is back:  rides stored: 3, requests answered: 1

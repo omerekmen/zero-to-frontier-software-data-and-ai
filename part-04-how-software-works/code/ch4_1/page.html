@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Rides</title>
+<style>
+  body { font: 18px/1.5 system-ui; max-width: 22rem; margin: 2rem auto; padding: 0 1rem }
+  form { display: grid; gap: 1rem }
+  label { display: grid; gap: .25rem }
+  input, select, button { font: inherit; padding: .6rem; border: 1px solid #999; border-radius: .5rem }
+  button { background: #1c5fd4; color: white; border: 0 }
+  output { display: block; min-height: 3rem; margin: 1rem 0; font-weight: 600 }
+  small { color: #666 }
+</style>
+
+<h1>Rides</h1>
+<form>
+  <label>City
+    <select name="city">
+      <option>Lisbon</option><option>Madrid</option><option>Porto</option>
+    </select>
+  </label>
+  <label>Kilometres
+    <input name="km" type="number" min="0.5" max="100" step="0.1" value="4.2" required>
+  </label>
+  <button>Request ride</button>
+</form>
+<output></output>
+<h2>The last rides</h2>
+<ul></ul>
+<small></small>
+
+<script type="module">
+  const [form, output, list, small] =
+    ["form", "output", "ul", "small"].map((name) => document.querySelector(name));
+  const euros = (cents) => `${(cents / 100).toFixed(2)} €`;
+
+  async function show() {
+    const { rides, answered } = await (await fetch("/rides")).json();
+    list.replaceChildren(...rides.map((r) => {
+      const line = document.createElement("li");
+      line.textContent = `${r.city}, ${r.km} km, ${euros(r.cents)}`;
+      return line;
+    }));
+    small.textContent = `The server has answered ${answered} requests since it started.`;
+  }
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault(); // stay on this page
+    const order = { city: form.city.value, km: form.km.valueAsNumber };
+    try {
+      const answer = await fetch("/rides", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(order),
+      });
+      const ride = await answer.json();
+      output.value = answer.ok ? `Your ride costs ${euros(ride.cents)}.` : ride.error;
+      await show();
+    } catch {
+      output.value = "Rides does not answer. Please try again.";
+    }
+  });
+  show();
+</script>

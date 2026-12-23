@@ -2,7 +2,7 @@
 
 **A guide from the first line of code to the edge of research.** Every method is explained in simple words, derived step by step, built from scratch in Python and in Rust, and compared with the standard libraries. The measured numbers in the text come from the programs in this repository.
 
-58 of 262 chapters are written, with 468 Python files, 58 Rust packages and 157 pictures. The [Roadmap](ROADMAP.md) shows the whole plan.
+59 of 262 chapters are written, with 474 Python files, 58 Rust packages and 161 pictures. The [Roadmap](ROADMAP.md) shows the whole plan.
 
 ![Four foundations, then three tracks that meet in MLOps and architecture](images/roadmap-1-four-foundations-then-three-tracks-that.png)
 
@@ -12,6 +12,7 @@
 - **You need the mathematics:** [Part I](part-01-mathematical-foundations/README.md) starts at school level.
 - **You want to program:** [2.1 Programming from zero](part-02-programming-and-tools/01-programming-from-zero.md) for Python, [2.7 Rust from zero](part-02-programming-and-tools/07-rust-from-zero.md) for Rust.
 - **You work with data:** [Part III](part-03-data/README.md).
+- **You want to know what happens behind an app:** [Part IV](part-04-how-software-works/README.md) opens the machine and the network.
 - **You know the basics and want the methods:** [Part XII](part-12-classical-machine-learning/README.md), from linear regression to causal inference.
 
 ## The parts
@@ -22,7 +23,7 @@
 | [I. Mathematical foundations](part-01-mathematical-foundations/README.md) | 12 | Written, in review |
 | [II. Programming and tools](part-02-programming-and-tools/README.md) | 11 | Written, in review |
 | [III. Data](part-03-data/README.md) | 9 | Written, in review |
-| IV. How software works | 12 | Next |
+| [IV. How software works](part-04-how-software-works/README.md) | 12 | 1 of 12 written, in review |
 | V. Software design and construction | 13 | Planned |
 | VI. Backend engineering with Rust | 18 | Planned |
 | VII. Front-end engineering | 15 | Planned |

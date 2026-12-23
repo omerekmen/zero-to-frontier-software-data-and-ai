@@ -231,7 +231,7 @@ Part IV is the fourth foundation, read beside Parts I, II and III. It goes from 
 
 | Ch | Chapter | What it covers | Levels |
 | --- | --- | --- | --- |
-| 4.1 | What an application is | Programs and apps, clients and servers, front end and back end; one ride request followed from phone to database and back | L1–L2 |
+| 4.1 | [What an application is](part-04-how-software-works/01-what-an-application-is.md) | Programs and apps, clients and servers, front end and back end; one ride request followed from phone to database and back | L1–L2 |
 | 4.2 | How a computer runs a program | CPU and instructions, the memory hierarchy, compilers and interpreters, the stack and the heap | L1–L4 |
 | 4.3 | Operating systems | Processes and threads, scheduling, virtual memory, system calls, file systems, I/O | L2–L5 |
 | 4.4 | Linux and the shell | Files and permissions, processes and signals, pipes, package managers, shell scripts, SSH | L1–L3 |
