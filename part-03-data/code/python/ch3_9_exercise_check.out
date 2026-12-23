@@ -1,0 +1,31 @@
+L1.1 random sample size   95% of 500 samples within
+                      100   0.203
+                      250   0.116
+                      500   0.084
+                    1,000   0.059
+L1.2 postcode + birth_month + sex   alone 27.1%, under 5 83.4%
+L1.2 district + birth_date + sex    alone 69.5%, under 5 99.9%
+L2.3 numbers starting 600 that look like a short pseudonym: 671
+     really riders: 54; the other 617 only look like them
+     numbers per short pseudonym among all 200 million: 11.9
+L3.4 average fare, epsilon 1.0: half for the sum, half for the count
+     Madrid   349,767 rides: true 7.081, private 7.080
+     Madrid       100 rides: true 7.418, private 6.462
+     Seville   99,963 rides: true 5.673, private 5.673
+     Seville      100 rides: true 5.612, private 6.287
+L4.5 shards   test AUC   seconds per shard
+          5      0.800         0.44
+         10      0.800         0.31
+         20      0.802         0.24
+         50      0.802         0.18
+L4.6 Rust recovered every number: True
+     0.45 s, 2.2 million hashes per second
+     all 200 million numbers in 25.7 s, 7.8 million hashes per second
+L5.7 leaf size   train acc   test acc   attack AUC
+             1       1.000      0.704        0.884
+             2       0.996      0.706        0.788
+             5       0.914      0.707        0.663
+            10       0.836      0.708        0.597
+            20       0.783      0.699        0.555
+            50       0.745      0.700        0.527
+           100       0.728      0.700        0.515

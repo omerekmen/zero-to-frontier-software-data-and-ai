@@ -1,0 +1,10 @@
+1. 33,987 comments, 40.0% from rides rated 1 or 2; examples:
+   4 stars: 'driver airport very not detour not smooth'
+   4 stars: 'to music music clean not detour'
+   5 stars: 'airport ride a trip polite polite'
+2. predicting a rating of 1 or 2 from the comment, 5-fold cross-validated ROC AUC:
+   word counts                      25 columns  AUC 0.5905
+   TF-IDF                           25 columns  AUC 0.5975
+   TF-IDF, words and word pairs    493 columns  AUC 0.8704
+3. word counts: weights towards a low rating: 'clean' -0.25, 'late' +0.26, 'not' +0.01, 'the' +0.02
+3. TF-IDF, words and word pairs: weights towards a low rating: 'clean' -4.05, 'not clean' +7.02, 'late' +3.20, 'not late' -6.66, 'not' -0.06, 'the' +0.19

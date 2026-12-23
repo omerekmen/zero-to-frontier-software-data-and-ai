@@ -1,0 +1,8 @@
+1. flights, estimated forecast error (MAPE) by how the validation folds are cut:
+   random 5-fold               4.8%  (5.7%, 5.3%, 4.1%, 4.4%, 4.6%)
+   time order, 1 year ahead    6.3%  (1954 10.4%, 1955 3.1%, 1956 2.4%, 1957 3.4%, 1958 12.0%)
+   time order, 2 years ahead   7.8%  (1951-1952 12.2%, 1953-1954 7.9%, 1955-1956 2.9%, 1957-1958 8.1%)
+   the real forecast of 1959-1960:   9.9%
+2. tips of 400 riders x 25 rides; R-squared by how the folds are cut:
+   distance only, linear    random folds 0.221   folds by rider 0.213
+   distance + home, forest  random folds 0.593   folds by rider 0.021

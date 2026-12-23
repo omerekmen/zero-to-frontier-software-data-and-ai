@@ -1,0 +1,17 @@
+1. 30,000 training rides over 1,800 zones; 392 zones seen once;
+   busiest zone 5,097 rides; 1.1% of test rides are in zones never seen in training
+   best possible test RMSE (only the noise left): 1.005
+2. tip from distance and zone:
+   distance only                            train RMSE 1.221  test RMSE 1.222
+   one-hot (1,800 columns), ridge           train RMSE 0.971  test RMSE 1.020
+   hashed into 64 columns, ridge            train RMSE 1.079  test RMSE 1.086
+   hashed into 256 columns, ridge           train RMSE 1.032  test RMSE 1.044
+   hashed into 4,096 columns, ridge         train RMSE 0.984  test RMSE 1.026
+   target mean, naive                       train RMSE 0.968  test RMSE 1.035
+   target mean, out of fold                 train RMSE 1.031  test RMSE 1.031
+   TargetEncoder (out of fold + shrinkage)  train RMSE 1.028  test RMSE 1.029
+3. rides in zones seen once: correlation of the encoding with the ride's own tip, naive 1.00, out of fold -0.02
+4. tips that do not depend on the zone (best possible test RMSE about 1.0):
+   distance only                            train RMSE 1.006  test RMSE 0.987
+   target mean, naive                       train RMSE 0.978  test RMSE 1.019
+   target mean, out of fold                 train RMSE 1.006  test RMSE 0.987

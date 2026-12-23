@@ -1,0 +1,11 @@
+1. 849,792 rated rides; the generator gave every segment the same rating distribution
+   segments (city x weekday x part of day): 140, about 3,033 explore rides each
+   'significant' at p < 0.05: 5; expected by chance alone: 7.0
+   significant after Bonferroni (p < 0.05 / 140 = 0.00036): 0
+2. the five best-rated segments in the explore half, and the same segments in the confirm half:
+   Valencia Thu morning       explore mean 3.092 (z +2.72, p 0.0064)   confirm mean 3.058 (z +1.66)
+   Porto Sat evening          explore mean 3.071 (z +2.53, p 0.0113)   confirm mean 2.988 (z -0.41)
+   Lisbon Thu morning         explore mean 3.039 (z +2.08, p 0.0375)   confirm mean 2.986 (z -0.67)
+   Porto Thu evening          explore mean 3.052 (z +1.90, p 0.0570)   confirm mean 2.968 (z -1.07)
+   Madrid Tue afternoon       explore mean 3.032 (z +1.88, p 0.0598)   confirm mean 2.992 (z -0.37)
+3. correlation of segment z-scores between the two halves: -0.061

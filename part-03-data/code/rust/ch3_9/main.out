@@ -1,0 +1,3 @@
+10000 hashes to reverse, 2 threads
+all 200 million numbers in 25.7 s, 7.8 million hashes per second
+phone numbers recovered: 10000

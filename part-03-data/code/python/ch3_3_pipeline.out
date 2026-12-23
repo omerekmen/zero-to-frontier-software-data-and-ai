@@ -1,0 +1,19 @@
+1. cleaning report:
+   rows in                         203,067
+   city labels rewritten            16,017
+   payment labels rewritten         10,187
+   exact duplicates removed          2,037
+   near duplicates removed           1,030
+   distances in metres repaired        102
+   durations in seconds repaired       548
+   durations in hours repaired         370
+   fares set to missing                200
+   rows out                        200,000
+2. second run: changes none; output identical: True
+3. 200,000 rows for 200,000 rides; ride_ids unique: True
+   city          correct 200,000
+   payment       correct 200,000
+   distance_km   missing 2,066; present and off by over 0.1: 0
+   duration_min  missing 3,121; present and off by over 0.1: 6
+   fare_eur      missing   200; present and off by over 0.1: 0
+   rating        missing 41,151; the cleaning cannot recover these, only mark them

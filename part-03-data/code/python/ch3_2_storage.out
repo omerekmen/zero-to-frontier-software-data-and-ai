@@ -1,0 +1,17 @@
+1. row groups that might contain city = 'Seville', judged from their min and max:
+   as generated    10 row groups, 10 to read; first group spans 'Lisbon' to 'Valencia'
+   sorted by city  10 row groups,  2 to read; first group spans 'Lisbon' to 'Lisbon'
+   DuckDB, as generated        8.7 to    14.0 ms
+   DuckDB, sorted by city      3.1 to     3.4 ms
+2. partitioned by city:
+   city=Lisbon/data_0.parquet  4.9 MB
+   city=Madrid/data_0.parquet  5.7 MB
+   city=Porto/data_0.parquet  2.4 MB
+   city=Seville/data_0.parquet  1.6 MB
+   city=Valencia/data_0.parquet  1.6 MB
+   Seville from the partitions: (99963, 5.6727); city comes from the folder names
+   DuckDB, partitioned         2.2 to     2.4 ms
+3. loaded SQLite in 1.2 s, file 76.0 MB
+   1,000 lookups by id: SQLite     4.1 to     4.9 ms   DuckDB   605.1 to   623.7 ms
+   average fare by city: SQLite   282.5 to   291.7 ms   DuckDB    12.1 to    14.6 ms
+   both give the same answers: True

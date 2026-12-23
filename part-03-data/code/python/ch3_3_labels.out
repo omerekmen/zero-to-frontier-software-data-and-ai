@@ -1,0 +1,13 @@
+1. city as written: 23 different values
+   'Madrid' 65,609, 'Lisbon' 56,198, 'Porto' 27,937, 'Valencia' 18,784, 'Seville' 18,522, 'MADRID' 1,871, 'madrid' 1,864, 'Madrid ' 1,853, 'Lisbon ' 1,025, 'lisbon' 1,014, 'Lisboa' 973, ' Lisbon' 941, 'LISBON' 911, 'porto' 827, 'Oporto' 788, 'PORTO' 759, 'seville' 548, 'SEVILLE' 544, 'Sevilla' 487, 'valencia' 414, 'València' 409, 'Valencia ' 397, 'València' 392
+2. after NFC, strip and lowercase: 9 values: ['lisboa', 'lisbon', 'madrid', 'oporto', 'porto', 'sevilla', 'seville', 'valencia', 'valència']
+3. mapped to 5 cities; values left unmapped: []
+   compared with the answer key: 203,067 of 203,067 correct
+4. payment: 7 values as written -> ['card', 'cash']
+   correct: 203,067 of 203,067
+5. new values and the closest known aliases:
+   'Lisbonn'   unknown; suggestions: ['lisbon (0.92)', 'lisboa (0.77)']
+   'Sevila'    unknown; suggestions: ['sevilla (0.92)', 'seville (0.77)']
+   'Coimbra'   unknown; suggestions: none, needs a person
+   'MADRID '   known: Madrid
+   'Valenica'  unknown; suggestions: ['valencia (0.88)', 'valència (0.75)']

@@ -1,0 +1,28 @@
+1. rides: 1,000,000 rows, 8 columns
+   column             stored as       distinct  missing  kind
+   ride_id            Int64          1,000,000        0  identifier
+   city               String                 5        0  categorical, nominal
+   start              Datetime         938,121        0  date and time (interval)
+   distance_km        Float64            2,301        0  numeric, continuous (ratio)
+   duration_min       Float64              895        0  numeric, continuous (ratio)
+   fare_eur           Float64            2,411        0  numeric, continuous (ratio)
+   payment            String                 2        0  categorical, nominal (two values)
+   rating             Int64                  5  150,208  categorical, ordinal
+2. penguins: 344 rows, 7 columns
+   column             stored as       distinct  missing  kind
+   species            String                 3        0  categorical, nominal
+   island             String                 3        0  categorical, nominal
+   bill_length_mm     Float64              164        2  numeric, continuous (ratio)
+   bill_depth_mm      Float64               80        2  numeric, continuous (ratio)
+   flipper_length_mm  Int64                 55        2  numeric, continuous (ratio)
+   body_mass_g        Int64                 94        2  numeric, continuous (ratio)
+   sex                String                 2       11  categorical, nominal (two values)
+3. operations that do and do not make sense:
+   mean ride_id = 499999.5: computable, meaningless
+   rating: mean 2.9974, median 3.0; counts of 1 to 5: [170379, 169916, 170601, 169287, 169609]
+   start: a difference is a duration (89 days, 23:59:37); 'twice as late' has no meaning
+   distance_km: ratios mean something: the 90th percentile (5.86 km) is 2.15 times the median (2.72 km)
+   island as codes in order of first appearance: {'Torgersen': 0, 'Biscoe': 1, 'Dream': 2}
+   a model reading the codes as numbers would treat Dream as 'twice' Biscoe
+4. penguins with a missing value: 11
+   every measurement missing: 2; only sex missing: 9

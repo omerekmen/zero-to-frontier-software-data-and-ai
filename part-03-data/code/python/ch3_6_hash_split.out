@@ -1,0 +1,7 @@
+1. random split, 1,000,000 rows then 1,100,000: 22.9% of the old rows changed side
+   old test rows now in training: 114,619
+2. hash split: test share 20.07% of the first million keys,
+   20.06% of all 1,100,000; old rows that changed side: 0
+3. hashing ride ids: 99.6% of riders have rides on both sides
+   hashing rider ids: 0% by construction; riders in test 19.8%
+4. test keys among 0-19: [7, 14, 16]

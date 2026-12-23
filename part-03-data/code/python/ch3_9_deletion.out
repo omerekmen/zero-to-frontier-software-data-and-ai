@@ -1,0 +1,10 @@
+1. rides of rider 4242 in each version of the table
+   before the request (version 2): 20
+   after the delete (version 3): 0
+   ... but version 2 can still be read: 20 rides
+   after vacuum: 3 files deleted, rides of 4242 in any file: 0
+2. one model against 10 shard models (SISA), 400,000 training riders
+   one model    test AUC 0.800, training  1.68 s
+   10 shards    test AUC 0.801, training  0.28 s per shard
+   forget   1: retrain one model  1.80 s; retrain  1 of 10 shards  0.32 s
+   forget 100: retrain one model  1.39 s; retrain 10 of 10 shards  2.25 s

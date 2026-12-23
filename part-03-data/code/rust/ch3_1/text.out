@@ -1,0 +1,9 @@
+1. text        bytes  code points  graphemes
+   cafe            4            4          4
+   café            5            4          4
+   euro sign       3            1          1
+   thumbs up       4            1          1
+   family         18            5          1
+2. NFC 5 bytes, NFD 6 bytes; equal: false; equal after NFC: true
+3. "İstanbul".to_lowercase() has 9 code points; the first two are ["U+0069", "U+0307"]
+4. "café".get(0..4) = None, .get(0..5) = Some("café")

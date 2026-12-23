@@ -1,0 +1,13 @@
+step                               Rust   Python
+city labels rewritten             16017    16017
+distances in metres repaired        102      102
+durations in hours repaired         370      370
+durations in seconds repaired       548      548
+exact duplicates removed           2037     2037
+fares set to missing                200      200
+near duplicates removed            1030     1030
+payment labels rewritten          10187    10187
+rows in                          203067   203067
+rows out                         200000   200000
+same report as Python: true
+read 68 ms, clean 618 ms, total with writing 752 ms

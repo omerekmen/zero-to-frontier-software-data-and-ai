@@ -1,0 +1,25 @@
+1. one million rides:
+   CSV file        55.5 MB   text, one character per digit
+   Parquet file    17.1 MB   binary columns, compressed
+   in memory       58.3 MB   Polars, as read from the CSV
+   read CSV       372 to  382 ms (4 runs)
+   read Parquet    21 to   28 ms (4 runs)
+2. bytes per column, as read and after choosing a smaller type:
+   column        as read        MB   smaller        MB
+   ride_id       Int64         8.0   UInt32        4.0
+   city          String        6.2   Enum          1.0
+   start         Datetime      8.0   Datetime      8.0
+   distance_km   Float64       8.0   Float32       4.0
+   duration_min  Float64       8.0   Float32       4.0
+   fare_eur      Float64       8.0   Float32       4.0
+   payment       String        4.0   Enum          1.0
+   rating        Int64         8.1   Int8          1.1
+   total                      58.3                27.1
+3. what the smaller types lose:
+   largest fare change from float64 to float32: 1.83e-06 euros
+   city as Enum gives back the same strings: True
+   rating as Int8 keeps the 150,208 missing values
+4. where it breaks:
+   start as whole seconds: 938,121 distinct values
+   the same seconds as float32: 60,751 distinct values, steps of 128 s
+   int8 [100, 120] + [100, 120] = [-56, -16], because int8 stops at 127

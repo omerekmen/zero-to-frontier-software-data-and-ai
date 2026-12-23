@@ -1,0 +1,21 @@
+1. 10,000,000 rides; files on disk:
+   rides.csv                                635 MB
+   rides.parquet                            131 MB
+   parts/year=.../month=.../city=...        133 MB in 150 files
+2. rides in 2027 and their average fare, per city; peak memory includes
+   70 MB for Python with Polars and DuckDB loaded
+   way                              seconds  peak MB   rides 2027  Madrid fare
+   CSV, read all, then query           4.12      982    4,055,107  7.080961
+   CSV, lazy scan                      4.13      362    4,055,107  7.080961
+   Parquet, read all, then query       0.49      921    4,055,107  7.080961
+   Parquet, lazy scan                  0.10      111    4,055,107  7.080961
+   Parquet, lazy, streaming engine     0.09      113    4,055,107  7.080961
+   Parquet, DuckDB SQL                 0.14      155    4,055,107  7.080961
+   partitioned Parquet, lazy scan      0.05      107    4,055,107  7.080961
+3. row groups whose minimum and maximum start allow rides from 2027:
+   rides.parquet      42 of 100
+   shuffled.parquet  100 of 100
+4. the fare of all rides, from partial results of the 150 files:
+            exact    combined correctly          combined naively
+   mean    6.4467    6.4467 (sums / counts)        6.2238 (mean of means)
+   median  5.9600    6.0000 (10-cent histogram)    5.6500 (median of medians)

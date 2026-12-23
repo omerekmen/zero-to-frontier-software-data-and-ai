@@ -1,0 +1,17 @@
+1. sum of ratings in Porto on 3 January: 4193; without Ana's ride: 4191
+   so Ana gave 2 stars (she really gave 2)
+2. guessing whether Ana gave 1 star from one noisy count of 1-star ratings
+   epsilon   attacker right   best possible e^eps / (1 + e^eps)
+       0.1            52.3%                52.5%
+       0.5            61.0%                62.2%
+       1.0            69.8%                73.1%
+       2.0            81.7%                88.1%
+       5.0            95.9%                99.3%
+3. counts of 1-star ratings, epsilon 1.0: median error relative to the count
+   per city                5 counts of median 25,523      0.00%
+   per city and day        450 counts of median 282       0.18%
+   per city, day and hour  10,798 counts of median 13     4.92%
+4. 1,000 answers at epsilon 1.0 each, averaged: attacker right 100.0%
+   total privacy loss: epsilon 1000
+   with a total budget of 1: first answer 261.5
+   second answer refused: 0.0 of the budget left, 1.0 asked

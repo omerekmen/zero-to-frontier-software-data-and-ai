@@ -1,0 +1,16 @@
+1. flipper length, all 342 penguins: mean   200.92  median   197.00  skew +0.34  kurtosis -0.99
+   Adelie     151 penguins:  mean   189.95  median   190.00  skew +0.09  kurtosis +0.28
+   Chinstrap   68 penguins:  mean   195.82  median   196.00  skew -0.01  kurtosis -0.04
+   Gentoo     123 penguins:  mean   217.19  median   216.00  skew +0.39  kurtosis -0.60
+   counts in 5 mm bins from 170 to 235 mm, by species (for the chart):
+   Adelie     [2, 5, 22, 36, 47, 30, 6, 2, 1, 0, 0, 0, 0]
+   Chinstrap  [0, 1, 2, 9, 15, 21, 12, 4, 4, 0, 0, 0, 0]
+   Gentoo     [0, 0, 0, 0, 0, 0, 1, 13, 30, 36, 24, 11, 8]
+2. ride distance, 1,000,000 rides: mean     3.26  median     2.72  skew +2.29  kurtosis +10.58
+   quantiles 1% 0.67, 25% 1.81, 50% 2.72, 75% 4.08, 99% 11.01 km
+   share of rides longer than the mean: 38.2%
+   log(distance): mean     1.00  median     1.00  skew +0.00  kurtosis +0.00
+3. mean   of 1,000 rides  3.289; with one 400 km ride added  3.685
+3. median of 1,000 rides  2.740; with one 400 km ride added  2.740
+3. std    of 1,000 rides  2.185; with one 400 km ride added 12.721
+3. IQR    of 1,000 rides  2.280; with one 400 km ride added  2.280

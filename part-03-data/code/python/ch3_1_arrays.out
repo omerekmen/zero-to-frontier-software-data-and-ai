@@ -1,0 +1,28 @@
+1. digits: array (1797, 8, 8), float64, values 0 to 16
+   the first image is labelled 0; its pixels (. is 0, + is 1 to 8, # is 9 or more):
+      ..+##+..
+      ..####+.
+      .+#+.#+.
+      .+#..++.
+      .++..#+.
+      .+#.+#+.
+      .+#+##..
+      ..+##...
+   as one row of features for a model: 64 numbers
+2. tone.wav: 16,044 bytes = 44-byte header + 8,000 samples x 2 bytes
+   array (8000,), int16, first five samples [0, 5549, 10443, 14101, 16093]
+   strongest frequency in the spectrum: 440 Hz
+3. vocabulary ['bit', 'dog', 'fed', 'man', 'the', 'twice']
+   'the dog bit the man'         -> [1, 1, 0, 1, 2, 0]
+   'the man bit the dog'         -> [1, 1, 0, 1, 2, 0]
+   'the man fed the dog twice'   -> [0, 1, 1, 1, 2, 1]
+   first two sentences give the same vector: True
+4. flights: 144 months, 112 to 432 thousand passengers
+   busiest month of each of the 12 years: {'July': 7, 'August': 5}
+   autocorrelation of monthly growth: lag 1 +0.20, lag 6 +0.03, lag 12 +0.91
+   rides per hour: 2,160 hours, mean 463.0, sd 21.6
+   autocorrelation of rides per hour: lag 1 +0.02, lag 24 +0.04, lag 168 +0.02
+5. karate club: 34 members, 78 friendships
+   adjacency matrix (34, 34), symmetric: True, cells that are 1: 13.5%
+   most connected members: [33, 0] with [17, 16] friends; median 3
+   stored as a matrix: 1,156 cells; as an edge list: 156 numbers

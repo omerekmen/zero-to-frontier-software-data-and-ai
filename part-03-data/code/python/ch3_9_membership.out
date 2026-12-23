@@ -1,0 +1,4 @@
+model                             train acc   test acc   attack AUC   surest 5%
+forest, leaves of 1 rider or more     1.000      0.704        0.884       96.0%
+forest, leaves of 50 or more          0.745      0.700        0.527       56.0%
+logistic regression                   0.698      0.697        0.496       47.5%

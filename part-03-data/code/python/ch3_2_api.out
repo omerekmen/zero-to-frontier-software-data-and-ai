@@ -1,0 +1,22 @@
+1. GET https://pypi.org/simple/polars/ -> 304 Not Modified; using the cached copy
+   api-version 1.4; files before 2026-12-01: 2,234
+   versions: 434, first upload 2021-03-15 08:46:37.576964
+┌──────┬──────────┬────────┬──────┐
+│ year ┆ versions ┆ wheels ┆ gb   │
+╞══════╪══════════╪════════╪══════╡
+│ 2021 ┆ 114      ┆ 381    ┆ 4.26 │
+│ 2022 ┆ 111      ┆ 526    ┆ 6.27 │
+│ 2023 ┆ 85       ┆ 424    ┆ 8.13 │
+│ 2024 ┆ 60       ┆ 301    ┆ 8.75 │
+│ 2025 ┆ 39       ┆ 177    ┆ 5.79 │
+│ 2026 ┆ 25       ┆ 25     ┆ 0.04 │
+└──────┴──────────┴────────┴──────┘
+2. paging through the local API:
+   cursor=0&limit=250     -> 200, 250 rows
+   cursor=250&limit=250   -> 429, waiting 1 s
+   cursor=250&limit=250   -> 200, 250 rows
+   cursor=500&limit=250   -> 503, waiting 0.5 s
+   cursor=500&limit=250   -> 429, waiting 1 s
+   cursor=500&limit=250   -> 200, 250 rows
+   cursor=750&limit=250   -> 200, 250 rows
+   7 requests for 1000 rows in 3.0 s; identical to the source: True

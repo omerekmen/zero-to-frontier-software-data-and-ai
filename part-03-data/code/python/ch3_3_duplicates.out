@@ -1,0 +1,11 @@
+1. rows that have an identical twin: 4,074
+   unique() removed 2,037 rows; ride_ids still repeated: 0
+   pairs where the copy came first and was kept instead of the original: 1,030
+2. near duplicates hidden among 201,030 rows: 1,030
+   match on                               window  flagged  right precision  recall
+   city, distance_km, fare_eur, payment      60s    1,030  1,030     1.000   1.000
+   city, distance_km, fare_eur, payment      10s      338    338     1.000   0.328
+   city, distance_km                         60s    1,223  1,030     0.842   1.000
+   city                                      60s   64,816  1,030     0.016   1.000
+3. after both steps: 200,000 rows from 200,000 distinct rides
+   near-duplicate rows left: 0

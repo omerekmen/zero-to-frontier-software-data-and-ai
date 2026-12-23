@@ -1,0 +1,14 @@
+1. 5,000 rides, 26 candidate columns; distance and duration correlate at r = 0.93
+2. Lasso, alpha 0.0051 chosen by CV, keeps 16 of 26, 10 of them noise
+   coefficients: distance 2.051, duration 0.022, largest noise 0.017
+   alpha 0.02: keeps distance_km, duration_min, city_Madrid, city_Porto, city_Seville, city_Valencia, noise_13
+   alpha 0.05: keeps distance_km, city_Madrid, city_Porto, city_Seville, city_Valencia
+   mutual information, top 8: distance_km 0.99, duration_min 0.66, city_Madrid 0.03, noise_13 0.02, city_Porto 0.02, noise_04 0.02, noise_06 0.02, city_Seville 0.01
+   RFE down to 5: distance_km, city_Madrid, city_Porto, city_Seville, city_Valencia
+3. all 26 columns   RMSE 0.527
+3. the 5 RFE kept   RMSE 0.527
+3. distance only    RMSE 0.728
+3. duration only    RMSE 1.049
+4. 200 rows, 5,000 columns of pure noise, a coin-flip target:
+   select 20 on all rows, then 5-fold CV: accuracy 0.815 (folds 0.75-0.93)
+   select inside each fold (pipeline):    accuracy 0.520 (folds 0.42-0.57)

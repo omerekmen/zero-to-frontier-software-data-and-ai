@@ -1,0 +1,9 @@
+1. 5,000 rows, 4,000 distinct rides; test rows: 1000
+   test RMSE, all test rows:            0.611
+   test rows with a twin in training:   0.052  (328 rows)
+   test rows without:                   0.744
+   5-fold CV RMSE with the copies 0.587, after removing them 0.724
+2. 20,000 rides, 24.2% rated 1 or 2; tickets on 16.7%
+   delay only                           AUC 0.685  predicted share low 24.3% (actual 24.3%)
+   delay + ticket, scored on test data  AUC 0.867  predicted share low 24.1% (actual 24.3%)
+   delay + ticket, at prediction time   AUC 0.685  predicted share low 12.8% (actual 24.3%)

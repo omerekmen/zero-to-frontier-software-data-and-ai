@@ -1,0 +1,32 @@
+L3.1 steps rerun (clean daily features) when judged by modification times:
+     days 1-60 delivered              60 60 1
+     nothing changed                  0 0 0
+     days 61-62 delivered             2 2 1
+     day 10 re-sent, one fare fixed   1 1 1
+     day 10 re-sent unchanged         1 1 1
+     new cleaning rule (over 35 km)   0 0 0
+L3.2 standard deviation of the fare:
+     exact 2.231025467523
+     from sums and sums of squares 2.231025467523
+     merging counts, means and squared deviations 2.231025467523
+     mean of the 150 standard deviations 2.089608734724
+L4.3 allowed delay   updates sent   windows updated   exactly right at the end
+        0 s           31,974             48.8%           100.0%
+       60 s           28,537             45.2%           100.0%
+      300 s           27,888             44.6%           100.0%
+L4.4 commit B's files again 1,343,267 rows, 343,267 duplicates, 1120 rows to delete left
+L4.4 redo B's delete       998,880 rows, 0 duplicates, 0 rows to delete left
+L4.5 drift threshold   false alarms   incident days over it
+     3 sd                     1   42, 49, 77, 88
+     4 sd                     1   42, 49, 77, 88
+     5 sd                     1   42, 49, 77, 88
+     6 sd                     0   42, 49, 77
+     8 sd                     0   42, 77
+     largest on normal days: 5.24, 2.99 sd
+L4.6 Rust and Python tables identical: True
+     Python: 0.24 s per pass, 4.2 million events per second
+     Rust: 23.4 ms per pass, 42.7 million events per second
+L5.7 rows that differ: 1,634 of 141,588
+     trained on version 25: production AUC 0.9726
+     trained on version 27: production AUC 0.9725
+     cutoff weeks with changed rows: [11, 12, 13, 14]

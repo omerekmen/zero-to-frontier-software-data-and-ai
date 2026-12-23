@@ -1,0 +1,30 @@
+1. messy.csv: 263 bytes; byte for 'á' is 225 (UTF-8 would use 2 bytes)
+   read_csv with defaults: ComputeError: invalid utf-8 sequence
+   read_csv with encoding='utf8-lossy': ComputeError: found more fields than defined in 'Schema'
+2. read correctly: 5 rows, schema {'id': Int64, 'city': String, 'date': Date, 'fare': Float64, 'note': String}
+┌─────┬──────────┬────────────┬─────────┬─────────────────────────┐
+│ id  ┆ city     ┆ date       ┆ fare    ┆ note                    │
+│ --- ┆ ---      ┆ ---        ┆ ---     ┆ ---                     │
+│ i64 ┆ str      ┆ date       ┆ f64     ┆ str                     │
+╞═════╪══════════╪════════════╪═════════╪═════════════════════════╡
+│ 1   ┆ Málaga   ┆ 2026-02-03 ┆ 12.5    ┆ ok                      │
+│ 2   ┆ Porto    ┆ 2026-02-04 ┆ 8.2     ┆ said "thanks"           │
+│ 3   ┆ A Coruña ┆ 2026-02-05 ┆ null    ┆ line one               │
+│     ┆          ┆            ┆         ┆ line two                │
+│ 4   ┆ Sevilla  ┆ 2026-02-06 ┆ 1204.75 ┆ price; with a semicolon │
+│ 5   ┆ Lisboa   ┆ null       ┆ 9.9     ┆ null                    │
+└─────┴──────────┴────────────┴─────────┴─────────────────────────┘
+3. JSON Lines read back: {'ride': Int64, 'driver': Struct({'id': String, 'years': Int64}), 'stops': List(String)}
+   unnest driver, explode stops: 3 rows -> 7 rows, columns ['ride', 'id', 'years', 'stops']
+4. types after a round trip:
+   column    written    CSV        JSON Lines Parquet   
+   ride_id   Int64      Int64      Int64      Int64     
+   city      Enum       String     String     Enum      
+   start     Datetime   String     String     Datetime  
+   fare_eur  Float64    Float64    Float64    Float64   
+   rating    Int8       Int64      Int64      Int8      
+5. the same million rides on disk:
+   rides.csv        55.5 MB
+   rides.jsonl     148.1 MB
+   rides.parquet    17.1 MB
+   first JSON line: {"ride_id":0,"city":"Madrid","start":"2026-02-20 08:28:52","distance_km":1.17,"duration_min":8.2,"fare_eur":4.14,"payment":"card","rating":4}

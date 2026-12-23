@@ -1,0 +1,12 @@
+1. 33,987 comments; 20,000 to train, 13,987 to test; 40.0% complaints
+2. random mistakes both ways, at one rate in training and test labels
+   (accuracy, AUC and complaints found are measured against the true labels):
+   0% of labels flipped       accuracy 0.830, vs noisy test labels 0.830; AUC 0.875; complaints found 83.4%
+   10% of labels flipped      accuracy 0.825, vs noisy test labels 0.763; AUC 0.873; complaints found 82.8%
+   20% of labels flipped      accuracy 0.812, vs noisy test labels 0.688; AUC 0.863; complaints found 80.8%
+   30% of labels flipped      accuracy 0.797, vs noisy test labels 0.613; AUC 0.854; complaints found 76.9%
+   40% of labels flipped      accuracy 0.711, vs noisy test labels 0.543; AUC 0.769; complaints found 69.0%
+3. one-sided mistakes in the training labels: complaints labelled as fine
+   15% of complaints missed   accuracy 0.810; AUC 0.874; complaints found 74.5%
+   30% of complaints missed   accuracy 0.731; AUC 0.873; complaints found 43.9%
+   45% of complaints missed   accuracy 0.630; AUC 0.870; complaints found 10.1%

@@ -1,0 +1,15 @@
+1. 500,000 people; what each set of facts singles out
+   facts                               alone   in groups under 5   smallest
+   sex                                  0.0%                0.0%    249,569
+   birth_year                           0.0%                0.0%      7,256
+   postcode                             0.0%                0.0%        123
+   birth_date                           0.0%                0.0%          5
+   postcode + sex                       0.0%                0.0%         54
+   postcode + birth_year + sex          0.3%                4.9%          1
+   postcode + birth_date + sex         94.2%              100.0%          1
+   district + age_band + sex            0.0%                0.0%         52
+2. joining 50,000 rides without names to a named file of 40% of people:
+   riders who are in the named file            40.0%
+   rides matched to exactly one named person   40.6%
+     ... to the right person                   39.1%
+     ... to the wrong person                    1.5%

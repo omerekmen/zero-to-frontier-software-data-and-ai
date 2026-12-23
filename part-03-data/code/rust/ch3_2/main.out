@@ -1,0 +1,19 @@
+1. ../../python/data/rides.parquet: 1000000 rows in 1 row group(s), written by parquet-cpp-arrow version 26.0.1
+   ride_id       SNAPPY    4276971 bytes stored,   8274562 before compression
+   city          SNAPPY     380001 bytes stored,    379749 before compression
+   start         SNAPPY    7644297 bytes stored,   8267378 before compression
+   distance_km   SNAPPY    1455509 bytes stored,   1464327 before compression
+   duration_min  SNAPPY    1257272 bytes stored,   1260577 before compression
+   fare_eur      SNAPPY    1475999 bytes stored,   1485207 before compression
+   payment       SNAPPY     152933 bytes stored,    152676 before compression
+   rating        SNAPPY     477946 bytes stored,    479185 before compression
+2. mean fare by city, from two of the eight columns:
+   Lisbon     299855 rides, mean 6.3419
+   Madrid     349767 rides, mean 7.0808
+   Porto      150235 rides, mean 5.9302
+   Seville     99963 rides, mean 5.6727
+   Valencia   100180 rides, mean 6.0932
+   two columns:      26.5 to   27.0 ms (4 runs)
+   all columns:      59.6 to   60.8 ms (4 runs)
+3. sorted file: read row groups [7, 8] of 10; Seville 99963 rides, mean 5.6727
+   two row groups:    3.5 to    4.6 ms (4 runs)

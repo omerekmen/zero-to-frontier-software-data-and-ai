@@ -1,0 +1,21 @@
+1. 198,774 rides; missing values:
+   distance_km    2,058 (1.0%)
+   duration_min   3,120 (1.6%)
+   rating        40,906 (20.6%)
+2. share missing, by payment method:
+┌─────────┬─────────────┬──────────────┬────────┬────────┐
+│ payment ┆ distance_km ┆ duration_min ┆ rating ┆ n      │
+╞═════════╪═════════════╪══════════════╪════════╪════════╡
+│ card    ┆ 0.0104      ┆ 0.005        ┆ 0.2057 ┆ 159109 │
+│ cash    ┆ 0.0101      ┆ 0.0588       ┆ 0.2064 ┆ 39665  │
+└─────────┴─────────────┴──────────────┴────────┴────────┘
+3. share of ratings missing, by the true rating: {1: 0.449, 2: 0.298, 3: 0.151, 4: 0.081, 5: 0.05}
+   mean of the ratings we have 3.2552; true mean 2.9997; true mean of the missing ones 2.0136
+   filling the gaps with the observed mean leaves the mean at 3.2552
+4. 3,120 durations filled three ways; true sd 6.94, true correlation with distance 0.931
+   overall mean      error (RMSE)  6.88 min; filled column sd 6.88, correlation 0.924; left empty 0
+   median by city    error (RMSE)  7.06 min; filled column sd 6.89, correlation 0.923; left empty 0
+   line on distance  error (RMSE)  2.52 min; filled column sd 6.93, correlation 0.932; left empty 36
+5. penguins: 344 rows; 2 with no measurements at all, dropped
+   predicting sex from measurements and species: accuracy 0.901 (5 folds, 0.881 to 0.910)
+   the 9 penguins with no recorded sex: Adelie 3475 g p(male)=0.061; Adelie 4250 g p(male)=0.996; Adelie 3300 g p(male)=0.027; Adelie 3700 g p(male)=0.121; Adelie 2975 g p(male)=0.08; Gentoo 4100 g p(male)=0.006; Gentoo 4650 g p(male)=0.075; Gentoo 4725 g p(male)=0.065; Gentoo 4875 g p(male)=0.388

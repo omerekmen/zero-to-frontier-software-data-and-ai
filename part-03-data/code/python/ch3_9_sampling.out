@@ -1,0 +1,10 @@
+1. 1,000,000 rides; true average satisfaction 3.388 stars
+2. estimating it                          answers   estimate    error
+   random sample                            1,000      3.372   -0.016
+   (95% of 500 random samples land within 0.059 of the truth)
+   Madrid over-sampled                      1,000      3.229   -0.159
+     ... reweighted by city                 1,000      3.424   +0.037
+   everyone asked, unhappy answer more    188,667      3.293   -0.094
+     ... reweighted by city               188,667      3.299   -0.088
+3. share who answered, by true stars:
+   1: 50%,  2: 30%,  3: 10%,  4: 15%,  5: 30%

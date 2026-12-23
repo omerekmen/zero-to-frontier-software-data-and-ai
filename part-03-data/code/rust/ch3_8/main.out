@@ -1,0 +1,9 @@
+1000000 events, 43209 windows in the batch answer
+   allowed delay   late, dropped   windows exactly right   median wait
+   0 s                    3.20%                51.2%           12 s
+   10 s                   2.99%                53.3%           22 s
+   1 min                  2.85%                54.8%           72 s
+   5 min                  2.79%                55.4%          312 s
+   30 min                 2.37%                60.4%         1812 s
+   180 min                0.00%               100.0%        10812 s
+Rust: 20.2 ms per pass, 49.5 million events per second

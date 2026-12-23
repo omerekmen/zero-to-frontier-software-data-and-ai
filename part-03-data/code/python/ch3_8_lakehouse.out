@@ -1,0 +1,21 @@
+1. revenue by country and weekday, star schema and one wide table:
+   star schema   14.4 MB   15.2 ms
+   wide table    17.5 MB   10.7 ms
+   same answer: True; Spain on Mondays 526,842 EUR
+2. version  operation  files  rows
+         0  append         1   343,758
+         1  append         2   655,613
+         2  append         3 1,000,000
+         3  delete         3   998,880
+         4  compact        1   998,880
+3. job A (card) commits version 5
+   job B (cash) fails: version 5 already exists
+   job B retries on top of version 5 and commits version 6
+   rows now 1,076,079; rows at version 4: 998,880
+4. after a crash: version 6, 1,076,079 rows
+   files on disk 8, used by the latest version 3
+   vacuum keeping only the latest version removes 5 files
+   reading version 0 now fails: its files are gone
+5. reading the whole table and summing fares by city:
+   90 daily files     90 files   55.7 ms
+   after compaction    1 files   44.1 ms

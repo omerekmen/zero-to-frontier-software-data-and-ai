@@ -1,0 +1,13 @@
+dirty_rides.csv: 203,067 rows from 200,000 rides
+   city written differently      15,770
+   payment written differently   10,025
+   duration in seconds              553
+   duration in hours                371
+   distance in metres               102
+   fare 999.99                      200
+   distance missing (MCAR)        2,066
+   duration missing (MAR)         3,121
+   rating missing (MNAR)         41,151
+   exact duplicates               2,037
+   near duplicates                1,030
+   true mean rating 3.0000; mean of the ratings left 3.2557

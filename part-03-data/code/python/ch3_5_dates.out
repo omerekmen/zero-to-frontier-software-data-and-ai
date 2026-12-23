@@ -1,0 +1,12 @@
+1. log(passengers) from date features; fit 1949-1958, test 1959-1960:
+   trend only                          1 columns  RMSE  79.2  MAPE 16.3%  bias +37.9  spread 69.5
+   trend + month as 1..12              2 columns  RMSE  79.9  MAPE 16.6%  bias +39.2  spread 69.6
+   trend + sine and cosine (2 waves)   5 columns  RMSE  48.6  MAPE 10.2%  bias +43.3  spread 22.2
+   trend + one-hot month              12 columns  RMSE  46.9  MAPE  9.9%  bias +43.0  spread 18.7
+2. trend + one-hot month on raw passengers:  RMSE  47.9  MAPE  6.9%  bias -26.1  spread 40.2
+   highest minus lowest month, 1959 and 1960: actual 217 and 232, log model 183 and 208, raw model 101 and 101
+3. distance December-January: as numbers 11, on the circle 0.518
+   distance December-June:    as numbers 6, on the circle 2.000
+4. test months (actual/one-hot forecast/month-number forecast), January to December:
+   1959: 360/400/444 342/399/447 406/460/450 396/446/453 420/446/456 472/510/459 548/568/462 559/569/465 463/502/468 407/440/471 362/386/474 405/438/477
+   1960: 417/454/504 391/453/508 419/523/511 461/506/514 472/507/518 535/580/521 622/645/524 606/646/528 508/570/531 461/500/535 390/438/538 432/498/541

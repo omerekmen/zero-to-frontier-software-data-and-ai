@@ -1,0 +1,4 @@
+1. ../../python/data/tone.wav: 16044 bytes
+   format 1 (1 = PCM), 1 channel, 8000 samples/s, 16 bits a sample
+2. 8000 samples = 1 s; peak 16383, RMS 11584
+   879 sign changes, so about 440 cycles a second

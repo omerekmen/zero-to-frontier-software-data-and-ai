@@ -1,0 +1,11 @@
+1. 20,000 training labels, 2,027 of them wrong (10.1%)
+2. labels the model believes least, checked against the truth:
+   lowest   250:   182 wrong (72.8% precision, 9.0% of all wrong labels)
+   lowest   500:   338 wrong (67.6% precision, 16.7% of all wrong labels)
+   lowest 1,000:   601 wrong (60.1% precision, 29.6% of all wrong labels)
+   lowest 2,000: 1,006 wrong (50.3% precision, 49.6% of all wrong labels)
+3. thresholds 0.560 (complaint) and 0.683 (fine): 3,842 flagged, 38.2% of them wrong, 72.5% of wrong labels caught
+   flagged labels that are right: 2,373; 77.6% of them from 2- or 3-star rides, against 40.4% of all comments
+4. trained on noisy labels           20,000 rows, test accuracy 0.827
+4. trained on flagged rows removed   16,158 rows, test accuracy 0.826
+4. trained on true labels            20,000 rows, test accuracy 0.830

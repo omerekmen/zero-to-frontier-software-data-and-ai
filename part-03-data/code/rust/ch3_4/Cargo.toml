@@ -1,0 +1,7 @@
+[package]
+name = "ch3_4"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+csv = "1"

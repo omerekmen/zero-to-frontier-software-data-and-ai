@@ -1,0 +1,127 @@
+-- 1. counting with missing ratings
+SELECT count(*)                       AS all_rows,
+       count(rating)                  AS rated,
+       round(avg(rating), 4)          AS mean_of_rated,
+       count(*) FILTER (rating = NULL) AS equal_to_null,
+       count(*) FILTER (rating IS NULL) AS is_null
+FROM rides
+┌──────────┬────────┬───────────────┬───────────────┬─────────┐
+│ all_rows │ rated  │ mean_of_rated │ equal_to_null │ is_null │
+│  int64   │ int64  │    double     │     int64     │  int64  │
+├──────────┼────────┼───────────────┼───────────────┼─────────┤
+│  1000000 │ 849792 │        2.9974 │             0 │  150208 │
+└──────────┴────────┴───────────────┴───────────────┴─────────┘
+
+-- 2. NOT IN against a list that contains NULL
+SELECT (SELECT count(*) FROM rides WHERE rating NOT IN (1, 2))       AS not_in_1_2,
+       (SELECT count(*) FROM rides WHERE rating NOT IN (1, 2, NULL)) AS not_in_1_2_null
+┌────────────┬─────────────────┐
+│ not_in_1_2 │ not_in_1_2_null │
+│   int64    │      int64      │
+├────────────┼─────────────────┤
+│     509497 │               0 │
+└────────────┴─────────────────┘
+
+-- 3. joining to a table with two rows for Lisbon
+SELECT (SELECT count(*) FROM rides WHERE city IN ('Lisbon', 'Porto')) AS rides_before,
+       (SELECT count(*) FROM rides r JOIN tariffs t USING (city))      AS rows_after_join
+┌──────────────┬─────────────────┐
+│ rides_before │ rows_after_join │
+│    int64     │      int64      │
+├──────────────┼─────────────────┤
+│       450090 │          749945 │
+└──────────────┴─────────────────┘
+
+-- 4. the join that was meant: the tariff valid when each ride started
+WITH matched AS (
+    SELECT r.ride_id, r.city, r.start, t.valid_from, t.base_fare_eur,
+           row_number() OVER (PARTITION BY r.ride_id ORDER BY t.valid_from DESC) AS newest_first
+    FROM rides r
+    JOIN tariffs t ON r.city = t.city AND t.valid_from <= r.start
+)
+SELECT city, valid_from, base_fare_eur, count(*) AS rides
+FROM matched
+WHERE newest_first = 1
+GROUP BY ALL
+ORDER BY city, valid_from
+┌─────────┬────────────┬───────────────┬────────┐
+│  city   │ valid_from │ base_fare_eur │ rides  │
+│ varchar │    date    │ decimal(3,2)  │ int64  │
+├─────────┼────────────┼───────────────┼────────┤
+│ Lisbon  │ 2025-01-01 │          3.10 │ 102829 │
+│ Lisbon  │ 2026-02-01 │          3.25 │ 197026 │
+│ Porto   │ 2025-01-01 │          3.00 │ 150235 │
+└─────────┴────────────┴───────────────┴────────┘
+
+-- 5. daily rides with the change from the day before and a 7-day average
+WITH daily AS (
+    SELECT city, CAST(start AS DATE) AS day, count(*) AS rides
+    FROM rides
+    WHERE city = 'Porto'
+    GROUP BY ALL
+)
+SELECT day, rides,
+       rides - lag(rides) OVER (ORDER BY day) AS change,
+       round(avg(rides) OVER (ORDER BY day ROWS BETWEEN 6 PRECEDING AND CURRENT ROW), 1) AS avg_7d,
+       sum(rides) OVER (ORDER BY day) AS running_total
+FROM daily
+ORDER BY day
+LIMIT 8
+┌────────────┬───────┬────────┬────────┬───────────────┐
+│    day     │ rides │ change │ avg_7d │ running_total │
+│    date    │ int64 │ int64  │ double │    int128     │
+├────────────┼───────┼────────┼────────┼───────────────┤
+│ 2026-01-01 │  1601 │   NULL │ 1601.0 │          1601 │
+│ 2026-01-02 │  1686 │     85 │ 1643.5 │          3287 │
+│ 2026-01-03 │  1616 │    -70 │ 1634.3 │          4903 │
+│ 2026-01-04 │  1654 │     38 │ 1639.3 │          6557 │
+│ 2026-01-05 │  1656 │      2 │ 1642.6 │          8213 │
+│ 2026-01-06 │  1603 │    -53 │ 1636.0 │          9816 │
+│ 2026-01-07 │  1632 │     29 │ 1635.4 │         11448 │
+│ 2026-01-08 │  1653 │     21 │ 1642.9 │         13101 │
+└────────────┴───────┴────────┴────────┴───────────────┘
+
+-- 6. the three longest rides in each city, with QUALIFY
+SELECT city, ride_id, distance_km,
+       rank() OVER (PARTITION BY city ORDER BY distance_km DESC) AS place
+FROM rides
+QUALIFY place <= 3
+ORDER BY city, place
+LIMIT 9
+┌─────────┬─────────┬─────────────┬───────┐
+│  city   │ ride_id │ distance_km │ place │
+│ varchar │  int64  │   double    │ int64 │
+├─────────┼─────────┼─────────────┼───────┤
+│ Lisbon  │  719493 │       44.96 │     1 │
+│ Lisbon  │  185849 │       41.94 │     2 │
+│ Lisbon  │  730340 │       36.48 │     3 │
+│ Madrid  │  362815 │       35.45 │     1 │
+│ Madrid  │   71519 │       35.25 │     2 │
+│ Madrid  │  470217 │        34.7 │     3 │
+│ Porto   │  222907 │       37.83 │     1 │
+│ Porto   │  465566 │       35.46 │     2 │
+│ Porto   │  976119 │       35.45 │     3 │
+└─────────┴─────────┴─────────────┴───────┘
+
+-- 7. each city's share of the day's revenue
+WITH revenue AS (
+    SELECT city, CAST(start AS DATE) AS day, sum(fare_eur) AS eur
+    FROM rides
+    GROUP BY ALL
+)
+SELECT city, day, round(eur, 2) AS revenue,
+       round(100 * eur / sum(eur) OVER (PARTITION BY day), 1) AS pct_of_day
+FROM revenue
+WHERE day = DATE '2026-03-01'
+ORDER BY revenue DESC
+┌──────────┬────────────┬──────────┬────────────┐
+│   city   │    day     │ revenue  │ pct_of_day │
+│ varchar  │    date    │  double  │   double   │
+├──────────┼────────────┼──────────┼────────────┤
+│ Madrid   │ 2026-03-01 │ 26942.48 │       37.7 │
+│ Lisbon   │ 2026-03-01 │ 21578.93 │       30.2 │
+│ Porto    │ 2026-03-01 │   9900.9 │       13.8 │
+│ Valencia │ 2026-03-01 │   6857.0 │        9.6 │
+│ Seville  │ 2026-03-01 │  6215.82 │        8.7 │
+└──────────┴────────────┴──────────┴────────────┘
+

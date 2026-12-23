@@ -1,0 +1,31 @@
+L1.1 Chinstrap mass: mean 3733.1, median 3700.0, sd 384.3, IQR 462.5 g
+┌───────────┬────────┬────────┐
+│ species   ┆ MALE   ┆ FEMALE │
+│ ---       ┆ ---    ┆ ---    │
+│ str       ┆ f64    ┆ f64    │
+╞═══════════╪════════╪════════╡
+│ Adelie    ┆ 4043.5 ┆ 3368.8 │
+│ Chinstrap ┆ 3939.0 ┆ 3527.2 │
+│ Gentoo    ┆ 5484.8 ┆ 4679.7 │
+└───────────┴────────┴────────┘
+L1.2
+┌───────────┬────────┬─────┬─────────────┬──────────┐
+│ island    ┆ mass   ┆ n   ┆ adelie_mass ┆ adelie_n │
+│ ---       ┆ ---    ┆ --- ┆ ---         ┆ ---      │
+│ str       ┆ f64    ┆ u32 ┆ f64         ┆ u32      │
+╞═══════════╪════════╪═════╪═════════════╪══════════╡
+│ Biscoe    ┆ 4716.0 ┆ 167 ┆ 3709.7      ┆ 44       │
+│ Dream     ┆ 3712.9 ┆ 124 ┆ 3688.4      ┆ 56       │
+│ Torgersen ┆ 3706.4 ┆ 51  ┆ 3706.4      ┆ 51       │
+└───────────┴────────┴─────┴─────────────┴──────────┘
+L2.3 all        Pearson 0.871  Spearman 0.840
+L2.3 Adelie     Pearson 0.468  Spearman 0.475
+L2.3 Chinstrap  Pearson 0.642  Spearman 0.670
+L2.3 Gentoo     Pearson 0.703  Spearman 0.717
+L2.4 I   largest residual 1.92; removing point (13, 7.58) moves the slope from 0.500 to 0.592
+L2.4 II  largest residual 1.90; removing point (4, 3.10) moves the slope from 0.500 to 0.373
+L2.4 III largest residual 3.24; removing point (13, 12.74) moves the slope from 0.500 to 0.345
+L2.4 IV  largest residual 1.84; removing point (19, 12.50) leaves every x equal: no slope at all
+L3.5 1,000 random splits: p < 0.05 in 47, p < 0.01 in 8, p < 0.00005 in 0
+     share of p-values in each tenth of [0, 1]: [92, 83, 92, 111, 106, 89, 117, 103, 104, 103]
+Rust vs NumPy/SciPy: 6 rows, largest relative difference 3.1e-14

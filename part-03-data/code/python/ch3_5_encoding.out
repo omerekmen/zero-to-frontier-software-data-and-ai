@@ -1,0 +1,11 @@
+1. fare from distance and city, 160,399 rides to fit, 39,601 to test:
+   distance only                     1 columns  test RMSE 0.737 euros
+   distance + city code (0 to 4)     2 columns  test RMSE 0.698 euros
+   distance + one-hot city           5 columns  test RMSE 0.535 euros
+   one-hot city + city x distance    9 columns  test RMSE 0.499 euros
+2. recovered tariff against cities.csv:
+   Lisbon    base 3.253 (true 3.25)   per km 0.950 (true 0.95)
+   Madrid    base 3.492 (true 3.50)   per km 1.102 (true 1.10)
+   Porto     base 3.002 (true 3.00)   per km 0.899 (true 0.90)
+   Seville   base 2.902 (true 2.90)   per km 0.849 (true 0.85)
+   Valencia  base 3.101 (true 3.10)   per km 0.920 (true 0.92)

@@ -1,0 +1,64 @@
+-- 1. choose columns and rows
+SELECT ride_id, city, start, fare_eur
+FROM rides
+ORDER BY ride_id
+LIMIT 3
+┌─────────┬─────────┬─────────────────────┬──────────┐
+│ ride_id │  city   │        start        │ fare_eur │
+│  int64  │ varchar │      timestamp      │  double  │
+├─────────┼─────────┼─────────────────────┼──────────┤
+│       0 │ Madrid  │ 2026-02-20 08:28:52 │     4.14 │
+│       1 │ Porto   │ 2026-03-04 21:25:50 │     4.65 │
+│       2 │ Seville │ 2026-03-13 06:44:10 │     5.69 │
+└─────────┴─────────┴─────────────────────┴──────────┘
+
+-- 2. filter with WHERE
+SELECT count(*) AS long_cash_rides_in_porto
+FROM rides
+WHERE city = 'Porto' AND payment = 'cash' AND distance_km > 10
+┌──────────────────────────┐
+│ long_cash_rides_in_porto │
+│          int64           │
+├──────────────────────────┤
+│                      443 │
+└──────────────────────────┘
+
+-- 3. one row per group with GROUP BY
+SELECT city,
+       count(*)                AS rides,
+       round(avg(fare_eur), 2) AS mean_fare,
+       round(sum(fare_eur))    AS revenue
+FROM rides
+GROUP BY city
+ORDER BY rides DESC
+┌──────────┬────────┬───────────┬───────────┐
+│   city   │ rides  │ mean_fare │  revenue  │
+│ varchar  │ int64  │  double   │  double   │
+├──────────┼────────┼───────────┼───────────┤
+│ Madrid   │ 349767 │      7.08 │ 2476633.0 │
+│ Lisbon   │ 299855 │      6.34 │ 1901663.0 │
+│ Porto    │ 150235 │      5.93 │  890924.0 │
+│ Valencia │ 100180 │      6.09 │  610419.0 │
+│ Seville  │  99963 │      5.67 │  567059.0 │
+└──────────┴────────┴───────────┴───────────┘
+
+-- 4. combine tables with JOIN, then keep groups with HAVING
+SELECT r.city, c.country,
+       count(*) AS rides,
+       round(avg(r.fare_eur - (c.base_fare_eur + c.per_km_eur * r.distance_km)), 3) AS mean_gap,
+       round(stddev(r.fare_eur - (c.base_fare_eur + c.per_km_eur * r.distance_km)), 3) AS sd_gap
+FROM rides AS r
+JOIN cities AS c ON r.city = c.city
+GROUP BY r.city, c.country
+HAVING count(*) > 120000
+ORDER BY rides DESC
+┌─────────┬──────────┬────────┬──────────┬────────┐
+│  city   │ country  │ rides  │ mean_gap │ sd_gap │
+│ varchar │ varchar  │ int64  │  double  │ double │
+├─────────┼──────────┼────────┼──────────┼────────┤
+│ Madrid  │ Spain    │ 349767 │    0.001 │    0.5 │
+│ Lisbon  │ Portugal │ 299855 │      0.0 │    0.5 │
+│ Porto   │ Portugal │ 150235 │     -0.0 │    0.5 │
+└─────────┴──────────┴────────┴──────────┴────────┘
+
+-- 5. SQL and Polars: same cities True, largest difference in the means 7.3e-14

@@ -1,0 +1,15 @@
+L2.1 {'MALE': 'male', 'f': 'female', 'Male': 'male', 'female': 'female', 'unknown': None, 'FEMALE': 'female', 'M': 'male'}
+     an unknown value stops the run: InvalidOperationError
+L2.2 window     60 s: genuine rides that would be flagged     0
+L2.2 window    600 s: genuine rides that would be flagged     5
+L2.2 window   3600 s: genuine rides that would be flagged    33
+L2.2 window  86400 s: genuine rides that would be flagged   782
+L2.3 IQR overall  flagged 8,747, right 200, precision 0.023
+L2.3 IQR per city flagged 8,846, right 200, precision 0.023
+L3.4 line          RMSE 2.52 min, sd of column 6.927, correlation 0.9316
+L3.4 line + noise  RMSE 3.56 min, sd of column 6.934, correlation 0.9307
+     truth, same rides: sd 6.934, correlation 0.9307; residual sd 2.54
+L3.5 survey of 4,115 riders: their mean 2.017; corrected estimate 3.0009; truth 3.0000
+L3.6 fares set to missing: 0.10% -> continue
+     with one fare in 20 unknown: 5.09% -> stop
+Rust vs Python: same 200,000 ride_ids True; same labels True; same gaps True; largest difference 3.6e-15

@@ -1,0 +1,19 @@
+1. 7 rules over 33,987 comments:
+   plain praise         covers  38.4%, right on 89.1% of those
+   plain complaint      covers  38.7%, right on 67.4% of those
+   not + praise         covers  26.9%, right on 68.8% of those
+   not + complaint      covers  26.6%, right on 89.4% of those
+   says great           covers  12.3%, right on 66.4% of those
+   says late            covers  12.0%, right on 46.4% of those
+   says not             covers  51.6%, right on 40.2% of those
+2. majority vote labels 84.0% of the 20,000 training comments, right on 75.7% of them
+   label model (rules measured on 200 hand labels) labels all of them, right on 81.6%
+   label model from the rules alone (EM, no hand labels): right on 39.9%, calls 100.0% complaints
+3. test AUC of a classifier trained on:
+   majority-vote labels (16,797 comments)       0.829
+   label-model labels, weighted by confidence   0.874
+   100 hand labels                              0.658
+   200 hand labels                              0.713
+   1,000 hand labels                            0.837
+   3,000 hand labels                            0.865
+   20,000 hand labels                           0.875

@@ -1,0 +1,26 @@
+1. distribution of three columns:
+   distance_km   median    2.72  99%   11.17  99.9%    20.35  max   8600.00
+   duration_min  median   12.10  99%   41.70  99.9%   870.00  max   2988.00
+   fare_eur      median    5.96  99%   14.66  99.9%    44.76  max    999.99
+2. generic rules, scored against the answer key:
+   z-score > 3      distance_km   flagged    102  right  102  precision 1.000  recall 1.000
+   z-score > 3      duration_min  flagged    553  right  553  precision 1.000  recall 0.598
+   z-score > 3      fare_eur      flagged    200  right  200  precision 1.000  recall 1.000
+   1.5 x IQR        distance_km   flagged  9,249  right  102  precision 0.011  recall 1.000
+   1.5 x IQR        duration_min  flagged  9,812  right  553  precision 0.056  recall 0.598
+   1.5 x IQR        fare_eur      flagged  8,747  right  200  precision 0.023  recall 1.000
+   MAD score > 3.5  distance_km   flagged  6,836  right  102  precision 0.015  recall 1.000
+   MAD score > 3.5  duration_min  flagged  7,043  right  553  precision 0.079  recall 0.598
+   MAD score > 3.5  fare_eur      flagged  5,864  right  200  precision 0.034  recall 1.000
+3. rules from what the columns mean:
+   domain rules     distance_km   flagged    102  right  102  precision 1.000  recall 1.000
+   domain rules     duration_min  flagged    918  right  918  precision 1.000  recall 0.994
+   domain rules     fare_eur      flagged    200  right  200  precision 1.000  recall 1.000
+   tariff, raw km   fare_eur      flagged    300  right  198  precision 0.660  recall 0.990
+   duration errors on rides with no distance, so no speed to judge them by: 6
+4. genuine rides over 20 km: 107; flagged by 1.5 x IQR 107, by distance > 100 km 0
+5. distance_km   repaired: 0 of 197,934 still off by over 0.1; others within 0.000
+5. duration_min  repaired: 6 of 196,879 still off by over 0.1; others within 0.020
+5. fare_eur      repaired: 0 of 199,800 still off by over 0.1; others within 0.000
+6. rides by implied speed before repair (km/h):
+   0-1: 548, 1-3: 14, 3-10: 28,365, 10-20: 155,989, 20-30: 9,461, 30-150: 0, 150-1000: 315, 1000-inf: 157

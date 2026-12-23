@@ -1,0 +1,16 @@
+1. spread of each column:
+   bill_length_mm     range    32.1 to    59.6   standard deviation     5.5
+   bill_depth_mm      range    13.1 to    21.5   standard deviation     2.0
+   flipper_length_mm  range   172.0 to   231.0   standard deviation    14.0
+   body_mass_g        range  2700.0 to  6300.0   standard deviation   800.8
+2. penguin 0, Adelie: 39.1, 18.7, 181, 3750
+2. penguin 200, Chinstrap: 49.8, 17.3, 198, 3675
+   share of the squared distance from each column, raw:            1.9%    0.0%    4.8%   93.3%
+   share of the squared distance from each column, standardized:  66.1%    8.6%   25.1%    0.2%
+3. 5-nearest-neighbour accuracy for species, 5-fold cross-validation:
+   no scaling                0.790  (folds 0.721 to 0.912)
+   standardized (z-scores)   0.988  (folds 0.985 to 1.000)
+   min-max to [0, 1]         0.988  (folds 0.985 to 1.000)
+   robust (median and IQR)   0.988  (folds 0.985 to 1.000)
+4. unscaled, body mass only         0.708
+4. unscaled, all four, mass in kg   0.962

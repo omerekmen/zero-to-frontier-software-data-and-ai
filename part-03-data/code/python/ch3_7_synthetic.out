@@ -1,0 +1,16 @@
+1. predicting a penguin's sex, tested on 100 real penguins; mean of 20 splits
+   trained on            accuracy   gap in within-group correlations
+   real                     0.918   -
+   copies                   0.915   0.088
+   independent columns      0.911   0.234
+   correlated normal        0.912   0.092
+   species ignored          0.894   0.488
+2. median distance to the nearest real training penguin, in standard deviations:
+   real test rows        0.343
+   copies                0.000
+   independent columns   0.362
+   correlated normal     0.330
+   species ignored       0.579
+3. 60 real training penguins, with and without rows from a generator fitted on them:
+   60 real rows                    accuracy 0.908
+   60 real rows + 1,200 synthetic  accuracy 0.909

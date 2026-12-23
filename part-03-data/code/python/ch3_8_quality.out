@@ -1,0 +1,13 @@
+1. checks that fire on the days with an incident:
+   day 21  card and cash swapped            none
+   day 35  loaded twice                     volume, unique
+   day 42  distance sent in miles           drift
+   day 49  Seville feed down                volume, cities, drift
+   day 56  30% of fares lost                nulls
+   day 63  column renamed                   schema
+   day 70  yesterday re-sent                unique, dates
+   day 77  Madrid prices up 10%             drift
+   day 84  clock one hour ahead             dates
+   day 88  fare and distance swapped in 2%  ranges, drift
+2. false alarms on 66 normal days:
+   schema 0  volume 0  unique 0  nulls 0  ranges 0  dates 0  cities 0  drift 1

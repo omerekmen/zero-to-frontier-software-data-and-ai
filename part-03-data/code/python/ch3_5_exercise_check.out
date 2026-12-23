@@ -1,0 +1,19 @@
+L2.1 scaler fitted on all rows 0.9883, inside each fold 0.9883
+L2.2 rank of intercept + distance + 5 city columns: 6 of 7 columns
+     largest difference in predictions 1.1e-13
+     intercept + city coefficients, all five: 3.024 + +0.125, +0.855, -0.292, -0.561, -0.127
+     intercept + city coefficients, one dropped: 3.149 + 0, +0.730, -0.417, -0.686, -0.252
+L2.3 1 wave(s), 2 columns: MAPE 11.2%, spread 36.8
+L2.3 2 wave(s), 4 columns: MAPE 10.2%, spread 22.2
+L2.3 3 wave(s), 6 columns: MAPE 10.0%, spread 19.9
+L3.4 12 strongest signs of a low rating: not clean, not smooth, not friendly, not polite, not quick, not great, rude, dirty, detour, late, slow, loud
+     planted (a complaint or 'not' + praise): 12 of 12
+L3.5     50 noise columns, 20 chosen on all rows: accuracy 0.555
+L3.5    500 noise columns, 20 chosen on all rows: accuracy 0.700
+L3.5  5,000 noise columns, 20 chosen on all rows: accuracy 0.780
+L3.5 50,000 noise columns, 20 chosen on all rows: accuracy 0.830
+L4.6 Rust vs FeatureHasher, 2,000 names x 2 table sizes: 0 mismatches
+     columns used out of 4,096: 1573, expected 1583
+     FeatureHasher on 1,000,000 names: 234-240 ms over 4 runs
+L4.7 fit_transform (cross-fitted)  weight on encoding -0.00, test RMSE 0.999
+L4.7 fit then transform            weight on encoding +1.04, test RMSE 1.030

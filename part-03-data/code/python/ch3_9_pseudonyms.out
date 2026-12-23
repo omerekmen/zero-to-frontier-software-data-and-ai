@@ -1,0 +1,8 @@
+1. 10,000 riders published under SHA-256 of their phone number
+   for example 649873989 -> ecbdea45e146570105beb367...
+2. trying all 1,000,000 numbers that start with 600:
+   0.45 s, 2.2 million hashes per second
+   pseudonyms reversed: 54 of the 54 that start with 600
+   all 200 million numbers at this speed: 1.5 minutes on one core
+3. against HMAC-SHA-256 with a secret key: 0 reversed
+   the owner still gets the same pseudonym every time: 4bb82cd9df904377d8ab1f38...

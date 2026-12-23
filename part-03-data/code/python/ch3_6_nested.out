@@ -1,0 +1,7 @@
+1. k-nearest neighbours tuned over 200 settings:
+   penguin sex, 333 rows
+     best of 200 settings {'n_neighbors': 27, 'p': 1, 'weights': 'distance'}, its own CV score: 0.922
+     nested CV (tuning redone inside each outer fold): 0.910 (folds 0.851 to 0.985)
+   coin flip, 150 rows of noise
+     best of 200 settings {'n_neighbors': 1, 'p': 2, 'weights': 'uniform'}, its own CV score: 0.560
+     nested CV (tuning redone inside each outer fold): 0.433 (folds 0.300 to 0.533)

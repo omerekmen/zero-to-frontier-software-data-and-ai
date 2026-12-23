@@ -1,0 +1,13 @@
+1. 1,000,000 ride events; delay from event to arrival:
+   median 7 s, 99th percentile 7209 s,
+   over a minute for 3.2% of events
+2. 15-minute windows per city (rides, fares), against the batch answer:
+   allowed delay   late, dropped   windows exactly right   median wait
+   0 s                    3.20%                51.2%           12 s
+   10 s                   2.99%                53.3%           22 s
+   1 min                  2.85%                54.8%           72 s
+   5 min                  2.79%                55.4%          312 s
+   30 min                 2.37%                60.4%         1812 s
+   180 min                0.00%               100.0%        10812 s
+   by arrival time: windows with the right number of rides 37.2%
+3. Python: 0.21 s per pass, 4.7 million events per second

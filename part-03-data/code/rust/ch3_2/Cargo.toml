@@ -1,0 +1,11 @@
+[package]
+name = "ch3_2"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+arrow = { version = "60", default-features = false }
+parquet = { version = "60", default-features = false, features = ["arrow", "snap", "zstd"] }
+
+[dev-dependencies]
+bytes = "1"

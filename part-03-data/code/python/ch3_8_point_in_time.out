@@ -1,0 +1,15 @@
+1. predicting which riders stop (no ride in 28 days); ROC AUC
+   features joined as                  backtest   in production
+   the latest values                      1.000           0.951
+   snapshots stamped a week early         0.992           0.958
+   of the cutoff (point in time)          0.973           0.973
+2. manifest saved with the training set:
+   features  rider_features, version 25
+   label     churned_28d v1: no ride in the 28 days from the cutoff
+   cutoffs   weeks 6 to 14
+   code      1895341f35c5d70f
+   rows      141588
+   content   c10c5c65cbef9d5e
+3. after the correction (table version 27), the training set
+   rebuilt from the latest version  4e50865ceb3947f8
+   rebuilt from version 25         c10c5c65cbef9d5e

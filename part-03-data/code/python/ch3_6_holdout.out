@@ -1,0 +1,17 @@
+1. 300 rows to train, 300 to validate, 20,000 to test
+2. fare from distance, duration and city, decision tree; RMSE in euros:
+   depth  train  valid   test
+       1  1.410  1.723  1.513
+       2  0.909  1.208  1.104
+       3  0.665  0.929  0.864
+       4  0.571  0.821  0.780
+       5  0.502  0.860  0.741
+       6  0.421  0.769  0.713
+       8  0.280  0.809  0.768
+      10  0.163  0.844  0.806
+      12  0.105  0.899  0.819
+      15  0.025  0.846  0.810
+      20  0.000  0.926  0.833
+3. lowest training error:   depth 20, test RMSE 0.833
+   lowest validation error: depth 6, test RMSE 0.713
+4. linear model with city x distance: test RMSE 0.510

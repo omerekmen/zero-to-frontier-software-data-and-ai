@@ -1,0 +1,11 @@
+1. runs of the pipeline: steps rerun (clean, daily, features) and seconds
+   days 1-60 delivered                 60  60  1    1.24 s
+   nothing changed                      0   0  0    0.05 s
+   days 61-62 delivered                 2   2  1    0.12 s
+   day 10 re-sent with one fare fixed   1   1  1    0.11 s
+   day 10 re-sent unchanged             0   0  0    0.05 s
+   new cleaning rule (over 35 km)      62  10  1    1.32 s
+2. features after all the runs 32243c2ee274bebc, rebuilt from scratch 32243c2ee274bebc
+3. a job crashes after 31 of 62 days, and is retried from the start:
+   append to one table       1,032,871 rows, 343,758 of them duplicates
+   overwrite day partitions  689,113 rows, 0 of them duplicates

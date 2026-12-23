@@ -1,0 +1,9 @@
+1. 333 penguins, 50.5% male
+2. 200 single 80/20 splits: accuracy 0.821 to 1.000, mean 0.911, standard deviation 0.032
+3. 200 runs of 5-fold CV:   accuracy 0.895 to 0.925, mean 0.912, standard deviation 0.006
+4. leave-one-out: 333 fits, accuracy 0.913
+5. Chinstrap share overall 20.4%; share in each test fold:
+   plain      17.9%  16.4%  23.9%  16.7%  27.3%
+   stratified 20.9%  20.9%  20.9%  19.7%  19.7%
+6. holdout  0 3 7 12 57 34 37 41 7 2
+6. 5-fold   0 0 0 0 7 178 15 0 0 0

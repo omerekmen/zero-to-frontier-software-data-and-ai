@@ -1,0 +1,48 @@
+L1.1
+┌─────────┬────────┬─────────┐
+│ payment │ rides  │ mean_km │
+│ varchar │ int64  │ double  │
+├─────────┼────────┼─────────┤
+│ card    │ 279808 │   3.254 │
+│ cash    │  69959 │   3.256 │
+└─────────┴────────┴─────────┘
+
+L1.2
+┌──────────┬──────────┐
+│   city   │ pct_cash │
+│ varchar  │  double  │
+├──────────┼──────────┤
+│ Lisbon   │    20.08 │
+│ Valencia │    20.02 │
+│ Madrid   │     20.0 │
+│ Porto    │    19.96 │
+│ Seville  │    19.93 │
+└──────────┴──────────┘
+
+L1.3 date column read as String, values ['03/02/2026', '04/02/2026', '05/02/2026', '06/02/2026', '-']
+     to_date fails: InvalidOperationError: conversion from `str` to `date` failed in column 'date' for 1 out of 5
+     with strict=False: ['2026-02-03', '2026-02-04', '2026-02-05', '2026-02-06', 'None']
+L2.4
+┌──────────┬────────────┬───────┐
+│   city   │    day     │ rides │
+│ varchar  │    date    │ int64 │
+├──────────┼────────────┼───────┤
+│ Lisbon   │ 2026-01-22 │  3442 │
+│ Madrid   │ 2026-03-16 │  4058 │
+│ Porto    │ 2026-02-20 │  1779 │
+│ Seville  │ 2026-02-14 │  1175 │
+│ Valencia │ 2026-02-12 │  1188 │
+└──────────┴────────────┴───────┘
+
+L2.5
+┌─────────┬─────────────┬──────────────────────┬─────────────┐
+│ payment │ mean_rating │ with_missing_as_zero │ pct_missing │
+│ varchar │   double    │        double        │   double    │
+├─────────┼─────────────┼──────────────────────┼─────────────┤
+│ card    │      2.9972 │               2.5475 │       15.01 │
+│ cash    │      2.9983 │               2.5462 │       15.08 │
+└─────────┴─────────────┴──────────────────────┴─────────────┘
+
+L2.6 {2021: 1.9, 2022: 3.1, 2023: 3.4, 2024: 5.1, 2025: 7.3, 2026: 7.2}
+L3.7 15 files, e.g. ['city=Lisbon/month=1/data_0.parquet', 'city=Lisbon/month=2/data_0.parquet']
+     Porto in February: 47066 rides; plan says ['│ Total Files Read: 1                                        │']
