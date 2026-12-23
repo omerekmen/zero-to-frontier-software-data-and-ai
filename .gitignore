@@ -1,0 +1,39 @@
+# Rust
+target/
+target-native/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+.ipynb_checkpoints/
+
+# Data and models that the scripts download or write again
+**/python/data/*
+!part-12-classical-machine-learning/10-clustering/code/python/data/penguins.csv
+**/python/models/
+**/python/for_rust/
+**/tour/data/
+
+# Web
+node_modules/
+dist/
+
+# Passwords and keys never belong into a repository
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editors and systems
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,23 @@
+# Data in this repository
+
+Most programs create their data themselves, or download them from their source on the first run and compare them with a saved SHA-256. This page lists the data of other people of which a copy or an excerpt is in this repository, so that the programs run at once. These data keep their own licences.
+
+| Data | Chapters | Source | Licence |
+| --- | --- | --- | --- |
+| Handwritten digits, 1,797 pictures of 8 × 8 pixels | 1.3, 12.3, 12.6, 12.8 to 12.11 | Alpaydin and Kaynak, *Optical Recognition of Handwritten Digits*, UCI Machine Learning Repository, through scikit-learn | CC BY 4.0 |
+| Breast cancer, 569 tumours | 12.3, 12.6 to 12.9 | Wolberg, Mangasarian, Street and Street, *Breast Cancer Wisconsin (Diagnostic)*, UCI Machine Learning Repository, through scikit-learn | CC BY 4.0 |
+| Diabetes, 442 patients | 12.2 | Efron, Hastie, Johnstone and Tibshirani, “Least angle regression”, 2004, through scikit-learn | The source names none |
+| Doctor visits, RAND Health Insurance Experiment | 12.3, 12.4 | RAND Corporation, through statsmodels | Public domain |
+| Flights from New York in 2013, an excerpt | 12.9 | nycflights13 | CC0 |
+| Penguins of the Palmer Archipelago | 12.10 | Horst, Hill and Gorman, palmerpenguins, 2020 | CC0 |
+| An electrocardiogram, an excerpt of record 208 | 12.11 | Moody and Mark, MIT-BIH Arrhythmia Database, PhysioNet, through SciPy | ODC-BY 1.0 |
+| Returns of the S&P 500 per day | 12.12 | R package MASS | The source names none for the series |
+| The Nile, airline passengers, car drivers in Great Britain | 12.13 | Data sets of the language R | Small historical series |
+| Electricity demand of Victoria, an excerpt | 12.13 | Australian Energy Market Operator, through the R package tsibbledata | See the source |
+| Titles of 1,500 books, in `first_picture.csv` | 12.14 | goodbooks-10k by Zygmunt Zając | CC BY-SA 4.0, also for this file |
+| Taxi passengers in New York, an excerpt | 12.15 | Numenta Anomaly Benchmark | MIT |
+| Animals and geyser eruptions, two small tables | 12.15 | R packages robustbase and MASS | Published measurements |
+
+The rides of Parts II and III are invented: `make_rides.py` writes them. The other `.csv`, `.json` and `.npz` files next to the programs are results that the programs computed.
+
+If you hold rights in one of these data sets and do not want to see it here, please open an [issue](https://github.com/omerekmen/zero-to-frontier-software-data-and-ai/issues).

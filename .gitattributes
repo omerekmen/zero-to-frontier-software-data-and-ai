@@ -1,0 +1,6 @@
+# Every file stays exactly as the programs wrote it, on every system
+* -text
+
+# Lock files are written by tools: GitHub folds them in comparisons
+Cargo.lock linguist-generated=true
+uv.lock linguist-generated=true
