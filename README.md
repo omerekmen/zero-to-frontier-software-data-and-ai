@@ -1,6 +1,6 @@
 # From Zero to Frontier: Software, Data and AI
 
-**A guide from the first line of code to the edge of research.** Every method is explained in simple words, derived step by step, built from scratch in Python and in Rust, and compared with the standard libraries. Every number in the text comes from a program in this repository.
+**A guide from the first line of code to the edge of research.** Every method is explained in simple words, derived step by step, built from scratch in Python and in Rust, and compared with the standard libraries. The measured numbers in the text come from the programs in this repository.
 
 58 of 262 chapters are written, with 468 Python files, 58 Rust packages and 157 pictures. The [Roadmap](ROADMAP.md) shows the whole plan.
 

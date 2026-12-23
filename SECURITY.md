@@ -20,6 +20,10 @@ The programs of this guide use packages from other people. Packages can be attac
 
 For the first four, there is no repaired version yet, or the package that brings them along does not allow it. The repaired perpetual 2.7.1 came out on December 22, 2026, and moves in when it is 14 days old.
 
+## Versions from before these rules
+
+The rules date from December 23, 2026. On that day, 42 of the 1,249 Rust versions in the lock files and 33 of the 172 Python versions in the lists were younger than 14 days. The new lines of the 42 Rust versions were searched for downloads, started programs and changed build scripts, and nothing suspicious was found. 20 of the 33 Python versions carry a signed proof on PyPI that the workflow of their own project uploaded them. All of them are 14 days old from January 6, 2027 on.
+
 ## Something looks wrong?
 
 Do not run the program, and open an [issue](https://github.com/omerekmen/zero-to-frontier-software-data-and-ai/issues). If the details could help an attacker, leave them out and say only that you found something.

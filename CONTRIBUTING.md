@@ -7,6 +7,6 @@ Thank you for reading closely. Every report makes the guide better.
 
 **How changes get in.** The chapters are written in Claude Docs, and the pages in this repository are made from them. So a change to a page is made in the original first, and comes back here with the next update. Your pull request may therefore be closed although its change was accepted.
 
-**For code.** The programs use the versions in [`part-00-orientation/code/packages`](part-00-orientation/code/packages) and Rust 1.100. Python passes `ruff format`, `ruff check` and `mypy`; Rust passes `cargo fmt`, `cargo clippy -- -D warnings` and `cargo test`. New packages follow the rules in [SECURITY.md](SECURITY.md).
+**For code.** The programs use the versions in [`part-00-orientation/code/packages`](part-00-orientation/code/packages) and Rust 1.100. Please check new Python code with `ruff format`, `ruff check` and `mypy`, and new Rust code with `cargo fmt`, `cargo clippy -- -D warnings` and `cargo test`. New packages follow the rules in [SECURITY.md](SECURITY.md).
 
 With a contribution you agree that it is published under the licences of this repository: text and pictures under [CC BY-NC-SA 4.0](LICENSE), code under [MIT](LICENSE-CODE).
