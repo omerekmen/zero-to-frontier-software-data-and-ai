@@ -18,7 +18,7 @@ Every program in this series runs on a computer, and most of them talk to other 
 | 4.8 | [HTTP and the web](08-http-and-the-web.md) | Requests and responses, methods, status codes, headers, cookies, HTTP/1.1 to HTTP/3, how a browser loads a page | L1–L4 | In review |
 | 4.9 | [Cryptography and HTTPS](09-cryptography-and-https.md) | Hashing, symmetric and public-key encryption, signatures, certificates, the TLS handshake | L2–L5 | In review |
 | 4.10 | [What a server is](10-what-a-server-is.md) | Web and application servers, reverse proxies such as Nginx, many users at once; a TCP and an HTTP server in Rust | L1–L4 | In review |
-| 4.11 | Data structures and algorithms | Big-O, arrays, hash maps, trees, heaps, graphs, sorting and searching, in Python and Rust | L1–L5 | Planned |
+| 4.11 | [Data structures and algorithms](11-data-structures-and-algorithms.md) | Big-O, arrays, hash maps, trees, heaps, graphs, sorting and searching, in Python and Rust | L1–L5 | In review |
 | 4.12 | Algorithmic problem solving | Recursion, divide and conquer, dynamic programming, graph algorithms, the coding interview | L2–L5 | Planned |
 
 ## One request, twelve chapters

@@ -1,0 +1,11 @@
+5 entries, and 8 hooks:
+  hooks   . 2 . 4 3 . 1 0
+6 entries, and 16 hooks:
+  hooks   . 2 . 4 . . . 0 . . 5 . 3 . 1 .
+  entries 0: umbrella 1: phone 2: hat 3: keys 4: book 5: scarf
+  4711 umbrella  tries 7
+  4718 phone     tries 14
+  4721 hat       tries 1
+  4732 keys      tries 12
+  4739 book      tries 3
+  4748 scarf     tries 12 1 10

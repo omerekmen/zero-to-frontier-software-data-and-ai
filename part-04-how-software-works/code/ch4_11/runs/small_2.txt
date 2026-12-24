@@ -1,0 +1,8 @@
+things  look at all  hash table
+     4       7.6 ns     13.6 ns
+     8       9.9 ns     13.8 ns
+    16       8.9 ns     16.3 ns
+    32       8.4 ns     13.9 ns
+    64       9.7 ns     14.3 ns
+   128      12.8 ns     14.2 ns
+   256      18.3 ns     14.2 ns

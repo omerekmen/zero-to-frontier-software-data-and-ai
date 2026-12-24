@@ -1,0 +1,4 @@
+a set:                 43.2 MB, and never wrong
+ 5 bits for each:       0.3 MB, wrong for  9.19% of the others (formula: 9.18%)
+10 bits for each:       0.6 MB, wrong for  0.83% of the others (formula: 0.82%)
+15 bits for each:       0.9 MB, wrong for  0.08% of the others (formula: 0.07%)

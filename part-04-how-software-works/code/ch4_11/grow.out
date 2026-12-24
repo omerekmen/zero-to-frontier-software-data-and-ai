@@ -1,0 +1,6 @@
+the rooms of a list: 0 4 8 16 24 32 40 52 64 76 92 108 ...
+a million things:            moves           carried
+  one place more            999,996   499,999,499,994
+  a thousand more             1,000       499,504,000
+  an eighth more (Python)        85         8,445,096
+  twice as many (Rust)           18         1,048,572

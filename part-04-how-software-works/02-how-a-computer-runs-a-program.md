@@ -665,7 +665,7 @@ For the search, p is 0.943. If it becomes ten times as fast, the program becomes
 | What you see | A likely cause | What helps |
 | --- | --- | --- |
 | A Rust program is ten times slower than you expected | It is a debug build | `cargo build --release` |
-| Twice as much data needs much more than twice the time | The data does not fit into a cache any more, or the method looks at everything again and again | Smaller items, reading in order, a better method (chapter 4.11) |
+| Twice as much data needs much more than twice the time | The data does not fit into a cache any more, or the method looks at everything again and again | Smaller items, reading in order, a better method (chapter [4.11](11-data-structures-and-algorithms.md)) |
 | The program is slow, but the processor has nothing to do | It does not compute, it waits: for a disk, a network, or another program | Fewer and shorter waits (chapters [4.1](01-what-an-application-is.md), [4.3](03-operating-systems.md) and [4.5](05-concurrency.md)) |
 | “attempt to multiply with overflow” | A number is too large for its type | `checked_mul`, or a larger type |
 | “Segmentation fault” | The program touched an address that is not its own | Look into `unsafe` code, and into libraries written in C |

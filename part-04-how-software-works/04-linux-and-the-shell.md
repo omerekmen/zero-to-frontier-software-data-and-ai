@@ -296,7 +296,7 @@ $ awk '{ sum[$4] += $6; n[$4]++ } END { for (p in n) print sum[p] / n[p], n[p], 
 1.18391 174 /robots.txt
 ```
 
-`awk` reads one line after the other, and cuts each of them into fields. `$4` is the page, and `$6` holds the milliseconds. For every line, it does what stands in the first braces. What stands behind `END` is done once, after the last line. `sum` and `n` are tables, like the dictionaries of Python. The answer: the page with the drivers takes 173 ms on average, eighteen times as long as a price. Chapter 4.11 finds a better way to look for a driver.
+`awk` reads one line after the other, and cuts each of them into fields. `$4` is the page, and `$6` holds the milliseconds. For every line, it does what stands in the first braces. What stands behind `END` is done once, after the last line. `sum` and `n` are tables, like the dictionaries of Python. The answer: the page with the drivers takes 173 ms on average, eighteen times as long as a price. Chapter [4.11](11-data-structures-and-algorithms.md) finds a better way to look for a driver.
 
 ### Twelve small programs
 
@@ -1260,7 +1260,7 @@ Which addresses ask most often? This time the log has three million lines, 150 M
 | `awk` with a table, then `sort` | 0.48 to 0.51 s |
 | `cut … \| tally -n 3` | 0.26 to 0.33 s |
 
-`tally` touches every line once, and remembers only the 762 different addresses. `sort` has to put three million lines in order (chapter 4.11). But look at the first row again. The slowest way takes less than a second, and you have typed it in half a minute. Write a tool of your own when you need it every day, or when no other can do the work, and not to win half a second.
+`tally` touches every line once, and remembers only the 762 different addresses. `sort` has to put three million lines in order (chapter [4.11](11-data-structures-and-algorithms.md)). But look at the first row again. The slowest way takes less than a second, and you have typed it in half a minute. Write a tool of your own when you need it every day, or when no other can do the work, and not to win half a second.
 
 ### The old tools become new
 

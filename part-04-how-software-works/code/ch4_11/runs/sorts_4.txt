@@ -1,0 +1,14 @@
+nanoseconds               merge          quick           sort  sort_unstable
+random                    157.4           96.4           26.1           20.4
+one new of 100             46.3           34.9           22.5           20.1
+sorted                     47.3           31.4            1.8            1.1
+ten different              83.0           15.6            8.1            4.2
+comparisons               merge          quick           sort  sort_unstable
+random                     18.7           35.9           20.8           20.6
+one new of 100             15.9           35.4           19.1           21.5
+sorted                      9.9           36.6            1.0            1.0
+ten different              18.0            7.3            4.6            4.6
+prices in cents, sort_unstable: 9.9 ns
+prices in cents, counting: 1.1 ns
+insertion, 20000 random numbers: 47 ms
+insertion, 40000 random numbers: 194 ms

@@ -1,0 +1,7 @@
+                          n        n       2n   factor    better, 2n
+if x not in list     10,000   474 ms  1975 ms      4.2        3.6 ms
+list.pop(0)         100,000   861 ms  3427 ms      4.0        9.2 ms
+list = list + [x]    10,000    85 ms   328 ms      3.9        0.8 ms
+bytes += part        10,000   190 ms  1286 ms      6.8        1.1 ms
+a loop in a loop      3,000   144 ms   554 ms      3.9        1.8 ms
+remove(min(list))     5,000   180 ms   679 ms      3.8        2.9 ms

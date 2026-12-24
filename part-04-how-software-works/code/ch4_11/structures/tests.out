@@ -1,0 +1,7 @@
+test tests::even_sorted_numbers_make_a_low_tree ... ok
+test tests::everybody_sorts_in_the_same_way ... ok
+test tests::it_is_slow_but_right_if_all_numbers_are_equal ... ok
+test tests::nothing_is_forgotten_and_nothing_is_thrown_away_twice ... ok
+test tests::our_table_answers_like_the_real_one ... ok
+test tests::our_tree_answers_like_the_real_one ... ok
+test tests::the_wave_reaches_every_crossing_on_the_shortest_way ... ok

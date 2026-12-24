@@ -1,0 +1,6 @@
+a table changes while we walk through it: dictionary changed size during iteration
+remove all even numbers from 2 4 6 7 8:   [4, 7]
+the key changes. Is it in the set?        False 1
+10 in a shelf that is not sorted:         False
+sorted, but one of them is not a number:  [3.0, nan, 1.0]
+three keys, one entry:                    {1: 'c'}

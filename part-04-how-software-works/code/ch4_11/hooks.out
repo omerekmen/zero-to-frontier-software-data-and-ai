@@ -1,0 +1,14 @@
+4711 umbrella  hook 1
+4718 phone     hook 8
+4721 hat       hook 1 -> hook 2
+4732 keys      hook 2 -> hook 3
+4739 book      hook 9
+4748 scarf     hook 8 -> hook 9 -> hook 0
+The seventh thing needs a larger wall:
+  hook  1: 4721 hat
+  hook  8: 4748 scarf
+  hook 11: 4711 umbrella
+  hook 12: 4732 keys
+  hook 15: 4755 gloves
+  hook 18: 4718 phone
+  hook 19: 4739 book

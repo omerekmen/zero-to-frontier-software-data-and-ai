@@ -1,0 +1,4 @@
+     cars   look at all   with squares   one car moves
+      200         28 µs           5 µs          0.8 µs
+    5,000        703 µs           8 µs          1.0 µs
+  100,000     20,148 µs          22 µs          2.6 µs

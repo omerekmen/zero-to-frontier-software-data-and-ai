@@ -1,0 +1,3 @@
+60 4711 {'keys', 'hat', 'phone', 'umbrella'}
+462 4711 {'phone', 'keys', 'umbrella', 'hat'}
+707 4711 {'umbrella', 'hat', 'phone', 'keys'}

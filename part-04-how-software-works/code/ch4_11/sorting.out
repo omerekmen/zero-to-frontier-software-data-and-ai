@@ -1,0 +1,7 @@
+100,000 numbers, and how often Python compares two of them:
+  in random order       1,531,770
+  ten sorted lists        440,001
+  sorted, and ten more    100,308
+  backwards                99,999
+  sorted already           99,999
+No way needs less for a random order than 1,516,704.

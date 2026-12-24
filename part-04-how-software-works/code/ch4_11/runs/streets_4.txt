@@ -1,0 +1,2 @@
+neighbours in order      3992424 crossings, the farthest 3998 streets away,   121 ms
+numbers drawn by lot     3992424 crossings, the farthest 3998 streets away,   588 ms

@@ -1,0 +1,5 @@
+                         our table        dict
+drawn by lot                  8 ms      0.2 ms
+one after the other           7 ms      0.2 ms
+all end with 0000            29 ms      0.3 ms
+steps of 10,240             912 ms      0.2 ms

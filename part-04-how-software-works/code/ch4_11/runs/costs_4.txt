@@ -1,0 +1,6 @@
+                  put it in       find it  the smallest   all in order
+Vec                   3 ns        194 µs        483 µs       30.9 ms
+sorted Vec          173 µs        146 ns          2 ns        454 µs
+BTreeSet            363 ns        312 ns         31 ns       10.2 ms
+HashSet              62 ns         73 ns        2.7 ms       29.7 ms
+BinaryHeap           14 ns        232 µs        266 ns      168.5 ms

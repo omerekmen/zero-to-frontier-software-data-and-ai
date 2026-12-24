@@ -1,0 +1,8 @@
+keys in a node   depth    to insert   to find
+             2      17       2251 ns     2258 ns
+             5      10       1955 ns     1486 ns
+            11       7       1368 ns      976 ns
+            31       5        964 ns      586 ns
+           127       4        862 ns      482 ns
+           511       3        810 ns      455 ns
+          2047       2       1253 ns      396 ns

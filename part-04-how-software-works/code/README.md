@@ -456,6 +456,58 @@ and then `cargo test`.
 and most of this time belongs to `curve`. The folder `runs/` holds the four rounds of every program with times,
 `runs/ranges.txt` the ranges, and `runs/ranges_later.txt` those of four more rounds, one hour later.
 
+## 4.11 Data structures and algorithms: `ch4_11/`
+
+A hash table, a tree, a heap, several sorts and a wave through a city, first in Python and then in Rust. Begin with
+`python3.15 guess.py`, and think of a number. No program needs a package, and only the tests need pytest.
+
+**This code is for learning.** Its tests compare every structure with a simple one that is slow, but certainly right. In
+your own programs, take the structures of the standard library.
+
+| File | What it is |
+| --- | --- |
+| `game.py` | The scene from the beginning of the chapter: 63,000 things, with a list and with a set |
+| `guess.py` | The game with 20 questions. `guess.py 271828` plays it alone |
+| `look.py` | How long the word `in` takes, for a list and for a set |
+| `hooks.py` | Our hash table, and its ten hooks |
+| `search.py` | Finding a place in a sorted shelf |
+| `grow.py` | The rooms of a real list, and four rules for growing |
+| `inside.py` | Reads hooks and entries from the memory of a real dictionary. It only fits CPython 3.15 |
+| `tree.py` | A simple search tree, and how deep it becomes |
+| `sorting.py` | Merge sort, and how often Python compares two numbers |
+| `soon.py` | A heap |
+| `city.py` | A small city as a graph, and the shortest way from Ben to Ana |
+| `near.py` | The nearest one of up to 100,000 cars |
+| `traps.py` | Six lines that look harmless |
+| `surprises.py` | Six broken promises |
+| `unlucky.py`, `seeds.py` | Numbers with a pattern, and the secret in a hash |
+| `pieces.py` | Sorts a file in pieces |
+| `bloom.py` | A list of lost numbers that is very small, and sometimes wrong |
+| `full.py` | How many looks a nearly full table needs. The argument is a number for the dice |
+| `lru.py`, `count.py`, `exercises.py` | The answers of the exercises 9 and 15, and of 1, 3, 5 and 11 to 14 |
+| `changes.rs` | A program that the compiler refuses, and `changes.out` says why |
+| `test_structures.py` | 21 tests of all these structures |
+
+The crate `structures/` (seven tests) needs no other crate, and contains no `unsafe`:
+
+| File | What it is |
+| --- | --- |
+| `src/table.rs` | A small Swiss table, with groups of eight hooks |
+| `src/tree.rs` | A B-tree. A number in its type says how many keys a node may hold |
+| `src/sort.rs` | Four ways to sort: insertion, merge, quick and counting |
+| `src/graph.rs` | A city with numbers instead of pointers, and the wave |
+| `src/dice.rs` | Random numbers that are the same in every run |
+| `find` | How long it takes to find one thing among up to ten million |
+| `small` | How many things must there be, until a hash table is quicker than a look at everything? |
+| `costs` | Four wishes, and five structures |
+| `sorts` | Our sorts, and those of the standard library |
+| `wide` | B-trees with narrow and with wide nodes |
+| `streets` | The same city twice, with other numbers for its crossings |
+| `pause` | The slowest one of twenty million steps |
+
+`sh run_all.sh python3.15 /tmp/out` repeats everything in about ten minutes. The folder `runs/` holds the four rounds of
+every program with times, and `runs/ranges.txt` the ranges.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.30 GHz). The

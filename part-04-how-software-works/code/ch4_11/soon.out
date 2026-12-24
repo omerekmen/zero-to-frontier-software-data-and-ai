@@ -1,0 +1,8 @@
+ 30 comes: 30
+ 12 comes: 12 30
+ 25 comes: 12 30 25
+  8 comes: 8 12 25 30
+ 40 comes: 8 12 25 30 40
+ 17 comes: 8 12 17 30 40 25
+  9 comes: 8 12 9 30 40 25 17
+They leave as: 8 9 12 17 25 30 40

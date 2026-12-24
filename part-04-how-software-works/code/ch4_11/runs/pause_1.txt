@@ -1,0 +1,3 @@
+a vector                   average     34 ns, slowest    13.3 ms,   3 over 1 ms
+a hash table               average    289 ns, slowest   291.5 ms,  12 over 1 ms
+with room from the start   average    316 ns, slowest     1.9 ms,   4 over 1 ms

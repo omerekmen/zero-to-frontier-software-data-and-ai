@@ -1,0 +1,5 @@
+The memory has forgotten Porto, and still knows: Faro Lisbon Braga
+always the oldest one out       dict   OrderedDict
+    10,000 things              19.2 ms        0.9 ms
+    20,000 things              77.7 ms        1.8 ms
+    40,000 things             309.2 ms        3.7 ms

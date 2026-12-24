@@ -1,6 +1,6 @@
 # 4.10 What a server is
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.9 Cryptography and HTTPS](09-cryptography-and-https.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.9 Cryptography and HTTPS](09-cryptography-and-https.md) · [4.11 Data structures and algorithms →](11-data-structures-and-algorithms.md) · [Code](code/)
 
 It is Friday evening in Lisbon, and it begins to rain. Within one minute, thousands of people take out their phones and ask the same question as Ana: what does a car cost now? All these questions travel to one address. At this address stands a computer with two cores. It has one door, and everybody comes at once.
 
@@ -1203,6 +1203,6 @@ Our event loop finds one of ten thousand wakers in a moment, and it always knows
 
 ---
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.9 Cryptography and HTTPS](09-cryptography-and-https.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.9 Cryptography and HTTPS](09-cryptography-and-https.md) · [4.11 Data structures and algorithms →](11-data-structures-and-algorithms.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>
