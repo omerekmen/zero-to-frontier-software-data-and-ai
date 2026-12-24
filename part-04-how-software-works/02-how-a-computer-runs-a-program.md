@@ -790,7 +790,7 @@ Compilers live with it by being careful. If they are not sure that a change is s
 
 When the processor guesses wrongly at an `if`, it throws the results away. But the data that it has loaded in the meantime stays in the cache. Whoever measures how quickly a number arrives can find out what was loaded, and so read things that were never meant for them. In January 2018, researchers made this public under the name **Spectre**. It concerned nearly every fast processor in the world, because all of them guess.
 
-Since then, processors, operating systems, compilers and browsers contain countermeasures, and some of them cost speed. The lesson goes further than this one attack: time is also an output. A function that compares passwords letter by letter, and stops at the first wrong one, tells an attacker how many letters were right (chapter 4.9).
+Since then, processors, operating systems, compilers and browsers contain countermeasures, and some of them cost speed. The lesson goes further than this one attack: time is also an output. A function that compares passwords letter by letter, and stops at the first wrong one, tells an attacker how many letters were right (chapter [4.9](09-cryptography-and-https.md)).
 
 ### Distance is a law of nature
 

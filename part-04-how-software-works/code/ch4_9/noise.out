@@ -1,0 +1,6 @@
+the secret:                [59, 78, 47, 34]
+solved without noise:      [59, 78, 47, 34]
+solved with a little noise: [7, 96, 13, 59]
+the bit 0 travels as [67, 0, 67, 10] and 67. Rides finds 94, so it is 0
+the bit 1 travels as [14, 93, 74, 70] and 17. Rides finds 47, so it is 1
+10,000 bits, all right: True

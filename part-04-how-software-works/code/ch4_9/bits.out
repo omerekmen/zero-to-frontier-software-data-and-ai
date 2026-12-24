@@ -1,0 +1,5 @@
+  40 bits:  1.1e+12 keys,      1.1 seconds
+  56 bits:  7.2e+16 keys,       20 hours
+  80 bits:  1.2e+24 keys,  3.8e+04 years
+ 128 bits:  3.4e+38 keys,  1.1e+19 years
+ 256 bits:  1.2e+77 keys,  3.7e+57 years

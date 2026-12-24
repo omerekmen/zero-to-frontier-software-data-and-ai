@@ -1,0 +1,13 @@
+error[E0382]: use of moved value: `key`
+ --> same_key_twice.rs:8:34
+  |
+6 |     let key = Key::new([7; 32]);
+  |         --- move occurs because `key` has type `Key`, which does not implement the `Copy` trait
+7 |     let mut to_maya = Sender::new(key);
+  |                                   --- value moved here
+8 |     let mut to_ana = Sender::new(key);
+  |                                  ^^^ value used here after move
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0382`.

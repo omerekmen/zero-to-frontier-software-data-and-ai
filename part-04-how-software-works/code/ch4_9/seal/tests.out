@@ -1,0 +1,7 @@
+test tests::a_letter_opens_only_once_and_in_its_order ... ok
+test tests::letters_of_every_length_arrive ... ok
+test tests::only_equal_secrets_are_the_same ... ok
+test tests::python_closes_the_same_letter ... ok
+test tests::whoever_changes_a_bit_breaks_the_seal ... ok
+test window::tests::letters_may_overtake_each_other ... ok
+test window::tests::the_short_list_says_the_same_as_a_long_one ... ok

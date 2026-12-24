@@ -1,0 +1,9 @@
+what is wrong                 Chrome says
+nothing                       welcome
+93 days old                   net::ERR_CERT_DATE_INVALID
+begins in 5 days              net::ERR_CERT_DATE_INVALID
+another name                  net::ERR_CERT_COMMON_NAME_INVALID
+unknown office                net::ERR_CERT_AUTHORITY_INVALID
+office in the middle missing  net::ERR_CERT_AUTHORITY_INVALID
+speaks only TLS 1.1           net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH
+speaks only HTTP              net::ERR_SSL_PROTOCOL_ERROR

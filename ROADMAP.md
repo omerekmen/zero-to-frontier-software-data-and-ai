@@ -239,7 +239,7 @@ Part IV is the fourth foundation, read beside Parts I, II and III. It goes from 
 | 4.6 | [Networks](part-04-how-software-works/06-networks.md) | Packets, IP addresses and subnets, TCP and UDP, ports and sockets, the OSI and TCP/IP models | L1–L4 |
 | 4.7 | [DNS, domains and hosting](part-04-how-software-works/07-dns-domains-and-hosting.md) | Domain names, resolution and records, registrars, data centers, what hosting means | L1–L3 |
 | 4.8 | [HTTP and the web](part-04-how-software-works/08-http-and-the-web.md) | Requests and responses, methods, status codes, headers, cookies, HTTP/1.1 to HTTP/3, how a browser loads a page | L1–L4 |
-| 4.9 | Cryptography and HTTPS | Hashing, symmetric and public-key encryption, signatures, certificates, the TLS handshake | L2–L5 |
+| 4.9 | [Cryptography and HTTPS](part-04-how-software-works/09-cryptography-and-https.md) | Hashing, symmetric and public-key encryption, signatures, certificates, the TLS handshake | L2–L5 |
 | 4.10 | What a server is | Web and application servers, reverse proxies such as Nginx, serving many users at once; a TCP and HTTP server in Rust | L1–L4 |
 | 4.11 | Data structures and algorithms | Big-O, arrays, hash maps, trees, heaps, graphs, sorting and searching, in Python and Rust | L1–L5 |
 | 4.12 | Algorithmic problem solving | Recursion, divide and conquer, dynamic programming, graph algorithms, the coding interview | L2–L5 |
@@ -665,7 +665,7 @@ Parts 0 to III are drafted and in review: all ten chapters of [Part 0](part-00-o
 
 Writing continues in this order, the backend before the data parts because their capstones ingest from it:
 
-1. Part IV, How software works: the foundation every new track needs. Eight of its twelve chapters are written and in review, in [Part IV](part-04-how-software-works/README.md): 4.1, What an application is, 4.2, How a computer runs a program, 4.3, Operating systems, 4.4, Linux and the shell, 4.5, Concurrency, 4.6, Networks, 4.7, DNS, domains and hosting, and 4.8, HTTP and the web. The next one is 4.9, Cryptography and HTTPS.
+1. Part IV, How software works: the foundation every new track needs. Nine of its twelve chapters are written and in review, in [Part IV](part-04-how-software-works/README.md): 4.1, What an application is, 4.2, How a computer runs a program, 4.3, Operating systems, 4.4, Linux and the shell, 4.5, Concurrency, 4.6, Networks, 4.7, DNS, domains and hosting, 4.8, HTTP and the web, and 4.9, Cryptography and HTTPS. The next one is 4.10, What a server is.
 2. Parts V, VI and VII: software design, the Rides backend, then its web apps.
 3. Part X: data engineering on top of the running backend.
 4. Parts XIII to XVI: deep learning and LLMs.

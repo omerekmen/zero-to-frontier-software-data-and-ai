@@ -1,0 +1,9 @@
+> ClientHello             149 bytes   open
+< ServerHello              90 bytes   open
+< EncryptedExtensions      28 bytes   closed
+< Certificate             865 bytes   closed
+< CertificateVerify        80 bytes   closed
+< Finished                 36 bytes   closed
+> Finished                 36 bytes   closed
+> GET /price HTTP/1.1      44 bytes   closed
+< HTTP/1.1 200 OK          42 bytes   closed

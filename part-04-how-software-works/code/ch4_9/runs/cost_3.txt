@@ -1,0 +1,8 @@
+                          bytes there   bytes back   server    visitor
+X25519                            597        1,732    215 µs     453 µs
+X25519MLKEM768                  1,542        2,818    279 µs     551 µs
+the same, known visitor         1,813        1,584    207 µs     235 µs
+
+and then, for every second of work of one processor core:
+    TLS_AES_128_GCM_SHA256          6.6 GB
+    TLS_CHACHA20_POLY1305_SHA256    1.7 GB

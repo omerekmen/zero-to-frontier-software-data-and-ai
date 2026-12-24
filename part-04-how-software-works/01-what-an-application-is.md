@@ -326,7 +326,7 @@ python -m sqlite3 rides.db "SELECT * FROM rides"
 
 The experiment teaches two rules that no web application can ignore.
 
-**Everybody on the way can read along.** `between.py` needed no password and no trick. The Wi-Fi of a café stands at exactly the same place, and it could even change the price. Encryption closes this gap (chapter 4.9).
+**Everybody on the way can read along.** `between.py` needed no password and no trick. The Wi-Fi of a café stands at exactly the same place, and it could even change the price. Encryption closes this gap (chapter [4.9](09-cryptography-and-https.md)).
 
 **Nobody has to use the page.** A request is only text, so anybody can write one. The program `curl` sends requests from the command line. Here are four of them, with the answers and their status:
 
@@ -377,7 +377,7 @@ Count the pieces of the bars. To open the page, three messages travel to the ser
 - **Shorter trips help.** Large applications put copies of their pages, and sometimes of their servers, near their users (chapters [4.7](07-dns-domains-and-hosting.md) and 8.3).
 - **Fewer trips help as well.** The second trip of a tap only fetches the list again, although the first answer already contains the new ride. Exercise 5 saves this trip, and the time for a tap falls by half.
 
-For a real phone, more is added: the mobile network, the search for the address of the server (chapter [4.7](07-dns-domains-and-hosting.md)), and the start of an encrypted connection (chapter 4.9). Chapter [4.6](06-networks.md) explains what happens on the wire.
+For a real phone, more is added: the mobile network, the search for the address of the server (chapter [4.7](07-dns-domains-and-hosting.md)), and the start of an encrypted connection (chapter [4.9](09-cryptography-and-https.md)). Chapter [4.6](06-networks.md) explains what happens on the wire.
 
 ## [L2] What is left when a program stops
 

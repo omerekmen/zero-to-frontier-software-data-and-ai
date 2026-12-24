@@ -1,6 +1,6 @@
 # 4.8 HTTP and the web
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.7 DNS, domains and hosting](07-dns-domains-and-hosting.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.7 DNS, domains and hosting](07-dns-domains-and-hosting.md) · [4.9 Cryptography and HTTPS →](09-cryptography-and-https.md) · [Code](code/)
 
 Maya has typed `rides.example`. Her browser has found the address (chapter [4.7](07-dns-domains-and-hosting.md)), and the connection is open. What does it say now? It says a few lines of plain text, and you could type them yourself. The language is called **HTTP**. At the end of 1990, Tim Berners-Lee had [the first server and the first browser](https://home.cern/science/computing/the-birth-of-the-web/short-history-web/) running at CERN near Geneva, and a question already began with the word `GET`, just as today.
 
@@ -560,7 +560,7 @@ In HTTP/1.1, the answers come in the order of the questions. If the first answer
 
 So a browser does not send a second question before the first answer has arrived. Instead, it opens more connections, but at most six to the same site. This has three disadvantages:
 
-- Every connection needs its own handshake, and with encryption one more trip (chapter 4.9).
+- Every connection needs its own handshake, and with encryption one more trip (chapter [4.9](09-cryptography-and-https.md)).
 - Every connection begins carefully, at the bottom of the stairs from chapter [4.6](06-networks.md), and learns nothing from the others.
 - Behind the six lines, the rest still has to wait.
 
@@ -652,7 +652,7 @@ With the six connections of HTTP/1.1, a lost packet stops only one of the six. W
 TCP is built into every operating system, so a change takes many years. The newest version, HTTP/3 from 2022, goes another way. It runs over **QUIC**. This is a new transport on top of UDP (chapter [4.6](06-networks.md)), and it lives inside of the browser and the web server. QUIC does what TCP does: it counts packets, sends lost ones again, and is careful with the line. But four things are different:
 
 - **It knows the streams.** If a packet of the second picture gets lost, only the second picture has to wait.
-- **It begins more quickly.** TCP needs one trip for its handshake, and the encryption needs another one (chapter 4.9). QUIC does both in a single trip.
+- **It begins more quickly.** TCP needs one trip for its handshake, and the encryption needs another one (chapter [4.9](09-cryptography-and-https.md)). QUIC does both in a single trip.
 - **A connection has a number of its own.** It does not hang on your address. So it can survive when you leave the house, and your phone changes from Wi-Fi to the mobile network.
 - **Everything is encrypted.** There is no open version of it.
 
@@ -666,7 +666,7 @@ The program `versions.py` compares all three. Chrome visits a page with 48 pictu
 
 *Measured with versions.py, Chrome 153, nginx 1.30.9 and Caddy 2.11.9 · 60 ms there and back, 20 Mbit/s*
 
-**On the good line**, every new version is quicker than the one before. The old one needs almost a second, HTTP/2 about 0.6 seconds, and HTTP/3 0.58 seconds with nginx and only 0.44 with Caddy. Caddy is so quick for two reasons. A browser that has been there before may put its question into the very first packet (chapter 4.9). And Caddy sends [32 packets](https://github.com/quic-go/quic-go/blob/v0.63.0/internal/congestion/cubic_sender.go) before it waits for the first answer, while nginx sends ten, as TCP does.
+**On the good line**, every new version is quicker than the one before. The old one needs almost a second, HTTP/2 about 0.6 seconds, and HTTP/3 0.58 seconds with nginx and only 0.44 with Caddy. Caddy is so quick for two reasons. A browser that has been there before may put its question into the very first packet (chapter [4.9](09-cryptography-and-https.md)). And Caddy sends [32 packets](https://github.com/quic-go/quic-go/blob/v0.63.0/internal/congestion/cubic_sender.go) before it waits for the first answer, while nginx sends ten, as TCP does.
 
 **On the bad line**, look at the orange dots. These visits take more than two seconds. With the old version, there are hardly any, because its six connections share the risk. With HTTP/2, there are 26 of 160, because every loss stops everything.
 
@@ -844,7 +844,7 @@ The third line decides about your money. If the ticket travels with a foreign `P
 
 ### A second lock
 
-Every modern browser also says where a question begins, with `Sec-Fetch-Site`. No program on a page can change this header. Except on your own computer, it travels only over encrypted connections, which is one more reason for chapter 4.9. A few lines in front of the server are enough to use it:
+Every modern browser also says where a question begins, with `Sec-Fetch-Site`. No program on a page can change this header. Except on your own computer, it travels only over encrypted connections, which is one more reason for chapter [4.9](09-cryptography-and-https.md). A few lines in front of the server are enough to use it:
 
 ```python
 def only_from_home(handler: Handler) -> Handler:
@@ -1027,7 +1027,7 @@ The standard sets no limit, but every server has one. With its usual settings, n
 
 ### Others stand in between
 
-Between the browser and your program, there are often a CDN, a load balancer and a web server. Each of them may answer instead of you, keep a copy, write the address into a log, or repeat a question. So write your headers for all of them, and not only for the browser. And remember that everything in this chapter travels as open text, as long as nobody encrypts it. This is the topic of chapter 4.9.
+Between the browser and your program, there are often a CDN, a load balancer and a web server. Each of them may answer instead of you, keep a copy, write the address into a log, or repeat a question. So write your headers for all of them, and not only for the browser. And remember that everything in this chapter travels as open text, as long as nobody encrypts it. This is the topic of chapter [4.9](09-cryptography-and-https.md).
 
 ## [L4] At scale and in production
 
@@ -1208,6 +1208,6 @@ Maya sees the page now. But everything in this chapter travels as open text, and
 
 ---
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.7 DNS, domains and hosting](07-dns-domains-and-hosting.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.7 DNS, domains and hosting](07-dns-domains-and-hosting.md) · [4.9 Cryptography and HTTPS →](09-cryptography-and-https.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

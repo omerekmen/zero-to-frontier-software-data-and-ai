@@ -1,0 +1,19 @@
+HTTP
+    Ana sees:       7.05
+    the café reads: GET /price?from=Airport&to=Museum HTTP/1.1
+                    Cookie: ticket=old9zykzs97rUZLwkmgwqeVe
+HTTP, and the café changes the answer
+    Ana sees:       1.05
+HTTPS
+    Ana sees:       7.05
+    the café reads: rides.example
+                    1,730 bytes there, 2,883 back
+HTTPS, and the café changes a byte
+    Ana sees:       record layer failure
+HTTPS, and the café shows a passport of its own
+    Ana sees:       certificate verify failed: unable to get local issuer certificate
+    the café reads: nothing
+The same, but Ana does not look at passports
+    Ana sees:       7.05
+    the café reads: GET /price?from=Airport&to=Museum HTTP/1.1
+                    Cookie: ticket=old9zykzs97rUZLwkmgwqeVe

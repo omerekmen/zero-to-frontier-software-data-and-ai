@@ -1,0 +1,10 @@
+                 100 bytes   16,384 bytes   one second is enough for
+Python by hand    309.6 µs      28,133 µs                 0.6 MB
+Rust by hand        1.5 µs          39 µs               421.1 MB
+OpenSSL             1.2 µs          10 µs             1,562.0 MB
+a handshake: 146 ms by hand, 1.0 ms with OpenSSL
+100 bytes: closed in 0.97 µs, opened in 0.89 µs
+16384 bytes: closed in 35.42 µs, opened in 64.88 µs
+a guess with 0 right bytes: compared in 5.0 ns
+a guess with 16 right bytes: compared in 5.0 ns
+a guess with 32 right bytes: compared in 5.0 ns

@@ -684,7 +684,7 @@ def test_a_server_may_only_speak_about_its_own_zone() -> None:
 
 ### Signed answers
 
-These checks make a lie unlikely, but not impossible. **DNSSEC** goes further. The owner of a zone signs every record with a secret key, and the zone above confirms this key. So a chain of signatures leads from the root down to the record, and a resolver can check each link. How a signature works is a topic of chapter 4.9.
+These checks make a lie unlikely, but not impossible. **DNSSEC** goes further. The owner of a zone signs every record with a secret key, and the zone above confirms this key. So a chain of signatures leads from the root down to the record, and a resolver can check each link. How a signature works is a topic of chapter [4.9](09-cryptography-and-https.md).
 
 The price is that more can go wrong. A missing signature is as bad as a wrong one. On May 5, 2026, the registry of `de` changed one of its keys, as it does regularly. A mistake in its own program had created three different keys instead of one, and [only about a third of the signatures](https://blog.denic.de/en/final-report-dns-outage-of-5-may-2026/) were right. For about three hours, all resolvers that check signatures had to throw many answers away, and German names seemed to be gone. Even names that had never been signed were hit. For them, the registry must prove that there is no signature, and this proof is signed as well.
 
@@ -732,7 +732,7 @@ The last line is a typical proof. A service asks: are you really the owner of th
 Everybody can write `maya@rides.example` as the sender of a mail, just as on an envelope. Three text records help the receiver to notice it:
 
 - **SPF** says which computers may send mail in our name. Here, these are the computers of our mail company, and `-all` means: refuse everybody else.
-- **DKIM** holds a public key. Our mail company signs every mail, and the receiver checks the signature with this key (chapter 4.9).
+- **DKIM** holds a public key. Our mail company signs every mail, and the receiver checks the signature with this key (chapter [4.9](09-cryptography-and-https.md)).
 - **DMARC** says what the receiver should do if both checks fail, here `reject`, and where to send a report.
 
 Without these records, your mail often lands in the spam folder. A name that never sends mail needs them as well: `"v=spf1 -all"`, together with a DMARC record that says reject, tells everybody to refuse such mail.
@@ -1020,7 +1020,7 @@ ridеs.example     xn--rids-x4d.example      CYRILLIC SMALL LETTER IE
 Do the last two look the same? Are they? False
 ```
 
-The last two names look the same on the screen. But the last one contains a letter of the Cyrillic alphabet, and it can belong to anybody. Good browsers show the translated form when a name mixes alphabets like this. And even the right name does not prove that the right computer answers. This is the task of certificates (chapter 4.9).
+The last two names look the same on the screen. But the last one contains a letter of the Cyrillic alphabet, and it can belong to anybody. Good browsers show the translated form when a name mixes alphabets like this. And even the right name does not prove that the right computer answers. This is the task of certificates (chapter [4.9](09-cryptography-and-https.md)).
 
 ### A name is only rented
 
@@ -1030,7 +1030,7 @@ Today, most shops leave a forgetful owner some weeks to pay. After that, anybody
 
 ### Names are not secret
 
-Everybody may ask for every name, and there are long lists of names that somebody has once seen. Every name with a certificate even stands in a public list (chapter 4.9). So a test server called `secret-new-product.rides.example` is not a secret. Never write a password or a key into a `TXT` record.
+Everybody may ask for every name, and there are long lists of names that somebody has once seen. Every name with a certificate even stands in a public list (chapter [4.9](09-cryptography-and-https.md)). So a test server called `secret-new-product.rides.example` is not a secret. Never write a password or a key into a `TXT` record.
 
 ## [L3] At scale and in production
 

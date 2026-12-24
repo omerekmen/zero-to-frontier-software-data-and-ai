@@ -441,7 +441,7 @@ def checksum(data: bytes | bytearray) -> bytes:
     return (0xFFFF - total).to_bytes(2)
 ```
 
-The rule is from 1981, and it had to be quick, not clever. It finds every single wrong bit, but not two mistakes that cancel each other out, and not two pairs that have changed places. Whoever must be sure that a file has arrived unchanged compares a real fingerprint at the end (chapter 4.9).
+The rule is from 1981, and it had to be quick, not clever. It finds every single wrong bit, but not two mistakes that cancel each other out, and not two pairs that have changed places. Whoever must be sure that a file has arrived unchanged compares a real fingerprint at the end (chapter [4.9](09-cryptography-and-https.md)).
 
 ## [L3] How it works inside: a router by hand
 
@@ -628,7 +628,7 @@ How does TCP turn careless packets into a reliable line? The program `visit.py` 
 - **The question.** “Bytes 1 to 5” is the text, with the new line at its end. The answer “ACK 6” means: I have everything before byte 6, and byte 6 is the next one that I expect.
 - **The end.** FIN means: I have nothing more to say. Each side says it for itself, because one of them can still be talking when the other one has finished.
 
-The question has needed two trips, one to connect and one to ask. So a small question over a new connection takes twice as long as over an open one. With encryption, another trip is added (chapter 4.9).
+The question has needed two trips, one to connect and one to ask. So a small question over a new connection takes twice as long as over an open one. With encryption, another trip is added (chapter [4.9](09-cryptography-and-https.md)).
 
 ### One packet gets lost
 
@@ -693,7 +693,7 @@ When something does not work, do not guess. Begin at the lowest layer and go up.
 | Does a machine far away answer? | `ping 1.1.1.1` | The provider, or a route |
 | Does the name have an address? | `dig example.com` | The names (chapter [4.7](07-dns-domains-and-hosting.md)) |
 | Is the door open? | `nc -v -z -w 3 example.com 443` | “Refused”: the program. Silence: a firewall |
-| Does the program answer? | `curl -v https://example.com` | The program, or its certificate (chapter 4.9) |
+| Does the program answer? | `curl -v https://example.com` | The program, or its certificate (chapter [4.9](09-cryptography-and-https.md)) |
 
 Some networks drop every `ping`. So a missing answer in the second or third line proves nothing if a later line works.
 
@@ -922,7 +922,7 @@ The tree must wait for the memory at every step, up to 24 times. The table waits
 | The bytes come in the right order, without gaps and without doubles | They come in the same pieces |
 | A quick sender does not drown a slow receiver | The program at the other end has read anything |
 | An error if it has to give up | An error soon, or any error at all while you only wait |
-| Accidental damage is nearly always found | Nobody has read or changed the bytes on purpose (chapter 4.9) |
+| Accidental damage is nearly always found | Nobody has read or changed the bytes on purpose (chapter [4.9](09-cryptography-and-https.md)) |
 | It shares the line with others | A certain speed |
 
 ### Sent is not received
@@ -1065,7 +1065,7 @@ We claim a quarter of it, which is even more precise:
 
 The longest prefix wins, and so the thief wins, although the phone has used the right address. On February 24, 2008, [this happened to YouTube](https://www.ripe.net/about-us/news/youtube-hijacking-a-ripe-ncc-ris-case-study/). A provider in Pakistan claimed a small part of its network, and for more than two hours, routers all over the world sent the visitors there. YouTube defended itself as in our last step, with two entries that were even more precise.
 
-Today, the owner of a network can sign who may announce it. This is called **RPKI**. At the end of January 2026, such a signature existed for [59 percent of all entries](https://mailman.ripe.net/archives/list/routing-wg@ripe.net/2026/1), and more and more networks check it. Exercise 12 builds such a check. But the lesson is larger than BGP: **an address is not an identity.** Whether you really talk to the right server, only a certificate can prove (chapter 4.9).
+Today, the owner of a network can sign who may announce it. This is called **RPKI**. At the end of January 2026, such a signature existed for [59 percent of all entries](https://mailman.ripe.net/archives/list/routing-wg@ripe.net/2026/1), and more and more networks check it. Exercise 12 builds such a check. But the lesson is larger than BGP: **an address is not an identity.** Whether you really talk to the right server, only a certificate can prove (chapter [4.9](09-cryptography-and-https.md)).
 
 ### One address in many places
 

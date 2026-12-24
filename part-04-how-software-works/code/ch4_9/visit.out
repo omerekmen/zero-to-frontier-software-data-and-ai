@@ -1,0 +1,12 @@
+17 questions over http/1.1, https:
+    protocol          TLS 1.3
+    keyExchangeGroup  X25519
+    cipher            CHACHA20_POLY1305
+    subjectName       rides.example
+    issuer            Rides Office
+17 questions over h2, https:
+    protocol          TLS 1.3
+    keyExchangeGroup  X25519
+    cipher            CHACHA20_POLY1305
+    subjectName       rides.example
+    issuer            Rides Office

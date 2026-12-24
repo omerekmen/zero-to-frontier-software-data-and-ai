@@ -349,13 +349,64 @@ sudo CHROME=/usr/bin/chromium python3.15 versions.py /tmp/servers/nginx /tmp/ser
 everything in 35 minutes, and most of this time belongs to `versions.py`. The folder `runs/` holds the four rounds of
 every program with times, and `runs/ranges.txt` the ranges.
 
+## 4.9 Cryptography and HTTPS: `ch4_9/`
+
+Every tool of HTTPS by hand, from the fingerprint of a text up to TLS 1.3, and a real Chrome that accepts the result.
+Begin with `python3.15 cafe.py`. It shows what the router of a café can read and change, with a lock and without one.
+
+**This code is for learning, and never for real data.** It gives the right answers, and its tests compare it with the
+standards, with OpenSSL and with Chrome. But it needs a different time for different secrets, its secrets stay in the
+memory, and nobody else has examined it.
+
+| File | What it is |
+| --- | --- |
+| `sha256.py` | Fingerprints, HMAC and HKDF |
+| `chacha.py` | ChaCha20 and Poly1305: letters that nobody can read or change |
+| `curve.py` | Points on curves: a small one for the pencil, P-256 and X25519 |
+| `sign.py` | Signatures with ECDSA |
+| `certificate.py` | Certificates: write them, read them, and check a chain |
+| `tls.py` | TLS 1.3 for both sides of a connection |
+| `offices.py` | The passports for all other programs. `python3.15 offices.py FOLDER` writes them into a folder |
+| `cafe.py` | Ana, a café in the middle, and Rides |
+| `bits.py`, `agree.py` | How long it takes to try all keys, and a secret in front of all ears |
+| `careless.py`, `twice.png` | The same number twice, and a letter without a seal |
+| `check.py` | Seven passports, and only one of them is good |
+| `handshake.py` | Who says what in a handshake |
+| `equal.py`, `cost.py`, `speed.py` | What the time of a comparison gives away, what the lock costs, and our code next to OpenSSL |
+| `noise.py` | The idea of ML-KEM with very small numbers |
+| `vault.py`, `vault.py.lock` | Ten thousand receipts, and a safe for their keys: `uv run --locked vault.py` |
+| `watch.py` | How long are certificates still good? `python3.15 watch.py example.org` asks a real server |
+| `settings/`, `servers.py` | The files for Caddy and nginx, and a program that tests them with both servers (administrator) |
+| `exercises.py` | The answers of the exercises 2, 6, 8, 9, 12 and 13 |
+| `seal/` | A Rust crate: closed letters that nobody can misuse (seven tests), and the answer of exercise 11 in `window.rs` |
+| `print_key.rs`, `same_key_twice.rs`, `unchecked.rs` | Three programs that the compiler refuses, and the `.out` files say why |
+| `test_lock.py` | 31 tests: the examples of the standards, OpenSSL on the other side, and many changed bytes |
+
+The next programs also use the server, the browser and the wire of chapter 4.8. Tell Python where to find them, for
+example with `PYTHONPATH=../ch4_8 python3.15 visit.py`:
+
+| With chapter 4.8 | What it shows |
+| --- | --- |
+| `visit.py` (Chrome) | A real Chrome visits the page of Rides through our own TLS. `visit.py FOLDER` keeps the server open at `https://localhost:8443` |
+| `hello.py` (Chrome) | What Chrome offers in its first message |
+| `wrong.py` (Chrome, `certutil`) | Seven servers with something wrong, and what Chrome says |
+| `trips.py` (wire, administrator) | How many trips every version of TLS needs |
+| `tools.sh` | What `openssl` and `curl` say about our server |
+
+Only `vault.py` needs a package, [cryptography](https://pypi.org/project/cryptography/). Its lock file contains the
+fingerprint of every file, and no version may be younger than 14 days.
+
+`sudo CHROME=/usr/bin/chromium sh run_all.sh python3.15 /tmp/out /tmp/servers/nginx /tmp/servers/caddy` repeats
+everything in about four minutes. The two folders with nginx and Caddy are those of chapter 4.8. The folder `runs/`
+holds the four rounds of every program with times, and `runs/ranges.txt` the ranges.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.30 GHz). The
 practice machine of 4.4 has Ubuntu 26.04.1 with bash 5.3, OpenSSH 10.2, apt 3.2 and Python 3.14. The outputs of 4.6 come
 from Linux 6.18 with ping (iputils 20240117), traceroute 2.1.5, tcpdump 4.99.4, netcat-openbsd 1.226 and `ss` of
-iproute2 6.1, those of 4.7 also from dig 9.18.39 and strace 6.8, and those of 4.8 from Chrome 153, nginx 1.30.9, Caddy
-2.11.9, curl 8.5.0 and OpenSSL 3.0.13. No program needs a package; only the tests need pytest, and two measurements need
-NumPy. The Python files pass `ruff format`, `ruff check` and `mypy --strict`, the Rust files pass `cargo fmt` and `cargo
-clippy`, and the scripts of 4.4 pass ShellCheck 0.11. Only `backup_bad.sh`, `compress_bad.sh` and `confirm_bad.py` do
-not, and this is their purpose.
+iproute2 6.1, those of 4.7 also from dig 9.18.39 and strace 6.8, and those of 4.8 and 4.9 from Chrome 153, nginx 1.30.9,
+Caddy 2.11.9, curl 8.5.0, OpenSSL 3.0.13 on the command line and OpenSSL 3.5.10 in Python. Only `vault.py` of 4.9 needs
+a package, `cryptography` 51.0.1. The tests need pytest, and two measurements need NumPy. The Python files pass `ruff
+format`, `ruff check` and `mypy --strict`, the Rust files pass `cargo fmt` and `cargo clippy`, and the scripts of 4.4
+pass ShellCheck 0.11. Only `backup_bad.sh`, `compress_bad.sh` and `confirm_bad.py` do not, and this is their purpose.

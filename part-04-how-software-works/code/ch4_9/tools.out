@@ -1,0 +1,45 @@
+$ openssl x509 -in chain.pem -noout -subject -issuer -dates -ext subjectAltName
+subject=CN = rides.example
+issuer=CN = Rides Office
+notBefore=Dec 23 11:27:19 2026 GMT
+notAfter=Mar 23 11:27:19 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:rides.example, DNS:localhost
+
+$ openssl verify -x509_strict -CAfile root.pem -untrusted chain.pem chain.pem
+chain.pem: OK
+
+$ openssl s_client -connect localhost:8443 -CAfile root.pem -brief < /dev/null
+Can't use SSL_get_servername
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_CHACHA20_POLY1305_SHA256
+Peer certificate: CN = rides.example
+Hash used: SHA256
+Signature type: ECDSA
+Verification: OK
+Server Temp Key: X25519, 253 bits
+DONE
+
+$ curl -sS https://localhost:8443/
+curl: (60) SSL certificate problem: unable to get local issuer certificate
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the web page mentioned above.
+
+$ curl -sS --cacert root.pem -w "%{http_code} over HTTP/%{http_version}\n" -o page.html https://localhost:8443/
+200 over HTTP/2
+
+$ curl -sS --cacert root.pem --connect-to museum.test:443:localhost:8443 https://museum.test/
+curl: (60) SSL: no alternative certificate subject name matches target host name 'museum.test'
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the web page mentioned above.
+
+$ curl -sS --cacert root.pem --tls-max 1.2 https://localhost:8443/
+curl: (35) OpenSSL/3.0.13: error:0A000410:SSL routines::sslv3 alert handshake failure
+

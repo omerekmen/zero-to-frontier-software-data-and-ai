@@ -1,0 +1,6 @@
+60 ms there and back                    trips   first byte   packets
+HTTP                                      2.0       122 ms        10
+HTTPS with TLS 1.2                        4.1       248 ms        14
+HTTPS with TLS 1.2, a known visitor       3.1       185 ms        14
+HTTPS with TLS 1.3                        3.1       187 ms        20
+HTTPS with TLS 1.3, a known visitor       3.1       186 ms        17

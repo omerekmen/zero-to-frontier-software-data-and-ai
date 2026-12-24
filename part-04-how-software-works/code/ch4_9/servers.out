@@ -1,0 +1,16 @@
+nginx
+    http:          301 to https://rides.example/price?from=Airport
+    https:         200, 7.05 (you came with https)
+    for next time: max-age=31536000
+    the lock:      TLSv1.3 X25519MLKEM768 TLS_AES_256_GCM_SHA384
+    language:      h2
+    older visitor: TLSv1.2
+    even older:    TLSV1_ALERT_PROTOCOL_VERSION
+Caddy
+    http:          308 to https://rides.example/price?from=Airport
+    https:         200, 7.05 (you came with https)
+    for next time: max-age=31536000
+    the lock:      TLSv1.3 X25519MLKEM768 TLS_AES_128_GCM_SHA256
+    language:      h2
+    older visitor: TLSv1.2
+    even older:    TLSV1_ALERT_PROTOCOL_VERSION

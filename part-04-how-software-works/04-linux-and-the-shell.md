@@ -915,7 +915,7 @@ You install a program from a server that you have never seen, often over a conne
 2. With this key, `apt` checks the signature of a short file called `InRelease`. The file holds a checksum of the long list of packages.
 3. The long list holds a checksum of every package.
 
-If a single letter changes anywhere, a checksum no longer fits. (Chapter 4.9 explains checksums and signatures.) Believe it only after you have attacked it. At first, everything is as it should be:
+If a single letter changes anywhere, a checksum no longer fits. (Chapter [4.9](09-cryptography-and-https.md) explains checksums and signatures.) Believe it only after you have attacked it. At first, everything is as it should be:
 
 ```text
 $ sudo apt install --yes evening
@@ -988,7 +988,7 @@ docker compose exec laptop bash
 
 ### Two questions at the door
 
-Is this really my server? And is this really Ada? Both questions are answered with a pair of keys. What the private half has signed, everybody can check with the public half (chapter 4.9). So each side can prove that it holds the private key, and never has to send it:
+Is this really my server? And is this really Ada? Both questions are answered with a pair of keys. What the private half has signed, everybody can check with the public half (chapter [4.9](09-cryptography-and-https.md)). So each side can prove that it holds the private key, and never has to send it:
 
 ![Both sides prove who they are, and no private key ever travels. The three steps at the beginning of every SSH connection · two key pairs, each with one half on either side](images/04-5-both-sides-prove-who-they-are.png)
 

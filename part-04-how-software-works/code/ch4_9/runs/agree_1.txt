@@ -1,0 +1,12 @@
+Ana sends   5^12 mod 47 = 18
+Rides sends 5^29 mod 47 = 26
+Ana calculates   26^12 mod 47 = 16
+Rides calculates 18^29 mod 47 = 16
+The café tries, and finds Ana's number after 12 steps
+
+bits   Ana needs   the café needs
+  16      0.5 µs         0.003 s
+  20      0.5 µs         0.040 s
+  24      0.8 µs         0.726 s
+  26      0.8 µs         2.980 s
+ 256     96.3 µs   about 10^62 years

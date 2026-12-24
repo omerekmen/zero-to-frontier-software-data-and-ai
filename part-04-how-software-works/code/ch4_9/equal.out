@@ -1,0 +1,6 @@
+right bytes at the beginning   careless   compare_digest
+                           0      267 ns            62 ns
+                           8      422 ns            64 ns
+                          16      580 ns            65 ns
+                          24      722 ns            64 ns
+                          32      821 ns            64 ns
