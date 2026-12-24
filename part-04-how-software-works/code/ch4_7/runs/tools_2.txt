@@ -1,0 +1,61 @@
+$ nslookup rides.example
+Server:		127.0.0.53
+Address:	127.0.0.53#53
+
+Non-authoritative answer:
+Name:	rides.example
+Address: 198.51.100.10
+
+$ nslookup nobody.rides.example
+Server:		127.0.0.53
+Address:	127.0.0.53#53
+
+** server can't find nobody.rides.example: NXDOMAIN
+
+$ ping -c 2 api.rides.example
+PING api.rides.example (198.51.100.10) 56(84) bytes of data.
+64 bytes from 198.51.100.10: icmp_seq=1 ttl=64 time=0.026 ms
+64 bytes from 198.51.100.10: icmp_seq=2 ttl=64 time=0.093 ms
+
+--- api.rides.example ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1002ms
+rtt min/avg/max/mdev = 0.026/0.059/0.093/0.033 ms
+$ dig rides.example
+
+; <<>> DiG 9.18.39-0ubuntu0.24.04.9-Ubuntu <<>> rides.example
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 30521
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; QUESTION SECTION:
+;rides.example.			IN	A
+
+;; ANSWER SECTION:
+rides.example.		3600	IN	A	198.51.100.10
+
+;; Query time: 64 msec
+;; SERVER: 127.0.0.53#53(127.0.0.53) (UDP)
+;; MSG SIZE  rcvd: 58
+
+$ dig +short blog.rides.example
+rides.houses.test.
+127.0.0.7
+$ dig +trace +nodnssec rides.example
+
+; <<>> DiG 9.18.39-0ubuntu0.24.04.9-Ubuntu <<>> +trace +nodnssec rides.example
+;; global options: +cmd
+.			172800	IN	NS	ns.root.
+;; Received 48 bytes from 127.0.0.53#53(127.0.0.53) in 12 ms
+
+example.		172800	IN	NS	a.nic.example.
+;; Received 78 bytes from 127.0.0.2#53(ns.root) in 8 ms
+
+rides.example.		86400	IN	NS	ns1.rides.example.
+;; Received 76 bytes from 127.0.0.3#53(a.nic.example) in 24 ms
+
+rides.example.		3600	IN	A	198.51.100.10
+;; Received 58 bytes from 127.0.0.5#53(ns1.rides.example) in 32 ms
+

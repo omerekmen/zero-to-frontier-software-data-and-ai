@@ -1,0 +1,4 @@
+blog.rides.example  127.0.0.7  200 News from Rides: we now drive to the airport.
+museum.test         127.0.0.7  200 The museum is open from 10 to 18 o'clock.
+houses.test         127.0.0.7  200 We have a house for every page.
+(only the address)  127.0.0.7  404 Nobody with the name 127.0.0.7 lives here.

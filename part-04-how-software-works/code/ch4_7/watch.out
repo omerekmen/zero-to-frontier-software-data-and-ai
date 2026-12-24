@@ -1,0 +1,12 @@
+  127.0.0.5   version 2026122401
+  127.0.0.15  version 2026122401
+  all is well
+  127.0.0.5   version 2026122401
+  127.0.0.25  version 2026122301
+  SOMETHING IS WRONG
+  127.0.0.5   version 2026122401
+  127.0.0.35  REFUSED: it does not know this zone
+  SOMETHING IS WRONG
+  127.0.0.5   version 2026122401
+  127.0.0.45  no answer
+  SOMETHING IS WRONG

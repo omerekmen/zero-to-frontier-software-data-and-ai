@@ -1,0 +1,13 @@
+; The names of Rides. We look after this page ourselves.
+$ORIGIN rides.example.
+$TTL 3600
+@        IN SOA    ns1 hostmaster 2026122401 7200 3600 1209600 300
+@        IN NS     ns1
+ns1      IN A      127.0.0.5
+
+@        IN A      198.51.100.10
+www      IN CNAME  @
+api  300 IN A      198.51.100.10
+api  300 IN A      198.51.100.11
+blog     IN CNAME  rides.houses.test.
+@        IN MX     10 mail.houses.test.

@@ -1,0 +1,25 @@
+--- resolver.py
++++ resolver.py
+@@ -28,9 +28,11 @@
+     def keep(self, key: Key, records: list[Record], ttl: int, code: int = 0) -> None:
+         self.notes[key] = (self.clock() + ttl, code, records)
+ 
+-    def get(self, key: Key) -> Found | None:
++    def get(self, key: Key, late: float = 0) -> Found | None:
+         until, code, records = self.notes.get(key, (0.0, 0, []))
+         left = until - self.clock()
++        if late and records and -late < left <= 0:
++            left = 30  # better an old answer than none, but only for a short time
+         if left <= 0:
+             return None
+         return code, [replace(record, ttl=int(left)) for record in records]
+@@ -81,6 +83,9 @@
+             for server in signs:
+                 self.learn([r for r in reply.additional if r.name == server.value])
+             zone, servers = below, signs
++        for wanted in (kind, Kind.CNAME):
++            if note := self.memory.get((name, wanted), late=86400):
++                return note
+         return Code.SERVFAIL, []
+ 
+     def nearest(self, name: str) -> tuple[str, list[Record]]:

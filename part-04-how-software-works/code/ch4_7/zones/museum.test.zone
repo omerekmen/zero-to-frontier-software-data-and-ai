@@ -1,0 +1,5 @@
+$ORIGIN museum.test.
+$TTL 3600
+@        IN SOA  ns1.houses.test. hostmaster.houses.test. 2026122401 7200 3600 1209600 300
+@        IN NS   ns1.houses.test.
+@        IN A    127.0.0.7

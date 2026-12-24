@@ -1,0 +1,28 @@
+rides.example. A
+    127.0.0.2, for .              ask the servers of example.
+    127.0.0.3, for example.       ask the servers of rides.example.
+    127.0.0.5, for rides.example. A 198.51.100.10
+    198.51.100.10 (questions: 3, 62.7 ms)
+rides.example. A
+    198.51.100.10 (questions: 0, 0.0 ms)
+api.rides.example. A
+    127.0.0.5, for rides.example. A 198.51.100.10, A 198.51.100.11
+    198.51.100.10, 198.51.100.11 (questions: 1, 31.0 ms)
+blog.rides.example. A
+    127.0.0.5, for rides.example. CNAME rides.houses.test.
+    127.0.0.2, for .              ask the servers of test.
+    127.0.0.4, for test.          ask the servers of houses.test.
+    127.0.0.6, for houses.test.   A 127.0.0.7
+    127.0.0.7 (questions: 4, 103.6 ms)
+museum.test. A
+    127.0.0.4, for test.          ask the servers of museum.test.
+    127.0.0.6, for museum.test.   A 127.0.0.7
+    127.0.0.7 (questions: 2, 61.9 ms)
+nobody.rides.example. A
+    127.0.0.5, for rides.example. this name does not exist
+    NXDOMAIN (questions: 1, 31.1 ms)
+nobody.rides.example. A
+    NXDOMAIN (questions: 0, 0.0 ms)
+rides.example. AAAA
+    127.0.0.5, for rides.example. the name exists, but not with such a record
+    NOERROR (questions: 1, 31.0 ms)

@@ -1,0 +1,4 @@
+after    0 minutes: 198.51.100.10, for 3600 s
+after   30 minutes: 198.51.100.10, for 1800 s
+after   90 minutes: 198.51.100.10, for 30 s
+after 4320 minutes: nothing

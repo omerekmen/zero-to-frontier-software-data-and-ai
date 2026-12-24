@@ -1,0 +1,11 @@
+$ORIGIN rides.example.
+$TTL 3600
+@      IN SOA    ns1 hostmaster 2026122403 7200 3600 1209600 300
+@      IN NS     ns1
+ns1    IN A      127.0.0.5
+@      IN A      198.51.100.10
+www    IN CNAME  rides.example
+shop   IN CNAME  store
+api    IN CNAME  @
+api    IN A      198.51.100.11
+@      IN MX     10 www

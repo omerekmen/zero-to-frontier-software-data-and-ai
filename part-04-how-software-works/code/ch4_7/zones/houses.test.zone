@@ -1,0 +1,10 @@
+; A hosting company, with one computer for the pages of many customers.
+$ORIGIN houses.test.
+$TTL 3600
+@        IN SOA  ns1 hostmaster 2026122401 7200 3600 1209600 300
+@        IN NS   ns1
+ns1      IN A    127.0.0.6
+mail     IN A    127.0.0.8
+
+@        IN A    127.0.0.7
+rides    IN A    127.0.0.7

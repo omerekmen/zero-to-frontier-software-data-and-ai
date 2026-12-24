@@ -1,0 +1,2 @@
+Rust, a million names: 266903 answers per second, 100 % with an address
+Python, 100000 names:  9545 answers per second, 100 % with an address

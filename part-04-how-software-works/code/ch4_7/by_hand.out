@@ -1,0 +1,12 @@
+The question has 31 bytes, and the answer 47:
+   0  1a 2b                                         the same number
+   2  85 00                                         an answer, from the owner of the zone, without an error
+   4  00 01 00 01 00 00 00 00                       one question, one answer, nothing else
+  12  05 72 69 64 65 73 07 65 78 61 6d 70 6c 65 00  rides, example, end
+  27  00 01 00 01                                   kind A, in the internet
+  31  c0 0c                                         a name: go to byte 12 and read there
+  33  00 01 00 01                                   kind A, in the internet
+  37  00 00 0e 10                                   you may remember this for 3600 seconds
+  41  00 04                                         four bytes follow
+  43  c6 33 64 0a                                   198.51.100.10
+The last four as numbers: 198 51 100 10

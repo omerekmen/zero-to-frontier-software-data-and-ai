@@ -1,0 +1,9 @@
+; The registry of "example": one entry for every name that somebody has rented.
+$ORIGIN example.
+$TTL 86400
+@          IN SOA  a.nic hostmaster.nic 2026122401 1800 900 604800 900
+@          IN NS   a.nic
+a.nic      IN A    127.0.0.3
+
+rides      IN NS   ns1.rides
+ns1.rides  IN A    127.0.0.5

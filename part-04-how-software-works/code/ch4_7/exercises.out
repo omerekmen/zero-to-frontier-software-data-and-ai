@@ -1,0 +1,5 @@
+4. api.rides.example: 35
+5. questions: [3, 2, 4, 0]
+9. without the address of ns1: SERVFAIL [] 2
+12. ten minutes: 97,667 questions a day
+12. six hours: 3,941 questions, 21% lost

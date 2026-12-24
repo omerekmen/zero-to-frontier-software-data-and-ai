@@ -1,0 +1,5 @@
+UDP: 40 bytes, too long and therefore empty: True
+TCP: 2110 bytes with 40 records
+dig: ;; Truncated, retrying in TCP mode.
+dig: ;; SERVER: 127.0.0.6#5300(127.0.0.6) (TCP)
+dig: ;; MSG SIZE  rcvd: 2110

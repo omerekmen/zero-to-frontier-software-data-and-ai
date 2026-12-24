@@ -1,0 +1,13 @@
+error[E0502]: cannot borrow `packet` as mutable because it is also borrowed as immutable
+  --> refused.rs:11:42
+   |
+11 |         let (length, _) = door.recv_from(&mut packet)?;
+   |                                          ^^^^^^^^^^^ mutable borrow occurs here
+12 |         if let Ok(message) = Message::read(&packet[..length]) {
+   |                                             ------ immutable borrow occurs here
+13 |             seen.push(message.name);
+   |             ---- immutable borrow later used here
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0502`.

@@ -1,0 +1,14 @@
+$ python ask.py rides.example A 127.0.0.2
+NOERROR
+  authority   example. 172800 NS a.nic.example.
+  additional  a.nic.example. 172800 A 127.0.0.3
+$ python ask.py rides.example A 127.0.0.3
+NOERROR
+  authority   rides.example. 86400 NS ns1.rides.example.
+  additional  ns1.rides.example. 86400 A 127.0.0.5
+$ python ask.py rides.example A 127.0.0.5
+NOERROR, from the owner
+  answers     rides.example. 3600 A 198.51.100.10
+$ python ask.py rides.example
+NOERROR
+  answers     rides.example. 3600 A 198.51.100.10

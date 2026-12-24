@@ -1,0 +1,3 @@
+Python                              8764 ns
+Rust, only check it                   49 ns
+Rust, all names as text              497 ns

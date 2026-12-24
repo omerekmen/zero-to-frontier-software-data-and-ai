@@ -235,12 +235,60 @@ Start one of them in the folder `postcards/` with `cargo run --release --bin win
 `sudo sh run_all.sh python3.15 /tmp/out` repeats everything in 20 minutes. It needs pytest, `ping`, `traceroute`,
 `nc` and `tcpdump`. The comparison with BBR in `lossy.py` needs this method in the kernel (`sudo modprobe tcp_bbr`).
 
+## 4.7 DNS, domains and hosting: `ch4_7/`
+
+A small world of names inside of one computer: a root, two registries, the name servers of Rides and of a hosting
+company, and a resolver. Everything stands on addresses that begin with 127 and never leave the computer, so these
+programs need Linux, but no special rights. `python3.15 world.py` keeps the world running, and then you can ask it from
+another terminal: `python3.15 ask.py rides.example`, or `dig -p 5300 @127.0.0.1 rides.example`.
+
+With a command behind it, `sudo python3.15 world.py nslookup rides.example` runs this command on a second, invisible
+computer (a network namespace) that knows only our small world. Your own settings stay as they are.
+
+| File | What it is |
+| --- | --- |
+| `messages.py` | The language of the name servers: messages of bytes, written and read by hand |
+| `zones.py`, `zones/` | A reader for zone files, and the files of our world; `company.zone` is the page of a real company, and `broken.zone` is wrong on purpose |
+| `name_server.py` | A name server: it knows its own zones, and nothing else |
+| `resolver.py` | A resolver: it begins at the root, follows the signs, and remembers what it has seen |
+| `world.py` | Starts everything |
+| `ask.py`, `ask.sh` | A small `dig`, and the four questions of the chapter |
+| `walk.py` | Follows the resolver step by step |
+| `by_hand.py` | One question and one answer, byte by byte |
+| `sites.py` | Three sites on one computer with one address |
+| `check_zone.py` | Reads zone files and complains, before the whole world reads them |
+| `tools.sh`, `inside.py` (sudo) | What `nslookup`, `dig` and `ping` say, and what a computer does before it asks |
+| `thirteen.py`, `large.py` | How many root servers fit into one packet, and what happens when an answer does not |
+| `ttl.py`, `ttl.csv` | What a long and a short memory cost |
+| `too_early.py` | A resolver also remembers that there was nothing |
+| `rent.py` | Pay by the month, or by the request? |
+| `watch.py` | Asks every name server of a zone directly |
+| `lookalike.py` | Names with foreign letters |
+| `names/` | A Rust crate: a reader for messages from strangers (four tests) |
+| `refused.rs` | A program that the compiler refuses, and `refused.out` says why |
+| `samples.py`, `speed.py`, `crowd.py`, `load.sh` | The messages for the Rust programs, and the comparisons with Python |
+| `test_names.py` | Sixteen tests of the messages, the zones, the name server and the resolver |
+| `exercises.py`, `exercise_10.py`, `exercise_10.patch` | The answers of the exercises 4, 5, 9 and 12; the program and the answer of exercise 10 |
+| `run_all.sh`, `runs/` | Runs everything, and keeps the four rounds of every program with times; `runs/ranges.txt` holds the ranges of the text |
+
+The programs of `names/`:
+
+| Program | What it shows |
+| --- | --- |
+| `damage` | Ten million broken messages, and none of them stops the reader |
+| `speed` | How long it takes to read one message |
+| `serve`, `load` | A name server with a million names, and a program that asks it as quickly as it can |
+
+For exercise 10, run `python3.15 exercise_10.py`, then `patch -p0 < exercise_10.patch`, and run it again.
+`sudo sh run_all.sh python3.15 /tmp/out` repeats everything in two minutes. It needs pytest, `dig` and `nslookup`
+(the package `bind9-dnsutils`), and `strace`.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.30 GHz). The
 practice machine of 4.4 has Ubuntu 26.04.1 with bash 5.3, OpenSSH 10.2, apt 3.2 and Python 3.14. The outputs of 4.6
 come from Linux 6.18 with ping (iputils 20240117), traceroute 2.1.5, tcpdump 4.99.4, netcat-openbsd 1.226 and `ss` of
-iproute2 6.1. No program needs a package; only the tests need pytest, and two measurements need NumPy. The Python files
-pass `ruff format`, `ruff check` and `mypy --strict`, the Rust files pass `cargo fmt` and `cargo clippy`, and the
-scripts of 4.4 pass ShellCheck 0.11. Only `backup_bad.sh`, `compress_bad.sh` and `confirm_bad.py` do not, and this is
-their purpose.
+iproute2 6.1, and those of 4.7 also from dig 9.18.39 and strace 6.8. No program needs a package; only the tests need
+pytest, and two measurements need NumPy. The Python files pass `ruff format`, `ruff check` and `mypy --strict`, the
+Rust files pass `cargo fmt` and `cargo clippy`, and the scripts of 4.4 pass ShellCheck 0.11. Only `backup_bad.sh`,
+`compress_bad.sh` and `confirm_bad.py` do not, and this is their purpose.

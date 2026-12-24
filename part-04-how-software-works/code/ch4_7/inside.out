@@ -1,0 +1,34 @@
+$ getent ahostsv4 rides.example
+    reads /etc/nsswitch.conf
+    reads /etc/host.conf
+    reads /etc/resolv.conf
+    reads /etc/hosts
+    asks 127.0.0.53
+    knows 198.51.100.10
+With an own line in /etc/hosts:
+    $ getent ahostsv4 rides.example
+    127.0.0.1
+    questions to the resolver: 0
+dig does not read this file:
+    $ dig +short rides.example
+    198.51.100.10
+    questions to the resolver: 1
+        rides.example. A
+With the line 'search rides.example':
+    $ getent ahostsv4 api
+    198.51.100.10
+    questions to the resolver: 1
+        api.rides.example. A
+With the settings of a cluster:
+    $ getent ahostsv4 rides.houses.test
+    127.0.0.7
+    questions to the resolver: 4
+        rides.houses.test.shop.svc.cluster.local. A
+        rides.houses.test.svc.cluster.local. A
+        rides.houses.test.cluster.local. A
+        rides.houses.test. A
+With a dot at the end:
+    $ getent ahostsv4 rides.houses.test.
+    127.0.0.7
+    questions to the resolver: 1
+        rides.houses.test. A

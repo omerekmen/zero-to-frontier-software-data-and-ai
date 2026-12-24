@@ -1,6 +1,6 @@
 # 4.6 Networks
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.5 Concurrency](05-concurrency.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.5 Concurrency](05-concurrency.md) · [4.7 DNS, domains and hosting →](07-dns-domains-and-hosting.md) · [Code](code/)
 
 Maya stands in front of the station in Lisbon and asks for a ride. The server of Rides is in a building near Paris, almost 1,500 kilometres away. Her request passes half a dozen machines on its way, and they belong to different companies. None of them knows the whole way. None of them promises that the message will arrive, and now and then one of them throws a message away. And still, the price is on her screen after less than a tenth of a second, complete and correct. How can something so reliable be made of parts that promise nothing? In this chapter, you will build such a network inside of your own computer, with wires that lose things and routers of a few lines. You will follow a packet from door to door, hide a whole home behind one address, watch how a loss is repaired, write such a repair yourself, and cut a cable to see who notices.
 
@@ -142,7 +142,7 @@ The packets now travel over Porto and London. This takes 6 ms longer, and Maya n
 1. **Do I have an address?** If there is none, or if it begins with 169.254, you are not really connected to the Wi-Fi. Connect again.
 2. **Does my router answer?** Its address is called the gateway in the settings, and often it is `192.168.1.1`. Try `ping 192.168.1.1`. If nothing comes back, the Wi-Fi is the problem. Go nearer, or restart the router.
 3. **Does a machine far away answer to its number?** Try `ping 1.1.1.1`. If not, the problem lies behind your router. Now it is time to call the provider.
-4. **Does a name work?** Try `ping example.com`. If only this fails, the network is fine, and the phone book of the internet is the problem (chapter 4.7).
+4. **Does a name work?** Try `ping example.com`. If only this fails, the network is fine, and the phone book of the internet is the problem (chapter [4.7](07-dns-domains-and-hosting.md)).
 
 If you can answer all four with yes, your internet works. Then the website that you want has a problem of its own, and you can drink a cup of tea.
 
@@ -691,7 +691,7 @@ When something does not work, do not guess. Begin at the lowest layer and go up.
 | Do I have an address and a gateway? | `ip address` and `ip route` | The cable, the Wi-Fi, or whoever gives out addresses |
 | Does the gateway answer? | `ping 192.168.1.1` | The local network |
 | Does a machine far away answer? | `ping 1.1.1.1` | The provider, or a route |
-| Does the name have an address? | `dig example.com` | The names (chapter 4.7) |
+| Does the name have an address? | `dig example.com` | The names (chapter [4.7](07-dns-domains-and-hosting.md)) |
 | Is the door open? | `nc -v -z -w 3 example.com 443` | “Refused”: the program. Silence: a firewall |
 | Does the program answer? | `curl -v https://example.com` | The program, or its certificate (chapter 4.9) |
 
@@ -765,7 +765,7 @@ Two thoughts are behind it. First, only the load balancer has a public address. 
 | --- | --- | --- |
 | “Connection refused” | Nobody listens at this port, or only at `localhost` | `ss -tln` on the server |
 | A timeout | A firewall, a wrong address, or a server that is switched off | Try from a machine that is nearer, and watch with `tcpdump` |
-| It works with the address, but not with the name | The names | Chapter 4.7 |
+| It works with the address, but not with the name | The names | Chapter [4.7](07-dns-domains-and-hosting.md) |
 | “Address already in use” | Another program has this port, or the old one has not ended yet | `sudo ss -tlnp` |
 | Small answers come, large ones hang | The packets are too large for a line on the way | See “When large things get stuck” (L4) |
 | Every request takes 40 ms longer | A message in small pieces | One `sendall`, or `TCP_NODELAY` |
@@ -1217,6 +1217,6 @@ Now you can reach every server whose number you know. But nobody remembers numbe
 
 ---
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.5 Concurrency](05-concurrency.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.5 Concurrency](05-concurrency.md) · [4.7 DNS, domains and hosting →](07-dns-domains-and-hosting.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

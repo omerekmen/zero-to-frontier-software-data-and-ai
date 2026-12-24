@@ -1,0 +1,4 @@
+test message::tests::a_name_of_exactly_255_bytes ... ok
+test message::tests::a_name_that_points_to_itself ... ok
+test message::tests::a_name_that_promises_more_than_it_has ... ok
+test message::tests::an_answer_with_a_pointer ... ok

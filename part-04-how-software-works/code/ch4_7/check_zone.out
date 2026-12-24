@@ -1,0 +1,7 @@
+zones/broken.zone, complaints: 5
+    only one name server: if it fails, all your names are gone
+    rides.example. MX www.rides.example.: this is an alias, and not a computer
+    www.rides.example. CNAME rides.example.rides.example.: is there a dot missing at the end?
+    shop.rides.example. CNAME store.rides.example.: this name does not exist
+    api.rides.example. is an alias, so it must not have other records
+zones/company.zone, complaints: 0

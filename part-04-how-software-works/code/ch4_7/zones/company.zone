@@ -1,0 +1,23 @@
+; The page of Rides as a real company would write it.
+$ORIGIN rides.example.
+$TTL 3600
+@            IN SOA    ns1 hostmaster 2026122402 7200 3600 1209600 300
+@            IN NS     ns1                       ; two companies, so that one may fail
+@            IN NS     ns.other-house.test.
+ns1          IN A      127.0.0.5
+
+@            IN A      198.51.100.10
+@            IN AAAA   2001:db8:51::10
+www          IN CNAME  @
+api     300  IN A      198.51.100.10
+api     300  IN A      198.51.100.11
+blog         IN CNAME  rides.houses.test.
+
+@            IN MX     10 mail1.post-house.test.
+@            IN MX     20 mail2.post-house.test.
+@            IN TXT    "v=spf1 include:post-house.test -all"
+k2026._domainkey IN TXT "v=DKIM1; k=ed25519; p=11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo="
+_dmarc       IN TXT    "v=DMARC1; p=reject; rua=mailto:reports@rides.example"
+
+@            IN CAA    0 issue "letsencrypt.org"
+@            IN TXT    "search-engine-verification=4f1d2c7a90b3"

@@ -374,10 +374,10 @@ Count the pieces of the bars. To open the page, three messages travel to the ser
 
 - **The program hardly matters.** In the same building, the ride and the list together take 1.3 to 1.6 ms. That is all the work of the server and the database. Everything else is travel.
 - **A faster computer does not help.** In a glass fibre, light covers about 200,000 kilometres per second. For Sydney and back it needs 177 ms, and nothing is faster than light. Real cables take detours, and the devices along the way add a little.
-- **Shorter trips help.** Large applications put copies of their pages, and sometimes of their servers, near their users (chapters 4.7 and 8.3).
+- **Shorter trips help.** Large applications put copies of their pages, and sometimes of their servers, near their users (chapters [4.7](07-dns-domains-and-hosting.md) and 8.3).
 - **Fewer trips help as well.** The second trip of a tap only fetches the list again, although the first answer already contains the new ride. Exercise 5 saves this trip, and the time for a tap falls by half.
 
-For a real phone, more is added: the mobile network, the search for the address of the server (chapter 4.7), and the start of an encrypted connection (chapter 4.9). Chapter [4.6](06-networks.md) explains what happens on the wire.
+For a real phone, more is added: the mobile network, the search for the address of the server (chapter [4.7](07-dns-domains-and-hosting.md)), and the start of an encrypted connection (chapter 4.9). Chapter [4.6](06-networks.md) explains what happens on the wire.
 
 ## [L2] What is left when a program stops
 
