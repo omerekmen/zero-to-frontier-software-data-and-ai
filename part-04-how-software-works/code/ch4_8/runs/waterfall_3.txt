@@ -1,0 +1,4 @@
+60 ms there and back, 10 Mbit/s, a page of 17 files
+           first picture   everything   connections   packets
+HTTP/1.1          300 ms       617 ms             6       219
+HTTP/2            312 ms       499 ms             1       146

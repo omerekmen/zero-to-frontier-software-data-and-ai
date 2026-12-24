@@ -1,0 +1,5 @@
+bytes=0-1999    206  bytes 0-1999/5507
+bytes=2000-3999 206  bytes 2000-3999/5507
+bytes=4000-     206  bytes 4000-5506/5507
+bytes=9999-     416  bytes */5507
+The parts together are the whole picture: True

@@ -15,7 +15,7 @@ Every program in this series runs on a computer, and most of them talk to other 
 | 4.5 | [Concurrency](05-concurrency.md) | Threads, locks and atomics, race conditions and deadlocks, event loops and async I/O, in Python and Rust | L2–L5 | In review |
 | 4.6 | [Networks](06-networks.md) | Packets, IP addresses and subnets, TCP and UDP, ports and sockets, the OSI and TCP/IP models | L1–L4 | In review |
 | 4.7 | [DNS, domains and hosting](07-dns-domains-and-hosting.md) | Domain names, resolution and records, registrars, data centres, what hosting means | L1–L3 | In review |
-| 4.8 | HTTP and the web | Requests and responses, methods, status codes, headers, cookies, HTTP/1.1 to HTTP/3, how a browser loads a page | L1–L4 | Planned |
+| 4.8 | [HTTP and the web](08-http-and-the-web.md) | Requests and responses, methods, status codes, headers, cookies, HTTP/1.1 to HTTP/3, how a browser loads a page | L1–L4 | In review |
 | 4.9 | Cryptography and HTTPS | Hashing, symmetric and public-key encryption, signatures, certificates, the TLS handshake | L2–L5 | Planned |
 | 4.10 | What a server is | Web and application servers, reverse proxies such as Nginx, many users at once; a TCP and an HTTP server in Rust | L1–L4 | Planned |
 | 4.11 | Data structures and algorithms | Big-O, arrays, hash maps, trees, heaps, graphs, sorting and searching, in Python and Rust | L1–L5 | Planned |

@@ -1,0 +1,4 @@
+                       as it is              gzip                      zstd
+the page            3,518 bytes       722 bytes in    19 µs       721 bytes in    22 µs
+500 rides, JSON    32,135 bytes     3,069 bytes in   276 µs     4,231 bytes in    65 µs
+a picture, PNG      4,692 bytes     4,209 bytes in    96 µs     4,184 bytes in    37 µs

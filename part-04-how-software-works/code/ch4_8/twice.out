@@ -1,0 +1,4 @@
+GET: asked once, arrived 2 times, connections [1, 2]
+    the program gets: TypeError: Failed to fetch
+POST: asked once, arrived 2 times, connections [4, 6]
+    the program gets: TypeError: Failed to fetch

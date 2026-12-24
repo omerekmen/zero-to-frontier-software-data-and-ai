@@ -198,7 +198,7 @@ From which address do most of the failed logins come? Here are eight lines like 
 18:20:10 192.0.2.140   POST /login 401
 ```
 
-The number at the end is the status of the answer, and 401 means that the password was wrong (chapter 4.8). No program knows our question. But small programs can find the answer together. Follow the lines from one to the next:
+The number at the end is the status of the answer, and 401 means that the password was wrong (chapter [4.8](08-http-and-the-web.md)). No program knows our question. But small programs can find the answer together. Follow the lines from one to the next:
 
 | `grep 401` keeps some lines | `cut` keeps the address | `sort` puts them in order | `uniq -c` counts equal neighbours | `sort -rn` puts the largest number first |
 | --- | --- | --- | --- | --- |

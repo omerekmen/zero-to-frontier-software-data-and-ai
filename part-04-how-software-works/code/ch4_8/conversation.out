@@ -1,0 +1,21 @@
+< stream  0  SETTINGS           6 bytes
+> stream  0  SETTINGS          24 bytes
+< stream  0  SETTINGS           0 bytes
+> stream  0  WINDOW_UPDATE      4 bytes
+> stream  1  HEADERS          433 bytes  / (633 bytes as text)
+< stream  1  HEADERS           44 bytes
+< stream  1  DATA            1142 bytes
+> stream  0  SETTINGS           0 bytes
+> stream  3  HEADERS           99 bytes  /style.ee1c0cda.css (523 bytes as text)
+< stream  3  HEADERS           41 bytes
+< stream  3  DATA             400 bytes
+> stream  5  HEADERS           82 bytes  /app.02b2e83c.js (540 bytes as text)
+< stream  5  HEADERS           20 bytes
+> stream  7  HEADERS          100 bytes  /map/0_0.a5ba38e0.png (574 bytes as text)
+< stream  7  HEADERS           16 bytes
+> stream  9  HEADERS           37 bytes  /map/1_0.4b7ec708.png (574 bytes as text)
+< stream  9  HEADERS            8 bytes
+> stream 11  HEADERS           38 bytes  /map/2_0.a4dd8d63.png (574 bytes as text)
+< stream 11  HEADERS            8 bytes
+...
+17 requests: 9,620 bytes as text, 1,202 bytes in HTTP/2

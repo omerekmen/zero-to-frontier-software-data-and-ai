@@ -1,0 +1,22 @@
+> GET /
+>     no cookie
+< 200 Hello, stranger!
+> POST /hello  name=Ana
+>     no cookie
+< 303
+<     location: /
+<     set-cookie: __Host-ticket=old9zykzs97rUZLwkmgwqeVelPdkBVv4; Max-Age=2592000; Path=/; Secure; HttpOnly; SameSite=Lax
+> GET /
+>     cookie: old9zy...
+< 200 Hello, Ana!
+> GET /
+>     no cookie
+< 200 Hello, stranger!
+> POST /goodbye
+>     cookie: old9zy...
+< 303
+<     location: /
+<     set-cookie: __Host-ticket=; Max-Age=0; Path=/; Secure; HttpOnly; SameSite=Lax
+> GET /
+>     cookie: old9zy...
+< 200 Hello, stranger!

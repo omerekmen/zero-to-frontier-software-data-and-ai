@@ -1,0 +1,14 @@
+SameSite=                       Strict     Lax    None nothing
+from a page of rides.example
+  a link                           yes     yes     yes     yes
+  a form with GET                  yes     yes     yes     yes
+  a form with POST                 yes     yes     yes     yes
+  a picture                        yes     yes     yes     yes
+  fetch                            yes     yes     yes     yes
+from a page of museum.test
+  a link                             -     yes     yes     yes
+  a form with GET                    -     yes     yes     yes
+  a form with POST                   -       -     yes     yes
+  a picture                          -       -     yes       -
+  fetch                              -       -     yes       -
+  a form with POST, 2 min later       -       -     yes       -

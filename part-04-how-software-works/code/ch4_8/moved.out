@@ -1,0 +1,6 @@
+status   a GET becomes          a POST with 9 bytes becomes
+301      GET without a body     GET without a body
+302      GET without a body     GET without a body
+303      GET without a body     GET without a body
+307      GET without a body     POST with 9 bytes
+308      GET without a body     POST with 9 bytes

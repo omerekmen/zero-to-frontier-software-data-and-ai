@@ -1,0 +1,7 @@
+                              the server sees         the program gets
+Rides says nothing
+    GET                       GET 200                 TypeError: Failed to fetch
+    POST with JSON            OPTIONS 204             TypeError: Failed to fetch
+Rides allows it
+    GET                       GET 200                 7.05
+    POST with JSON            OPTIONS 204, POST 200   7.05

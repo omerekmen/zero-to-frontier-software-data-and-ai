@@ -1,0 +1,18 @@
+error[E0080]: evaluation panicked: assertion failed: bytes[place].is_ascii_alphanumeric() || bytes[place] == b'-'
+ --> wrong_name.rs:5:22
+  |
+5 | const POINTS: Name = Name::new("Rides Points");
+  |                      ^^^^^^^^^^^^^^^^^^^^^^^^^ evaluation of `POINTS` failed inside this call
+  |
+note: inside `Name::new`
+ --> src/answer.rs:22:12
+
+note: erroneous constant encountered
+ --> wrong_name.rs:8:13
+  |
+8 |     let _ = POINTS;
+  |             ^^^^^^
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0080`.

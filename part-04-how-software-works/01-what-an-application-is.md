@@ -310,7 +310,7 @@ This is one tap: first the request of the browser, then the answer of the server
 
 Both messages are plain text, and both have the same three parts:
 
-- **The first line** says what this is about. The request names the method, the path and the version of the language that both sides speak: HTTP (chapter 4.8). The answer gives a **status**. Numbers from 200 mean that all is well, numbers from 400 that something is wrong with the request, and numbers from 500 that the server has failed.
+- **The first line** says what this is about. The request names the method, the path and the version of the language that both sides speak: HTTP (chapter [4.8](08-http-and-the-web.md)). The answer gives a **status**. Numbers from 200 mean that all is well, numbers from 400 that something is wrong with the request, and numbers from 500 that the server has failed.
 - **The headers** describe the message, one per line. The browser adds most of them without asking: which browser it is, which languages the user reads, how long the content is.
 - **The body** is the content, after an empty line. Here it is **JSON**, a simple way to write data as text.
 

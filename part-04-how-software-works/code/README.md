@@ -283,12 +283,79 @@ For exercise 10, run `python3.15 exercise_10.py`, then `patch -p0 < exercise_10.
 `sudo sh run_all.sh python3.15 /tmp/out` repeats everything in two minutes. It needs pytest, `dig` and `nslookup`
 (the package `bind9-dnsutils`), and `strace`.
 
+## 4.8 HTTP and the web: `ch4_8/`
+
+A web server from the socket upwards, first for HTTP/1.1 and then for HTTP/2, and a real Chrome that comes to visit it.
+Begin with `python3.15 rides_page.py`, open `http://localhost:8000` in your own browser, and press F12.
+Both servers are for learning, and not for the open internet.
+
+No program needs a package. The first table needs nothing but Python, Rust and `curl`. The programs of the second table
+start a Chrome without a window. They look for `google-chrome` and `chromium`, or take the path in the variable
+`CHROME`, and most of them make their own certificates with `openssl`. Those with a wire also need Linux and the rights
+of the administrator, for example `sudo CHROME=/usr/bin/chromium python3.15 waterfall.py`. An administrator can start
+Chrome only without its sandbox. This is acceptable here, because it gets to see nothing but our own pages: every other
+name is unknown to it.
+
+| File | What it is |
+| --- | --- |
+| `web.py` | A web server for HTTP/1.1, from the socket upwards |
+| `rides_page.py`, `site/`, `city.py` | The page of Rides with fingerprints, and the map that it shows |
+| `hpack.py`, `two.py` | The headers and the frames of HTTP/2, and a server for them |
+| `client.py`, `memory.py` | A small visitor, and the memory of a browser by hand |
+| `by_hand.py` | Two questions, and the two ways to say where an answer ends |
+| `ticket.py` | The cloakroom: a server that remembers its visitors |
+| `shared.py` | One memory for many people, and what happens without the word `private` |
+| `ranges.py`, `once.py`, `exercises.py` | The answers of the exercises 7 and 12, and of 4, 5, 8, 9, 10 and 13 |
+| `patience.py` | A visitor who sends one letter every half second |
+| `smaller.py` | How much smaller files become |
+| `tools.sh` | What `curl` says |
+| `letters/` | A Rust crate: requests from strangers, and answers that cannot be written in the wrong order (five tests) |
+| `too_late.rs`, `after_the_end.rs`, `wrong_name.rs` | Three programs that the compiler refuses, and the `.out` files say why |
+| `test_web.py` | 33 tests of the server, the visitor, the memory and HTTP/2 |
+
+| With Chrome | What it shows |
+| --- | --- |
+| `browser.py`, `keys.py`, `wire.py`, `stage.py` | Chrome through two pipes, home-made certificates, two computers with a wire between them, and all of it together |
+| `first_question.py`, `conversation.py` | What Chrome says to a server, in HTTP/1.1 and in HTTP/2 |
+| `waterfall.py`, `waterfall.csv` (wire) | When Chrome asks for which file, with both versions |
+| `again.py` (wire) | What it still asks for when it comes back |
+| `blocking.py` (wire) | When the first picture appears, if one file is slow |
+| `foreign.py`, `travel.py` | What a foreign page may read, and which tickets travel along |
+| `guard.py` | A server that refuses orders from foreign pages |
+| `moved.py` | What becomes of an order that goes to an old address |
+| `twice.py` | An order that arrives twice |
+| `versions.py` (wire) | Three versions of HTTP, two real servers, a good and a bad line |
+
+`speed.py` and the program `speed` of the crate read the first question of Chrome from `first_question.out`.
+
+Only `versions.py` needs the servers of other people. It takes two folders with unpacked images of
+[nginx](https://hub.docker.com/_/nginx) and [Caddy](https://hub.docker.com/_/caddy), and starts them there with
+`chroot`. The fingerprint behind the version makes sure that you get exactly the images that we have used:
+
+```sh
+nginx=nginx:1.30.9-alpine-slim@sha256:2192246648c6f5e77d39051cc572201eca0eb006a4bad0347eeab4768415b682
+caddy=caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+for name in $nginx $caddy; do
+    folder=/tmp/servers/${name%%:*}
+    mkdir -p "$folder"
+    box=$(docker create "$name")
+    docker export "$box" | sudo tar -x -C "$folder"
+    docker rm "$box"
+done
+sudo CHROME=/usr/bin/chromium python3.15 versions.py /tmp/servers/nginx /tmp/servers/caddy
+```
+
+`sudo CHROME=/usr/bin/chromium sh run_all.sh python3.15 /tmp/out /tmp/servers/nginx /tmp/servers/caddy` repeats
+everything in 35 minutes, and most of this time belongs to `versions.py`. The folder `runs/` holds the four rounds of
+every program with times, and `runs/ranges.txt` the ranges.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.30 GHz). The
-practice machine of 4.4 has Ubuntu 26.04.1 with bash 5.3, OpenSSH 10.2, apt 3.2 and Python 3.14. The outputs of 4.6
-come from Linux 6.18 with ping (iputils 20240117), traceroute 2.1.5, tcpdump 4.99.4, netcat-openbsd 1.226 and `ss` of
-iproute2 6.1, and those of 4.7 also from dig 9.18.39 and strace 6.8. No program needs a package; only the tests need
-pytest, and two measurements need NumPy. The Python files pass `ruff format`, `ruff check` and `mypy --strict`, the
-Rust files pass `cargo fmt` and `cargo clippy`, and the scripts of 4.4 pass ShellCheck 0.11. Only `backup_bad.sh`,
-`compress_bad.sh` and `confirm_bad.py` do not, and this is their purpose.
+practice machine of 4.4 has Ubuntu 26.04.1 with bash 5.3, OpenSSH 10.2, apt 3.2 and Python 3.14. The outputs of 4.6 come
+from Linux 6.18 with ping (iputils 20240117), traceroute 2.1.5, tcpdump 4.99.4, netcat-openbsd 1.226 and `ss` of
+iproute2 6.1, those of 4.7 also from dig 9.18.39 and strace 6.8, and those of 4.8 from Chrome 153, nginx 1.30.9, Caddy
+2.11.9, curl 8.5.0 and OpenSSL 3.0.13. No program needs a package; only the tests need pytest, and two measurements need
+NumPy. The Python files pass `ruff format`, `ruff check` and `mypy --strict`, the Rust files pass `cargo fmt` and `cargo
+clippy`, and the scripts of 4.4 pass ShellCheck 0.11. Only `backup_bad.sh`, `compress_bad.sh` and `confirm_bad.py` do
+not, and this is their purpose.

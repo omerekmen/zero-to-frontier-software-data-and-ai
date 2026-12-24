@@ -1,6 +1,6 @@
 # 4.7 DNS, domains and hosting
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.6 Networks](06-networks.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.6 Networks](06-networks.md) · [4.8 HTTP and the web →](08-http-and-the-web.md) · [Code](code/)
 
 Maya opens a browser and types `rides.example`. She does not type `198.51.100.10`, and nobody could remember such a number for every page. But the network of chapter [4.6](06-networks.md) understands only numbers. So something must find the number that belongs to the name, before the first packet can leave. At the end of September 2026, [more than 411 million names](https://circleid.com/posts/dnib-reports-411.6-million-domain-name-registrations-in-q3-2026) were registered. No computer has a complete list of them, and nobody could keep such a list up to date. And still, the answer is usually there after a few hundredths of a second. How is this possible?
 
@@ -527,7 +527,7 @@ houses.test         127.0.0.7  200 We have a house for every page.
 
 So a name does its work twice. First it leads to the house, and then it opens the right door inside. The last line shows why the address alone is not enough, and why you cannot visit most sites by typing their number.
 
-This kind of rent, where many customers share one program on one computer, is called **shared hosting**. It is cheap, because a page that nobody visits costs almost nothing. Chapter 4.8 looks at the line with `Host` more closely, and in chapter 4.10 you build a server that passes each name on to another program.
+This kind of rent, where many customers share one program on one computer, is called **shared hosting**. It is cheap, because a page that nobody visits costs almost nothing. Chapter [4.8](08-http-and-the-web.md) looks at the line with `Host` more closely, and in chapter 4.10 you build a server that passes each name on to another program.
 
 ## [L3] How it works inside: what your computer does first
 
@@ -1227,6 +1227,6 @@ Now Maya’s browser knows the address, and the first packet can leave. But what
 
 ---
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.6 Networks](06-networks.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.6 Networks](06-networks.md) · [4.8 HTTP and the web →](08-http-and-the-web.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

@@ -1,0 +1,6 @@
+body { font: 18px/1.5 system-ui; max-width: 64rem; margin: 0 auto; padding: 0 1rem; color: #222 }
+h1 { color: #1c5fd4; margin: 1rem 0 }
+h2 { font-size: 1.1rem; margin: 1.5rem 0 .5rem }
+ul { list-style: none; margin: 0; padding: 0; columns: 2 }
+#map { display: grid; grid-template-columns: repeat(4, 1fr); overflow: hidden; border-radius: 1rem }
+#map img { display: block; width: 100%; height: auto }

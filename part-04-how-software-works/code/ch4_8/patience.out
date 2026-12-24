@@ -1,0 +1,2 @@
+http.server, 2 s for every read:      still listens after 10 s
+web.py, 2 s for the whole question:   hangs up after 2 s

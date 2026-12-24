@@ -1,0 +1,27 @@
+$ curl --silent --head http://localhost:8000
+HTTP/1.1 200 OK
+Date: Thu, 24 Dec 2026 08:44:08 GMT
+Content-Type: text/html; charset=utf-8
+Cache-Control: no-cache
+ETag: "520c7b22"
+Content-Length: 1142
+
+$ curl --silent --verbose http://localhost:8000/museum
+> GET /museum HTTP/1.1
+> Host: localhost:8000
+> User-Agent: curl/8.5.0
+> Accept: */*
+> 
+< HTTP/1.1 404 Not Found
+< Date: Thu, 24 Dec 2026 08:44:08 GMT
+< Content-Length: 22
+< 
+There is nothing here
+$ curl --silent --include --header 'If-None-Match: "520c7b22"' http://localhost:8000
+HTTP/1.1 304 Not Modified
+Date: Thu, 24 Dec 2026 08:44:08 GMT
+Cache-Control: no-cache
+ETag: "520c7b22"
+
+$ curl --silent --request DELETE --write-out '%{http_code}, allowed: %header{allow}\n' http://localhost:8000
+405, allowed: GET, HEAD

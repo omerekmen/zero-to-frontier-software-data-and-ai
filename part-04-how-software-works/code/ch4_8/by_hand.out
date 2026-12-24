@@ -1,0 +1,22 @@
+> GET /price HTTP/1.1\r\n
+> Host: rides.example\r\n
+> \r\n
+> GET /search HTTP/1.1\r\n
+> Host: rides.example\r\n
+> Connection: close\r\n
+> \r\n
+< HTTP/1.1 200 OK\r\n
+< Date: Thu, 24 Dec 2026 08:41:30 GMT\r\n
+< Content-Length: 8\r\n
+< \r\n
+< 7.05 €HTTP/1.1 200 OK\r\n
+< Date: Thu, 24 Dec 2026 08:41:30 GMT\r\n
+< Connection: close\r\n
+< Transfer-Encoding: chunked\r\n
+< \r\n
+< 1a\r\n
+< We are looking for a car. \r\n
+< 17\r\n
+< Ben comes in 4 minutes.\r\n
+< 0\r\n
+< \r\n

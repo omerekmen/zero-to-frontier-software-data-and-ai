@@ -1,0 +1,6 @@
+the slow file      first picture
+a script              2284 ms
+a script, defer        220 ms
+a script, async        220 ms
+a stylesheet          2288 ms
+a picture              224 ms

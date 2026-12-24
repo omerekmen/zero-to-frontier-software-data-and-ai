@@ -1,0 +1,12 @@
+4. bytes of Olá: 4
+5. right: Rides works
+   wrong: a chunk is longer than it says
+8. second   0: 200, the page
+8. second  30: nothing
+8. second  70: 304, without a body
+8. second 100: nothing
+8. second 140: 304, without a body
+9. trips: 7 and 2
+10. [(':method', 'GET'), (':scheme', 'http'), (':path', '/')]
+13. 95%: 100 questions a second
+13. 99%: 20 questions a second

@@ -1,0 +1,6 @@
+Cache-Control: max-age=60
+    Ana sees: Hello Ana, you have 812 points.
+    Ben sees: Hello Ana, you have 812 points.
+Cache-Control: private, max-age=60
+    Ana sees: Hello Ana, you have 812 points.
+    Ben sees: Hello Ben, you have 812 points.

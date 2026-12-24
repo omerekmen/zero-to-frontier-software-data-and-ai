@@ -326,7 +326,7 @@ TCP ms       21   21   21   82   61   41   21   21   21   21
 
 With UDP, the fourth message is gone, and all others come in time. With TCP, nothing is missing. But the kernel may not hand over the messages 5, 6 and 7 before it has the fourth one again, because it has promised the right order. So four messages arrive in the same moment.
 
-For an order, this is exactly right. For a car that moves, it is wrong: the program waits for an old position while newer ones are already there. This waiting behind a lost packet is called **head-of-line blocking**. Video calls and fast games use UDP because of it, and so does HTTP/3 (chapter 4.8).
+For an order, this is exactly right. For a car that moves, it is wrong: the program waits for an old position while newer ones are already there. This waiting behind a lost packet is called **head-of-line blocking**. Video calls and fast games use UDP because of it, and so does HTTP/3 (chapter [4.8](08-http-and-the-web.md)).
 
 ## [L2] Code: a stream, and not a row of messages
 
@@ -382,7 +382,7 @@ a message of 1195725856 bytes? No, thank you
 
 The last line shows what the limit is for. A visitor has sent `GET / HTTP/1.1`, with which a web browser begins, and our server has taken the four letters of ` GET  ` for a length. **Never trust a number that comes from the network.** Without the limit, four bytes would be enough to make the server wait for more than a gigabyte. And if you ever find the number 1195725856 in a log, you now know who was there.
 
-If your messages are lines of text, `connection.makefile()` does this work and gives you whole lines. HTTP uses both ways: its headers end with an empty line, and one of them says how long the rest is (chapter 4.8).
+If your messages are lines of text, `connection.makefile()` does this work and gives you whole lines. HTTP uses both ways: its headers end with an empty line, and one of them says how long the rest is (chapter [4.8](08-http-and-the-web.md)).
 
 ## [L2] Code: when nobody opens
 

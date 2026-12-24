@@ -1,0 +1,5 @@
+Python, http.client           33,576 ns
+Python, web.py                19,765 ns
+634 bytes for /
+Rust, read the question         1687 ns
+Rust, write an answer            193 ns

@@ -1,0 +1,14 @@
+60 ms there and back, 20 Mbit/s, 53 files; the bad line loses 2 of 100 packets
+server  line   version   used   the middle visit   the slow one of ten   longer than 2 s
+nginx   good   HTTP/1.1 100.0%            988 ms                991 ms            0 of 5
+nginx   good   HTTP/2   100.0%            619 ms                642 ms            0 of 5
+nginx   good   HTTP/3   100.0%            589 ms                599 ms            0 of 5
+nginx   bad    HTTP/1.1 100.0%           1262 ms               1487 ms            1 of 20
+nginx   bad    HTTP/2   100.0%            676 ms               1688 ms            1 of 20
+nginx   bad    HTTP/3    99.9%            879 ms               2367 ms            5 of 20
+Caddy   good   HTTP/1.1 100.0%            979 ms                994 ms            0 of 5
+Caddy   good   HTTP/2   100.0%            605 ms                617 ms            0 of 5
+Caddy   good   HTTP/3   100.0%            445 ms                452 ms            0 of 5
+Caddy   bad    HTTP/1.1 100.0%           1327 ms               1647 ms            0 of 20
+Caddy   bad    HTTP/2   100.0%            920 ms               1820 ms            2 of 20
+Caddy   bad    HTTP/3   100.0%            844 ms               1444 ms            0 of 20

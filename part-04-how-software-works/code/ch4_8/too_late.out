@@ -1,0 +1,11 @@
+error[E0599]: no method named `header` found for struct `Answer<Stdout, Body>` in the current scope
+ --> too_late.rs:9:21
+  |
+9 |     answer = answer.header(CONTENT_TYPE, &kind);
+  |                     ^^^^^^ method not found in `Answer<Stdout, Body>`
+  |
+  = note: the method was found for `Answer<W, letters::answer::Head>`
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0599`.

@@ -1,0 +1,5 @@
+test answer::tests::a_name_cannot_smuggle_a_header ... ok
+test answer::tests::an_answer_in_one_piece_and_one_in_many ... ok
+test answer::tests::the_stages_cost_nothing ... ok
+test request::tests::a_request_can_be_cut_at_every_place ... ok
+test request::tests::whoever_is_unclear_gets_a_refusal ... ok

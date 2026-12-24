@@ -1,0 +1,47 @@
+waterfall
+  60 ms there and back, 10 Mbit/s, a page of 17 files
+             first picture   everything   connections   packets
+  HTTP/1.1          300-308 ms       611-618 ms             6       219-220
+  HTTP/2            304-312 ms       498-508 ms             1       142-147
+again
+  first visit: 17 questions, 188-191 packets, 623-655 ms
+  again: 2 questions, 6 packets, 158-183 ms
+      304 /
+      200 /rides.json
+  a new stylesheet: 3 questions, 8 packets, 205-215 ms
+      200 /
+      200 /style.e552a7d2.css
+      200 /rides.json
+blocking
+  the slow file      first picture
+  a script              2284-2300 ms
+  a script, defer        220-228 ms
+  a script, async        220-228 ms
+  a stylesheet          2288-2292 ms
+  a picture              224 ms
+smaller
+                         as it is              gzip                      zstd
+  the page            3,518 bytes       722 bytes in    18-19 µs       721 bytes in    22 µs
+  500 rides, JSON    32,135 bytes     3,069 bytes in   274-277 µs     4,231 bytes in    64-66 µs
+  a picture, PNG      4,692 bytes     4,209 bytes in    95-99 µs     4,184 bytes in    37-45 µs
+speed
+  Python, http.client           30,009-43,842 ns
+  Python, web.py                18,544-38,370 ns
+  634 bytes for /
+  Rust, read the question         1304-1687 ns
+  Rust, write an answer            123-193 ns
+versions
+  60 ms there and back, 20 Mbit/s, 53 files; the bad line loses 2 of 100 packets
+  server  line   version   used   the middle visit   the slow one of ten   longer than 2 s
+  nginx   good   HTTP/1.1 100.0%            982-988 ms                991-995 ms            0 of 5
+  nginx   good   HTTP/2   100.0%            612-632 ms                620-650 ms            0 of 5
+  nginx   good   HTTP/3   100.0%            576-589 ms                584-599 ms            0 of 5
+  nginx   bad    HTTP/1.1 100.0%           1215-1369 ms               1487-1637 ms            0-1 of 20
+  nginx   bad    HTTP/2   100.0%            676-937 ms               1600-2198 ms            1-4 of 20
+  nginx   bad    HTTP/3    99.9-100.0%            785-1113 ms               2060-2860 ms            3-6 of 20
+  Caddy   good   HTTP/1.1 100.0%            979-989 ms                983-994 ms            0 of 5
+  Caddy   good   HTTP/2   100.0%            604-612 ms                617-636 ms            0 of 5
+  Caddy   good   HTTP/3   100.0%            431-445 ms                440-453 ms            0 of 5
+  Caddy   bad    HTTP/1.1 100.0%           1236-1327 ms               1496-1647 ms            0 of 20
+  Caddy   bad    HTTP/2   100.0%            920-1524 ms               1820-2796 ms            2-8 of 20
+  Caddy   bad    HTTP/3   100.0%            744-844 ms               1188-1619 ms            0-1 of 20

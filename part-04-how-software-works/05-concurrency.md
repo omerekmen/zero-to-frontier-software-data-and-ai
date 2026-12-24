@@ -1072,7 +1072,7 @@ Four threads can answer 400 requests per second. On Friday evening, 500 arrive, 
 
 *How long a request waits for its turn · four threads that can answer 400 requests per second, measured by rush.rs*
 
-Without a limit, nobody is sent away, and everybody suffers. After ten seconds, a request waits for two and a half seconds. Then it takes another ten seconds until the queue is empty again. In reality, it is even worse, because people who wait press the button again. With room for only 20 requests, nobody waits longer than a blink. One in five hears at once: “Not now, please try again.” In HTTP, the status 503 says this (chapter 4.8).
+Without a limit, nobody is sent away, and everybody suffers. After ten seconds, a request waits for two and a half seconds. Then it takes another ten seconds until the queue is empty again. In reality, it is even worse, because people who wait press the button again. With room for only 20 requests, nobody waits longer than a blink. One in five hears at once: “Not now, please try again.” In HTTP, the status 503 says this (chapter [4.8](08-http-and-the-web.md)).
 
 A queue does not make a system faster. It only smooths small waves. So give every queue a limit, and decide what happens when it is full: send somebody away, let the sender wait, or throw away the oldest. This is called **backpressure**, and chapter 8.11 builds on it. Be careful, because many queues have no limit unless you ask for one. Among them are the one inside of `ThreadPoolExecutor` in Python, and `mpsc::channel` in Rust.
 

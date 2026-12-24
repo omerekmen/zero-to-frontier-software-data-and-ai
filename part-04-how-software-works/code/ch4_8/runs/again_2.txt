@@ -1,0 +1,8 @@
+first visit: 17 questions, 188 packets, 627 ms
+again: 2 questions, 6 packets, 180 ms
+    304 /
+    200 /rides.json
+a new stylesheet: 3 questions, 8 packets, 206 ms
+    200 /
+    200 /style.e552a7d2.css
+    200 /rides.json
