@@ -1,0 +1,11 @@
+Ben      castle 234, river 82, square 180
+castle   Ben -38, Ana -69, square 14
+square   Ben 20, castle 126
+river    Ben 162, Ana 137
+Ana      castle 243, river 97
+
+from Ben to Ana, in watt-hours:
+  the quick search:          219
+  every street, many times:  165
+  the quick search, heights: 165
+with a mistake in the map: a circle that gives energy for nothing

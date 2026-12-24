@@ -1,0 +1,90 @@
+multiply
+    digits      at school     four parts    three parts
+         2              4              4              3
+         4             16             16              9
+        16            256            256             81
+        64          4,096          4,096            729
+       256         65,536         65,536          6,561
+     1,024      1,048,576      1,048,576         59,049
+  
+  The numbers of Python itself:
+       4,932 digits     0.12-0.17 ms  
+       9,864 digits     0.35-0.49 ms  2.8-3.0 times as long
+      19,728 digits     1.08-1.67 ms  3.1-3.4 times as long
+      39,457 digits     3.29-5.01 ms  3.0-3.2 times as long
+      78,913 digits    9.93-15.05 ms  3.0-3.1 times as long
+     157,826 digits    30.25-46.55 ms  2.8-3.2 times as long
+  
+  A stranger sends us a number with 100,000 digits:
+  ValueError: Exceeds the limit (4300 digits) for integer string conversion
+typo
+          a  u  g  u  s  t  a
+     0  1  2  3  4  5  6  7
+  a  1  0  1  2  3  4  5  6
+  g  2  1  1  1  2  3  4  5
+  o  3  2  2  2  2  3  4  5
+  s  4  3  3  3  3  2  3  4
+  t  5  4  4  4  4  3  2  3
+  a  6  5  5  5  5  4  3  2
+  agosta -> augusta: put in u, o becomes u
+  Rua Agosta          Rua Augusta (2), Rua da Rosa (4), Rua Garrett (5)
+  Rua Garet           Rua Garrett (2), Rua Áurea (3), Rua da Prata (5)
+  Avenida de Librade  Avenida da Liberdade (3), Avenida Almirante Reis (12), Rua da Bica (12)
+  Rua Aurea           Rua Áurea (1), Rua Augusta (4), Rua Garrett (4)
+  10,000 streets: 149-204 ms
+cars
+  [(0, 30), (10, 20), (20, 40), (35, 50)] -> 2
+  [(0, 10), (10, 20)] -> 1
+  [] -> 0
+  
+    rides   at every start      one walk
+    1,000            42-47 ms        0.6-0.7 ms
+    2,000           168-271 ms        1.2-1.9 ms
+    4,000           688-1101 ms        2.5-3.7 ms
+match
+  *.py    rides.py  True
+  r?des*  rides.py  True
+  *.rs    a.py      False
+  
+  The pattern *a*a*a*a*b, and a name that is only made of a:
+  letters        calls   with memory
+       10        2,046            90
+       20       55,790           190
+       40    1,724,378           390
+  
+  The module re, with (a+)+b and with (?>a+)+b:
+       20 letters        38-40 ms       5-25 µs
+       22 letters       150-169 ms       5 µs
+       24 letters       620-723 ms       5-6 µs
+       26 letters      2588-2967 ms       4-6 µs
+tour
+  all 362,880 orders  0 5 4 6 7 2 1 9 3 8   31.0 km    597.5-888.9 ms
+  with a memory       0 5 4 6 7 2 1 9 3 8   31.0 km      5.9-9.9 ms
+  always the nearest  0 8 3 9 7 6 4 5 1 2   44.1 km      0.0 ms
+  and then improved   0 5 4 6 7 2 1 9 3 8   31.0 km      0.1 ms
+roads
+  sixteen landmarks: 2.2-2.4 s of preparation
+  Dijkstra                  521177 crossings    89.3-95.7 ms
+  from both sides           374985 crossings    57.2-60.5 ms
+  A*, with the distance     174137 crossings    37.2-44.2 ms
+  A*, with landmarks         21121 crossings     7.4-8.6 ms
+tours
+  people     every order    turn around early    with a memory
+       8          0.7-1.1 ms               0.4-0.5 ms           0.0-0.1 ms
+      10         65.5-78.5 ms              15.6-19.1 ms           0.2-0.3 ms
+      12      10071.9-10922.8 ms              41.8-71.8 ms           1.2-1.7 ms
+      14               –            3462.3-5638.4 ms          6.1-10.2 ms
+      16               –                    –          32.5-48.0 ms
+      18               –                    –         148.5-239.7 ms
+      20               –                    –        680.0-1112.3 ms
+  
+  1,000 cities with 12 people:   longer than the best   perfect
+  always the nearest                          13.1 %         6.1 %
+  and then improved                            1.1 %        62.7 %
+  
+  people   the nearest        improved        no tour is below
+    1000   290 km    1-2 ms    253 km    12-27 ms           208 km
+    4000   560 km   18-34 ms    487 km  484-1304 ms           410 km
+typos
+      10000 streets     4.5-6.0 ms, the nearest one: Rua aldoessa
+    1000000 streets   428.6-583.2 ms, the nearest one: Rua altoessa

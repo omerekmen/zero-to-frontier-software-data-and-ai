@@ -1,0 +1,11 @@
+one after the other: write the code, build, save the database, test, change the database, start the server, tell the users
+
+the same with graphlib, and everything possible at the same time:
+  save the database + write the code
+  build + test
+  change the database
+  start the server
+  tell the users
+
+our own order: a circle: tell the users needs start the server needs build needs write the code needs tell the users
+graphlib:      ('nodes are in a cycle', ['tell the users', 'write the code', 'test', 'change the database', 'start the server', 'tell the users'])

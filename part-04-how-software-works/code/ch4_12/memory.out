@@ -1,0 +1,13 @@
+error[E0500]: closure requires unique access to `*memory` but it is already borrowed
+ --> memory.rs:9:41
+  |
+9 |     *memory.entry(steps).or_insert_with(|| ways(steps - 1, memory) + ways(steps - 2, memory))
+  |      ------              -------------- ^^                 ------ second borrow occurs due to use of `*memory` in closure
+  |      |                   |              |
+  |      |                   |              closure construction occurs here
+  |      |                   first borrow later used by call
+  |      borrow occurs here
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0500`.

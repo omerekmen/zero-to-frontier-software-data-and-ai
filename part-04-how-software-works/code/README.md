@@ -508,6 +508,56 @@ The crate `structures/` (seven tests) needs no other crate, and contains no `uns
 `sh run_all.sh python3.15 /tmp/out` repeats everything in about ten minutes. The folder `runs/` holds the four rounds of
 every program with times, and `runs/ranges.txt` the ranges.
 
+## 4.12 Algorithmic problem solving: `ch4_12/`
+
+Which rides should a driver accept to earn the most? Which way is the quickest? And what do you do if nobody knows a
+quick method? The five ideas of the chapter, first in Python and then in Rust. Choose three of the seven rides yourself,
+and then begin with `python3.15 evening.py`. No program needs a package, and only the tests need pytest.
+
+**This code is for learning.** Its tests let every quick program play against a slow one that is certainly right. For
+real maps and real tours, take the libraries and solvers that the chapter names.
+
+| File | What it is |
+| --- | --- |
+| `evening.py` | The seven rides of Friday evening: brute force, three rules, a memory and a table |
+| `rules.py` | How good the three rules are on 10,000 evenings, and coins for which the largest one first is wrong |
+| `limits.py` | How large may n be, if we want to wait for one second? |
+| `folders.py` | How much a folder weighs, with calls and with a pile |
+| `multiply.py` | Large numbers with three multiplications instead of four |
+| `typo.py` | Did you mean "Rua Augusta"? |
+| `way.py` | The city of 4.11 with slow and quick streets, and the quickest way |
+| `tasks.py` | What must be done before what, and who waits in a circle? |
+| `patterns.py` | A window that slides, sums in advance, a search for the answer, and times that overlap |
+| `cars.py` | The question of the interview: how many cars were on the road at the same time? |
+| `match.py` | Names and patterns, and why one pattern can need hours |
+| `tour.py` | The shortest tour to nine people, and a good one |
+| `hills.py` | An electric car that gains energy when it goes downhill |
+| `deep.py` | A million calls in each other, and a letter with 20,000 brackets |
+| `together.py` | Ten people and ten cars: one by one, or all together? |
+| `exercises.py` | The answers of the exercises 1, 3 to 10 and 15 |
+| `memory.rs` | A program that the compiler refuses, and `memory.out` says why |
+| `test_solving.py` | 78 tests |
+
+The crate `ways/` (five tests) needs no other crate, and contains no `unsafe`:
+
+| File | What it is |
+| --- | --- |
+| `src/city.rs` | A large city, in which every crossing is a number |
+| `src/search.rs` | Four searches for the quickest way: Dijkstra, from both sides, and A\* with two kinds of estimates |
+| `src/evening.rs` | The evening with a memory and with a table |
+| `src/typo.rs` | The distance between two words, with a single row |
+| `src/tour.rs` | Tours: every order, turning back early, a memory, always the nearest, and improving |
+| `src/dice.rs` | Random numbers that are the same in every run |
+| `roads` | A hundred ways through a city with a million crossings |
+| `maps` | Draws at which crossings the four searches have looked |
+| `hasty` | An estimate that is a little too large |
+| `tours` | How long the best tour takes, and what a good one loses |
+| `typos` | One word against up to a million streets |
+| `deep` | A million boxes in each other, and a call that nobody has written |
+
+`sh run_all.sh python3.15 /tmp/out` repeats everything in about five minutes. The folder `runs/` holds the four rounds of
+every program with times, and `runs/ranges.txt` the ranges.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.30 GHz). The

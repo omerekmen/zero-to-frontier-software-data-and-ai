@@ -1,0 +1,14 @@
+        a  u  g  u  s  t  a
+   0  1  2  3  4  5  6  7
+a  1  0  1  2  3  4  5  6
+g  2  1  1  1  2  3  4  5
+o  3  2  2  2  2  3  4  5
+s  4  3  3  3  3  2  3  4
+t  5  4  4  4  4  3  2  3
+a  6  5  5  5  5  4  3  2
+agosta -> augusta: put in u, o becomes u
+Rua Agosta          Rua Augusta (2), Rua da Rosa (4), Rua Garrett (5)
+Rua Garet           Rua Garrett (2), Rua Áurea (3), Rua da Prata (5)
+Avenida de Librade  Avenida da Liberdade (3), Avenida Almirante Reis (12), Rua da Bica (12)
+Rua Aurea           Rua Áurea (1), Rua Augusta (4), Rua Garrett (4)
+10,000 streets: 200 ms

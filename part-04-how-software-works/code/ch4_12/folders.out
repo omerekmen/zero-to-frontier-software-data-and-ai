@@ -1,0 +1,14 @@
+size(rides)?
+    size(app)?
+        size(tests)?
+        6,400
+    19,700
+    size(data)?
+        size(cities)?
+        138,000
+    138,000
+159,000
+
+1,200 folders, one inside the other, and a file at the bottom:
+with a pile: 21 bytes
+with calls:  RecursionError, maximum recursion depth exceeded

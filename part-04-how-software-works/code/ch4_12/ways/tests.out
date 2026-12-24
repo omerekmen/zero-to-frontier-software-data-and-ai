@@ -1,0 +1,5 @@
+test tests::all_searches_find_the_same_way ... ok
+test tests::an_evening_with_every_selection ... ok
+test tests::every_street_again_and_again_agrees ... ok
+test tests::tours ... ok
+test tests::words ... ok

@@ -1,0 +1,6 @@
+The small city: {'Ben': 0, 'C': 5, 'D': 2, 'E': 6, 'Ana': 10}
+Ben -> D -> C -> E -> Ana
+
+336 crossings, 402 streets
+the fewest streets: 41 streets, 155 minutes
+the quickest way: 45 streets, 98 minutes

@@ -1,0 +1,16 @@
+1.  89 ways, and 331,160,281 calls for 40 steps
+3.  A H G 88 euros
+4.  15 [12, 1, 1, 1] [5, 5, 5]
+5.  {'Ben': 0, 'C': 4, 'D': 2, 'E': 5, 'Ana': 9} Ben C E Ana
+6.  a break of 30 minutes: A D G 69 euros
+6.  a break of 60 minutes: C G 56 euros
+7.  47 euros
+8.
+    - price = 4
+    + price = 5
+      price += distance
+    + price += tip
+      return price
+9.  6 requests
+10. 13 parts, and their sizes are [312, 5, 5, 4, 2, 1, 1, 1, 1, 1, 1, 1, 1]
+15. True False False

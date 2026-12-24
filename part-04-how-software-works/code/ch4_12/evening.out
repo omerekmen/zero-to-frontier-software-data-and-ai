@@ -1,0 +1,22 @@
+128 selections, and 28 of them are possible
+the best one                    A D G    69 euros
+the most expensive one first    C G      56 euros
+the shortest one first          A D F    50 euros
+the one that ends first         A D E    55 euros
+
+ride  over before   leave it   take it   best
+A               0          0        15     15
+B               0         15        11     15
+C               0         15        23     23
+D               2         23        36     36
+E               4         36        55     55
+F               4         55        50     55
+G               4         55        69     69
+Ben takes A D G
+
+rides        selections   questions without memory   with memory
+    7               128                         55             8
+   20         1,048,576                      9,649            21
+   40 1,099,511,627,776                  8,001,395            41
+   60             10^18            146,808,089,999            61
+1,000            10^301                     10^170         1,001

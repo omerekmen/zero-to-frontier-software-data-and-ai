@@ -1,0 +1,5 @@
+sixteen landmarks: 2.3 s of preparation
+Dijkstra                  521177 crossings    95.7 ms
+from both sides           374985 crossings    60.3 ms
+A*, with the distance     174137 crossings    37.2 ms
+A*, with landmarks         21121 crossings     8.3 ms

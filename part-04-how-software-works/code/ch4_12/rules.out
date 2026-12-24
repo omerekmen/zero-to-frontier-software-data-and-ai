@@ -1,0 +1,13 @@
+10,000 evenings with 12 rides       perfect   average     worst
+  the most expensive one first      58.9%     96.6%     62.5%
+  the shortest one first             0.8%     67.4%     20.7%
+  the one that ends first            3.6%     76.0%     20.7%
+the same evenings, but every ride costs 10 euros
+  the shortest one first            91.1%     98.4%     60.0%
+  the one that ends first          100.0%    100.0%    100.0%
+  the one that starts first         74.7%     95.4%     50.0%
+
+48 pence, the largest coin first: 30 12 6
+48 pence with the fewest coins:   24 24
+euro coins: the rule is wrong for 0 of 1,000 amounts []
+old pence: the rule is wrong for 192 of 1,000 amounts [48, 49, 50, 51, 52]

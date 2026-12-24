@@ -1,6 +1,6 @@
 # 4.11 Data structures and algorithms
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.10 What a server is](10-what-a-server-is.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.10 What a server is](10-what-a-server-is.md) · [4.12 Algorithmic problem solving →](12-algorithmic-problem-solving.md) · [Code](code/)
 
 In one of the most successful online games of the world, people had to wait for six minutes before they could play. This went on for seven years. Computers became quicker in this time, but the waiting did not end. In February 2021, a player had enough, and looked at [what the program was doing all the time](https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/). It was reading a list with 63,000 things for sale. Before it wrote down a new one, it compared it with all that it already had. This makes nearly two billion comparisons, only to find things that occur twice. There was not a single one.
 
@@ -539,9 +539,9 @@ def wave(city: City, start: Crossing) -> dict[Crossing, Crossing]:
 
 Two structures do the work. The queue keeps the order: first those who are near, and then those who are farther away. The dictionary remembers where the wave has already been, and from where it came. Without it, the program would run in circles for ever. At the end, you begin at Ana, and always go back to the crossing before, until you are at Ben.
 
-This is called **breadth-first search**. It looks at every crossing once, and at every street once from each side. If you replace the queue by a stack, the program does not spread like a wave. It runs into one direction as far as it can, and then returns to the last corner. This is **depth-first search**. It does not find the shortest way, but it answers other questions, for example whether there is a circle (chapter 4.12).
+This is called **breadth-first search**. It looks at every crossing once, and at every street once from each side. If you replace the queue by a stack, the program does not spread like a wave. It runs into one direction as far as it can, and then returns to the last corner. This is **depth-first search**. It does not find the shortest way, but it answers other questions, for example whether there is a circle (chapter [4.12](12-algorithmic-problem-solving.md)).
 
-In our city, all streets count the same. If some of them take longer than others, the next crossing is not the one that has waited longest, but the one that is reached first. *Who is next?* You know a structure for this question, and chapter 4.12 puts it into the wave.
+In our city, all streets count the same. If some of them take longer than others, the next crossing is not the one that has waited longest, but the one that is reached first. *Who is next?* You know a structure for this question, and chapter [4.12](12-algorithmic-problem-solving.md) puts it into the wave.
 
 ## [L3] In practice
 
@@ -1099,6 +1099,6 @@ Now you can keep things so that you find them again. But some questions are hard
 
 ---
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.10 What a server is](10-what-a-server-is.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.10 What a server is](10-what-a-server-is.md) · [4.12 Algorithmic problem solving →](12-algorithmic-problem-solving.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

@@ -1,0 +1,15 @@
+*.py    rides.py  True
+r?des*  rides.py  True
+*.rs    a.py      False
+
+The pattern *a*a*a*a*b, and a name that is only made of a:
+letters        calls   with memory
+     10        2,046            90
+     20       55,790           190
+     40    1,724,378           390
+
+The module re, with (a+)+b and with (?>a+)+b:
+     20 letters        40 ms       5 µs
+     22 letters       169 ms       5 µs
+     24 letters       723 ms       5 µs
+     26 letters      2588 ms       5 µs

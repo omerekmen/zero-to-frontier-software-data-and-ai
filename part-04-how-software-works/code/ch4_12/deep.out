@@ -1,0 +1,8 @@
+the limit of Python: 1000
+a queue of   900: 900
+a queue of 5,000: RecursionError, maximum recursion depth exceeded
+with a higher limit: 1,000,000, and about 150 bytes for each call
+
+a letter with 40,000 bytes, and 20,000 boxes in each other:
+json can read it, and with a pile we count 20,000
+with calls: RecursionError, maximum recursion depth exceeded

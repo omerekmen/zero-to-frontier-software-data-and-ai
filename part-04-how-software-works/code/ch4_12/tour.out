@@ -1,0 +1,4 @@
+all 362,880 orders  0 5 4 6 7 2 1 9 3 8   31.0 km    643.2 ms
+with a memory       0 5 4 6 7 2 1 9 3 8   31.0 km      5.9 ms
+always the nearest  0 8 3 9 7 6 4 5 1 2   44.1 km      0.0 ms
+and then improved   0 5 4 6 7 2 1 9 3 8   31.0 km      0.1 ms

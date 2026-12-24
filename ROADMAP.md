@@ -242,7 +242,7 @@ Part IV is the fourth foundation, read beside Parts I, II and III. It goes from 
 | 4.9 | [Cryptography and HTTPS](part-04-how-software-works/09-cryptography-and-https.md) | Hashing, symmetric and public-key encryption, signatures, certificates, the TLS handshake | L2–L5 |
 | 4.10 | [What a server is](part-04-how-software-works/10-what-a-server-is.md) | Web and application servers, reverse proxies such as Nginx, serving many users at once; a TCP and HTTP server in Rust | L1–L4 |
 | 4.11 | [Data structures and algorithms](part-04-how-software-works/11-data-structures-and-algorithms.md) | Big-O, arrays, hash maps, trees, heaps, graphs, sorting and searching, in Python and Rust | L1–L5 |
-| 4.12 | Algorithmic problem solving | Recursion, divide and conquer, dynamic programming, graph algorithms, the coding interview | L2–L5 |
+| 4.12 | [Algorithmic problem solving](part-04-how-software-works/12-algorithmic-problem-solving.md) | Recursion, divide and conquer, dynamic programming, graph algorithms, the coding interview | L2–L5 |
 
 ## Part V: Software design and construction
 
@@ -639,7 +639,7 @@ The series has 262 chapters in 22 parts, plus 13 appendices. This doc is its hom
 | [I. Mathematical foundations](part-01-mathematical-foundations/README.md) | 12 | In review |
 | [II. Programming and tools](part-02-programming-and-tools/README.md) | 11 | In review |
 | [III. Data](part-03-data/README.md) | 9 | In review |
-| [IV. How software works](part-04-how-software-works/README.md) | 12 | Drafting |
+| [IV. How software works](part-04-how-software-works/README.md) | 12 | In review |
 | V. Software design and construction | 13 | Planned |
 | VI. Backend engineering with Rust | 18 | Planned |
 | VII. Front-end engineering | 15 | Planned |
@@ -663,15 +663,16 @@ The series has 262 chapters in 22 parts, plus 13 appendices. This doc is its hom
 
 Parts 0 to III are drafted and in review: all ten chapters of [Part 0](part-00-orientation/README.md), with ten Python scripts and one tested Rust crate; all twelve chapters of [Part I](part-01-mathematical-foundations/README.md), with 18 Python scripts and 11 tested Rust crates; all eleven chapters of [Part II](part-02-programming-and-tools/README.md), with 67 Python scripts, six tested Rust packages (one of them a Python extension module) and a small ML project with its own lockfile, tests and continuous-integration script; and all nine chapters of [Part III](part-03-data/README.md), with 62 Python scripts and nine tested Rust crates. All sixteen chapters of Part XII are drafted and in review as well: 12.1, Linear regression, 12.2, Regularization (seven Python scripts and two tested Rust crates), 12.3, Logistic regression and GLMs (ten Python scripts and two tested Rust crates), 12.4, Evaluation and metrics (seven Python scripts and two Rust crates), 12.5, Statistical learning theory (seven Python scripts and two tested Rust crates), 12.6, k-NN and naive Bayes (eleven Python scripts and two tested Rust crates), 12.7, SVMs and kernel methods (ten Python scripts and two tested Rust crates), 12.8, Decision trees (eight Python scripts and two tested Rust crates), 12.9, Ensembles (thirteen Python scripts and two tested Rust crates), 12.10, Clustering (twenty Python scripts and two tested Rust crates), 12.11, Dimensionality reduction (twenty-four Python scripts and two tested Rust crates), 12.12, Probabilistic models (thirty-one Python scripts and two tested Rust crates), 12.13, Time series (twenty-six Python scripts and two tested Rust crates), 12.14, Recommender systems (thirty-one Python scripts and two tested Rust crates), 12.15, Anomaly detection (thirty-four Python scripts and two tested Rust crates), and 12.16, Causal inference (twenty-seven Python scripts and one tested Rust crate), are in [Part XII](part-12-classical-machine-learning/README.md).
 
+Part IV, the foundation that every new track needs, is complete as well. All twelve chapters are written and in review, in [Part IV](part-04-how-software-works/README.md): 4.1, What an application is, 4.2, How a computer runs a program, 4.3, Operating systems, 4.4, Linux and the shell, 4.5, Concurrency, 4.6, Networks, 4.7, DNS, domains and hosting, 4.8, HTTP and the web, 4.9, Cryptography and HTTPS, 4.10, What a server is, 4.11, Data structures and algorithms, and 4.12, Algorithmic problem solving.
+
 Writing continues in this order, the backend before the data parts because their capstones ingest from it:
 
-1. Part IV, How software works: the foundation every new track needs. Eleven of its twelve chapters are written and in review, in [Part IV](part-04-how-software-works/README.md): 4.1, What an application is, 4.2, How a computer runs a program, 4.3, Operating systems, 4.4, Linux and the shell, 4.5, Concurrency, 4.6, Networks, 4.7, DNS, domains and hosting, 4.8, HTTP and the web, 4.9, Cryptography and HTTPS, 4.10, What a server is, and 4.11, Data structures and algorithms. The next one is 4.12, Algorithmic problem solving.
-2. Parts V, VI and VII: software design, the Rides backend, then its web apps.
-3. Part X: data engineering on top of the running backend.
-4. Parts XIII to XVI: deep learning and LLMs.
-5. Parts VIII, IX and XI: scale, operations and data platforms.
-6. Parts XVII and XVIII with their new chapters, then XIX, XX, XXI and the appendices.
-7. Afterwards, as an advanced track: libraries from scratch, in Rust and in Python, for the software side and for the data side.
+1. Parts V, VI and VII: software design, the Rides backend, then its web apps. The next chapter is 5.1, Programming paradigms.
+2. Part X: data engineering on top of the running backend.
+3. Parts XIII to XVI: deep learning and LLMs.
+4. Parts VIII, IX and XI: scale, operations and data platforms.
+5. Parts XVII and XVIII with their new chapters, then XIX, XX, XXI and the appendices.
+6. Afterwards, as an advanced track: libraries from scratch, in Rust and in Python, for the software side and for the data side.
 
 ---
 

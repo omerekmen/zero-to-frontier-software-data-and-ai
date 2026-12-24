@@ -1,0 +1,18 @@
+  digits      at school     four parts    three parts
+       2              4              4              3
+       4             16             16              9
+      16            256            256             81
+      64          4,096          4,096            729
+     256         65,536         65,536          6,561
+   1,024      1,048,576      1,048,576         59,049
+
+The numbers of Python itself:
+     4,932 digits     0.12 ms  
+     9,864 digits     0.35 ms  3.0 times as long
+    19,728 digits     1.13 ms  3.3 times as long
+    39,457 digits     3.37 ms  3.0 times as long
+    78,913 digits    10.55 ms  3.1 times as long
+   157,826 digits    33.54 ms  3.2 times as long
+
+A stranger sends us a number with 100,000 digits:
+ValueError: Exceeds the limit (4300 digits) for integer string conversion

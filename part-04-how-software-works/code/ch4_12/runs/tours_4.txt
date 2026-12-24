@@ -1,0 +1,16 @@
+people     every order    turn around early    with a memory
+     8          1.1 ms               0.5 ms           0.1 ms
+    10         78.5 ms              18.7 ms           0.3 ms
+    12      10319.7 ms              41.8 ms           1.6 ms
+    14               –            3558.7 ms           6.1 ms
+    16               –                    –          32.5 ms
+    18               –                    –         148.5 ms
+    20               –                    –         750.7 ms
+
+1,000 cities with 12 people:   longer than the best   perfect
+always the nearest                          13.1 %         6.1 %
+and then improved                            1.1 %        62.7 %
+
+people   the nearest        improved        no tour is below
+  1000   290 km    2 ms    253 km    21 ms           208 km
+  4000   560 km   20 ms    487 km   743 ms           410 km

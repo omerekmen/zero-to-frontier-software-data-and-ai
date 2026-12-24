@@ -585,7 +585,7 @@ fatal runtime error: stack overflow, aborting
 
 Each call needs a frame of 80 bytes, so there is room for a little more than 100,000 of them. The compiler of Rust even warns about this function, because it sees that it can never return. Python stops much earlier, after 1,000 nested calls, with a `RecursionError`. This is a safety limit and not the end of the memory.
 
-Recursion is not bad. The compiler of this chapter uses it, because its trees are only a few levels deep. But if the depth depends on data from outside, somebody can send a formula with a million brackets. Then the program needs a limit, or its own pile on the heap (chapter 4.12).
+Recursion is not bad. The compiler of this chapter uses it, because its trees are only a few levels deep. But if the depth depends on data from outside, somebody can send a formula with a million brackets. Then the program needs a limit, or its own pile on the heap (chapter [4.12](12-algorithmic-problem-solving.md)).
 
 ## [L3] In practice
 

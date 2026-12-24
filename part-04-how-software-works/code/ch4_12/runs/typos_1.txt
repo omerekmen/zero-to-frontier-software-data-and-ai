@@ -1,0 +1,2 @@
+    10000 streets     4.5 ms, the nearest one: Rua aldoessa
+  1000000 streets   474.6 ms, the nearest one: Rua altoessa
