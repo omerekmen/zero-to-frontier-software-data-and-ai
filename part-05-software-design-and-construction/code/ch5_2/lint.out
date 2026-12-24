@@ -1,0 +1,27 @@
+old.py:1: calc has 4 blocks in each other
+old.py:1: nobody uses f
+old.py:1: the name l must be remembered for 25 lines
+old.py:3: the name t must be remembered for 28 lines
+old.py:4: the name n must be remembered for 25 lines
+old.py:5: the name s must be remembered for 27 lines
+old.py:7: the name x must be remembered for 17 lines
+old.py:9: what does 3 mean?
+old.py:11: the name x2 must be remembered for 13 lines
+old.py:11: what does 2000 mean?
+old.py:13: what does 2 mean?
+old.py:13: what does 325 mean?
+old.py:13: what does 95 mean?
+old.py:14: what does 11 mean?
+old.py:14: what does 13 mean?
+old.py:15: what does 22 mean?
+old.py:15: what does 6 mean?
+old.py:16: what does 125 mean?
+old.py:21: what does 300 mean?
+old.py:21: what does 4 mean?
+old.py:22: what does 300 mean?
+old.py:25: here an error disappears without a word
+old.py:28: this comment is old code
+old.py:29: what does 20 mean?
+old.py:30: what does 90 mean?
+old.py: 25 remarks
+invoice.py: 0 remarks

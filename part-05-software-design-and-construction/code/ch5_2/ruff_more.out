@@ -1,0 +1,13 @@
+old.py:1:10: E741 Ambiguous variable name: `l`
+old.py:1:13: ARG001 Unused function parameter: `f`
+old.py:10:17: SIM108 Use ternary operator `x2 = 2000 if x[1] == "airport" else 325 + int(x[2]) * 95` instead of `if`-`else`-block
+old.py:15:25: PLR2004 Magic value used in comparison, consider replacing `22` with a constant variable
+old.py:15:35: PLR2004 Magic value used in comparison, consider replacing `6` with a constant variable
+old.py:21:32: PLR2004 Magic value used in comparison, consider replacing `300` with a constant variable
+old.py:25:9: E722 Do not use bare `except`
+old.py:25:9: S110 `try`-`except`-`pass` detected, consider logging the exception
+old.py:28:5: ERA001 Found commented-out code
+old.py:29:13: PLR2004 Magic value used in comparison, consider replacing `20` with a constant variable
+old.py:32:12: RET504 Unnecessary assignment to `s` before `return` statement
+Found 11 errors.
+2 unsafe fixes available with `--fix --unsafe-fixes`.

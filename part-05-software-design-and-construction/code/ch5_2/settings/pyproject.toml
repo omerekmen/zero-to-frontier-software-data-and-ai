@@ -1,0 +1,2 @@
+[tool.ruff.lint]
+extend-select = ["E741", "ARG", "ERA", "PLR2004", "SIM", "RET"]

@@ -1,0 +1,5 @@
+206000 rides in Rust
+  the old program       66.1 ms
+  the finished one      42.8 ms
+  only the sum          1.02 ms
+bytes for an amount: 8 as a u64, 8 as Cents

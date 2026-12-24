@@ -1,0 +1,58 @@
+warning: unneeded `return` statement
+ --> clumsy.rs:7:5
+  |
+7 |     return sum;
+  |     ^^^^^^^^^^
+  |
+  = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#needless_return
+  = note: `#[warn(clippy::needless_return)]` on by default
+help: remove `return`
+  |
+7 -     return sum;
+7 +     sum
+  |
+
+warning: writing `&Vec` instead of `&[_]` involves a new object where a slice will do
+ --> clumsy.rs:2:22
+  |
+2 | pub fn total(prices: &Vec<u64>) -> u64 {
+  |                      ^^^^^^^^^
+  |
+  = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#ptr_arg
+  = note: `#[warn(clippy::ptr_arg)]` on by default
+help: change this to
+  |
+2 - pub fn total(prices: &Vec<u64>) -> u64 {
+2 + pub fn total(prices: &[u64]) -> u64 {
+  |
+
+warning: the loop variable `i` is only used to index `prices`
+ --> clumsy.rs:4:14
+  |
+4 |     for i in 0..prices.len() {
+  |              ^^^^^^^^^^^^^^^
+  |
+note: for this index operation
+ --> clumsy.rs:5:21
+  |
+5 |         sum = sum + prices[i];
+  |                     ^^^^^^^^^
+  = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#needless_range_loop
+  = note: `#[warn(clippy::needless_range_loop)]` on by default
+help: consider using an iterator
+  |
+4 -     for i in 0..prices.len() {
+4 +     for <item> in &prices {
+  |
+
+warning: manual implementation of an assign operation
+ --> clumsy.rs:5:9
+  |
+5 |         sum = sum + prices[i];
+  |         ^^^^^^^^^^^^^^^^^^^^^ help: replace it with: `sum += prices[i]`
+  |
+  = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#assign_op_pattern
+  = note: `#[warn(clippy::assign_op_pattern)]` on by default
+
+warning: 4 warnings emitted
+

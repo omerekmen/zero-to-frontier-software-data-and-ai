@@ -1,0 +1,5 @@
+test src/units.rs - units::Cents::percent (line 18) ... ok
+test tests::a_problem_says_what_is_wrong ... ok
+test tests::a_ride_by_day_by_night_and_cancelled ... ok
+test tests::both_programs_agree_on_a_good_file ... ok
+test tests::the_museum_pays_the_same_as_in_python ... ok

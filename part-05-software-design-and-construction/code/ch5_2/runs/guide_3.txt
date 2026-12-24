@@ -1,0 +1,25 @@
+719 files
+our linter: 3.38 s
+  3206  what does this number mean?
+   612  a short name must be remembered for many lines
+    27  nobody uses this argument
+    18  a function has too many lines
+    16  a function has too many blocks in each other
+     4  here an error disappears without a word
+     2  this comment is old code
+ruff: 0.11 s
+208	I001    	[*] unsorted-imports
+ 21	UP037   	[*] quoted-annotation
+ 14	B023    	[ ] function-uses-loop-variable
+ 14	RUF100  	[*] unused-suppression-comment
+  2	UP047   	[ ] non-pep695-generic-function
+  2	PLW1510 	[ ] subprocess-run-without-check
+  2	RUF023  	[*] unsorted-dunder-slots
+  2	RUF007  	[ ] zip-instead-of-pairwise
+  1	ASYNC210	[ ] blocking-http-call-in-async-function
+  1	F821    	[ ] undefined-name
+  1	PLC3002 	[ ] unnecessary-direct-lambda-call
+  1	RUF059  	[ ] unused-unpacked-variable
+Found 269 errors.
+[*] 245 fixable with `--fix` (4 unsafe fixes available with `--fix --unsafe-fixes`).
+

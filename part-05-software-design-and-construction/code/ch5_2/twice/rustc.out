@@ -1,0 +1,14 @@
+warning: unreachable statement
+  --> gate.rs:16:5
+   |
+15 |           return Ok(());
+   |           ------------- any code following this expression is unreachable
+16 | /     if !ticket.real_seal {
+17 | |         return Err("this seal is not ours");
+18 | |     }
+   | |_____^ unreachable statement
+   |
+   = note: `#[warn(unreachable_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: 1 warning emitted
+

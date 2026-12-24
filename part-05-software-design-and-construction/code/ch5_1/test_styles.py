@@ -3,6 +3,8 @@
 import random
 from pathlib import Path
 
+import pytest
+
 import belt
 import blackboard
 import exercises
@@ -13,7 +15,6 @@ import night
 import office
 import oscar
 import paula
-import pytest
 import selim
 from change import (
     classes,

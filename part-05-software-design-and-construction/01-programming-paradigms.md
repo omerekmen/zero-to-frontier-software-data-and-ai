@@ -1,6 +1,6 @@
 # 5.1 Programming paradigms
 
-[Contents](../README.md) · [Part V](README.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [5.2 Clean code →](02-clean-code.md) · [Code](code/)
 
 In 1977, John Backus received [the highest prize](https://amturing.acm.org/award_recipient/backus_0703524) of computer science. Twenty years earlier, his team had given the world Fortran, the language in which most scientists wrote their programs. He could have told proud stories. Instead, he said that programming was [going in the wrong direction](https://www.cs.tufts.edu/~nr/backus-lecture.html), and his own language with it. The languages had become [fat](https://mathshistory.st-andrews.ac.uk/Biographies/Backus.html), and not better. Programmers were busy with single numbers, which they pushed back and forth. Then he showed another way to think, in which nothing is ever changed.
 
@@ -1017,6 +1017,6 @@ You can now think about a program in more than one way, and you know what the ne
 
 ---
 
-[Contents](../README.md) · [Part V](README.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [5.2 Clean code →](02-clean-code.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

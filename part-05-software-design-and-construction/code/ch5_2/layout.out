@@ -1,0 +1,19 @@
+                                                                                        | 88
+send(invoice(rides, 'Little Museum'), to=address('office', 'museum.test'), copy=True)
+                                                            | 60
+send(
+    invoice(rides, 'Little Museum'),
+    to=address('office', 'museum.test'),
+    copy=True,
+)
+                                    | 36
+send(
+    invoice(rides, 'Little Museum'),
+    to=address(
+        'office',
+        'museum.test',
+    ),
+    copy=True,
+)
+
+price = 2000

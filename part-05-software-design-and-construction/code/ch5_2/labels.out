@@ -1,0 +1,12 @@
+**********************************************************************
+File "labels.py", line 22, in labels.is_free
+Failed example:
+    is_free(300)
+Expected:
+    True
+Got:
+    False
+**********************************************************************
+1 item had failures:
+   1 of   2 in labels.is_free
+***Test Failed*** 1 failure.

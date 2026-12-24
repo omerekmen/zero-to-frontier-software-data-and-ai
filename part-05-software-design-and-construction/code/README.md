@@ -45,8 +45,54 @@ The crate `styles/` (three tests) needs no other crate, and contains no `unsafe`
 folder `runs/` holds the four rounds of every program with times, and `runs/ranges.txt` the ranges. Your times will be
 different, because they depend on the machine.
 
+## 5.2 Clean code: `ch5_2/`
+
+A small program writes the invoice of a museum. It is two years old, its author has moved to Brazil, and nobody dares to
+touch it. The chapter cleans it in five steps, and finds 43 lost rides on the way. Begin with `old.py`, and try to say
+what it does. Then run `python3.15 which_300.py`. No program needs a package. Only the tests need pytest.
+
+**This code is for learning.** `old.py`, the first four files in `steps/` and `crumbs.py` are bad on purpose. The linter
+and the formatter are small, so that you can read them in one evening. For real work, take ruff and `cargo fmt`.
+
+| File | What it is |
+| --- | --- |
+| `old.py` | The program that nobody touches |
+| `which_300.py` | Four ways to change a 300 into a 400, and only one of them is right |
+| `steps/` | The five steps: names, numbers, leaving early, functions, and errors that speak; `step_5.out` is what the last one says about November |
+| `invoice.py` | The finished program |
+| `month.py`, `november.csv` | 412 invented rides; some of them have kilometres such as `7.0` |
+| `measure.py`, `heads.py`, `heads.csv` | What a reader must keep in mind, for every version and for every line; the data of the chart |
+| `crumbs.py`, `jumps.py` | The same program cut into pieces that are too small, and how far one must walk for an answer |
+| `lint.py` | A linter with seven rules |
+| `guide.py` | Our linter and ruff read all Python files of this guide |
+| `layout.py` | A formatter for calls of functions |
+| `labels.py` | Examples in comments that a computer checks; one of them does not fit, and this is its purpose |
+| `speed.py` | What clean code costs in Python |
+| `exercises.py` | The programs and numbers behind the answers |
+| `settings/` | The settings for ruff, and the two commands |
+| `twice/` | The line that stood there twice, in C and in Rust, and what compilers and a formatter say |
+| `refused/` | Programs that the compiler, mypy or clippy do not like, and why |
+| `test_clean.py` | 39 tests |
+
+The crate `museum/` (four tests, and one example in a comment) needs no other crate, and contains no `unsafe`:
+
+| File | What it is |
+| --- | --- |
+| `src/units.rs` | Cents, kilometres and seconds as types of their own |
+| `src/reading.rs` | From a line to a ride, or to a problem that says what is wrong |
+| `src/invoice.rs` | What a ride costs, and what the museum has to pay |
+| `src/old.rs` | The old program, word for word in Rust |
+| `invoice` | Writes the invoice for a file, or names all lines that it cannot read |
+| `speed` | Both programs with 206,000 rides |
+| `answers` | The answer of exercise 14 |
+
+`sh run_all.sh python3.15 ruff /tmp/out ../../..` repeats everything in about one minute; the last word is the folder of
+the whole guide. It needs a Python with pytest and mypy, ruff 0.17.7, gcc, clang-format and Rust. The folder `runs/`
+holds the four rounds of every program with times, and `runs/ranges.txt` the ranges.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.10 GHz). The
 Python files pass `ruff format`, `ruff check` and `mypy --strict`, and the Rust files pass `cargo fmt` and `cargo clippy`.
-Only the three files in `refused/` do not compile, and this is their purpose.
+The outputs of 5.2 also come from ruff 0.17.7, mypy 2.3.1, gcc 13.3.0 and clang-format 18.1.3. The programs that are bad on
+purpose are the exception: those in the folders `refused/` and `twice/`, the old program of 5.2, and its first four steps.

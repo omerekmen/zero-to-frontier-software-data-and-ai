@@ -1,0 +1,3 @@
+units.py:14: error: Incompatible return value type (got "Seconds", expected "Cents")  [return-value]
+units.py:18: error: Argument 1 to "fee" has incompatible type "Cents"; expected "Seconds"  [arg-type]
+Found 2 errors in 1 file (checked 1 source file)

@@ -1,1 +1,8 @@
 target-version = "py315"
+src = ["ch5_*"]
+
+[lint.per-file-ignores]
+# These programs are bad on purpose.
+"ch5_2/old.py" = ["E722", "S110"]
+"ch5_2/crumbs.py" = ["B020"]
+"ch5_2/steps/step_[1-4]*.py" = ["E722", "S110", "S112"]

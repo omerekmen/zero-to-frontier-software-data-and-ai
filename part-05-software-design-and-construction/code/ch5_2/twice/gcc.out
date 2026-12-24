@@ -1,0 +1,7 @@
+gate.c: In function 'check':
+gate.c:14:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   14 |     if ((problem = !t.right_hall) != 0)
+      |     ^~
+gate.c:16:9: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   16 |         goto end;
+      |         ^~~~

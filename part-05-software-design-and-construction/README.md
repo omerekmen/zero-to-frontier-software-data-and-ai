@@ -9,7 +9,7 @@ A program is written once, and then it is read and changed for many years, often
 | Ch | Chapter | What it covers | Levels | Status |
 | --- | --- | --- | --- | --- |
 | 5.1 | [Programming paradigms](01-programming-paradigms.md) | Procedural, object-oriented and functional programming, and how Python and Rust support each | L1–L3 | In review |
-| 5.2 | Clean code | Naming, small functions, cohesion, comments, error handling, style and linters | L1–L3 | Planned |
+| 5.2 | [Clean code](02-clean-code.md) | Naming, small functions, cohesion, comments, error handling, style and linters | L1–L3 | In review |
 | 5.3 | Design principles | SOLID, DRY, YAGNI, coupling and cohesion, composition over inheritance, the Law of Demeter | L2–L4 | Planned |
 | 5.4 | Design patterns | Creational, structural and behavioral patterns, in Python and in Rust with traits, enums and builders | L2–L5 | Planned |
 | 5.5 | Testing software | Unit, integration and end-to-end tests, test doubles, property-based, contract and mutation testing | L2–L5 | Planned |

@@ -1,0 +1,19 @@
+error[E0308]: mismatched types
+  --> units.rs:11:17
+   |
+11 |     if waited > CANCELLATION_FEE { FREE_TIME } else { Cents(0) }
+   |        ------   ^^^^^^^^^^^^^^^^ expected `Seconds`, found `Cents`
+   |        |
+   |        expected because this is `Seconds`
+
+error[E0308]: mismatched types
+  --> units.rs:11:36
+   |
+10 | fn fee(waited: Seconds) -> Cents {
+   |                            ----- expected `Cents` because of return type
+11 |     if waited > CANCELLATION_FEE { FREE_TIME } else { Cents(0) }
+   |                                    ^^^^^^^^^ expected `Cents`, found `Seconds`
+
+error: aborting due to 2 previous errors
+
+For more information about this error, try `rustc --explain E0308`.

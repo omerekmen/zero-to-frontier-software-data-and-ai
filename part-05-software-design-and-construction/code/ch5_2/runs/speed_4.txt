@@ -1,0 +1,5 @@
+milliseconds for the invoice in Python
+       rides       old     step 3     step 4   finished
+         412       0.43       0.32       0.38       1.76
+      20,600     298.45      13.83      15.74      92.37
+     206,000          -     138.58     165.19     919.24
