@@ -1,0 +1,52 @@
+diff --git a/parts/main.py b/parts/main.py
+index 51c8b22..e68c7d6 100644
+--- a/parts/main.py
++++ b/parts/main.py
+@@ -6,13 +6,14 @@ from pathlib import Path
+ from parts import drivers, month, office, receipt
+ from parts.mail import Mail
+ from parts.ride import Ride
++from parts.sms import MailOrSms, Sms
+ from parts.tariff import price_of
+ from parts.text_shelf import TextShelf
+ 
+ 
+ def main(folder: Path, command: str, *words: str) -> None:
+     shelf = TextShelf(folder / "rides.txt")
+-    post = Mail(folder / "post.txt")
++    post = MailOrSms(Mail(folder / "post.txt"), Sms(folder / "sms.txt"))
+     match command, words:
+         case "receipt", (number, guest, driver, kind, km):
+             ride = Ride(int(number), guest, driver, price_of(kind, int(km)))
+diff --git b/parts/sms.py b/parts/sms.py
+new file mode 100644
+index 0000000..01372f2
+--- /dev/null
++++ b/parts/sms.py
+@@ -0,0 +1,26 @@
++"""Sends an SMS. In this small world, it lands in a file."""
++
++from pathlib import Path
++
++from parts.needs import Post
++
++
++class Sms:
++    def __init__(self, path: Path) -> None:
++        self.path = path
++
++    def send(self, to: str, text: str) -> None:
++        with self.path.open("a") as file:
++            print(f"{to}: {text}", file=file)
++
++
++class MailOrSms:
++    """Whoever has given a phone number gets an SMS, everybody else a letter."""
++
++    def __init__(self, mail: Post, sms: Post) -> None:
++        self.mail = mail
++        self.sms = sms
++
++    def send(self, to: str, text: str) -> None:
++        post = self.sms if to.startswith("+") else self.mail
++        post.send(to, text)

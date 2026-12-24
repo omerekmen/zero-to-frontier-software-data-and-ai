@@ -1,0 +1,52 @@
+diff --git a/pages/drivers.py b/pages/drivers.py
+index fac395c..1ff66e2 100644
+--- a/pages/drivers.py
++++ b/pages/drivers.py
+@@ -2,7 +2,7 @@
+ 
+ from pathlib import Path
+ 
+-WITHOUT_TAX = 100 / 106
++WITHOUT_TAX = 100 / 105
+ DRIVERS_SHARE = 0.8
+ 
+ 
+diff --git a/pages/month.py b/pages/month.py
+index 6e2d8bd..6121b68 100644
+--- a/pages/month.py
++++ b/pages/month.py
+@@ -2,7 +2,7 @@
+ 
+ from pathlib import Path
+ 
+-VAT = 0.06
++VAT = 0.05
+ 
+ 
+ def statement(folder: Path, customer: str) -> None:
+diff --git a/pages/office.py b/pages/office.py
+index e10a39e..1f8d5e3 100644
+--- a/pages/office.py
++++ b/pages/office.py
+@@ -2,7 +2,7 @@
+ 
+ from pathlib import Path
+ 
+-RATE = 6
++RATE = 5
+ TAX_OFFICE = "tax@state.test"
+ 
+ 
+diff --git a/pages/receipt.py b/pages/receipt.py
+index b0cdd77..2dca3b1 100644
+--- a/pages/receipt.py
++++ b/pages/receipt.py
+@@ -2,7 +2,7 @@
+ 
+ from pathlib import Path
+ 
+-TAX_PERCENT = 6
++TAX_PERCENT = 5
+ AIRPORT_PRICE = 2000
+ BASE_PRICE = 325
+ PRICE_PER_KM = 95

@@ -1,0 +1,12 @@
+first try                             text  database    memory
+  a new shelf is empty                  NO       yes       yes
+  what goes in comes out               yes       yes       yes
+  the order stays                      yes        NO       yes
+  the same ride may come twice         yes        NO       yes
+  my list is my own                    yes       yes        NO
+second try                            text  database    memory
+  a new shelf is empty                 yes       yes       yes
+  what goes in comes out               yes       yes       yes
+  the order stays                      yes       yes       yes
+  the same ride may come twice         yes       yes       yes
+  my list is my own                    yes       yes       yes

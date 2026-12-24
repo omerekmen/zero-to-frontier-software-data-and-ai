@@ -252,7 +252,7 @@ Part V is about writing code that a team can change for years, from clean functi
 | --- | --- | --- | --- |
 | 5.1 | [Programming paradigms](part-05-software-design-and-construction/01-programming-paradigms.md) | Procedural, object-oriented and functional programming, and how Python and Rust support each | L1–L3 |
 | 5.2 | [Clean code](part-05-software-design-and-construction/02-clean-code.md) | Naming, small functions, cohesion, comments, error handling, style and linters | L1–L3 |
-| 5.3 | Design principles | SOLID, DRY, YAGNI, coupling and cohesion, composition over inheritance, the Law of Demeter | L2–L4 |
+| 5.3 | [Design principles](part-05-software-design-and-construction/03-design-principles.md) | SOLID, DRY, YAGNI, coupling and cohesion, composition over inheritance, the Law of Demeter | L2–L4 |
 | 5.4 | Design patterns | Creational, structural and behavioral patterns (GoF), in Python and idiomatic Rust with traits, enums and builders | L2–L5 |
 | 5.5 | Testing software | Unit, integration and end-to-end tests, TDD, test doubles, property-based, contract and mutation testing | L2–L5 |
 | 5.6 | Refactoring and legacy code | Code smells, safe refactoring steps, working with code you did not write | L2–L4 |
@@ -667,7 +667,7 @@ Part IV, the foundation that every new track needs, is complete as well. All twe
 
 Writing continues in this order, the backend before the data parts because their capstones ingest from it:
 
-1. Parts V, VI and VII: software design, the Rides backend, then its web apps. Part V has begun: 5.1, Programming paradigms, and 5.2, Clean code, are written and in review in [Part V](part-05-software-design-and-construction/README.md). The next chapter is 5.3, Design principles.
+1. Parts V, VI and VII: software design, the Rides backend, then its web apps. Part V has begun: 5.1, Programming paradigms, 5.2, Clean code, and 5.3, Design principles, are written and in review in [Part V](part-05-software-design-and-construction/README.md). The next chapter is 5.4, Design patterns.
 2. Part X: data engineering on top of the running backend.
 3. Parts XIII to XVI: deep learning and LLMs.
 4. Parts VIII, IX and XI: scale, operations and data platforms.

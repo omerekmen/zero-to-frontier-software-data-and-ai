@@ -1,0 +1,18 @@
+diff --git a/pages/receipt.py b/pages/receipt.py
+index b0cdd77..bd43d0a 100644
+--- a/pages/receipt.py
++++ b/pages/receipt.py
+@@ -6,9 +6,13 @@ TAX_PERCENT = 6
+ AIRPORT_PRICE = 2000
+ BASE_PRICE = 325
+ PRICE_PER_KM = 95
++BIKE_BASE_PRICE = 100
++BIKE_PRICE_PER_KM = 40
+ 
+ 
+ def price_of(kind: str, km: int) -> int:
++    if kind == "bike":
++        return BIKE_BASE_PRICE + BIKE_PRICE_PER_KM * km
+     return AIRPORT_PRICE if kind == "airport" else BASE_PRICE + PRICE_PER_KM * km
+ 
+ 

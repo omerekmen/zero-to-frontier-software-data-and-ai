@@ -1,0 +1,53 @@
+diff --git b/parts/database_shelf.py b/parts/database_shelf.py
+new file mode 100644
+index 0000000..5a230d2
+--- /dev/null
++++ b/parts/database_shelf.py
+@@ -0,0 +1,26 @@
++"""Keeps rides in a database."""
++
++import sqlite3
++from contextlib import closing
++from dataclasses import astuple
++from pathlib import Path
++
++from parts.ride import Ride
++
++
++class DatabaseShelf:
++    def __init__(self, path: Path) -> None:
++        self.path = path
++        with closing(sqlite3.connect(path)) as db, db:
++            db.execute(
++                "CREATE TABLE IF NOT EXISTS rides (number, guest, driver, price)"
++            )
++
++    def add(self, ride: Ride) -> None:
++        with closing(sqlite3.connect(self.path)) as db, db:
++            db.execute("INSERT INTO rides VALUES (?, ?, ?, ?)", astuple(ride))
++
++    def rides(self) -> list[Ride]:
++        with closing(sqlite3.connect(self.path)) as db:
++            rows = db.execute("SELECT * FROM rides ORDER BY rowid")
++            return [Ride(*row) for row in rows]
+diff --git a/parts/main.py b/parts/main.py
+index 51c8b22..f66fcde 100644
+--- a/parts/main.py
++++ b/parts/main.py
+@@ -4,14 +4,14 @@ import sys
+ from pathlib import Path
+ 
+ from parts import drivers, month, office, receipt
++from parts.database_shelf import DatabaseShelf
+ from parts.mail import Mail
+ from parts.ride import Ride
+ from parts.tariff import price_of
+-from parts.text_shelf import TextShelf
+ 
+ 
+ def main(folder: Path, command: str, *words: str) -> None:
+-    shelf = TextShelf(folder / "rides.txt")
++    shelf = DatabaseShelf(folder / "rides.db")
+     post = Mail(folder / "post.txt")
+     match command, words:
+         case "receipt", (number, guest, driver, kind, km):

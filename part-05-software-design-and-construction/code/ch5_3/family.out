@@ -1,0 +1,8 @@
+SeatMuseum 1091  MuseumSeat 1071
+museum, then seat: 1091
+seat, then museum: 1071
+extras  classes  rules
+     2        4      2
+     3        8      3
+     5       32      5
+    10     1024     10

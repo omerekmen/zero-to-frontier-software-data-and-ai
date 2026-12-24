@@ -1,0 +1,4 @@
+error: cyclic package dependency: package `office v0.1.0 (circle/office)` depends on itself. Cycle:
+package `office v0.1.0 (circle/office)`
+    ... which satisfies path dependency `office` of package `post v0.1.0 (circle/post)`
+    ... which satisfies path dependency `post` of package `office v0.1.0 (circle/office)`

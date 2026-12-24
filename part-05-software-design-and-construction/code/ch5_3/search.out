@@ -1,0 +1,4 @@
+pages/drivers.py:5:WITHOUT_TAX = 100 / 106
+pages/month.py:5:VAT = 0.06
+pages/office.py:5:RATE = 6
+pages/receipt.py:5:TAX_PERCENT = 6

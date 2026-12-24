@@ -1,6 +1,6 @@
 # 5.2 Clean code
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.1 Programming paradigms](01-programming-paradigms.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.1 Programming paradigms](01-programming-paradigms.md) · [5.3 Design principles →](03-design-principles.md) · [Code](code/)
 
 On a Friday in February 2014, Apple sent [a small update](https://www.imperialviolet.org/2014/02/22/applebug.html) to its phones. The note with it said hardly more than that something had been wrong with secure connections. On the next day, everybody could read the reason, because this part of the program is public. There was one line too many. The words `goto fail;` stood there twice, one below the other.
 
@@ -1070,6 +1070,6 @@ You can now write a page that a tired colleague understands at once. But a progr
 
 ---
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.1 Programming paradigms](01-programming-paradigms.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.1 Programming paradigms](01-programming-paradigms.md) · [5.3 Design principles →](03-design-principles.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

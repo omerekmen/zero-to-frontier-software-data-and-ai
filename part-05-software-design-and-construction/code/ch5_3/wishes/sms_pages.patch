@@ -1,0 +1,48 @@
+diff --git a/pages/drivers.py b/pages/drivers.py
+index fac395c..a4691dc 100644
+--- a/pages/drivers.py
++++ b/pages/drivers.py
+@@ -14,5 +14,9 @@ def earnings(folder: Path, name: str) -> None:
+             total += int(price)
+     share = round(round(total * WITHOUT_TAX) * DRIVERS_SHARE)
+     text = f"Your share: {share / 100:.2f} euros."
+-    with (folder / "post.txt").open("a") as post:
+-        print(f"To: {name}\n{text}\n", file=post)
++    if name.startswith("+"):
++        with (folder / "sms.txt").open("a") as sms:
++            print(f"{name}: {text}", file=sms)
++    else:
++        with (folder / "post.txt").open("a") as post:
++            print(f"To: {name}\n{text}\n", file=post)
+diff --git a/pages/month.py b/pages/month.py
+index 6e2d8bd..1591593 100644
+--- a/pages/month.py
++++ b/pages/month.py
+@@ -16,5 +16,9 @@ def statement(folder: Path, customer: str) -> None:
+     tax = total - round(total / (1 + VAT))
+     lines.append(f"Together: {total / 100:.2f} euros, {tax / 100:.2f} of it tax.")
+     text = "\n".join(lines)
+-    with (folder / "post.txt").open("a") as post:
+-        print(f"To: {customer}\n{text}\n", file=post)
++    if customer.startswith("+"):
++        with (folder / "sms.txt").open("a") as sms:
++            print(f"{customer}: {text}", file=sms)
++    else:
++        with (folder / "post.txt").open("a") as post:
++            print(f"To: {customer}\n{text}\n", file=post)
+diff --git a/pages/receipt.py b/pages/receipt.py
+index b0cdd77..a810350 100644
+--- a/pages/receipt.py
++++ b/pages/receipt.py
+@@ -20,5 +20,9 @@ def finish(
+         print(number, guest, driver, price, sep=",", file=file)
+     tax = price - round(price * 100 / (100 + TAX_PERCENT))
+     text = f"Your ride: {price / 100:.2f} euros, {tax / 100:.2f} of it tax."
+-    with (folder / "post.txt").open("a") as post:
+-        print(f"To: {guest}\n{text}\n", file=post)
++    if guest.startswith("+"):
++        with (folder / "sms.txt").open("a") as sms:
++            print(f"{guest}: {text}", file=sms)
++    else:
++        with (folder / "post.txt").open("a") as post:
++            print(f"To: {guest}\n{text}\n", file=post)

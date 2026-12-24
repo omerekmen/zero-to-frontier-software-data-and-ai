@@ -1,0 +1,8 @@
+receipt 4711 museum@example.test ben@rides.test city 7 200
+receipt 4712 +351911111111 ben@rides.test airport 12 50
+receipt 4713 museum@example.test rosa@rides.test city 3
+month museum@example.test
+month +351911111111
+driver ben@rides.test
+driver rosa@rides.test
+office

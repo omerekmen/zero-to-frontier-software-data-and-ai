@@ -1,0 +1,7 @@
+--- CuttingSms
+...7: 8.95 / ride 4708: 8.95 / ride 4709: 8.95 / 
+--- RefusingSms
+ValueError: an SMS has only room for 160 characters
+--- PatientSms
+...7: 8.95 / ride 4708: 8.95 / ride 4709: 8.95 / 
+... / Together: 107.40 euros, 6.08 of it tax.

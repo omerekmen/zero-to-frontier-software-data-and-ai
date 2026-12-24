@@ -1,0 +1,105 @@
+diff --git a/pages/drivers.py b/pages/drivers.py
+index fac395c..e73631a 100644
+--- a/pages/drivers.py
++++ b/pages/drivers.py
+@@ -1,5 +1,7 @@
+ """In the evening: what has a driver earned?"""
+ 
++import sqlite3
++from contextlib import closing
+ from pathlib import Path
+ 
+ WITHOUT_TAX = 100 / 106
+@@ -7,11 +9,9 @@ DRIVERS_SHARE = 0.8
+ 
+ 
+ def earnings(folder: Path, name: str) -> None:
+-    total = 0
+-    for line in (folder / "rides.txt").read_text().splitlines():
+-        _, _, driver, price = line.split(",")
+-        if driver == name:
+-            total += int(price)
++    with closing(sqlite3.connect(folder / "rides.db")) as db:
++        question = "SELECT TOTAL(price) FROM rides WHERE driver = ?"
++        total = db.execute(question, (name,)).fetchone()[0]
+     share = round(round(total * WITHOUT_TAX) * DRIVERS_SHARE)
+     text = f"Your share: {share / 100:.2f} euros."
+     with (folder / "post.txt").open("a") as post:
+diff --git a/pages/month.py b/pages/month.py
+index 6e2d8bd..3cc3a70 100644
+--- a/pages/month.py
++++ b/pages/month.py
+@@ -1,5 +1,7 @@
+ """On the last day of the month: one statement for all rides of a customer."""
+ 
++import sqlite3
++from contextlib import closing
+ from pathlib import Path
+ 
+ VAT = 0.06
+@@ -8,11 +10,11 @@ VAT = 0.06
+ def statement(folder: Path, customer: str) -> None:
+     lines = []
+     total = 0
+-    for line in (folder / "rides.txt").read_text().splitlines():
+-        number, guest, _, price = line.split(",")
+-        if guest == customer:
+-            lines.append(f"ride {number}: {int(price) / 100:.2f}")
+-            total += int(price)
++    with closing(sqlite3.connect(folder / "rides.db")) as db:
++        question = "SELECT number, price FROM rides WHERE guest = ? ORDER BY rowid"
++        for number, price in db.execute(question, (customer,)):
++            lines.append(f"ride {number}: {price / 100:.2f}")
++            total += price
+     tax = total - round(total / (1 + VAT))
+     lines.append(f"Together: {total / 100:.2f} euros, {tax / 100:.2f} of it tax.")
+     text = "\n".join(lines)
+diff --git a/pages/office.py b/pages/office.py
+index e10a39e..bb7ea56 100644
+--- a/pages/office.py
++++ b/pages/office.py
+@@ -1,5 +1,7 @@
+ """Once a month: how much tax do we owe?"""
+ 
++import sqlite3
++from contextlib import closing
+ from pathlib import Path
+ 
+ RATE = 6
+@@ -7,9 +9,8 @@ TAX_OFFICE = "tax@state.test"
+ 
+ 
+ def tax_due(folder: Path) -> None:
+-    total = 0
+-    for line in (folder / "rides.txt").read_text().splitlines():
+-        total += int(line.split(",")[3])
++    with closing(sqlite3.connect(folder / "rides.db")) as db:
++        total = db.execute("SELECT TOTAL(price) FROM rides").fetchone()[0]
+     due = total - round(total * 100 / (100 + RATE))
+     text = f"Tax of this month: {due / 100:.2f} euros."
+     with (folder / "post.txt").open("a") as post:
+diff --git a/pages/receipt.py b/pages/receipt.py
+index b0cdd77..a19e0f8 100644
+--- a/pages/receipt.py
++++ b/pages/receipt.py
+@@ -1,5 +1,7 @@
+ """A ride is over: write it down, and send the receipt."""
+ 
++import sqlite3
++from contextlib import closing
+ from pathlib import Path
+ 
+ TAX_PERCENT = 6
+@@ -16,8 +18,10 @@ def finish(
+     folder: Path, number: int, guest: str, driver: str, kind: str, km: int
+ ) -> None:
+     price = price_of(kind, km)
+-    with (folder / "rides.txt").open("a") as file:
+-        print(number, guest, driver, price, sep=",", file=file)
++    with closing(sqlite3.connect(folder / "rides.db")) as db, db:
++        db.execute("CREATE TABLE IF NOT EXISTS rides (number, guest, driver, price)")
++        row = (number, guest, driver, price)
++        db.execute("INSERT INTO rides VALUES (?, ?, ?, ?)", row)
+     tax = price - round(price * 100 / (100 + TAX_PERCENT))
+     text = f"Your ride: {price / 100:.2f} euros, {tax / 100:.2f} of it tax."
+     with (folder / "post.txt").open("a") as post:

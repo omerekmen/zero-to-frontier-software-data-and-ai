@@ -1,0 +1,90 @@
+diff --git a/parts/drivers.py b/parts/drivers.py
+index 0a93e9c..0fceaf4 100644
+--- a/parts/drivers.py
++++ b/parts/drivers.py
+@@ -7,6 +7,8 @@ DRIVERS_SHARE = 0.8
+ 
+ 
+ def earnings(name: str, shelf: Shelf, post: Post) -> None:
+-    total = sum(ride.price for ride in shelf.rides() if ride.driver == name)
+-    share = round((total - tax_in(total)) * DRIVERS_SHARE)
++    rides = [ride for ride in shelf.rides() if ride.driver == name]
++    total = sum(ride.price for ride in rides)
++    tips = sum(ride.tip for ride in rides)
++    share = round((total - tax_in(total)) * DRIVERS_SHARE) + tips
+     post.send(name, f"Your share: {share / 100:.2f} euros.")
+diff --git a/parts/main.py b/parts/main.py
+index 51c8b22..d17fe9a 100644
+--- a/parts/main.py
++++ b/parts/main.py
+@@ -14,8 +14,9 @@ def main(folder: Path, command: str, *words: str) -> None:
+     shelf = TextShelf(folder / "rides.txt")
+     post = Mail(folder / "post.txt")
+     match command, words:
+-        case "receipt", (number, guest, driver, kind, km):
+-            ride = Ride(int(number), guest, driver, price_of(kind, int(km)))
++        case "receipt", (number, guest, driver, kind, km, *tip):
++            cents = int(tip[0]) if tip else 0
++            ride = Ride(int(number), guest, driver, price_of(kind, int(km)), cents)
+             receipt.finish(ride, shelf, post)
+         case "month", (customer,):
+             month.statement(customer, shelf, post)
+diff --git a/parts/month.py b/parts/month.py
+index 064a10b..d115268 100644
+--- a/parts/month.py
++++ b/parts/month.py
+@@ -10,4 +10,7 @@ def statement(customer: str, shelf: Shelf, post: Post) -> None:
+     total = sum(ride.price for ride in rides)
+     tax = tax_in(total)
+     lines.append(f"Together: {total / 100:.2f} euros, {tax / 100:.2f} of it tax.")
++    tips = sum(ride.tip for ride in rides)
++    if tips:
++        lines.append(f"With your tips: {(total + tips) / 100:.2f} euros.")
+     post.send(customer, "\n".join(lines))
+diff --git a/parts/receipt.py b/parts/receipt.py
+index 93e60b6..803a423 100644
+--- a/parts/receipt.py
++++ b/parts/receipt.py
+@@ -9,4 +9,6 @@ def finish(ride: Ride, shelf: Shelf, post: Post) -> None:
+     shelf.add(ride)
+     tax = tax_in(ride.price)
+     text = f"Your ride: {ride.price / 100:.2f} euros, {tax / 100:.2f} of it tax."
++    if ride.tip:
++        text += f" With your tip: {(ride.price + ride.tip) / 100:.2f} euros."
+     post.send(ride.guest, text)
+diff --git a/parts/ride.py b/parts/ride.py
+index cb2db38..db800f7 100644
+--- a/parts/ride.py
++++ b/parts/ride.py
+@@ -9,3 +9,4 @@ class Ride:
+     guest: str
+     driver: str
+     price: int  # in cents
++    tip: int = 0
+diff --git a/parts/text_shelf.py b/parts/text_shelf.py
+index a21a70d..f95fa7c 100644
+--- a/parts/text_shelf.py
++++ b/parts/text_shelf.py
+@@ -1,5 +1,6 @@
+ """Keeps rides in a text file, one line for each."""
+ 
++from dataclasses import astuple
+ from pathlib import Path
+ 
+ from parts.ride import Ride
+@@ -11,11 +12,12 @@ class TextShelf:
+ 
+     def add(self, ride: Ride) -> None:
+         with self.path.open("a") as file:
+-            print(ride.number, ride.guest, ride.driver, ride.price, sep=",", file=file)
++            print(*astuple(ride), sep=",", file=file)
+ 
+     def rides(self) -> list[Ride]:
+         rides = []
+         for line in self.path.read_text().splitlines():
+-            number, guest, driver, price = line.split(",")
+-            rides.append(Ride(int(number), guest, driver, int(price)))
++            number, guest, driver, price, *tip = line.split(",")
++            tip_cents = int(tip[0]) if tip else 0  # old lines have no tip
++            rides.append(Ride(int(number), guest, driver, int(price), tip_cents))
+         return rides

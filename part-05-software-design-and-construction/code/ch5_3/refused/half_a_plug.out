@@ -1,0 +1,12 @@
+error[E0046]: not all trait items implemented, missing: `rides`
+  --> half_a_plug.rs:10:1
+   |
+ 5 |     fn rides(&self) -> Vec<u32>;
+   |     ---------------------------- `rides` from trait
+...
+10 | impl Shelf for BlackHole {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^ missing `rides` in implementation
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0046`.

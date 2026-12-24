@@ -1,0 +1,5 @@
+asyncio        138 arrows, average reach 50.2%
+              circle of 14 modules, events.py reaches 26 others
+without two    136 arrows, average reach 29.1%
+              circle of 2 modules, events.py reaches 2 others
+3 arrows point against the order

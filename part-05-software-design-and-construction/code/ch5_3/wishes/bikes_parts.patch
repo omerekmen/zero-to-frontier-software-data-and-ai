@@ -1,0 +1,16 @@
+diff --git a/parts/tariff.py b/parts/tariff.py
+index 61d0696..c7e9b02 100644
+--- a/parts/tariff.py
++++ b/parts/tariff.py
+@@ -3,7 +3,11 @@
+ AIRPORT_PRICE = 2000
+ BASE_PRICE = 325
+ PRICE_PER_KM = 95
++BIKE_BASE_PRICE = 100
++BIKE_PRICE_PER_KM = 40
+ 
+ 
+ def price_of(kind: str, km: int) -> int:
++    if kind == "bike":
++        return BIKE_BASE_PRICE + BIKE_PRICE_PER_KM * km
+     return AIRPORT_PRICE if kind == "airport" else BASE_PRICE + PRICE_PER_KM * km

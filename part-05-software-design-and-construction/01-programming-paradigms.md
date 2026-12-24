@@ -730,7 +730,7 @@ it has a list:  [5, 12, 3, 7] has counted 4
 
 It has only counted the first one. A list of Python has more than forty methods, and the new class has inherited all of them, with all their doors through which a ride can come in. Whoever inherits must know the parent from the inside. And if the parent changes next year, the child may break, although nobody has touched it.
 
-The second line comes from a class that *has* a list instead of *being* one. It keeps the list inside, and offers a single door, `add`. This is called **composition**, and chapter 5.3 explains why it is nearly always the better choice. Take inheritance when the parent was made for it, such as the abstract class `Ride`.
+The second line comes from a class that *has* a list instead of *being* one. It keeps the list inside, and offers a single door, `add`. This is called **composition**, and chapter [5.3](03-design-principles.md) explains why it is nearly always the better choice. Take inheritance when the parent was made for it, such as the abstract class `Ride`.
 
 ### Is one of the ways better?
 

@@ -1,0 +1,6 @@
+rides put into the map: 1000
+rides that it has kept: 73
+
+thread 'main' panicked
+user-provided comparison function does not correctly implement a total order
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

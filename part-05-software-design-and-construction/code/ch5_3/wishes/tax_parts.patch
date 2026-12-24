@@ -1,0 +1,12 @@
+diff --git a/parts/tax.py b/parts/tax.py
+index deb0613..5fc93ed 100644
+--- a/parts/tax.py
++++ b/parts/tax.py
+@@ -1,6 +1,6 @@
+ """What the state gets."""
+ 
+-TAX_PERCENT = 6
++TAX_PERCENT = 5
+ 
+ 
+ def tax_in(price: int) -> int:

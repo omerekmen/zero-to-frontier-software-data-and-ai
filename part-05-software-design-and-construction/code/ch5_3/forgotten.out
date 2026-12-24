@@ -1,0 +1,12 @@
+forgotten: receipt.py
+  it writes  Your ride: 5.15 euros, 0.29 of it tax.
+  right is   Your ride: 5.15 euros, 0.25 of it tax.
+forgotten: month.py
+  it writes  Together: 2595.85 euros, 146.93 of it tax.
+  right is   Together: 2595.85 euros, 123.61 of it tax.
+forgotten: drivers.py
+  it writes  Your share: 3934.26 euros.
+  right is   Your share: 3971.74 euros.
+forgotten: office.py
+  it writes  Tax of this month: 295.07 euros.
+  right is   Tax of this month: 248.23 euros.

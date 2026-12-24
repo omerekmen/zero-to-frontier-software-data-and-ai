@@ -1,0 +1,80 @@
+diff --git a/pages/drivers.py b/pages/drivers.py
+index fac395c..052f688 100644
+--- a/pages/drivers.py
++++ b/pages/drivers.py
+@@ -8,11 +8,13 @@ DRIVERS_SHARE = 0.8
+ 
+ def earnings(folder: Path, name: str) -> None:
+     total = 0
++    tips = 0
+     for line in (folder / "rides.txt").read_text().splitlines():
+-        _, _, driver, price = line.split(",")
++        _, _, driver, price, *tip = line.split(",")
+         if driver == name:
+             total += int(price)
+-    share = round(round(total * WITHOUT_TAX) * DRIVERS_SHARE)
++            tips += int(tip[0]) if tip else 0  # old lines have no tip
++    share = round(round(total * WITHOUT_TAX) * DRIVERS_SHARE) + tips
+     text = f"Your share: {share / 100:.2f} euros."
+     with (folder / "post.txt").open("a") as post:
+         print(f"To: {name}\n{text}\n", file=post)
+diff --git a/pages/main.py b/pages/main.py
+index 2ff93ff..baf2a3d 100644
+--- a/pages/main.py
++++ b/pages/main.py
+@@ -8,8 +8,9 @@ from pages import drivers, month, office, receipt
+ 
+ def main(folder: Path, command: str, *words: str) -> None:
+     match command, words:
+-        case "receipt", (number, guest, driver, kind, km):
+-            receipt.finish(folder, int(number), guest, driver, kind, int(km))
++        case "receipt", (number, guest, driver, kind, km, *tip):
++            cents = int(tip[0]) if tip else 0
++            receipt.finish(folder, int(number), guest, driver, kind, int(km), cents)
+         case "month", (customer,):
+             month.statement(folder, customer)
+         case "driver", (name,):
+diff --git a/pages/month.py b/pages/month.py
+index 6e2d8bd..980f0fc 100644
+--- a/pages/month.py
++++ b/pages/month.py
+@@ -8,13 +8,17 @@ VAT = 0.06
+ def statement(folder: Path, customer: str) -> None:
+     lines = []
+     total = 0
++    tips = 0
+     for line in (folder / "rides.txt").read_text().splitlines():
+-        number, guest, _, price = line.split(",")
++        number, guest, _, price, *tip = line.split(",")
+         if guest == customer:
+             lines.append(f"ride {number}: {int(price) / 100:.2f}")
+             total += int(price)
++            tips += int(tip[0]) if tip else 0  # old lines have no tip
+     tax = total - round(total / (1 + VAT))
+     lines.append(f"Together: {total / 100:.2f} euros, {tax / 100:.2f} of it tax.")
++    if tips:
++        lines.append(f"With your tips: {(total + tips) / 100:.2f} euros.")
+     text = "\n".join(lines)
+     with (folder / "post.txt").open("a") as post:
+         print(f"To: {customer}\n{text}\n", file=post)
+diff --git a/pages/receipt.py b/pages/receipt.py
+index b0cdd77..3f7c289 100644
+--- a/pages/receipt.py
++++ b/pages/receipt.py
+@@ -13,12 +13,14 @@ def price_of(kind: str, km: int) -> int:
+ 
+ 
+ def finish(
+-    folder: Path, number: int, guest: str, driver: str, kind: str, km: int
++    folder: Path, number: int, guest: str, driver: str, kind: str, km: int, tip: int = 0
+ ) -> None:
+     price = price_of(kind, km)
+     with (folder / "rides.txt").open("a") as file:
+-        print(number, guest, driver, price, sep=",", file=file)
++        print(number, guest, driver, price, tip, sep=",", file=file)
+     tax = price - round(price * 100 / (100 + TAX_PERCENT))
+     text = f"Your ride: {price / 100:.2f} euros, {tax / 100:.2f} of it tax."
++    if tip:
++        text += f" With your tip: {(price + tip) / 100:.2f} euros."
+     with (folder / "post.txt").open("a") as post:
+         print(f"To: {guest}\n{text}\n", file=post)

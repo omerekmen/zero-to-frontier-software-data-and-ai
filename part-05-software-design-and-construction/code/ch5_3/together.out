@@ -1,0 +1,21 @@
+3240 changes
+  73.5% touch 1 module at most
+  87.5% touch 2 modules at most
+  92.2% touch 3 modules at most
+896 pairs
+  steps   pairs  never together  share  against chance
+  1         244           10%     8.9%        1.34
+  2         384           30%     3.6%        0.83
+  3+        154           58%     1.7%        0.53
+  no way    114           59%     1.8%        0.71
+a fifth of the arrows carries 55% of the common changes
+with an arrow
+  config and config.findpaths        19 times    37%
+  config and helpconfig              16 times    36%
+  config and config.argparsing       28 times    36%
+  nodes and python                   53 times    35%
+without an arrow
+  hookspec and warnings              16 times    30%
+  warning_types and warnings         10 times    24%
+  doctest and main                   14 times    18%
+  config and monkeypatch              6 times    17%

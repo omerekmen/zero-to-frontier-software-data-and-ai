@@ -1,0 +1,8 @@
+plugs.py:14: error: Argument 1 of "send" is incompatible with supertype "Post"; supertype defines the argument type as "str"  [override]
+plugs.py:14: note: This violates the Liskov substitution principle
+plugs.py:14: note: See https://mypy.readthedocs.io/en/stable/common_issues.html#incompatible-overrides
+plugs.py:21: error: Return type "bool | None" of "send" incompatible with return type "bool" in supertype "Post"  [override]
+plugs.py:44: error: Argument 1 to "park_a_car" has incompatible type "list[Bike]"; expected "list[Vehicle]"  [arg-type]
+plugs.py:44: note: "list" is invariant -- see https://mypy.readthedocs.io/en/stable/common_issues.html#variance
+plugs.py:44: note: Consider using "Sequence" instead, which is covariant
+Found 3 errors in 1 file (checked 1 source file)

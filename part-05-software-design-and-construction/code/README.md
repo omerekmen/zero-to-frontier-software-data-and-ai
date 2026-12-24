@@ -90,9 +90,54 @@ The crate `museum/` (four tests, and one example in a comment) needs no other cr
 the whole guide. It needs a Python with pytest and mypy, ruff 0.17.7, gcc, clang-format and Rust. The folder `runs/`
 holds the four rounds of every program with times, and `runs/ranges.txt` the ranges.
 
+## 5.3 Design principles: `ch5_3/`
+
+Four small programs work in the office of Rides, and all of them know how high the tax is. The chapter cuts the same work
+into other pieces, and then measures what five wishes cost in both versions. Begin with the folder `pages/`, and compare
+it with `parts/`. Then run `python3.15 lab.py`. No program needs a package. Only the tests need pytest, and `arrows.py`
+and `together.py` read the source of pytest 9.2.0.
+
+**This code is for learning.** Letters and messages land in files, so nothing is ever really sent.
+
+| File | What it is |
+| --- | --- |
+| `pages/` | The office as four clean programs. Each of them knows the tax, the file and the post |
+| `parts/` | The same office, but every decision has a home of its own. The agreements are in `needs.py`, and `main.py` plugs everything together |
+| `wishes/` | Five wishes, each as a patch for both versions, and the orders with which the result is tried out |
+| `lab.py`, `lab.csv` | Fulfils every wish in both versions, and counts files, places and lines; the data of the picture |
+| `forgotten.py`, `search.out` | The tax falls, and one page is forgotten; the four names of the tax |
+| `exam/` | The promises of a shelf as questions, three shelves before and after the exam, and three ways to send a long SMS |
+| `small.py` | Small agreements, and stand-ins for a test |
+| `wallet.py` | The cashier and the wallet |
+| `family.py` | Extras by inheritance and by composition |
+| `one_for_all.py` | A function with three switches |
+| `arrows.py` | Who imports whom in a package, its largest circle, and its average reach |
+| `cut.py`, `asyncio.csv` | Two arrows of asyncio, and what hangs on them; the data of the picture |
+| `together.py`, `history/` | What changes together in pytest. The history is a small table with dates and names of modules, and `fetch.sh` shows how to get it |
+| `wait.py` | Build it now, or wait? |
+| `exercises.py` | The numbers behind the answers |
+| `refused/` | Plugs that mypy does not accept, Rust programs that do not compile, and two crates that need each other |
+| `test_principles.py` | 123 tests |
+
+The crate `flat/` (four tests) needs no other crate, and contains no `unsafe`:
+
+| File | What it is |
+| --- | --- |
+| `src/needs.rs` | The agreements, with a type for what can go wrong |
+| `src/office.rs` | What the office does, without knowing any file |
+| `src/shelves.rs` | Three shelves, and one of them breaks a promise |
+| `src/exam.rs` | The same questions for every shelf |
+| `src/roughly.rs` | An order that lies |
+| `exam` | Two shelves take the exam |
+| `liar` | A map and a sort that rely on the lying order. It ends with a panic, and this is its purpose |
+
+`sh run_all.sh python3.15 /tmp/out` repeats everything in less than half a minute. It needs a Python with pytest 9.2.0 and
+mypy, Git, and Rust. Nothing here depends on the clock, so you should get the same outputs as in this folder.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.10 GHz). The
 Python files pass `ruff format`, `ruff check` and `mypy --strict`, and the Rust files pass `cargo fmt` and `cargo clippy`.
-The outputs of 5.2 also come from ruff 0.17.7, mypy 2.3.1, gcc 13.3.0 and clang-format 18.1.3. The programs that are bad on
-purpose are the exception: those in the folders `refused/` and `twice/`, the old program of 5.2, and its first four steps.
+The outputs of 5.2 and 5.3 also come from mypy 2.3.1, those of 5.2 from ruff 0.17.7, gcc 13.3.0 and clang-format 18.1.3,
+and those of 5.3 from pytest 9.2.0. The programs that are bad on purpose are the exception: those in the folders `refused/`
+and `twice/`, the old program of 5.2, its first four steps, and the tests that call them.
