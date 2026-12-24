@@ -396,6 +396,8 @@ A browser keeps its connection open after an answer, because a new one would cos
 
 Look at the first column, too. An event loop does not make a server faster. Ours uses only one of the two cores, and with few visitors, the threads win. What becomes cheap is the silence. The last design looks slow, because it hands every question to another thread and back. But it is still far more than Rides will ever need, and in the Rust layer you will see what we get for it.
 
+And do not take such numbers too seriously. When we repeated everything an hour later, the same machine was slower, and the threads answered only 100,000 to 163,000 questions per second. The order of the designs was still the same. So compare two programs only if you have measured them in the same hour, and best of all in turns.
+
 ### Who speaks?
 
 How can a single thread know which of 10,000 visitors is saying something? It asks the kernel. The old question is called `poll`. The program hands over a list of all its lines, and the kernel looks at every one of them, every time. In 1999, Dan Kegel collected everything that stood in the way of a server with ten thousand visitors, and called it [the C10K problem](http://www.kegel.com/c10k.html). This list was one of the reasons.

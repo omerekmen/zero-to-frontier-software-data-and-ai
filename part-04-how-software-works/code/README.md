@@ -453,8 +453,8 @@ folders of chapter 4.8. For the solution of exercise 12, run `patch -p0 < ../exe
 and then `cargo test`.
 
 `sudo sh run_all.sh python3.15 /tmp/out /tmp/servers/nginx /tmp/servers/caddy` repeats everything in about half an hour,
-and most of this time belongs to `curve`. The folder `runs/` holds the four rounds of every program with times, and
-`runs/ranges.txt` the ranges.
+and most of this time belongs to `curve`. The folder `runs/` holds the four rounds of every program with times,
+`runs/ranges.txt` the ranges, and `runs/ranges_later.txt` those of four more rounds, one hour later.
 
 ## Versions
 
