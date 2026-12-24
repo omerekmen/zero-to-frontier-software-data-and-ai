@@ -250,7 +250,7 @@ Part V is about writing code that a team can change for years, from clean functi
 
 | Ch | Chapter | What it covers | Levels |
 | --- | --- | --- | --- |
-| 5.1 | Programming paradigms | Procedural, object-oriented and functional programming, and how Python and Rust support each | L1–L3 |
+| 5.1 | [Programming paradigms](part-05-software-design-and-construction/01-programming-paradigms.md) | Procedural, object-oriented and functional programming, and how Python and Rust support each | L1–L3 |
 | 5.2 | Clean code | Naming, small functions, cohesion, comments, error handling, style and linters | L1–L3 |
 | 5.3 | Design principles | SOLID, DRY, YAGNI, coupling and cohesion, composition over inheritance, the Law of Demeter | L2–L4 |
 | 5.4 | Design patterns | Creational, structural and behavioral patterns (GoF), in Python and idiomatic Rust with traits, enums and builders | L2–L5 |
@@ -640,7 +640,7 @@ The series has 262 chapters in 22 parts, plus 13 appendices. This doc is its hom
 | [II. Programming and tools](part-02-programming-and-tools/README.md) | 11 | In review |
 | [III. Data](part-03-data/README.md) | 9 | In review |
 | [IV. How software works](part-04-how-software-works/README.md) | 12 | In review |
-| V. Software design and construction | 13 | Planned |
+| [V. Software design and construction](part-05-software-design-and-construction/README.md) | 13 | Drafting |
 | VI. Backend engineering with Rust | 18 | Planned |
 | VII. Front-end engineering | 15 | Planned |
 | VIII. Distributed systems and system design | 14 | Planned |
@@ -667,7 +667,7 @@ Part IV, the foundation that every new track needs, is complete as well. All twe
 
 Writing continues in this order, the backend before the data parts because their capstones ingest from it:
 
-1. Parts V, VI and VII: software design, the Rides backend, then its web apps. The next chapter is 5.1, Programming paradigms.
+1. Parts V, VI and VII: software design, the Rides backend, then its web apps. Part V has begun: 5.1, Programming paradigms, is written and in review in [Part V](part-05-software-design-and-construction/README.md). The next chapter is 5.2, Clean code.
 2. Part X: data engineering on top of the running backend.
 3. Parts XIII to XVI: deep learning and LLMs.
 4. Parts VIII, IX and XI: scale, operations and data platforms.

@@ -1,0 +1,14 @@
+error[E0596]: cannot borrow `*rides` as mutable, as it is behind a `&` reference
+  --> sort.rs:11:5
+   |
+11 |     rides.sort_by_key(|ride| std::cmp::Reverse(ride.km));
+   |     ^^^^^ `rides` is a `&` reference, so it cannot be borrowed as mutable
+   |
+help: consider changing this to be a mutable reference
+   |
+10 | fn longest_rides(rides: &mut [Ride]) -> &[Ride] {
+   |                          +++
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0596`.

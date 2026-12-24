@@ -1,0 +1,10 @@
+lists:  look 1  look 2  look 3  look 4  look 5  look 6  PRICE 1  PRICE 2  PRICE 4  PRICE 5  PRICE 6  
+        sum: 6400
+a belt: look 1  PRICE 1  look 2  PRICE 2  look 3  look 4  PRICE 4  look 5  PRICE 5  look 6  PRICE 6  
+        sum: 6400
+only until the first one above 10 euros:
+        look 1  PRICE 1  look 2  PRICE 2  -> 2000
+
+a million rides   the sum in cents   memory at the peak   time
+lists                2,515,500,000           136.429 MB    0.63 s
+a belt               2,515,500,000             0.001 MB    0.30 s

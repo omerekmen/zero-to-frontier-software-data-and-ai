@@ -1,0 +1,4 @@
+a function                      0 bytes
+a closure with two numbers     16 bytes
+an object with two numbers     16 bytes
+a box with an unknown closure  16 bytes

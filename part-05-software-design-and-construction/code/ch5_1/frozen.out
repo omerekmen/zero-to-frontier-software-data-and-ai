@@ -1,0 +1,5 @@
+ride.km = 7:             cannot assign to field 'km'
+TARIFFS['Lisbon'] = 300: 'frozendict' object does not support item assignment
+a new ride:   City(km=7, end='done')
+the old one:  City(km=5, end='done')
+a new tariff: frozendict({'Lisbon': 325, 'Madrid': 350, 'Porto': 300})

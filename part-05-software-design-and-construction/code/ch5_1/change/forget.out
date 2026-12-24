@@ -1,0 +1,8 @@
+classes_question.py
+  print(Airport(12).price())
+    Python: TypeError: Can't instantiate abstract class Airport without an implementation for abstract method 'co2'
+    mypy:   Cannot instantiate abstract class "Airport" with abstract attribute "co2"  [abstract]
+functions_kind.py
+  print(minutes(Hourly(3)))
+    Python: None
+    mypy:   Missing return statement  [return]

@@ -1,0 +1,4 @@
+Paula    13,439,122.84 euros    57 ms
+Oscar    13,439,122.84 euros   100 ms
+Fatma    13,439,122.84 euros   112 ms
+Selim    13,439,122.84 euros    67 ms

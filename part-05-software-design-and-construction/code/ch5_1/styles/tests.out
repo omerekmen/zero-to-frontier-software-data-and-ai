@@ -1,0 +1,3 @@
+test tests::all_three_agree ... ok
+test tests::an_empty_evening ... ok
+test tests::the_evening_of_ben ... ok

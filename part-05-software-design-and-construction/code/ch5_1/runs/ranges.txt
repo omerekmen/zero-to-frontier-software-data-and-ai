@@ -1,0 +1,27 @@
+calls
+  a function              plain(5)           20-21 ns
+  a closure               tariff(5)          25-26 ns
+  a method                ride.price()       22-24 ns
+  an inherited method     sunday.price()     22-24 ns
+  a function with match   price(city)        62-67 ns
+  singledispatch          by_type(city)     183-197 ns
+million
+  Paula    13,439,122.84 euros    56-62 ms
+  Oscar    13,439,122.84 euros   100-107 ms
+  Fatma    13,439,122.84 euros   104-116 ms
+  Selim    13,439,122.84 euros    65-67 ms
+belt
+  lists:  look 1  look 2  look 3  look 4  look 5  look 6  PRICE 1  PRICE 2  PRICE 4  PRICE 5  PRICE 6  
+          sum: 6400
+  a belt: look 1  PRICE 1  look 2  PRICE 2  look 3  look 4  PRICE 4  look 5  PRICE 5  look 6  PRICE 6  
+          sum: 6400
+  only until the first one above 10 euros:
+          look 1  PRICE 1  look 2  PRICE 2  -> 2000
+  
+  a million rides   the sum in cents   memory at the peak   time
+  lists                2,515,500,000           136.429 MB    0.54-0.63 s
+  a belt               2,515,500,000             0.001 MB    0.28-0.34 s
+speed
+  Paula  13430521.12 euros  3.59-4.39 ms
+  Oscar  13430521.12 euros  5.75-7.13 ms
+  Fatma  13430521.12 euros  4.28-4.81 ms

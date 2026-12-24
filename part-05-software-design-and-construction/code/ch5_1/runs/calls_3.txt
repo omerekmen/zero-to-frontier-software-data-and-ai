@@ -1,0 +1,6 @@
+a function              plain(5)           20 ns
+a closure               tariff(5)          26 ns
+a method                ride.price()       23 ns
+an inherited method     sunday.price()     23 ns
+a function with match   price(city)        62 ns
+singledispatch          by_type(city)     194 ns

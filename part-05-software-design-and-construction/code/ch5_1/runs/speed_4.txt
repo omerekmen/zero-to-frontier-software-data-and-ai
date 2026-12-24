@@ -1,0 +1,3 @@
+Paula  13430521.12 euros  3.93 ms
+Oscar  13430521.12 euros  5.75 ms
+Fatma  13430521.12 euros  4.37 ms
