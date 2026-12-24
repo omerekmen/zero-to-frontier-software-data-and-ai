@@ -1,0 +1,19 @@
+What the app gets, if somebody at 203.0.113.9 claims to be 8.8.8.8:
+  GET /price?city=Lisbon&km=6.4 HTTP/1.1
+  host: rides.example
+  accept: */*
+  x-forwarded-for: 203.0.113.9
+  x-forwarded-proto: http
+  connection: close
+  content-length: 0
+Who answers?
+  rides.example ->  Rides, copy 1
+  rides.example ->  Rides, copy 2
+  museum.test   ->  the museum
+  cafe.example  ->  421 Nobody with this name lives here
+The first copy of Rides has ended:
+  rides.example ->  Rides, copy 2
+  rides.example ->  Rides, copy 2
+And now the second one:
+  rides.example ->  502 Nobody opens
+  museum.test   ->  the museum

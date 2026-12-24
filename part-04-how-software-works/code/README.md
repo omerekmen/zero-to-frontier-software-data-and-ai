@@ -400,12 +400,68 @@ fingerprint of every file, and no version may be younger than 14 days.
 everything in about four minutes. The two folders with nginx and Caddy are those of chapter 4.8. The folder `runs/`
 holds the four rounds of every program with times, and `runs/ranges.txt` the ranges.
 
+## 4.10 What a server is: `ch4_10/`
+
+A server in Rust that grows from 27 lines to an event loop, a reverse proxy in Python, and tests with the real nginx and
+the real Caddy. Begin in the folder `server/` with `cargo run --release --bin rides threads 127.0.0.1:8000`, and open
+http://localhost:8000.
+
+**This code is for learning.** It survives difficult visitors, and its tests show this. But it does not speak HTTPS, it
+has no polite end, and nobody else has examined it. For real visitors, take nginx, Caddy, Hyper or axum.
+
+The crate `server/` (nine tests) uses two crates of earlier chapters, `letters` of 4.8 and `threads` of 4.5:
+
+| File | What it is |
+| --- | --- |
+| `src/talk.rs` | One conversation with a visitor, without sockets and clocks |
+| `src/blocking.rs` | A thread for each visitor, or a pool |
+| `src/kernel.rs`, `src/events.rs`, `src/evented.rs` | `epoll`, an event loop, and the server that runs on it |
+| `src/rides.rs` | The application |
+| `src/visitor.rs`, `src/load.rs`, `src/tests.rs` | Visitors, many of them, and difficult ones |
+| `first`, `second` | The first server for one visitor, and the same for several |
+| `rides` | The web server in four designs: `threads`, `pool`, `loop` or `both` |
+| `crowd` | Many silent visitors, and a few who ask without a break |
+| `curve`, `honest` | How waiting grows with the load, and what a polite test does not see |
+| `drip` | A visitor who sends one byte after the other |
+
+| File | What it is |
+| --- | --- |
+| `in_front.py` | The queue in front of the door |
+| `watch.py` | `poll` against `epoll` |
+| `contract.py` | One app under two servers: the contract WSGI |
+| `front.py`, `houses.py`, `test_front.py` | A reverse proxy, a stage for it, and seven tests |
+| `whom.py` | Whose address is it? |
+| `app.py`, `restart.py` | An app that ends politely, and four ways to replace it |
+| `exercises.py`, `exercise_11.rs`, `exercise_12.patch` | The answers of the exercises 2, 3, 4, 13 and 14, of 11, and of 12 |
+
+All programs that use the server or the client of chapter 4.8 need its folder, for example `PYTHONPATH=../ch4_8
+python3.15 houses.py`. These also need the compiled programs of the crate, or the servers of other people:
+
+| Program | What it shows |
+| --- | --- |
+| `waiting.py FOLDER` | Ana, Ben and somebody without manners visit the first two servers |
+| `designs.py FOLDER` | Four designs with ten thousand silent visitors |
+| `busy.py FOLDER` | One long calculation, with and without a pool |
+| `slow.py FOLDER NGINX` (wire, administrator) | What slow visitors cost, without and with nginx in front |
+| `settings/`, `fronts.py NGINX CADDY` (administrator) | The files for nginx and Caddy, and a program that tests them |
+| `one_slow.py NGINX` (administrator) | What one slow question does to all others |
+| `strict.py FOLDER NGINX CADDY` (administrator) | Six strange letters, and three servers |
+| `ask.sh FOLDER` | What `curl` says about our server |
+
+`FOLDER` is the one with the compiled programs, for example `server/target/release`, and `NGINX` and `CADDY` are the two
+folders of chapter 4.8. For the solution of exercise 12, run `patch -p0 < ../exercise_12.patch` in the folder `server/`,
+and then `cargo test`.
+
+`sudo sh run_all.sh python3.15 /tmp/out /tmp/servers/nginx /tmp/servers/caddy` repeats everything in about half an hour,
+and most of this time belongs to `curve`. The folder `runs/` holds the four rounds of every program with times, and
+`runs/ranges.txt` the ranges.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.30 GHz). The
 practice machine of 4.4 has Ubuntu 26.04.1 with bash 5.3, OpenSSH 10.2, apt 3.2 and Python 3.14. The outputs of 4.6 come
 from Linux 6.18 with ping (iputils 20240117), traceroute 2.1.5, tcpdump 4.99.4, netcat-openbsd 1.226 and `ss` of
-iproute2 6.1, those of 4.7 also from dig 9.18.39 and strace 6.8, and those of 4.8 and 4.9 from Chrome 153, nginx 1.30.9,
+iproute2 6.1, those of 4.7 also from dig 9.18.39 and strace 6.8, and those of 4.8 to 4.10 from Chrome 153, nginx 1.30.9,
 Caddy 2.11.9, curl 8.5.0, OpenSSL 3.0.13 on the command line and OpenSSL 3.5.10 in Python. Only `vault.py` of 4.9 needs
 a package, `cryptography` 51.0.1. The tests need pytest, and two measurements need NumPy. The Python files pass `ruff
 format`, `ruff check` and `mypy --strict`, the Rust files pass `cargo fmt` and `cargo clippy`, and the scripts of 4.4

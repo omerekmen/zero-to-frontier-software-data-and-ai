@@ -96,7 +96,7 @@ You do not have to choose now. The foundations, Parts I to IV, are useful in eve
 | You like to… | Look at | A first test |
 | --- | --- | --- |
 | See your work on a screen at once | Front-end engineer | Rebuild one page of an app that you use (7.2, 7.3) |
-| Make things reliable, and find out why they break | Backend engineer, SRE | Write the small server of chapter 4.10, and then try to break it |
+| Make things reliable, and find out why they break | Backend engineer, SRE | Write the small server of chapter [4.10](../part-04-how-software-works/10-what-a-server-is.md), and then try to break it |
 | Bring order into a mess of data | Data engineer, analytics engineer | Run the tour of chapter [0.10](10-from-app-to-model.md), and add a table to its warehouse |
 | Ask why, and check whether it is true | Data analyst, data scientist | Answer one question of your own about the rides of Part III |
 | Teach a machine to do something | Machine learning engineer, AI application engineer | Run the recipe of chapter [0.5](05-the-ml-recipe.md) on data of your own |

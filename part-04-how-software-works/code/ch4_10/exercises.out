@@ -1,0 +1,20 @@
+Exercise 2
+  average 35 per second, in the three busy hours 139
+Exercise 3
+  each question stays 0.3 s
+Exercise 4
+  at most 500 per second, and with 450 they are busy for 90% of the time
+Exercise 13: four equal houses, busy for 80%   mean   one of 100
+  by chance              4.9        22.6
+  in turns               3.2        14.7
+  fewest open            2.0         8.6
+  one queue for all      1.8         6.8
+            one of four houses has half the speed
+  by chance           5176.6     40096.3
+  in turns            5502.6     42396.9
+  fewest open            2.2        10.6
+  one queue for all      2.0         8.5
+Exercise 14
+    1 questions:   1% of the pages are slow
+   30 questions:  26% of the pages are slow
+  100 questions:  63% of the pages are slow

@@ -1,0 +1,4 @@
+careless  198.51.100.0   200 of 200 get in
+careful   203.0.113.9      5 of 200 get in
+without a server in front: 192.0.2.77
+behind two of them:        192.0.2.77

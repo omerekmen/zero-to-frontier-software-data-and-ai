@@ -1,0 +1,7 @@
+Lisbon 6.4  ->  933 cents
+Paris 6.4   ->  Rides cannot offer this ride
+the first server has ended: Error: Os { code: 104, kind: ConnectionReset, message: "Connection reset by peer" }
+one      1 silent, and Ben waits  1.9 s
+threads  4 silent, and Ben waits  0.0 s
+pool     3 silent, and Ben waits  0.0 s
+pool     4 silent, and Ben waits  1.9 s

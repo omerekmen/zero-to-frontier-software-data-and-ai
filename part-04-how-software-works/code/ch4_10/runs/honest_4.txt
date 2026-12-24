@@ -1,0 +1,3 @@
+       questions     typical   one of 100     longest
+polite      7564      5.8 ms     15.9 ms     1012 ms
+honest      8000      5.5 ms    907.9 ms     1005 ms

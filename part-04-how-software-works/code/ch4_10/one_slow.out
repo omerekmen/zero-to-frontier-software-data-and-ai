@@ -1,0 +1,6 @@
+as nginx does it usually
+  the slow question: 504 after 4.0 s
+  all the others:    72 times 200 48 times 502
+ours
+  the slow question: 504 after 2.0 s
+  all the others:    120 times 200

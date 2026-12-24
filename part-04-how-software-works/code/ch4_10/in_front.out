@@ -1,0 +1,12 @@
+The program has opened its door, but it does not call accept:
+  visitor 1 is connected after 0 ms, and has asked
+  visitor 2 is connected after 0 ms, and has asked
+  visitor 3 is connected after 0 ms, and has asked
+  visitor 4 is connected after 0 ms, and has asked
+  visitor 5 is connected after 0 ms, and has asked
+  visitor 6 still waits after 500 ms
+  ss says: LISTEN on 127.0.0.1:8000, Recv-Q 5, Send-Q 4
+  the kernel has ignored a visitor 1 time
+Now it begins to accept, 300 ms after the next visitor has come:
+  the queue is empty after 300 ms
+  visitor 7 is connected after 1011 ms, and has asked

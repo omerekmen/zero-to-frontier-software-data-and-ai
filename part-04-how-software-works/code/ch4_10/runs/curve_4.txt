@@ -1,0 +1,10 @@
+busy    typical   one of 100      formula: typical   one of 100
+10%     4.3 ms      22.5 ms                3.5 ms      23.0 ms
+30%     4.2 ms      23.3 ms                3.5 ms      23.1 ms
+50%     4.5 ms      24.6 ms                3.9 ms      23.8 ms
+60%     5.1 ms      26.5 ms                4.4 ms      24.9 ms
+70%     5.9 ms      27.7 ms                5.1 ms      27.5 ms
+80%     8.3 ms      41.9 ms                6.7 ms      34.5 ms
+85%     9.9 ms      56.3 ms                8.3 ms      42.8 ms
+90%    15.6 ms      81.9 ms               11.3 ms      61.0 ms
+95%    26.3 ms     121.7 ms               19.9 ms     117.8 ms

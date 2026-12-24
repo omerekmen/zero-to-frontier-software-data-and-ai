@@ -760,7 +760,7 @@ For Rides, the answers could look like this:
 
 ### Processes inside a service
 
-The same question returns inside a single service: what stands behind each connection? PostgreSQL starts a process for each one. This keeps their memory apart, but a thousand processes are expensive, and so there are connection pools in front of it (chapter 6.6). Many servers use a thread for each connection, which is simpler and lighter. Nginx serves thousands of connections with a single thread for each core, which never waits and always asks the kernel who is ready. This is the lightest way, and one mistake in the program stops all of them. Chapters [4.5](05-concurrency.md) and 4.10 build all three.
+The same question returns inside a single service: what stands behind each connection? PostgreSQL starts a process for each one. This keeps their memory apart, but a thousand processes are expensive, and so there are connection pools in front of it (chapter 6.6). Many servers use a thread for each connection, which is simpler and lighter. Nginx serves thousands of connections with a single thread for each core, which never waits and always asks the kernel who is ready. This is the lightest way, and one mistake in the program stops all of them. Chapters [4.5](05-concurrency.md) and [4.10](10-what-a-server-is.md) build all three.
 
 ### When the kernel itself is too slow
 

@@ -1,6 +1,6 @@
 # 4.9 Cryptography and HTTPS
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.8 HTTP and the web](08-http-and-the-web.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.8 HTTP and the web](08-http-and-the-web.md) · [4.10 What a server is →](10-what-a-server-is.md) · [Code](code/)
 
 Ana sits in a café and asks Rides for the price of a ride. Her question travels through the router of the café, and you know from the last chapter what it looks like: plain text. Whoever owns this router can read where Ana wants to go. He can copy her ticket, and be Ana for the rest of the day. He can even change the price on its way back to her.
 
@@ -1425,6 +1425,6 @@ The letters are closed now, and Ana knows who opens them. But what does the mach
 
 ---
 
-[Contents](../README.md) · [Part IV](README.md) · [← 4.8 HTTP and the web](08-http-and-the-web.md) · [Code](code/)
+[Contents](../README.md) · [Part IV](README.md) · [← 4.8 HTTP and the web](08-http-and-the-web.md) · [4.10 What a server is →](10-what-a-server-is.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

@@ -1,0 +1,5 @@
+without a server in front: Ben waits 3.17 s, and the map takes 4.2 s
+with nginx in front: Ben waits 0.06 s, and the map takes 4.2 s
+nginx has written down for whom it worked, and for how long:
+  /map    the visitor 3.070 s, the app 0.004 s
+  /price  the visitor 0.000 s, the app 0.000 s

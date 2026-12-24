@@ -1,0 +1,16 @@
+$ curl -s "localhost:8000/price?city=Lisbon&km=6.4"
+9.33
+$ curl -s -d "city=Lisbon&km=6.4" localhost:8000/rides
+Your ride costs 9.33
+$ curl -s -i localhost:8000/taxi
+HTTP/1.1 404 Not Found
+Content-Type: text/plain; charset=utf-8
+Content-Length: 22
+
+There is nothing here
+$ curl -s -i -X DELETE localhost:8000/rides
+HTTP/1.1 405 Method Not Allowed
+Content-Type: text/plain; charset=utf-8
+Content-Length: 26
+
+This is not possible here

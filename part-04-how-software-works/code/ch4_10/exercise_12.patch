@@ -1,0 +1,58 @@
+--- src/talk.rs
++++ src/talk.rs
+@@ -2,6 +2,7 @@
+ 
+ use letters::answer::{Answer, CONTENT_TYPE, Name, Value};
+ use letters::request::{Ending, Head};
++use std::cell::Cell;
+ use std::panic::{AssertUnwindSafe, catch_unwind};
+ 
+ pub const LONGEST_HEAD: usize = 16_384; // bytes
+@@ -37,17 +38,29 @@
+ 
+ #[derive(Default)]
+ pub struct Talk {
+-    data: Vec<u8>, // has arrived, and nobody has answered it
++    data: Vec<u8>,      // has arrived, and nobody has answered it
++    has_head: bool,     // is there an empty line, which ends the head?
++    needs: Cell<usize>, // with fewer bytes, it makes no sense to look again
++}
++
++fn empty_line(data: &[u8]) -> bool {
++    data.windows(4).any(|four| four == b"\r\n\r\n")
+ }
+ 
+ impl Talk {
+     pub fn hear(&mut self, bytes: &[u8]) {
++        let old = self.data.len().saturating_sub(3); // the line may have begun there
+         self.data.extend(bytes);
++        self.has_head = self.has_head || empty_line(&self.data[old..]);
+     }
+ 
+     /// Looks for the next question, and for the place where it ends. The result is
+     /// `Ok(None)` if it is not complete. An error is the status of our refusal.
+     pub fn find(&self) -> Result<Option<(Head<'_>, usize)>, u16> {
++        let size = self.data.len();
++        if size < self.needs.get() || !self.has_head && size <= LONGEST_HEAD {
++            return Ok(None);
++        }
+         let head = match Head::read(&self.data) {
+             Ok(Some(head)) => head,
+             Ok(None) if self.data.len() <= LONGEST_HEAD => return Ok(None),
+@@ -60,6 +73,7 @@
+             Ending::Chunks => return Err(411),
+         };
+         let end = head.size + length;
++        self.needs.set(end);
+         Ok((self.data.len() >= end).then_some((head, end)))
+     }
+ 
+@@ -76,6 +90,8 @@
+         let last = head.header("Connection").is_some_and(|word| word.eq_ignore_ascii_case("close"));
+         reply.write(head.method, last, out);
+         self.data.drain(..end);
++        self.has_head = empty_line(&self.data);
++        self.needs.set(0);
+         if last { Step::Leave } else { Step::Send }
+     }
+ }

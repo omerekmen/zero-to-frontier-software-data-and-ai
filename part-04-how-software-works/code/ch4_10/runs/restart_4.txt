@@ -1,0 +1,5 @@
+                           old     new refused     cut  longest wait
+pull the plug               95     342      57       6         54 ms
+polite end                 101     338      61       0         52 ms
+the door stays open        158     342       0       0         52 ms
+two behind a front         164     336       0       0         56 ms

@@ -1,0 +1,12 @@
+[package]
+name = "server"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+letters = { path = "../../ch4_8/letters" } # the two letters of HTTP/1.1
+threads = { path = "../../ch4_5/threads" } # a pool with a short queue
+
+[lints.rust]
+unsafe_code = "deny" # only kernel.rs is allowed to

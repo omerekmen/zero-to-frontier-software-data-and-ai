@@ -527,7 +527,7 @@ houses.test         127.0.0.7  200 We have a house for every page.
 
 So a name does its work twice. First it leads to the house, and then it opens the right door inside. The last line shows why the address alone is not enough, and why you cannot visit most sites by typing their number.
 
-This kind of rent, where many customers share one program on one computer, is called **shared hosting**. It is cheap, because a page that nobody visits costs almost nothing. Chapter [4.8](08-http-and-the-web.md) looks at the line with `Host` more closely, and in chapter 4.10 you build a server that passes each name on to another program.
+This kind of rent, where many customers share one program on one computer, is called **shared hosting**. It is cheap, because a page that nobody visits costs almost nothing. Chapter [4.8](08-http-and-the-web.md) looks at the line with `Host` more closely, and in chapter [4.10](10-what-a-server-is.md) you build a server that passes each name on to another program.
 
 ## [L3] How it works inside: what your computer does first
 
@@ -775,7 +775,7 @@ So a good move begins days before the van arrives:
 1. **Shorten the time to live**, for example from one day to 300 seconds. Then wait for one *old* TTL, one whole day. Only now has everybody forgotten the long time.
 2. **Prepare the new house**, and visit it under its real name, with a line in `/etc/hosts` or with `curl --resolve`.
 3. **Change the record.** From now on, both houses must be open.
-4. **Watch the old house.** Its log shows who still comes. After five minutes, only the stubborn programs are left that never ask again. Let the old server pass them on to the new one (chapter 4.10).
+4. **Watch the old house.** Its log shows who still comes. After five minutes, only the stubborn programs are left that never ask again. Let the old server pass them on to the new one (chapter [4.10](10-what-a-server-is.md)).
 5. **Make the TTL long again**, and close the old house when it has been silent for some days.
 
 One trap has nothing to do with names. While both houses are open, both of them may take orders. If each one writes into its own database, some orders will be missing after the move. Both must use the same database, or the old house must only pass its visitors on.

@@ -1,0 +1,7 @@
+                             ours, in Rust           nginx           Caddy
+a length and chunks                    400             400         201 (!)
+two lengths                            400             400             400
+Content-Length: +5                     400             400             400
+a space before the colon               400             400             400
+a line that ends with \n               400         201 (!)         201 (!)
+two hosts                              400             400             400

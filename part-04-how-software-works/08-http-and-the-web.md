@@ -384,7 +384,7 @@ $ curl --silent --verbose http://localhost:8000/museum
 There is nothing here
 ```
 
-**This server is for learning, and not for strangers.** On the open internet, a server also needs encryption, a limit for the number of its visitors, and many years of experience with attacks. In chapter 4.10, a tested one stands in front of our programs.
+**This server is for learning, and not for strangers.** On the open internet, a server also needs encryption, a limit for the number of its visitors, and many years of experience with attacks. In chapter [4.10](10-what-a-server-is.md), a tested one stands in front of our programs.
 
 ## [L2] Code: a server that remembers you
 
@@ -872,7 +872,7 @@ All of this helps only if a `GET` really changes nothing. So the promises of the
 
 ## [L3–L4] Rust: letters that cannot be wrong
 
-The crate `letters` contains both letters of HTTP/1.1. In chapter 4.10, a complete server will grow around it. Here, we look at the question how much the compiler can know about a letter.
+The crate `letters` contains both letters of HTTP/1.1. In chapter [4.10](10-what-a-server-is.md), a complete server will grow around it. Here, we look at the question how much the compiler can know about a letter.
 
 ### Too late for a header
 
@@ -945,7 +945,7 @@ There is no other way to get a `Value`, and `header` accepts nothing else. So no
 
 ### [L4] No word for both
 
-In front of most servers stands another one, which passes the questions on (chapter 4.10). Imagine a question that says two things about its end: a length *and* chunks. If the first server believes the length and the second one believes the chunks, they do not agree where this question ends. Then a stranger can hide a second question inside of the first one, and the first server has never seen it. This is called **request smuggling**. It has hit many large sites, and [the standard](https://www.rfc-editor.org/rfc/rfc9112) has a section about it.
+In front of most servers stands another one, which passes the questions on (chapter [4.10](10-what-a-server-is.md)). Imagine a question that says two things about its end: a length *and* chunks. If the first server believes the length and the second one believes the chunks, they do not agree where this question ends. Then a stranger can hide a second question inside of the first one, and the first server has never seen it. This is called **request smuggling**. It has hit many large sites, and [the standard](https://www.rfc-editor.org/rfc/rfc9112) has a section about it.
 
 The remedy is to refuse every letter that can be read in two ways. In our crate, it cannot even be described:
 

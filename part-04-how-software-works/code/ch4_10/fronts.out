@@ -1,0 +1,18 @@
+nginx
+  the app sees:     host: rides.example, x-forwarded-for: 127.0.0.1, x-forwarded-proto: http
+  who answers:      one two one two one two
+  a file:           nginx has answered this itself
+  2 MB:             413
+  a slow question:  504 after 2.0 s
+  the app crashes:  502, and two has heard the order
+  one app is left:  50 times 200
+  and now nobody:   502
+Caddy
+  the app sees:     host: rides.example, x-forwarded-for: 127.0.0.1, x-forwarded-proto: http
+  who answers:      one two one two one two
+  a file:           Caddy has answered this itself
+  2 MB:             413
+  a slow question:  504 after 2.0 s
+  the app crashes:  502, and two has heard the order
+  one app is left:  50 times 200
+  and now nobody:   502
