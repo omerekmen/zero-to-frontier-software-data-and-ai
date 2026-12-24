@@ -1,0 +1,5 @@
+in the morning: {7: 'ben'}
+two steps:      {7: 'tiago', 8: 'tiago'}
+undo:           {7: 'ben', 8: 'tiago'}
+undo:           {7: 'ben'}
+redo:           {7: 'ben', 8: 'tiago'}

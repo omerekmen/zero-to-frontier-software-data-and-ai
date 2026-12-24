@@ -1,0 +1,2 @@
+boxes                 0       1       2       4       8
+Python             27.0    46.4    76.2   126.0   218.4  nanoseconds

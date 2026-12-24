@@ -1,0 +1,11 @@
+A ride is a city ride (3 distances) or an airport ride (2 lanes).
+questions with yes or no: 32
+visitors with two methods: 32
+different visitors made from the questions: 32
+every visitor is there: True
+A price depends on the tariff (2) and on the distance (3), and may be 1 of 4.
+functions with two inputs: 4096
+functions that return a function: 4096
+How many rides can there be?
+five switches: 32
+six states: 6

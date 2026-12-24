@@ -1,0 +1,19 @@
+pytest 9.2.0 has 52 bells
+plugins at the start: 33, and one of them is ours
+one empty test:       116 rings
+101 empty tests:      2016 rings
+for every further test: 19 rings
+  pytest_runtest_makereport    3
+  pytest_runtest_logreport     3
+  pytest_report_teststatus     3
+  pytest_pycollect_makeitem    1
+  pytest_generate_tests        1
+  pytest_itemcollected         1
+  pytest_runtest_protocol      1
+  pytest_runtest_logstart      1
+  pytest_runtest_setup         1
+  pytest_runtest_call          1
+  pytest_pyfunc_call           1
+  pytest_runtest_teardown      1
+  pytest_runtest_logfinish     1
+and 63 listeners are called

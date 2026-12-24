@@ -1,0 +1,17 @@
+error[E0499]: cannot borrow `notebook` as mutable more than once at a time
+ --> two_pens.rs:6:22
+  |
+5 |     let mut receipt = |guest: &str| notebook.push(format!("receipt for {guest}"));
+  |                       ------------- -------- first borrow occurs due to use of `notebook` in closure
+  |                       |
+  |                       first mutable borrow occurs here
+6 |     let mut driver = |guest: &str| notebook.push(format!("money for the driver of {guest}"));
+  |                      ^^^^^^^^^^^^^ -------- second borrow occurs due to use of `notebook` in closure
+  |                      |
+  |                      second mutable borrow occurs here
+7 |     receipt("ana");
+  |     ------- first borrow later used here
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0499`.

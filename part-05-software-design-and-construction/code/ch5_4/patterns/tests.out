@@ -1,0 +1,7 @@
+test tests::a_box_asks_only_once ... ok
+test tests::a_ride_goes_its_way ... ok
+test tests::an_order_is_built_step_by_step ... ok
+test tests::both_languages_play_the_same_scenes ... ok
+test tests::eight_boxes_add_eight_cents ... ok
+test tests::nobody_cancels_a_ride_that_is_driving ... ok
+test tests::the_compiler_knows_the_order ... ok

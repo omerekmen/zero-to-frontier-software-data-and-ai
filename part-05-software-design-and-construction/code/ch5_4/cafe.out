@@ -1,0 +1,74 @@
+abstract factory
+  in the morning: a cup and an open window
+  in the evening: a glass and a candle
+builder
+  on the plate: rye bread, cheese, tomato
+  on the bill: 4.30 euros
+factory method
+  here you are: a croissant
+  here you are: a toast
+prototype
+  first: a large coffee with cow milk
+  the same again, but: a large coffee with oat milk
+singleton
+  in the till: 5.50 euros
+adapter
+  the jukebox plays for 100 escudos
+bridge
+  on the board: TODAY FISH
+  on the board: CLOSED AT 8
+  out loud: today fish!
+  out loud: closed at 8!
+composite
+  ana: 9.50 euros
+  the whole table: 31.00 euros
+decorator
+  a pastel de nata
+  a bag with a box with a pastel de nata
+facade
+  kitchen: soup
+  bar: water
+  till: 7.50 euros
+flyweight
+  100 slips, and 2 recipes
+proxy
+  the oven is cold
+  the oven is hot
+  one pizza
+  one pizza
+chain of responsibility
+  3.00 euros: the waiter gives them back
+  15.00 euros: the chef gives them back
+  90.00 euros: the owner gives them back
+command
+  ordered: soup, fish
+  after undo: soup
+interpreter
+  2 x 14 + 7 costs 23.50 euros
+iterator
+  tables 1, 2, 3, 21, 22
+mediator
+  ana sits at the window
+  ben has to wait
+  ben sits at the window
+memento
+  before lunch: e4 e5
+  after the cat: e4 e5 cat
+  from the photo: e4 e5
+observer
+  ana hears: the pizza is ready
+  ben hears: the pizza is ready
+state
+  button: please fill in water
+  water: thank you
+  button: one coffee
+  button: please fill in water
+strategy
+  in equal parts: ana 11.00, ben 11.00
+  each his own: ana 4.00, ben 18.00
+template method
+  Monday: lock the door, water the flowers, lights off
+  Friday: lock the door, count the money, lights off
+visitor
+  fire: 2 extinguishers, 3 exits
+  health: 4 degrees in the fridge, clean ice

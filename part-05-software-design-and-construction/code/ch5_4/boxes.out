@@ -1,0 +1,7 @@
+no box:    1000 requests, 20.00 euros
+two boxes: 48 requests, 0.96 euros
+  the counter outside says 1000
+  the counter inside says  48
+And now with a limit of 100 questions a day:
+  Limited(Remembering(map)): 100 guests hear an answer
+  Remembering(Limited(map)): 1000 guests hear one

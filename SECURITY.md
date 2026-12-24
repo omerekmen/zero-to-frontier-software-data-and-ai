@@ -2,7 +2,7 @@
 
 The programs of this guide use packages from other people. Packages can be attacked, so these rules hold for every one that is added. Chapter [0.9](part-00-orientation/09-your-workstation.md) explains them, with the commands.
 
-1. **Our own code first.** 49 of the 72 Rust packages here use nothing from outside. Packages from others are there for comparison, or for work that takes years.
+1. **Our own code first.** 50 of the 73 Rust packages here use nothing from outside. Packages from others are there for comparison, or for work that takes years.
 2. **Old enough.** A new package is at least six months old, its version at least 14 days, and its code is public.
 3. **Small packages only for comparison.** A package with fewer than 10,000 downloads in 90 days appears only in a crate whose name ends in `-ext`, and only after its source was searched for network access, started programs and build scripts.
 4. **Exact versions.** Every Rust package has a `Cargo.lock` with checksums. The tested Python versions are listed in [`part-00-orientation/code/packages`](part-00-orientation/code/packages). A script with a package of its own has its lock file next to it, such as `vault.py.lock` in chapter 4.9.

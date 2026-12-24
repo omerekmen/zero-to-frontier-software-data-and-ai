@@ -134,10 +134,59 @@ The crate `flat/` (four tests) needs no other crate, and contains no `unsafe`:
 `sh run_all.sh python3.15 /tmp/out` repeats everything in less than half a minute. It needs a Python with pytest 9.2.0 and
 mypy, Git, and Rust. Nothing here depends on the clock, so you should get the same outputs as in this folder.
 
+## 5.4 Design patterns: `ch5_4/`
+
+A monkey presses the buttons of a ride, and one ride in seven ends in a condition that cannot exist. Then five wishes come
+in one week, and each of them leads to a pattern. Begin with `switches.py`, and guess what `python3.15 monkey.py` will find.
+After that, look at one of the 23 scenes from the Café Padrão in `classic/` and in `today/`. No program needs a package.
+Only the tests and `hooks.py` need pytest 9.2.0.
+
+**This code is for learning.** The scenes are as small as possible, and `classic/` has more classes than anybody should
+write today. This is its purpose.
+
+| File | What it is |
+| --- | --- |
+| `switches.py`, `states.py` | The life of a ride with five switches, and with one state and a table |
+| `monkey.py`, `monkey.csv` | Random buttons, and then all ways; the data of the picture |
+| `door.py` | The next wish: a car that waits at the door |
+| `week/` | The five patterns of the week: `maps.py` (adapter and decorators), `bell.py` (observer), `undo.py` (command) and `trips.py` (composite) |
+| `monday.py`, `boxes.py`, `wednesday.py`, `thursday.py`, `friday.py` | What happens on each of the five days; Tuesday is in `boxes.py` |
+| `classic/`, `today/` | All 23 patterns, once in the way of 1994, and once as short as possible |
+| `cafe.py` | Plays all 23 scenes, and stops if the two versions do not agree |
+| `count.py`, `count.csv` | How many classes and lines are left; the data of the picture |
+| `traps.py` | Four ways in which a bell goes wrong |
+| `shared.py` | One till for everybody, and two tests that depend on their order |
+| `names.py`, `names/` | Pattern words in the names of three standard libraries; `collect.py` shows how to get them |
+| `powers.py` | Three rules from school, checked by counting |
+| `layers.py` | What one more box costs |
+| `share.py` | A million rides in memory, with and without shared texts |
+| `back.py` | Photos and steps: how to get back to an earlier moment |
+| `hooks.py` | How often pytest rings its bells |
+| `server.py` | The onion of a web server, in two orders |
+| `exercises.py` | The numbers behind the answers |
+| `refused/` | Three Rust programs that must not compile, and a table with a typing mistake for mypy |
+| `test_patterns.py` | 83 tests |
+
+The crate `patterns/` (seven tests) needs no other crate, and contains no `unsafe`:
+
+| File | What it is |
+| --- | --- |
+| `src/cafe/` | The 23 scenes in Rust. They print the same lines as the Python versions, and a test checks it |
+| `src/ride.rs` | A ride as an enum that carries its data, and with a type for every state |
+| `src/order.rs` | A builder |
+| `src/maps.rs` | An adapter in one `impl`, and two boxes around it |
+| `src/boxes.rs` | Boxes that the compiler knows, and boxes that it does not know |
+| `cafe` | Plays all scenes |
+| `layers` | What one more box costs, with `Plus<P>` and with `Box<dyn Price>` |
+
+`sh run_all.sh python3.15 /tmp/out` repeats everything in about one minute. It needs a Python with pytest 9.2.0 and mypy,
+and Rust. The folder `runs/` holds the four rounds of the programs with times, and `runs/ranges.txt` the ranges.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.10 GHz). The
 Python files pass `ruff format`, `ruff check` and `mypy --strict`, and the Rust files pass `cargo fmt` and `cargo clippy`.
-The outputs of 5.2 and 5.3 also come from mypy 2.3.1, those of 5.2 from ruff 0.17.7, gcc 13.3.0 and clang-format 18.1.3,
-and those of 5.3 from pytest 9.2.0. The programs that are bad on purpose are the exception: those in the folders `refused/`
+The outputs of 5.2 to 5.4 also come from mypy 2.3.1, those of 5.2 from ruff 0.17.7, gcc 13.3.0 and clang-format 18.1.3,
+and those of 5.3 and 5.4 from pytest 9.2.0. The names in 5.4 come from OpenJDK 25.0.5.1 and from the libraries of Python and
+Rust. The programs that are bad on purpose are the exception: those in the folders `refused/`
 and `twice/`, the old program of 5.2, its first four steps, and the tests that call them.

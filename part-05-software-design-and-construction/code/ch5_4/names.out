@@ -1,0 +1,6 @@
+in the name        Java   Python     Rust
+(all types)       7,124    2,559    1,803
+factory             119        1        0
+visitor              14        1        0
+builder              70       10       12
+iterator            116       12       73

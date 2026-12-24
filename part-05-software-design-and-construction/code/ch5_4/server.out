@@ -1,0 +1,7 @@
+ana /rides -> 200 the rides of ana
+eve /rides -> 401 who are you?
+ana /crash -> 500 sorry, this was our mistake
+logged(no_crash(only_friends(rides)))
+  in the log: ana /rides 200; eve /rides 401; ana /crash 500
+no_crash(logged(only_friends(rides)))
+  in the log: ana /rides 200; eve /rides 401

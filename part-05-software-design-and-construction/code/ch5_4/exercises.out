@@ -1,0 +1,14 @@
+2. after the repair: 5 that make no sense
+   accepted + driving + cancelled
+   accepted + driving + finished
+   accepted + finished + cancelled
+   accepted + driving + finished + paid
+   accepted + finished + cancelled + paid
+5. bridge: 20 classes by inheritance, 9 with a bridge
+6. the day has 3 parts, and 5 rides
+8. bell:   first, late
+   sturdy: first
+12. questions: 512, visitors: 512
+13. one type: 6  three fields: 24
+14. prices up to 100 euros: 3250 of 10000 differ
+15. photos: 40 a day, entries: 40000

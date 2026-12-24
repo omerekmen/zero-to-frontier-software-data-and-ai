@@ -1,6 +1,6 @@
 # 5.3 Design principles
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.2 Clean code](02-clean-code.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.2 Clean code](02-clean-code.md) · [5.4 Design patterns →](04-design-patterns.md) · [Code](code/)
 
 On the evening of December 31, 1999, many programmers did not dance. They sat next to their machines, and waited for midnight.
 
@@ -1089,6 +1089,6 @@ You now know what makes a cut a good one. But many cuts come back again and agai
 
 ---
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.2 Clean code](02-clean-code.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.2 Clean code](02-clean-code.md) · [5.4 Design patterns →](04-design-patterns.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

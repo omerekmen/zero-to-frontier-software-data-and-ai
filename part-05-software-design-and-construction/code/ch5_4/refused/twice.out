@@ -1,0 +1,19 @@
+error[E0382]: use of moved value: `ride`
+  --> twice.rs:20:18
+   |
+18 |     let ride = Ride { guest: "ana".to_string(), state: Driving };
+   |         ---- move occurs because `ride` has type `Ride<Driving>`, which does not implement the `Copy` trait
+19 |     let first = ride.finish();
+   |                      -------- `ride` moved due to this method call
+20 |     let second = ride.finish();
+   |                  ^^^^ value used here after move
+   |
+note: `Ride::<Driving>::finish` takes ownership of the receiver `self`, which moves `ride`
+  --> twice.rs:12:15
+   |
+12 |     fn finish(self) -> Ride<Finished> {
+   |               ^^^^
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0382`.

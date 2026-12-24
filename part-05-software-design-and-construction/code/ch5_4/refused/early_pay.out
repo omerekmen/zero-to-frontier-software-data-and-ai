@@ -1,0 +1,14 @@
+error[E0599]: no method named `pay` found for struct `Ride<Driving>` in the current scope
+  --> early_pay.rs:27:25
+   |
+ 8 | struct Ride<State> {
+   | ------------------ method `pay` not found for this struct
+...
+27 |     println!("{}", ride.pay());
+   |                         ^^^ method not found in `Ride<Driving>`
+   |
+   = note: the method was found for `Ride<Finished>`
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0599`.

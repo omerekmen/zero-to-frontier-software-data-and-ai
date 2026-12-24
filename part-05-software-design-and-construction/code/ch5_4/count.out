@@ -1,0 +1,28 @@
+                          classes          types   lines of Python
+                            1994   today    Rust    1994   today
+abstract factory                9       1       1      35      15
+builder                         4       0       1      28       6
+factory method                  6       0       0      20       6
+prototype                       2       1       1      17       5
+singleton                       1       1       0      11       6
+adapter                         3       1       2      12       6
+bridge                          6       0       0      20       8
+composite                       3       0       1      15       5
+decorator                       5       0       4      17       7
+facade                          4       0       0      20       8
+flyweight                       3       0       1      14       2
+proxy                           3       0       1      16       8
+chain of responsibility         4       0       0      28      10
+command                         4       0       1      24       4
+interpreter                     4       0       1      21      11
+iterator                        4       0       0      28       5
+mediator                        3       1       1      30      13
+memento                         3       0       0      17       0
+observer                        4       0       0      20       4
+state                           4       0       2      24       6
+strategy                        4       0       0      17       8
+template method                 3       0       3      11       6
+visitor                         6       2       1      30      19
+together                       92       7      21     475     168
+patterns without any class today: 17
+patterns without any type in Rust: 9

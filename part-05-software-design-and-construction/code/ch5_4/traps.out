@@ -1,0 +1,12 @@
+1. Somebody forgets to say goodbye
+   closed windows that are still there: 1000
+   with weak references:                0
+   a lambda with a weak reference:      gone at once
+2. One listener crashes
+   bell:   receipt, average, (crash)
+   sturdy: receipt, average, driver, (1 problem reported)
+3. Somebody leaves while the bell is ringing
+   bell:   welcome, driver
+   sturdy: welcome, receipt, driver
+4. Two bells answer each other
+   RecursionError: maximum recursion depth exceeded

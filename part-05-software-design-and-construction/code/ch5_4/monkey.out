@@ -1,0 +1,13 @@
+Five switches. 10,000 rides, and 6 random buttons for each of them:
+  rides that cannot exist: 1364
+All ways, with as many buttons as you like:
+  combinations of five switches: 32
+  the monkey can reach:          14
+  of them make sense:            7
+Some that do not:
+  accepted + driving + cancelled: accept, start, cancel
+  accepted + finished + cancelled: accept, start, cancel, finish
+  accepted + finished + cancelled + paid: accept, start, cancel, finish, pay
+  accepted + driving + finished + paid: accept, start, finish, start, pay
+One state. The same rides, and the same buttons:
+  states: accepted, cancelled, driving, finished, new, paid

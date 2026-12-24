@@ -1,0 +1,3 @@
+boxes                 0       1       2       4       8
+Rust, Plus<P>      0.62    0.62    0.62    0.62    0.62  nanoseconds
+Rust, dyn          1.24    2.12    3.14    5.74   10.06  nanoseconds

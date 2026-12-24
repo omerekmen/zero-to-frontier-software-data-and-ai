@@ -1,0 +1,6 @@
+each one alone:
+  test_a_guest_pays passes
+  test_a_new_day_begins_with_nothing passes
+together:
+  test_a_guest_pays passes, test_a_new_day_begins_with_nothing FAILS
+  test_a_new_day_begins_with_nothing passes, test_a_guest_pays passes

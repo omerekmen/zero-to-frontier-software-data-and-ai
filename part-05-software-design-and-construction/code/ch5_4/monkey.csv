@@ -1,0 +1,33 @@
+accepted,driving,finished,cancelled,paid,makes_sense,reached,shortest_way
+0,0,0,0,0,1,1,
+0,0,0,0,1,0,0,
+0,0,0,1,0,1,1,cancel
+0,0,0,1,1,0,0,
+0,0,1,0,0,0,0,
+0,0,1,0,1,0,0,
+0,0,1,1,0,0,0,
+0,0,1,1,1,0,0,
+0,1,0,0,0,0,0,
+0,1,0,0,1,0,0,
+0,1,0,1,0,0,0,
+0,1,0,1,1,0,0,
+0,1,1,0,0,0,0,
+0,1,1,0,1,0,0,
+0,1,1,1,0,0,0,
+0,1,1,1,1,0,0,
+1,0,0,0,0,1,1,accept
+1,0,0,0,1,0,0,
+1,0,0,1,0,1,1,accept cancel
+1,0,0,1,1,0,0,
+1,0,1,0,0,1,1,accept start finish
+1,0,1,0,1,1,1,accept start finish pay
+1,0,1,1,0,0,1,accept start cancel finish
+1,0,1,1,1,0,1,accept start cancel finish pay
+1,1,0,0,0,1,1,accept start
+1,1,0,0,1,0,0,
+1,1,0,1,0,0,1,accept start cancel
+1,1,0,1,1,0,0,
+1,1,1,0,0,0,1,accept start finish start
+1,1,1,0,1,0,1,accept start finish start pay
+1,1,1,1,0,0,1,accept start cancel finish start
+1,1,1,1,1,0,1,accept start cancel finish start pay

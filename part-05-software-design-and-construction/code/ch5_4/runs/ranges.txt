@@ -1,0 +1,8 @@
+nanoseconds for one price, with 0, 1, 2, 4 and 8 boxes
+Python                 27-29     46.4-50.5      76.2-154   123.1-130.7   191.5-224.6
+Rust, Plus<P>      0.59-0.71     0.57-0.69     0.58-0.64     0.59-0.64     0.57-0.72
+Rust, dyn          1.11-1.55     2.04-2.81     3.14-4.03     5.74-6.14     9.4-10.08
+nanoseconds for one box more
+Python           20.38-24.57
+Rust, Plus<P>     -0.00-0.00
+Rust, dyn          1.02-1.12
