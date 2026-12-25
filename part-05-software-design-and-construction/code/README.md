@@ -182,11 +182,63 @@ The crate `patterns/` (seven tests) needs no other crate, and contains no `unsaf
 `sh run_all.sh python3.15 /tmp/out` repeats everything in about one minute. It needs a Python with pytest 9.2.0 and mypy,
 and Rust. The folder `runs/` holds the four rounds of the programs with times, and `runs/ranges.txt` the ranges.
 
+## 5.5 Testing software: `ch5_5/`
+
+A function from chapter 5.4 loses money, and 83 green tests have not noticed it. Begin with `python3.15 cents.py`. Then
+read the four files in `split/` one after the other: this is the game in which Lena writes a test, and Fatma writes as
+little as she can. After that, `ten_mistakes.py` breaks a small service in ten ways, and shows which tests notice it.
+
+**This code is for learning.** `runner.py`, `search.py`, `mutants.py` and `lines.py` are small versions of pytest,
+Hypothesis, mutmut and coverage.py, so that you can see how they work. For real work, take the real ones.
+
+Install pytest 9.2.0 and Hypothesis 6.170.28 with checked hashes: `pip install --require-hashes -r requirements.txt`. Most
+programs need no package. The tests run with `python3.15 -m pytest test_testing.py tests`. The folder `red/` is red on purpose.
+
+| File | What it is |
+| --- | --- |
+| `cents.py` | Ten thousand random bills for a function from chapter 5.4 |
+| `split/`, `game.py`, `game.csv` | The four rounds of the game, and where each program is right; the data of the picture |
+| `fee.py`, `corner.py` | The rule for cancelling, and which of five tests notices which of seven mistakes |
+| `service/` | A very small Rides: prices, a database, a bank, HTTP |
+| `tests/` | Its small, medium, large and contract tests, and `helpers.py` with a bank for tests |
+| `contract/` | The books of the bank and of the app |
+| `ten_mistakes.py`, `ten_mistakes.csv` | Who notices what; the data of the picture |
+| `times.py` | How long the four kinds of tests take |
+| `yes.py`, `patched.py` | A stand-in that says yes to everything, and a function that is replaced in the wrong place |
+| `runner.py` | A small pytest; `--show` prints how it has changed a test |
+| `search.py` | Finds a counterexample, and makes it smaller |
+| `late.py`, `borders.py` | A mistake at a single second: pure chance against Hypothesis |
+| `red/` | Tests that are red on purpose, and what they say: the second and the third round of the game, and the monkey of chapter 5.4 |
+| `mutants.py` | Breaks a program in one place at a time |
+| `nets.py`, `nets.csv` | Lets it loose on the programs of the chapters 5.2 to 5.5, and runs their tests (nearly two minutes) |
+| `more/` | Five tests that were missing in 5.2 and 5.4 |
+| `lines.py` | Which lines have run? A small coverage tool |
+| `chosen.py` | Which tests walk through which file? |
+| `green.py`, `flaky.py`, `flaky.csv`, `pairs.py` | What many green tests say, what a few false alarms do, and how few orders contain all pairs |
+| `patient.py` | A test that sleeps, and one that waits |
+| `exercises.py` | The numbers behind the answers |
+| `refused/typo.rs` | A stand-in with a typing mistake, which must not compile |
+| `test_testing.py` | 31 tests for all these tools |
+
+The crate `fair/` (six tests and one in a comment) needs no other crate, and contains no `unsafe`:
+
+| File | What it is |
+| --- | --- |
+| `src/lib.rs` | Splits a bill, with small tests next to the code |
+| `src/search.rs` | The search for counterexamples in Rust |
+| `src/desk.rs` | A bank as a trait, and a stand-in for it |
+| `tests/door.rs` | A test from outside |
+| `all` | All 1,000,100 bills up to 100 euros and 100 people |
+
+`sh run_all.sh python3.15 /tmp/out` repeats everything in about four minutes. The folders of the chapters 5.2, 5.3 and 5.4
+must stand next to this one. The folder `runs/` holds the four rounds of the programs with times, and `runs/ranges.txt`
+the ranges.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.10 GHz). The
 Python files pass `ruff format`, `ruff check` and `mypy --strict`, and the Rust files pass `cargo fmt` and `cargo clippy`.
-The outputs of 5.2 to 5.4 also come from mypy 2.3.1, those of 5.2 from ruff 0.17.7, gcc 13.3.0 and clang-format 18.1.3,
-and those of 5.3 and 5.4 from pytest 9.2.0. The names in 5.4 come from OpenJDK 25.0.5.1 and from the libraries of Python and
-Rust. The programs that are bad on purpose are the exception: those in the folders `refused/`
-and `twice/`, the old program of 5.2, its first four steps, and the tests that call them.
+The outputs of 5.2 to 5.4 also come from mypy (2.3.1 and 2.5.0 say the same), those of 5.2 from ruff 0.17.7, gcc 13.3.0 and
+clang-format 18.1.3, those of 5.3 to 5.5 from pytest 9.2.0, and those of 5.5 from Hypothesis 6.170.28. The names in 5.4 come
+from OpenJDK 25.0.5.1 and from the libraries of Python and Rust. The programs that are bad on purpose are the exception: those
+in the folders `refused/` and `twice/`, the old program of 5.2, its first four steps, and the tests that call them.

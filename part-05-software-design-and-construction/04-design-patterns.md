@@ -1,6 +1,6 @@
 # 5.4 Design patterns
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.3 Design principles](03-design-principles.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.3 Design principles](03-design-principles.md) · [5.5 Testing software →](05-testing-software.md) · [Code](code/)
 
 Look up at the houses in your street. On some of the balconies, people are having breakfast. On others, there is an old bicycle, or nothing at all. Why?
 
@@ -1275,6 +1275,6 @@ In this chapter, a monkey has pressed 60,000 buttons. In a moment, it has found 
 
 ---
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.3 Design principles](03-design-principles.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.3 Design principles](03-design-principles.md) · [5.5 Testing software →](05-testing-software.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

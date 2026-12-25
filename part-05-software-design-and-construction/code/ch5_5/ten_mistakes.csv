@@ -1,0 +1,11 @@
+mistake,small,medium,large,contract
+95 cents have become 59,True,False,True,False
+the night begins too late,True,False,False,False
+the wrong thing is the card,True,False,False,False
+every ride gets this price,False,True,False,False
+nothing is saved for good,False,False,True,False
+the price has another name,False,False,True,True
+an unknown ride is a crash,False,False,True,True
+"the bank hears 990, not 9.90",False,False,False,True
+two arguments are swapped,False,False,True,False
+we wait for the bank for ever,False,False,False,False

@@ -1,0 +1,21 @@
+split(8370, 48): the first pays 192, the others 174
+split(4185, 48): the first pays 96, the others 87
+split(2093, 48): the first pays 72, the others 43
+split(1047, 48): the first pays 60, the others 21
+split(524, 48): the first pays 54, the others 10
+split(262, 48): the first pays 27, the others 5
+split(131, 48): the first pays 37, the others 2
+split(66, 48): the first pays 19, the others 1
+split(33, 48): the first pays 33, the others 0
+split(17, 48): the first pays 17, the others 0
+split(9, 48): the first pays 9, the others 0
+split(5, 48): the first pays 5, the others 0
+split(3, 48): the first pays 3, the others 0
+split(2, 48): the first pays 2, the others 0
+split(2, 25): the first pays 2, the others 0
+split(2, 13): the first pays 2, the others 0
+split(2, 7): the first pays 2, the others 0
+split(2, 4): the first pays 2, the others 0
+split(2, 3): the first pays 2, the others 0
+
+1,000 searches end at: {(2, 3): 993, (42, 4): 2, (1343, 3): 1, (764, 3): 1, (575, 3): 1, (11783, 3): 1, (1433, 3): 1}

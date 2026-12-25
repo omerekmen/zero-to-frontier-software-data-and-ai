@@ -1,0 +1,11 @@
+"""The third example against the program of the second round. One test is red on purpose."""
+from split.round_2 import split
+
+def test_two_people() -> None:
+    assert (left := split(10, 2)) == (right := [5, 5]), f'{left} and {right}'
+
+def test_three_people() -> None:
+    assert (left := split(9, 3)) == (right := [3, 3, 3]), f'{left} and {right}'
+
+def test_one_cent_is_left() -> None:
+    assert (left := split(10, 3)) == (right := [4, 3, 3]), f'{left} and {right}'

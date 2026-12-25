@@ -1,0 +1,5 @@
+E       assert [3, 3, 3] == [4, 3, 3]
+E         
+E         At index 0 diff: 3 != 4
+E         Use -v to get more diff
+1 failed, 2 passed

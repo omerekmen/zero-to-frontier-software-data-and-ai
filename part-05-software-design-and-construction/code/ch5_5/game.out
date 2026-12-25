@@ -1,0 +1,19 @@
+round 1
+  new test:  split(10, 2) must be [5, 5]
+  after:     split(10, 2) is [5, 5]  green
+  really right for 1 of 200 bills
+round 2
+  new test:  split(9, 3) must be [3, 3, 3]
+  before:    split(9, 3) is [5, 5]  red
+  after:     split(9, 3) is [3, 3, 3]  green
+  really right for 72 of 200 bills
+round 3
+  new test:  split(10, 3) must be [4, 3, 3]
+  before:    split(10, 3) is [3, 3, 3]  red
+  after:     split(10, 3) is [4, 3, 3]  green
+  really right for 114 of 200 bills
+round 4
+  new test:  a rule for every bill
+  before:    split(2, 3) is [2, 0, 0]  red
+  after:     split(2, 3) is [1, 1, 0]  green
+  really right for 200 of 200 bills

@@ -1,0 +1,8 @@
+E       assert (2 - 0) <= 1
+E        +  where 2 = max([2, 0, 0])
+E        +  and   0 = min([2, 0, 0])
+E       Failing test case: test_a_bill_is_split_fairly(
+E           cents=2,
+E           people=3,
+E       )
+1 failed

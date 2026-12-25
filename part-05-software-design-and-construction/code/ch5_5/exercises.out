@@ -1,0 +1,10 @@
+ 2. 3 mistakes, and 1 tests are enough: ((6, True),)
+ 8. 5 mistakes, and 3 tests are enough: ((3, 6), (4, 5), (5, 4))
+ 9. before: {(2, 3): 993, (42, 4): 2}
+    after:  {(2, 3): 999, (83, 3): 1}
+12. 300 green tests: at most 0.99% are wrong
+13. 9,999 years, and 0 of them are wrong
+15. false alarms: 18.1% of the runs,
+    9.1 on a day with 50 runs
+    for 1 percent, a test may lie once in 198,999 runs
+16. 0.8 s, 1.2 s and 120 s

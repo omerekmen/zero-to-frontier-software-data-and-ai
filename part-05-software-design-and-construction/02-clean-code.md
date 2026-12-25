@@ -248,7 +248,7 @@ So that you do not have to guess, this is what the contract with the museum says
 
 ### First the net
 
-Before Lena changes a single letter, she puts up a net. A test invents 500 months, some of them with broken lines. The old and the new program both write their invoices, and the test compares the two texts letter by letter. It runs after every step (more about this in chapters 5.5 and 5.6).
+Before Lena changes a single letter, she puts up a net. A test invents 500 months, some of them with broken lines. The old and the new program both write their invoices, and the test compares the two texts letter by letter. It runs after every step (more about this in chapters [5.5](05-testing-software.md) and 5.6).
 
 ### Step 1: names
 
@@ -621,7 +621,7 @@ This warning [came in 2016](https://developers.redhat.com/blog/2016/02/26/gcc-6-
 
 ### What no linter can see
 
-A linter only knows the form. It cannot know that a function named `price` returns kilometres. And for every linter in the world, *after 23:00* is a perfect comment. Whether a program tells the truth is a question for tests (chapter 5.5), and for a colleague who reads it (chapter 5.12).
+A linter only knows the form. It cannot know that a function named `price` returns kilometres. And for every linter in the world, *after 23:00* is a perfect comment. Whether a program tells the truth is a question for tests (chapter [5.5](05-testing-software.md)), and for a colleague who reads it (chapter 5.12).
 
 ## [L3] How it works inside: who decides where a line ends?
 

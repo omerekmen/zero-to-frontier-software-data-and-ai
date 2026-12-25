@@ -1,0 +1,16 @@
+[
+    {
+        "example": "a guest arrives",
+        "path": "/rides/1/finish",
+        "body": {"km": 7, "hour": 14},
+        "status": 200,
+        "answer": {"cents": 990}
+    },
+    {
+        "example": "nobody knows this ride",
+        "path": "/rides/8/finish",
+        "body": {"km": 7, "hour": 14},
+        "status": 404,
+        "answer": {"problem": "there is no ride 8"}
+    }
+]

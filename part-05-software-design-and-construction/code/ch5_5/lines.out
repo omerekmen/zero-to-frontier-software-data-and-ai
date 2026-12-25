@@ -1,0 +1,8 @@
+chapter 5.2
+  invoice.py: 12 lines have never run: [107, 108, 109, 110, 111, 112, 113, 115, 116, 117, 118, 122]
+79 of 91 lines have run: 87%
+chapter 5.3
+  main.py: 3 lines have never run: [26, 27, 31]
+108 of 111 lines have run: 97%
+chapter 5.4
+143 of 143 lines have run: 100%

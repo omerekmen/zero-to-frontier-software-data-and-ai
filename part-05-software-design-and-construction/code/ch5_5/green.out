@@ -1,0 +1,8 @@
+green tests   still possible   rule: 3 / tests
+         10         25.8866%          30.0000%
+        100          2.9513%           3.0000%
+      1,000          0.2991%           0.3000%
+     10,000          0.0300%           0.0300%
+    100,000          0.0030%           0.0030%
+a program that is wrong for 3 of 1,000 inputs, and 1,000 random tests:
+in 515 of 10,000 trials, all tests are green

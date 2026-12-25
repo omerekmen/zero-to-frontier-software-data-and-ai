@@ -229,7 +229,7 @@ def two_riders_one_driver(way: Way) -> list[str | None]:
     return answers
 ```
 
-Now the careless way gives Rui away twice in 100 of 100 attempts. With the two others, only one rider gets him. This works because the fleet receives its function `ask` from outside, so the test can replace it. Chapter 5.5 has more about this trick.
+Now the careless way gives Rui away twice in 100 of 100 attempts. With the two others, only one rider gets him. This works because the fleet receives its function `ask` from outside, so the test can replace it. Chapter [5.5](../part-05-software-design-and-construction/05-testing-software.md) has more about this trick.
 
 ## [L2] Code: waiting together
 

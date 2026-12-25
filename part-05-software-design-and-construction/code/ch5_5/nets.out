@@ -1,0 +1,24 @@
+ch5_2: 45 of 52 mistakes noticed
+  invoice.py     @dataclass(frozen=True)                    True -> False nobody
+  invoice.py     lines = [f'{ride.ordered_at:%Y-%m-%d %H:%M 0 -> 1       nobody
+  invoice.py     return Ride(ordered_at=datetime.fromisofor 0 -> 1       nobody
+  invoice.py     NIGHT_ENDS = 6                             6 -> 7       new tests
+  invoice.py     return moment.hour >= NIGHT_BEGINS or mome < -> <=      new tests
+  invoice.py     print(f'No invoice, because {path.name} ha left out     new tests
+  invoice.py     print(error, file=sys.stderr)              left out     new tests
+ch5_3: 41 of 41 mistakes noticed
+ch5_4: 19 of 30 mistakes noticed
+  week/bell.py   @dataclass(frozen=True)                    True -> False nobody
+  week/maps.py   return {'miles': 1.25 * abs(start - end) + - -> +       nobody
+  week/trips.py  @dataclass(frozen=True)                    True -> False nobody
+  week/trips.py  @dataclass(frozen=True)                    True -> False nobody
+  week/maps.py   self.requests = 0                          0 -> 1       new tests
+  week/maps.py   self.requests += 1                         1 -> 2       new tests
+  week/trips.py  return 325 + 95 * self.km                  + -> -       new tests
+  week/trips.py  return 325 + 95 * self.km                  325 -> 326   new tests
+  week/trips.py  return 325 + 95 * self.km                  * -> //      new tests
+  week/trips.py  return 325 + 95 * self.km                  95 -> 96     new tests
+  week/undo.py   self.undone.clear()                        left out     new tests
+ch5_5: 17 of 19 mistakes noticed
+  mutants.py     pairs = zip(whole.splitlines(), broken.spl True -> False nobody
+  mutants.py     return next((f'{a} -> {b}' for a, b in zip True -> False nobody

@@ -1,0 +1,7 @@
+test desk::tests::whoever_has_ordered_pays ... ok
+test search::tests::the_program_of_round_three_is_found_out ... ok
+test src/lib.rs - split (line 8) ... ok
+test tests::every_bill_is_split_fairly ... ok
+test tests::nobody_cannot_pay - should panic ... ok
+test tests::one_cent_is_left ... ok
+test the_bill_of_the_last_chapter ... ok

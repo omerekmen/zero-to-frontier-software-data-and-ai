@@ -1,0 +1,10 @@
+            A B C D E
+300 -> 301  . . . x .
+10 -> 11    . . . . x
+400 -> 401  . x . x .
+or -> and   x . x . x
+<= -> <     . . x . .
+> -> >=     . . . x .
+0 -> 1      x . x . x
+A and B notice 3 of 7
+C and D and E notice 7 of 7

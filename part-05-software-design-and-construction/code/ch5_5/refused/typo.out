@@ -1,0 +1,24 @@
+error[E0407]: method `chrage` is not a member of trait `Bank`
+  --> typo.rs:10:5
+   |
+10 |       fn chrage(&mut self, card: &str, cents: u32) {
+   |       ^  ------ help: there is an associated function with a similar name: `charge`
+   |  _____|
+   | |
+11 | |         println!("{card} pays {cents}");
+12 | |     }
+   | |_____^ not a member of trait `Bank`
+
+error[E0046]: not all trait items implemented, missing: `charge`
+ --> typo.rs:9:1
+  |
+4 |     fn charge(&mut self, card: &str, cents: u32);
+  |     --------------------------------------------- `charge` from trait
+...
+9 | impl Bank for ToyBank {
+  | ^^^^^^^^^^^^^^^^^^^^^ missing `charge` in implementation
+
+error: aborting due to 2 previous errors
+
+Some errors have detailed explanations: E0046, E0407.
+For more information about an error, try `rustc --explain E0046`.

@@ -1,0 +1,10 @@
+a test lies        100 tests   1,000 tests  10,000 tests
+1 in 1,000              9.5%         63.2%        100.0%
+1 in 10,000             1.0%          9.5%         63.2%
+1 in 100,000            0.1%          1.0%          9.5%
+
+if a red test may try again twice:
+  1,000 tests that lie 1 time in 1,000: 0.0001000% false alarms
+  a real mistake that shows in 1 of 10 runs:
+    noticed without a second try: 10.0% of the runs
+    noticed after three tries:    0.1% of the runs

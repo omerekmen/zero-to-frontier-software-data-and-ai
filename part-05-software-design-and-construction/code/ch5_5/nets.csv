@@ -1,0 +1,143 @@
+chapter,file,old,new,who
+ch5_2,invoice.py,BASE_PRICE = 325,BASE_PRICE = 326,old tests
+ch5_2,invoice.py,PRICE_PER_KM = 95,PRICE_PER_KM = 96,old tests
+ch5_2,invoice.py,AIRPORT_PRICE = 2000,AIRPORT_PRICE = 2001,old tests
+ch5_2,invoice.py,CANCELLATION_FEE = 300,CANCELLATION_FEE = 301,old tests
+ch5_2,invoice.py,FREE_SECONDS = 5 * 60,FREE_SECONDS = 5 // 60,old tests
+ch5_2,invoice.py,NIGHT_BEGINS = 22,NIGHT_BEGINS = 23,old tests
+ch5_2,invoice.py,NIGHT_ENDS = 6,NIGHT_ENDS = 7,new tests
+ch5_2,invoice.py,NIGHT_EXTRA_PERCENT = 25,NIGHT_EXTRA_PERCENT = 26,old tests
+ch5_2,invoice.py,RIDES_FOR_DISCOUNT = 20,RIDES_FOR_DISCOUNT = 21,old tests
+ch5_2,invoice.py,DISCOUNT_PERCENT = 10,DISCOUNT_PERCENT = 11,old tests
+ch5_2,invoice.py,"print(invoice(rides), end='')",None,old tests
+ch5_2,invoice.py,if __name__ == '__main__':,if __name__ != '__main__':,old tests
+ch5_2,invoice.py,sys.exit(main()),None,old tests
+ch5_2,invoice.py,FREE_SECONDS = 5 * 60,FREE_SECONDS = 6 * 60,old tests
+ch5_2,invoice.py,FREE_SECONDS = 5 * 60,FREE_SECONDS = 5 * 61,old tests
+ch5_2,invoice.py,return moment.hour >= NIGHT_BEGINS or moment.hour < NIGHT_ENDS,return moment.hour >= NIGHT_BEGINS and moment.hour < NIGHT_ENDS,old tests
+ch5_2,invoice.py,if driven >= RIDES_FOR_DISCOUNT:,if driven > RIDES_FOR_DISCOUNT:,old tests
+ch5_2,invoice.py,return ''.join(lines) + f'to pay {total(rides) / 100:18.2f}\n',return ''.join(lines) - f'to pay {total(rides) / 100:18.2f}\n',old tests
+ch5_2,invoice.py,if text not in words:,if text in words:,old tests
+ch5_2,invoice.py,"cancelled = one_of(('done', 'cancelled'), row['end']) == 'cancelled'","cancelled = one_of(('done', 'cancelled'), row['end']) != 'cancelled'",old tests
+ch5_2,invoice.py,return 0,return 1,old tests
+ch5_2,invoice.py,@dataclass(frozen=True),@dataclass(frozen=False),nobody
+ch5_2,invoice.py,return moment.hour >= NIGHT_BEGINS or moment.hour < NIGHT_ENDS,return moment.hour > NIGHT_BEGINS or moment.hour < NIGHT_ENDS,old tests
+ch5_2,invoice.py,return moment.hour >= NIGHT_BEGINS or moment.hour < NIGHT_ENDS,return moment.hour >= NIGHT_BEGINS or moment.hour <= NIGHT_ENDS,new tests
+ch5_2,invoice.py,cents = AIRPORT_PRICE if ride.to_airport else BASE_PRICE + PRICE_PER_KM * ride.km,cents = AIRPORT_PRICE if ride.to_airport else BASE_PRICE - PRICE_PER_KM * ride.km,old tests
+ch5_2,invoice.py,cents = cents * (100 + NIGHT_EXTRA_PERCENT) // 100,cents = cents * (100 + NIGHT_EXTRA_PERCENT) * 100,old tests
+ch5_2,invoice.py,cents = cents * (100 - DISCOUNT_PERCENT) // 100,cents = cents * (100 - DISCOUNT_PERCENT) * 100,old tests
+ch5_2,invoice.py,"print(f'No invoice, because {path.name} has lines that cannot be read:', file=sys.stderr)",None,new tests
+ch5_2,invoice.py,"print(error, file=sys.stderr)",None,new tests
+ch5_2,invoice.py,return CANCELLATION_FEE if ride.seconds > FREE_SECONDS else 0,return CANCELLATION_FEE if ride.seconds >= FREE_SECONDS else 0,old tests
+ch5_2,invoice.py,return CANCELLATION_FEE if ride.seconds > FREE_SECONDS else 0,return CANCELLATION_FEE if ride.seconds > FREE_SECONDS else 1,old tests
+ch5_2,invoice.py,cents = AIRPORT_PRICE if ride.to_airport else BASE_PRICE + PRICE_PER_KM * ride.km,cents = AIRPORT_PRICE if ride.to_airport else BASE_PRICE + PRICE_PER_KM // ride.km,old tests
+ch5_2,invoice.py,cents = cents * (100 + NIGHT_EXTRA_PERCENT) // 100,cents = cents // (100 + NIGHT_EXTRA_PERCENT) // 100,old tests
+ch5_2,invoice.py,cents = cents * (100 + NIGHT_EXTRA_PERCENT) // 100,cents = cents * (100 + NIGHT_EXTRA_PERCENT) // 101,old tests
+ch5_2,invoice.py,cents = cents * (100 - DISCOUNT_PERCENT) // 100,cents = cents // (100 - DISCOUNT_PERCENT) // 100,old tests
+ch5_2,invoice.py,cents = cents * (100 - DISCOUNT_PERCENT) // 100,cents = cents * (100 - DISCOUNT_PERCENT) // 101,old tests
+ch5_2,invoice.py,lines = [f'{ride.ordered_at:%Y-%m-%d %H:%M} {price(ride) / 100:8.2f}\n' for ride in rides if price(ride) > 0],lines = [f'{ride.ordered_at:%Y-%m-%d %H:%M} {price(ride) / 100:8.2f}\n' for ride in rides if price(ride) >= 0],old tests
+ch5_2,invoice.py,"return Ride(ordered_at=datetime.fromisoformat(row['ordered_at']), to_airport=kind == 'airport', km=read_number('kilometres', km), cancelled=cancelled, seconds=read_number('seconds', row['seconds']) if cancelled else 0)","return Ride(ordered_at=datetime.fromisoformat(row['ordered_at']), to_airport=kind != 'airport', km=read_number('kilometres', km), cancelled=cancelled, seconds=read_number('seconds', row['seconds']) if cancelled else 0)",old tests
+ch5_2,invoice.py,rides.append(read_ride(row)),None,old tests
+ch5_2,invoice.py,path = Path(sys.argv[1]),path = Path(sys.argv[2]),old tests
+ch5_2,invoice.py,return 1,return 2,old tests
+ch5_2,invoice.py,cents = cents * (100 + NIGHT_EXTRA_PERCENT) // 100,cents = cents * (100 - NIGHT_EXTRA_PERCENT) // 100,old tests
+ch5_2,invoice.py,cents = cents * (100 - DISCOUNT_PERCENT) // 100,cents = cents * (100 + DISCOUNT_PERCENT) // 100,old tests
+ch5_2,invoice.py,lines = [f'{ride.ordered_at:%Y-%m-%d %H:%M} {price(ride) / 100:8.2f}\n' for ride in rides if price(ride) > 0],lines = [f'{ride.ordered_at:%Y-%m-%d %H:%M} {price(ride) / 100:8.2f}\n' for ride in rides if price(ride) > 1],nobody
+ch5_2,invoice.py,"return Ride(ordered_at=datetime.fromisoformat(row['ordered_at']), to_airport=kind == 'airport', km=read_number('kilometres', km), cancelled=cancelled, seconds=read_number('seconds', row['seconds']) if cancelled else 0)","return Ride(ordered_at=datetime.fromisoformat(row['ordered_at']), to_airport=kind == 'airport', km=read_number('kilometres', km), cancelled=cancelled, seconds=read_number('seconds', row['seconds']) if cancelled else 1)",nobody
+ch5_2,invoice.py,problems.append(f'line {reader.line_num}: {error}'),None,old tests
+ch5_2,invoice.py,cents = cents * (100 + NIGHT_EXTRA_PERCENT) // 100,cents = cents * (101 + NIGHT_EXTRA_PERCENT) // 100,old tests
+ch5_2,invoice.py,cents = cents * (100 - DISCOUNT_PERCENT) // 100,cents = cents * (101 - DISCOUNT_PERCENT) // 100,old tests
+ch5_2,invoice.py,lines = [f'{ride.ordered_at:%Y-%m-%d %H:%M} {price(ride) / 100:8.2f}\n' for ride in rides if price(ride) > 0],lines = [f'{ride.ordered_at:%Y-%m-%d %H:%M} {price(ride) / 101:8.2f}\n' for ride in rides if price(ride) > 0],old tests
+ch5_2,invoice.py,return ''.join(lines) + f'to pay {total(rides) / 100:18.2f}\n',return ''.join(lines) + f'to pay {total(rides) / 101:18.2f}\n',old tests
+ch5_2,invoice.py,raise ValueError(f'{text!r} is neither {words[0]} nor {words[1]}'),raise ValueError(f'{text!r} is neither {words[1]} nor {words[1]}'),old tests
+ch5_2,invoice.py,raise ValueError(f'{text!r} is neither {words[0]} nor {words[1]}'),raise ValueError(f'{text!r} is neither {words[0]} nor {words[2]}'),old tests
+ch5_3,parts/drivers.py,"post.send(name, f'Your share: {share / 100:.2f} euros.')",None,old tests
+ch5_3,parts/drivers.py,share = round((total - tax_in(total)) * DRIVERS_SHARE),share = round((total - tax_in(total)) // DRIVERS_SHARE),old tests
+ch5_3,parts/drivers.py,share = round((total - tax_in(total)) * DRIVERS_SHARE),share = round((total + tax_in(total)) * DRIVERS_SHARE),old tests
+ch5_3,parts/drivers.py,total = sum((ride.price for ride in shelf.rides() if ride.driver == name)),total = sum((ride.price for ride in shelf.rides() if ride.driver != name)),old tests
+ch5_3,parts/drivers.py,"post.send(name, f'Your share: {share / 100:.2f} euros.')","post.send(name, f'Your share: {share / 101:.2f} euros.')",old tests
+ch5_3,parts/mail.py,"print(f'To: {to}\n{text}\n', file=file)",None,old tests
+ch5_3,parts/main.py,if __name__ == '__main__':,if __name__ != '__main__':,old tests
+ch5_3,parts/main.py,"main(Path(sys.argv[1]), *sys.argv[2:])",None,old tests
+ch5_3,parts/main.py,"receipt.finish(ride, shelf, post)",None,old tests
+ch5_3,parts/main.py,"month.statement(customer, shelf, post)",None,old tests
+ch5_3,parts/main.py,"drivers.earnings(name, shelf, post)",None,old tests
+ch5_3,parts/main.py,"office.tax_due(shelf, post)",None,old tests
+ch5_3,parts/main.py,"main(Path(sys.argv[1]), *sys.argv[2:])","main(Path(sys.argv[2]), *sys.argv[2:])",old tests
+ch5_3,parts/main.py,"main(Path(sys.argv[1]), *sys.argv[2:])","main(Path(sys.argv[1]), *sys.argv[3:])",old tests
+ch5_3,parts/month.py,"lines.append(f'Together: {total / 100:.2f} euros, {tax / 100:.2f} of it tax.')",None,old tests
+ch5_3,parts/month.py,"post.send(customer, '\n'.join(lines))",None,old tests
+ch5_3,parts/month.py,rides = [ride for ride in shelf.rides() if ride.guest == customer],rides = [ride for ride in shelf.rides() if ride.guest != customer],old tests
+ch5_3,parts/month.py,lines = [f'ride {ride.number}: {ride.price / 100:.2f}' for ride in rides],lines = [f'ride {ride.number}: {ride.price / 101:.2f}' for ride in rides],old tests
+ch5_3,parts/month.py,"lines.append(f'Together: {total / 100:.2f} euros, {tax / 100:.2f} of it tax.')","lines.append(f'Together: {total / 101:.2f} euros, {tax / 100:.2f} of it tax.')",old tests
+ch5_3,parts/month.py,"lines.append(f'Together: {total / 100:.2f} euros, {tax / 100:.2f} of it tax.')","lines.append(f'Together: {total / 100:.2f} euros, {tax / 101:.2f} of it tax.')",old tests
+ch5_3,parts/office.py,"post.send(TAX_OFFICE, f'Tax of this month: {tax_in(total) / 100:.2f} euros.')",None,old tests
+ch5_3,parts/office.py,"post.send(TAX_OFFICE, f'Tax of this month: {tax_in(total) / 100:.2f} euros.')","post.send(TAX_OFFICE, f'Tax of this month: {tax_in(total) / 101:.2f} euros.')",old tests
+ch5_3,parts/receipt.py,shelf.add(ride),None,old tests
+ch5_3,parts/receipt.py,"post.send(ride.guest, text)",None,old tests
+ch5_3,parts/receipt.py,"text = f'Your ride: {ride.price / 100:.2f} euros, {tax / 100:.2f} of it tax.'","text = f'Your ride: {ride.price / 101:.2f} euros, {tax / 100:.2f} of it tax.'",old tests
+ch5_3,parts/receipt.py,"text = f'Your ride: {ride.price / 100:.2f} euros, {tax / 100:.2f} of it tax.'","text = f'Your ride: {ride.price / 100:.2f} euros, {tax / 101:.2f} of it tax.'",old tests
+ch5_3,parts/ride.py,@dataclass(frozen=True),@dataclass(frozen=False),old tests
+ch5_3,parts/tariff.py,AIRPORT_PRICE = 2000,AIRPORT_PRICE = 2001,old tests
+ch5_3,parts/tariff.py,BASE_PRICE = 325,BASE_PRICE = 326,old tests
+ch5_3,parts/tariff.py,PRICE_PER_KM = 95,PRICE_PER_KM = 96,old tests
+ch5_3,parts/tariff.py,return AIRPORT_PRICE if kind == 'airport' else BASE_PRICE + PRICE_PER_KM * km,return AIRPORT_PRICE if kind != 'airport' else BASE_PRICE + PRICE_PER_KM * km,old tests
+ch5_3,parts/tariff.py,return AIRPORT_PRICE if kind == 'airport' else BASE_PRICE + PRICE_PER_KM * km,return AIRPORT_PRICE if kind == 'airport' else BASE_PRICE - PRICE_PER_KM * km,old tests
+ch5_3,parts/tariff.py,return AIRPORT_PRICE if kind == 'airport' else BASE_PRICE + PRICE_PER_KM * km,return AIRPORT_PRICE if kind == 'airport' else BASE_PRICE + PRICE_PER_KM // km,old tests
+ch5_3,parts/tax.py,TAX_PERCENT = 6,TAX_PERCENT = 7,old tests
+ch5_3,parts/tax.py,return price - round(price * 100 / (100 + TAX_PERCENT)),return price + round(price * 100 / (100 + TAX_PERCENT)),old tests
+ch5_3,parts/tax.py,return price - round(price * 100 / (100 + TAX_PERCENT)),return price - round(price // 100 / (100 + TAX_PERCENT)),old tests
+ch5_3,parts/tax.py,return price - round(price * 100 / (100 + TAX_PERCENT)),return price - round(price * 100 / (100 - TAX_PERCENT)),old tests
+ch5_3,parts/tax.py,return price - round(price * 100 / (100 + TAX_PERCENT)),return price - round(price * 101 / (100 + TAX_PERCENT)),old tests
+ch5_3,parts/tax.py,return price - round(price * 100 / (100 + TAX_PERCENT)),return price - round(price * 100 / (101 + TAX_PERCENT)),old tests
+ch5_3,parts/text_shelf.py,"print(ride.number, ride.guest, ride.driver, ride.price, sep=',', file=file)",None,old tests
+ch5_3,parts/text_shelf.py,"rides.append(Ride(int(number), guest, driver, int(price)))",None,old tests
+ch5_4,states.py,"if (self.state, button) not in NEXT:","if (self.state, button) in NEXT:",old tests
+ch5_4,week/bell.py,@dataclass(frozen=True),@dataclass(frozen=False),nobody
+ch5_4,week/bell.py,listener(ride),None,old tests
+ch5_4,week/bell.py,listener(ride),None,old tests
+ch5_4,week/bell.py,problems.append(problem),None,old tests
+ch5_4,week/maps.py,self.requests = 0,self.requests = 1,new tests
+ch5_4,week/maps.py,self.requests += 1,self.requests += 2,new tests
+ch5_4,week/maps.py,"if (start, end) not in self.known:","if (start, end) in self.known:",old tests
+ch5_4,week/maps.py,self.questions = 0,self.questions = 1,old tests
+ch5_4,week/maps.py,self.questions += 1,self.questions += 2,old tests
+ch5_4,week/maps.py,if self.left == 0:,if self.left != 0:,old tests
+ch5_4,week/maps.py,self.left -= 1,self.left -= 2,old tests
+ch5_4,week/maps.py,"return {'miles': 1.25 * abs(start - end) + 0.62, 'minutes': 9.0}","return {'miles': 1.25 * abs(start - end) - 0.62, 'minutes': 9.0}",old tests
+ch5_4,week/maps.py,return round(answer['miles'] * KM_PER_MILE),return round(answer['miles'] // KM_PER_MILE),old tests
+ch5_4,week/maps.py,if self.left == 0:,if self.left == 1:,old tests
+ch5_4,week/maps.py,"return {'miles': 1.25 * abs(start - end) + 0.62, 'minutes': 9.0}","return {'miles': 1.25 // abs(start - end) + 0.62, 'minutes': 9.0}",old tests
+ch5_4,week/maps.py,"return {'miles': 1.25 * abs(start - end) + 0.62, 'minutes': 9.0}","return {'miles': 1.25 * abs(start + end) + 0.62, 'minutes': 9.0}",nobody
+ch5_4,week/trips.py,return 325 + 95 * self.km,return 325 - 95 * self.km,new tests
+ch5_4,week/trips.py,@dataclass(frozen=True),@dataclass(frozen=False),nobody
+ch5_4,week/trips.py,@dataclass(frozen=True),@dataclass(frozen=False),nobody
+ch5_4,week/trips.py,return 325 + 95 * self.km,return 326 + 95 * self.km,new tests
+ch5_4,week/trips.py,return 325 + 95 * self.km,return 325 + 95 // self.km,new tests
+ch5_4,week/trips.py,return 325 + 95 * self.km,return 325 + 96 * self.km,new tests
+ch5_4,week/undo.py,step.do(self.plan),None,old tests
+ch5_4,week/undo.py,self.done.append(step),None,old tests
+ch5_4,week/undo.py,self.undone.clear(),None,new tests
+ch5_4,week/undo.py,step.undo(self.plan),None,old tests
+ch5_4,week/undo.py,self.undone.append(step),None,old tests
+ch5_4,week/undo.py,step.do(self.plan),None,old tests
+ch5_4,week/undo.py,self.done.append(step),None,old tests
+ch5_5,mutants.py,return True,return False,old tests
+ch5_5,mutants.py,if self.new == 'None':,if self.new != 'None':,old tests
+ch5_5,mutants.py,case ast.BinOp(op=op) | ast.BoolOp(op=op) if type(op) in SWAPS:,case ast.BinOp(op=op) | ast.BoolOp(op=op) if type(op) not in SWAPS:,old tests
+ch5_5,mutants.py,case ast.Compare(ops=[op]) if type(op) in SWAPS:,case ast.Compare(ops=[op]) if type(op) not in SWAPS:,old tests
+ch5_5,mutants.py,node.value = old + 1,node.value = old - 1,old tests
+ch5_5,mutants.py,return False,return True,old tests
+ch5_5,mutants.py,node.value = old + 1,node.value = old + 2,old tests
+ch5_5,mutants.py,"return next((f'{a} -> {b}' for a, b in zip(*words, strict=True) if a != b))","return next((f'{a} -> {b}' for a, b in zip(*words, strict=True) if a == b))",old tests
+ch5_5,mutants.py,"pairs = zip(whole.splitlines(), broken.splitlines(), strict=True)","pairs = zip(whole.splitlines(), broken.splitlines(), strict=False)",nobody
+ch5_5,mutants.py,"old, new = next((pair for pair in pairs if pair[0] != pair[1]))","old, new = next((pair for pair in pairs if pair[0] == pair[1]))",old tests
+ch5_5,mutants.py,"return next((f'{a} -> {b}' for a, b in zip(*words, strict=True) if a != b))","return next((f'{a} -> {b}' for a, b in zip(*words, strict=False) if a != b))",nobody
+ch5_5,mutants.py,"old, new = next((pair for pair in pairs if pair[0] != pair[1]))","old, new = next((pair for pair in pairs if pair[1] != pair[1]))",old tests
+ch5_5,mutants.py,"old, new = next((pair for pair in pairs if pair[0] != pair[1]))","old, new = next((pair for pair in pairs if pair[0] != pair[2]))",old tests
+ch5_5,split/round_4.py,return [share + 1] * rest + [share] * (people - rest),return [share + 1] * rest - [share] * (people - rest),old tests
+ch5_5,split/round_4.py,return [share + 1] * rest + [share] * (people - rest),return [share + 1] // rest + [share] * (people - rest),old tests
+ch5_5,split/round_4.py,return [share + 1] * rest + [share] * (people - rest),return [share + 1] * rest + [share] // (people - rest),old tests
+ch5_5,split/round_4.py,return [share + 1] * rest + [share] * (people - rest),return [share + 1] * rest + [share] * (people + rest),old tests
+ch5_5,split/round_4.py,return [share + 1] * rest + [share] * (people - rest),return [share - 1] * rest + [share] * (people - rest),old tests
+ch5_5,split/round_4.py,return [share + 1] * rest + [share] * (people - rest),return [share + 2] * rest + [share] * (people - rest),old tests

@@ -1,0 +1,5 @@
+                                 Mock()                 create_autospec(Bank)
+bank.charge('card of ana', 990)  yes                    yes
+bank.chrage('card of ana', 990)  yes                    AttributeError
+bank.charge('card of ana')       yes                    TypeError
+bank.charge(990, 'card of ana')  yes                    yes

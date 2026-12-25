@@ -1,0 +1,6 @@
+{
+    "example": "9 euros and 90 cents from the card of ana",
+    "path": "/charges",
+    "body": {"card": "card of ana", "amount": "9.90"},
+    "status": 201
+}

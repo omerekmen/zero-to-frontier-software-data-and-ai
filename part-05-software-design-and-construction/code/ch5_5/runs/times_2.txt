@@ -1,0 +1,4 @@
+small     3 tests,     0.21 ms for one of them
+medium    2 tests,     4.20 ms for one of them
+contract  3 tests,    12.09 ms for one of them
+large     3 tests,   137.49 ms for one of them

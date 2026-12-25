@@ -153,7 +153,7 @@ A function is called **pure** if it keeps two promises:
 
 `len`, `sorted` and `max` are pure. `print` is not, because it does something. `random.random` and `datetime.now` are not, because they give another answer each time. They read a blackboard that you do not see.
 
-This sounds strict, but it gives you a lot. In place of a pure call, you can always write its answer, and nobody will notice. So a computer may remember the answer (`@cache` in chapter [4.12](../part-04-how-software-works/12-algorithmic-problem-solving.md)). It may calculate a thousand of them at the same time (chapter [4.5](../part-04-how-software-works/05-concurrency.md)). And you may test the function without preparing anything (chapter 5.5).
+This sounds strict, but it gives you a lot. In place of a pure call, you can always write its answer, and nobody will notice. So a computer may remember the answer (`@cache` in chapter [4.12](../part-04-how-software-works/12-algorithmic-problem-solving.md)). It may calculate a thousand of them at the same time (chapter [4.5](../part-04-how-software-works/05-concurrency.md)). And you may test the function without preparing anything (chapter [5.5](05-testing-software.md)).
 
 ### Objects and classes
 

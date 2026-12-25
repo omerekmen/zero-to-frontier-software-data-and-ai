@@ -1,0 +1,5 @@
+tries until somebody cancels after exactly 300 seconds (21 searches)
+  pure chance: half of them needed 16,799 or more
+    the best 2,636, the worst 74,873, 0 within 100
+  Hypothesis: half of them needed 193 or more
+    the best 11, the worst 755, 7 within 100

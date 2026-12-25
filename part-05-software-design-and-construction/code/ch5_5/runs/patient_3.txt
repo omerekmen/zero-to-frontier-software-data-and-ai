@@ -1,0 +1,2 @@
+sleeps  red in  7 of 40 runs, 6.2 seconds
+waits   red in  0 of 40 runs, 3.3 seconds

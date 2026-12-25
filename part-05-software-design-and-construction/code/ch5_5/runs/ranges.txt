@@ -1,0 +1,7 @@
+one small test, ms                  0.18 to    0.22
+one medium test, ms                 3.86 to    4.61
+one contract test, ms              10.43 to   12.09
+one large test, ms                105.94 to  137.49
+a test that sleeps, s                6.2 to     6.2
+a test that waits, s                 3.3 to     3.3
+a million bills in Rust, ms         90.0 to   133.0

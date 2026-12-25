@@ -1,0 +1,12 @@
+E       assert not (True and True)
+E       Failing test case: <state machine>
+E       state = Monkey()
+E       state.a_cancelled_ride_does_not_drive()
+E       state.accept()
+E       state.a_cancelled_ride_does_not_drive()
+E       state.cancel()
+E       state.a_cancelled_ride_does_not_drive()
+E       state.start()
+E       state.a_cancelled_ride_does_not_drive()
+E       state.teardown()
+1 failed

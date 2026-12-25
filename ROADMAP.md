@@ -254,7 +254,7 @@ Part V is about writing code that a team can change for years, from clean functi
 | 5.2 | [Clean code](part-05-software-design-and-construction/02-clean-code.md) | Naming, small functions, cohesion, comments, error handling, style and linters | L1–L3 |
 | 5.3 | [Design principles](part-05-software-design-and-construction/03-design-principles.md) | SOLID, DRY, YAGNI, coupling and cohesion, composition over inheritance, the Law of Demeter | L2–L4 |
 | 5.4 | [Design patterns](part-05-software-design-and-construction/04-design-patterns.md) | Creational, structural and behavioral patterns (GoF), in Python and idiomatic Rust with traits, enums and builders | L2–L5 |
-| 5.5 | Testing software | Unit, integration and end-to-end tests, TDD, test doubles, property-based, contract and mutation testing | L2–L5 |
+| 5.5 | [Testing software](part-05-software-design-and-construction/05-testing-software.md) | Unit, integration and end-to-end tests, TDD, test doubles, property-based, contract and mutation testing | L2–L5 |
 | 5.6 | Refactoring and legacy code | Code smells, safe refactoring steps, working with code you did not write | L2–L4 |
 | 5.7 | Domain-driven design | Ubiquitous language, entities, value objects, aggregates, repositories, bounded contexts, context maps | L3–L5 |
 | 5.8 | Application architecture | Layered, hexagonal and clean architecture, MVC, dependency injection, CQRS inside one service | L3–L5 |
@@ -667,7 +667,7 @@ Part IV, the foundation that every new track needs, is complete as well. All twe
 
 Writing continues in this order, the backend before the data parts because their capstones ingest from it:
 
-1. Parts V, VI and VII: software design, the Rides backend, then its web apps. Part V has begun: 5.1, Programming paradigms, 5.2, Clean code, 5.3, Design principles, and 5.4, Design patterns, are written and in review in [Part V](part-05-software-design-and-construction/README.md). The next chapter is 5.5, Testing software.
+1. Parts V, VI and VII: software design, the Rides backend, then its web apps. Part V has begun: 5.1, Programming paradigms, 5.2, Clean code, 5.3, Design principles, 5.4, Design patterns, and 5.5, Testing software, are written and in review in [Part V](part-05-software-design-and-construction/README.md). The next chapter is 5.6, Refactoring and legacy code.
 2. Part X: data engineering on top of the running backend.
 3. Parts XIII to XVI: deep learning and LLMs.
 4. Parts VIII, IX and XI: scale, operations and data platforms.

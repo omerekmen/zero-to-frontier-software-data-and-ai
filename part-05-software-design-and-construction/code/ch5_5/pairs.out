@@ -1,0 +1,12 @@
+all orders:          51,840
+pairs of choices:    428
+tests for all pairs: 23
+
+share of what they meet   pairs   threes   fours
+chosen tests               100%     59%     24%
+random tests                88%     52%     23%
+
+the first three:
+  night, harbour, voucher, with a ramp, Android, Turkish, six, no, yes, early
+  day, airport, cash, large, none, Spanish, one, no, no, no
+  day, city, invoice, electric, iPhone, English, four, yes, yes, late
