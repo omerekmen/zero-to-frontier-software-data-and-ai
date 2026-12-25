@@ -248,7 +248,7 @@ So that you do not have to guess, this is what the contract with the museum says
 
 ### First the net
 
-Before Lena changes a single letter, she puts up a net. A test invents 500 months, some of them with broken lines. The old and the new program both write their invoices, and the test compares the two texts letter by letter. It runs after every step (more about this in chapters [5.5](05-testing-software.md) and 5.6).
+Before Lena changes a single letter, she puts up a net. A test invents 500 months, some of them with broken lines. The old and the new program both write their invoices, and the test compares the two texts letter by letter. It runs after every step (more about this in chapters [5.5](05-testing-software.md) and [5.6](06-refactoring-and-legacy-code.md)).
 
 ### Step 1: names
 
@@ -794,7 +794,7 @@ So first write it in such a way that everybody understands it. Then measure. If 
 ### When to leave the mess alone
 
 - **Nobody will change it any more.** Dust in a box that nobody opens disturbs nobody.
-- **There is no net.** First write the tests, and then clean (chapter 5.6).
+- **There is no net.** First write the tests, and then clean (chapter [5.6](06-refactoring-and-legacy-code.md)).
 - **The house is on fire.** If nothing works at three o’clock at night, make the smallest change that helps. Clean on the next day.
 
 And never do two things at once. One commit cleans, and the next one changes what the program does. Otherwise, nobody can see what is new.

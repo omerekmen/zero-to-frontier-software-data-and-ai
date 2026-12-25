@@ -1,0 +1,20 @@
+$ git log --reverse '--format=%as  %s'
+2017-03-06  Pay the drivers
+2017-03-10  17 is Rui
+2017-04-02  Cash
+2017-06-19  5 euros from ten rides on
+2017-09-17  10 percent more on Sundays
+2017-12-11  It works. Nobody touches it!
+
+$ git log --reverse -S '"17"' '--format=%as  %an%n%n%B'
+2017-03-10  Tomás
+
+17 is Rui
+
+He has lent us his car for the whole first week.
+Maya has promised that he never pays a fee.
+
+2017-04-02  Tomás
+
+Cash
+

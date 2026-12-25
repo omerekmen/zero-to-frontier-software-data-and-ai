@@ -1,0 +1,3 @@
+330 nights with folders and files:   96.7 ms
+330 times only settle:               1.9 ms
+0.83 ms

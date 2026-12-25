@@ -1,0 +1,4 @@
+step_3  november  {'green': 30}
+step_3  invented  {"ValueError: invalid literal for int() with base 10: ''": 96, 'green': 204}
+tidy    november  {'green': 30}
+tidy    invented  {'green': 281, 'red': 19}

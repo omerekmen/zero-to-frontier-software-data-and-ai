@@ -1,0 +1,10 @@
+changed lines in a step      1     2     5    10    20    50   100   200
+tests take 2 seconds         9     6     7    11    20    44    75   114
+               with dice     9     6     7    11    20    43    73   115
+  best: 3 lines and 6 minutes, formula: 2.6 lines
+tests take 1 minute        202   103    46    31    30    48    76   115
+               with dice   202   103    46    31    30    48    76   115
+  best: 15 lines and 29 minutes, formula: 14.1 lines
+tests take 10 minutes     2002  1003   406   211   120    84    94   124
+               with dice  2002  1003   406   211   119    83    95   123
+  best: 53 lines and 83 minutes, formula: 44.7 lines

@@ -1,0 +1,7 @@
+if rides > 9                 if rides >= 10               always the same
+if m > 0: ... if m < 0: ...  if m > 0: ... else: ...      m = 0: [] against ['debts']
+fee(a) + fee(b)              fee(a + b)                   a = 1, b = 4: 0 against 1
++ 5 euros, then + 10 percent + 10 percent, then + 5 euros m = 0: 550 against 500
+sorted(['a', 'b'])           sorted([a, b])               a = 2, b = 10: [10, 2] against [2, 10]
+int(cents * 0.2)             cents // 5                   always the same
+int(-debt * 0.1)             -debt // 10                  debt = 1: 0 against -1

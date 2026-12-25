@@ -13,7 +13,7 @@ A program is written once, and then it is read and changed for many years, often
 | 5.3 | [Design principles](03-design-principles.md) | SOLID, DRY, YAGNI, coupling and cohesion, composition over inheritance, the Law of Demeter | L2–L4 | In review |
 | 5.4 | [Design patterns](04-design-patterns.md) | Creational, structural and behavioral patterns, in Python and in Rust with traits, enums and builders | L2–L5 | In review |
 | 5.5 | [Testing software](05-testing-software.md) | Unit, integration and end-to-end tests, test doubles, property-based, contract and mutation testing | L2–L5 | In review |
-| 5.6 | Refactoring and legacy code | Code smells, safe steps, and working with code that you did not write | L2–L4 | Planned |
+| 5.6 | [Refactoring and legacy code](06-refactoring-and-legacy-code.md) | Code smells, safe steps, and working with code that you did not write | L2–L4 | In review |
 | 5.7 | Domain-driven design | A common language, entities, value objects, aggregates, repositories, bounded contexts | L3–L5 | Planned |
 | 5.8 | Application architecture | Layered, hexagonal and clean architecture, dependency injection, CQRS inside one service | L3–L5 | Planned |
 | 5.9 | Architectural styles | Monolith, modular monolith, microservices, event-driven, serverless, and when each of them fits | L3–L5 | Planned |

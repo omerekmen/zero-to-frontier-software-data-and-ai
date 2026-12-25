@@ -605,7 +605,7 @@ Before you choose, ask which wish will come more often.
 
 - **New kinds again and again, and always the same questions:** ways to pay, file formats, sensors, plugins of other people. Take an interface with classes.
 - **New questions again and again, and always the same kinds:** the pieces of a chess game, the parts of a language in a compiler, the states of an order. Take data and functions with `match`.
-- **You do not know.** Then take the simpler one, and change it when you know more (chapter 5.6).
+- **You do not know.** Then take the simpler one, and change it when you know more (chapter [5.6](06-refactoring-and-legacy-code.md)).
 
 ### Who notices what you have forgotten?
 

@@ -1,6 +1,6 @@
 # 5.5 Testing software
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.4 Design patterns](04-design-patterns.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.4 Design patterns](04-design-patterns.md) · [5.6 Refactoring and legacy code →](06-refactoring-and-legacy-code.md) · [Code](code/)
 
 In April 1990, a space shuttle carried the Hubble Space Telescope into space. Two months later, NASA had [to tell the world](https://www.nasa.gov/content/hubbles-mirror-flaw) that its pictures were blurred. The great mirror had the wrong shape. It was a little too flat near the edge.
 
@@ -1265,6 +1265,6 @@ In the cellar of Rides runs a program that nobody has touched for nine years. It
 
 ---
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.4 Design patterns](04-design-patterns.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.4 Design patterns](04-design-patterns.md) · [5.6 Refactoring and legacy code →](06-refactoring-and-legacy-code.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

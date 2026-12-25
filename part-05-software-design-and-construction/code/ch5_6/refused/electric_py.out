@@ -1,0 +1,3 @@
+electric.py:12: error: Missing positional argument "electric" in call to "fee_for"  [call-arg]
+electric.py:13: error: Missing positional argument "electric" in call to "fee_for"  [call-arg]
+Found 2 errors in 1 file (checked 1 source file)

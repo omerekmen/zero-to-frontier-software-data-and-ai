@@ -1,0 +1,3 @@
+330 nights with files, Python      96.7 to   132.2 ms
+330 times only settle, Python       1.2 to     1.9 ms
+330 nights without files, Rust     0.83 to     0.9 ms

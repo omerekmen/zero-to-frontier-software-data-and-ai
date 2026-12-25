@@ -1,0 +1,3 @@
+test tests::a_division_is_cut_towards_zero ... ok
+test tests::a_voucher_needs_no_price ... ok
+test tests::all_nights_are_the_same ... ok

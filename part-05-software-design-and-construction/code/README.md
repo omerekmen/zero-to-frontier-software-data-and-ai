@@ -234,11 +234,56 @@ The crate `fair/` (six tests and one in a comment) needs no other crate, and con
 must stand next to this one. The folder `runs/` holds the four rounds of the programs with times, and `runs/ranges.txt`
 the ranges.
 
+## 5.6 Refactoring and legacy code: `ch5_6/`
+
+Every night, a small program pays the drivers. Nobody has touched it for nine years, and next week, it must change. Read
+`cellar/night.py` first, and then run `python3.15 look.py`. After that, compare the files in `steps/` one after the other
+(`diff steps/step_1.py steps/step_2.py`). After each of them, `walk.py` plays 330 nights.
+
+**This code is for learning.** `rename.py` is a small version of what your editor can do with one key. It is careful, but
+it only knows variables inside of a function.
+
+No program needs a package. Only `test_refactoring.py` needs pytest, and `refused/electric.py` needs mypy. `attic.py` and
+`hunt.py` need Git. They build a small history in a temporary folder, and do not touch your own.
+
+| File | What it is |
+| --- | --- |
+| `cellar/night.py` | The old program. It is bad on purpose, and it stays as it is |
+| `nights.py`, `record.py` | Plays a night with a folder and a calendar of its own, and writes down what comes out |
+| `november.txt`, `invented.txt` | Thirty nights of November and 300 strange ones, with the answers of the old program. All of them are invented, and no real person is in them |
+| `look.py`, `cost.py` | One small night, and what three hasty ideas would have cost |
+| `paper.py` | The same program, written from the sheet of paper in the office |
+| `equal.py` | Seven pairs of lines: do they always say the same? |
+| `net.py`, `net.csv` | 79 small mistakes, and which nights notice them |
+| `steps/`, `walk.py` | The nine steps, and the nights after each of them |
+| `red/` | Two attempts that are wrong, although November is green |
+| `finished.py` | After the wish: electric cars pay 15 percent |
+| `rename.py`, `careful.py`, `careful.csv` | A tool that gives a variable a new name and proves it, and four ways to rename 1,000 variables of Python's library; the data of the picture |
+| `clash.py` | Two functions that only differ in a name, and still get other instructions |
+| `attic.py`, `hunt.py` | Asks Git about a strange line, and looks for the first bad one of 100 changes |
+| `leaving.py` | An old function leaves in three steps |
+| `alike.py` | What else is the same, and what our nights do not see |
+| `stepsize.py`, `stepsize.csv` | How large should a step be? The data of the picture |
+| `hotspots.py`, `hotspots.csv` | Which modules of pytest change most? Reads the history from chapter 5.3; the data of the picture |
+| `stairs.py`, `stairs.csv` | What the new program learns, one thing after the other; the data of the picture |
+| `both.py` | Asks the old and the new program, and only the old one answers |
+| `times.py`, `exercises.py` | How long the net takes, and the numbers behind the answers |
+| `refused/` | One argument more: the compiler and mypy show every place that must change |
+| `test_refactoring.py` | 41 tests |
+
+The crate `night/` (three tests) is the program in Rust. It plays the same 330 nights, needs no other crate, and contains
+no `unsafe`.
+
+`sh run_all.sh python3.15 /tmp/out` repeats everything in about 80 seconds. The folders of the chapters 5.3 and 5.5 must
+stand next to this one. The folder `runs/` holds the four rounds of the programs with times, and `runs/ranges.txt` the
+ranges.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.10 GHz). The
 Python files pass `ruff format`, `ruff check` and `mypy --strict`, and the Rust files pass `cargo fmt` and `cargo clippy`.
-The outputs of 5.2 to 5.4 also come from mypy (2.3.1 and 2.5.0 say the same), those of 5.2 from ruff 0.17.7, gcc 13.3.0 and
-clang-format 18.1.3, those of 5.3 to 5.5 from pytest 9.2.0, and those of 5.5 from Hypothesis 6.170.28. The names in 5.4 come
-from OpenJDK 25.0.5.1 and from the libraries of Python and Rust. The programs that are bad on purpose are the exception: those
-in the folders `refused/` and `twice/`, the old program of 5.2, its first four steps, and the tests that call them.
+The outputs of 5.2 to 5.4 and of 5.6 also come from mypy (2.3.1 and 2.5.0 say the same), those of 5.2 from ruff 0.17.7,
+gcc 13.3.0 and clang-format 18.1.3, those of 5.3 to 5.6 from pytest 9.2.0, those of 5.5 from Hypothesis 6.170.28, and those
+of 5.6 from Git 2.43.0. The names in 5.4 come from OpenJDK 25.0.5.1 and from the libraries of Python and Rust. The programs
+that are bad on purpose are the exception: those in the folders `refused/`, `red/`, `twice/` and `cellar/`, the old program
+of 5.2, its first four steps, the first eight steps of 5.6, and the tests that call them.

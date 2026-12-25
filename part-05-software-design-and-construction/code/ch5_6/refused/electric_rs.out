@@ -1,0 +1,35 @@
+error[E0061]: this function takes 3 arguments but 2 arguments were supplied
+  --> electric.rs:19:10
+   |
+19 |         -fee(ride.driver, ride.cents)
+   |          ^^^------------------------- argument #3 of type `&[u32]` is missing
+   |
+note: function defined here
+  --> electric.rs:9:4
+   |
+ 9 | fn fee(driver: u32, cents: i64, electric: &[u32]) -> i64 {
+   |    ^^^                          ----------------
+help: provide the argument
+   |
+19 |         -fee(ride.driver, ride.cents, /* &[u32] */)
+   |                                     ++++++++++++++
+
+error[E0061]: this function takes 3 arguments but 2 arguments were supplied
+  --> electric.rs:21:22
+   |
+21 |         ride.cents - fee(ride.driver, ride.cents)
+   |                      ^^^------------------------- argument #3 of type `&[u32]` is missing
+   |
+note: function defined here
+  --> electric.rs:9:4
+   |
+ 9 | fn fee(driver: u32, cents: i64, electric: &[u32]) -> i64 {
+   |    ^^^                          ----------------
+help: provide the argument
+   |
+21 |         ride.cents - fee(ride.driver, ride.cents, /* &[u32] */)
+   |                                                 ++++++++++++++
+
+error: aborting due to 2 previous errors
+
+For more information about this error, try `rustc --explain E0061`.

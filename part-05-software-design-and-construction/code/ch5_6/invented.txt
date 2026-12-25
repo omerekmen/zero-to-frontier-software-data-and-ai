@@ -1,0 +1,6205 @@
+== 2026-11-06
+1;voucher;317
+10;card;5
+1;card;1
+1;voucher;1
+1;card;1
+1;card;2622
+10;card;5
+10;card
+1;voucher;1
+
+1;card;5
+1;cash;1
+1;cash;699
+-- bank.txt
+1;1965
+10;8
+SUM;1973
+-- debts.txt
+== 2026-11-30
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-24
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-29
+17;card;1133
+-- bank.txt
+17;1246
+SUM;1246
+-- debts.txt
+== 2026-11-17
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-24
+2;cash;5
+2;cash;1113
+2;cash;0
+2;cash;5
+2;cash;1490
+2;cash;1
+2;cash;5
+2;cash;0
+2;cash;0
+2;cash;0
+2;cash;0
+-- bank.txt
+SUM;0
+-- debts.txt
+2;23
+== 2026-11-26
+2;card;1
+1;card;1193
+1;card;4
+10;cash;5
+10;cash;5
+1;card;1988
+1;card;1
+10;cash;4
+2;card;181
+1;card;4
+10;cash;1000
+2;card;0
+2;card;0
+1;card;0
+2;card;5
+1;card;1071
+2;card;527
+17;card;5
+10;cash;0
+2;card;0
+2;card;1
+10;cash;4
+1;card;4
+1;card;0
+1;card;4
+10;cash;4
+10;cash;2933
+1;card;1755
+10;cash;409
+2;card;1
+1;voucher;
+-- bank.txt
+1;5324
+17;5
+2;574
+SUM;5903
+-- debts.txt
+10;869
+== 2026-11-03
+20;card;1224
+17;cash;5
+2;cash;299
+17;cash;4
+2;cash;2152
+17;cash;5
+20;card;4
+2;cash;1
+17;cash;0
+20;card;4
+20;card;1450
+17;cash;1122
+20;card;820
+20;card;0
+2;cash;0
+2;cash;5
+20;card;5
+20;card;0
+17;cash;1
+2;cash;0
+20;card;1
+17;cash;1
+
+17;cash;4
+2;cash;5
+17;cash;1
+2;cash;5
+17;cash;43
+20;card;1
+17;cash;4
+2;cash;4
+2;cash;4
+20;card;4
+-- bank.txt
+17;500
+2;8
+20;3314
+SUM;3822
+-- debts.txt
+== 2026-11-08
+17;card;5
+2;card;2459
+1;card;0
+20;card;4
+
+17;card;0
+17;card;4
+20;card
+2;card;5
+20;card;5
+20;card;993
+17;card;0
+20;card;5
+1;voucher;5
+17;voucher;
+17;card;5
+20;card;0
+20;card;1
+17;card;4
+17;card;4
+20;card;4
+17;card;5
+
+17;card;4
+2;card;1
+2;card;0
+17;card;1
+20;card;1054
+20;card;2877
+2;card;0
+2;card;4
+2;card;1
+2;card;1368
+2;card;4
+-- bank.txt
+17;585
+2;3384
+20;4353
+SUM;8322
+-- debts.txt
+== 2026-11-08
+20;card;1
+10;card;4
+1;card
+10;card;4
+10;card
+10;card;4
+1;card;270
+1;card;4
+1;card;1
+10;card;4
+10;card;0
+2;voucher;1
+10;card;1858
+1;card;1
+2;card;1
+1;card;4
+20;card;1
+1;card;0
+1;card;5
+10;card;1
+10;card;5
+1;card;1
+10;card;2792
+1;card;4
+10;card;0
+2;voucher;
+1;card;5
+10;card;1
+-- bank.txt
+1;812
+10;4667
+2;1
+20;2
+SUM;5482
+-- debts.txt
+== 2026-11-12
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-06
+17;cash;1
+1;card;0
+20;cash;4
+17;cash;4
+17;card;2350
+2;cash;1324
+17;voucher;0
+17;card;0
+1;card;5
+2;cash;4
+2;cash;1
+17;cash;0
+2;cash;2999
+1;card;540
+2;cash;1
+2;cash;1
+2;cash;4
+1;card;4
+17;cash;2143
+1;card;5
+17;cash;4
+1;card;2771
+1;card;1
+2;cash;4
+1;voucher;
+1;card;5
+17;voucher;2371
+17;voucher;5
+2;cash;1263
+1;card;2023
+-- bank.txt
+1;4285
+17;2350
+SUM;6635
+-- debts.txt
+2;1115
+== 2026-11-27
+1;voucher;
+1;cash;0
+1;cash;1
+2;cash;0
+1;cash;1
+10;card
+10;card;4
+2;voucher;5
+1;cash;5
+1;cash;4
+1;cash;4
+1;cash;0
+1;cash;844
+1;cash;1
+1;cash;4
+-- bank.txt
+1;331
+10;4
+SUM;335
+-- debts.txt
+== 2026-11-21
+2;cash;0
+20;voucher;1
+10;cash;1
+2;cash;0
+2;cash;5
+10;cash;4
+10;cash;1
+2;cash;646
+20;voucher;545
+20;cash;0
+20;card;0
+2;cash;0
+10;cash;0
+2;cash;1
+20;voucher;0
+
+2;voucher;
+20;cash;5
+20;cash;1
+10;cash;0
+10;cash;5
+2;cash;0
+
+2;cash;4
+10;cash;5
+2;cash;0
+10;cash;1
+10;cash;1
+10;cash;5
+20;cash;1190
+20;cash;1
+10;cash;1
+1;card
+1;cash;4
+20;voucher;0
+2;cash;1
+-- bank.txt
+10;497
+2;370
+SUM;867
+-- debts.txt
+20;239
+== 2026-11-28
+20;card;4
+17;cash;1434
+1;voucher;
+17;cash;0
+1;card;4
+20;cash;1
+17;voucher;1
+20;card;1
+20;cash;890
+17;card;1
+17;cash;1
+17;voucher;5
+
+17;card;4
+20;card;4
+20;card;1
+20;card;5
+17;voucher;5
+20;cash;524
+20;cash;5
+17;cash;5
+20;card;4
+20;voucher;1
+17;voucher;1
+17;voucher;4
+-- bank.txt
+1;4
+17;5
+20;235
+SUM;244
+-- debts.txt
+== 2026-11-21
+10;card;4
+
+10;cash;5
+10;cash;725
+10;voucher;1
+10;voucher;5
+17;card;291
+10;voucher;
+10;cash;0
+10;cash;5
+10;cash;1
+10;cash;5
+1;cash;1
+20;cash;148
+
+20;cash;1
+
+-- bank.txt
+17;291
+SUM;291
+-- debts.txt
+10;144
+20;29
+== 2026-11-30
+20;cash;5
+20;voucher;4
+20;voucher;1
+20;cash;5
+20;card;4
+20;voucher;0
+2;card;1
+1;cash;4
+2;card;4
+2;card;5
+
+2;card;4
+2;card;0
+2;card;4
+2;card;1736
+
+20;card;602
+2;card;4
+2;card;1407
+20;card;5
+20;cash;1372
+-- bank.txt
+2;2536
+20;214
+SUM;2750
+-- debts.txt
+== 2026-11-01
+20;voucher;
+10;card;1
+2;cash;1
+2;voucher;
+
+20;cash;4
+1;cash;5
+2;cash;5
+20;cash;4
+1;cash;2200
+-- bank.txt
+10;1
+SUM;1
+-- debts.txt
+1;485
+2;1
+== 2026-11-25
+1;cash;5
+10;cash;5
+2;card;595
+10;cash;4
+10;cash;5
+1;cash;0
+10;cash;1
+2;card;1
+1;cash;0
+2;card;1
+1;voucher;1
+2;voucher;
+1;card;2395
+10;cash;4
+10;cash;4
+1;cash;1
+1;cash;5
+2;card;0
+2;card;1
+10;cash;4
+2;card;0
+1;card;0
+10;cash;4
+
+2;card;1
+10;cash;5
+10;cash;4
+2;card;1
+1;card;1
+2;card;5
+1;voucher;5
+2;card;5
+-- bank.txt
+1;1915
+10;497
+2;989
+SUM;3401
+-- debts.txt
+== 2026-11-08
+2;cash;5
+1;cash;0
+2;cash;0
+2;cash;1
+2;cash;4
+1;cash;1826
+1;cash;1
+1;cash;841
+2;cash;1271
+1;voucher;
+1;cash;1
+1;cash;1
+2;cash;4
+2;cash;5
+1;cash;5
+1;cash;4
+2;card
+2;cash;5
+2;cash;2472
+1;cash;5
+1;cash;1
+1;cash;0
+-- bank.txt
+SUM;0
+-- debts.txt
+1;38
+2;826
+== 2026-11-20
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-13
+10;cash;1
+10;cash;0
+20;voucher;
+10;cash;0
+17;card;1
+20;cash;1
+10;cash;1
+10;cash;2322
+10;cash;1
+
+10;cash;5
+17;card;5
+10;cash;5
+2;cash;1
+10;cash;4
+10;cash;1
+-- bank.txt
+10;34
+17;6
+SUM;40
+-- debts.txt
+== 2026-11-22
+17;cash;0
+10;card;4
+17;cash;1
+10;voucher;2751
+20;cash;0
+20;cash;4
+17;cash;5
+20;cash;4
+17;cash;5
+17;cash;0
+10;cash;0
+20;cash;1
+17;cash;1
+17;cash;1
+20;cash;4
+17;cash;5
+10;voucher;1168
+2;voucher;0
+17;cash;5
+10;voucher;0
+
+10;cash;4
+20;cash;1
+10;voucher;0
+10;cash;0
+10;card;2711
+20;cash;0
+20;cash;4
+2;voucher;4
+17;cash;4
+10;card;1
+
+20;cash;0
+10;card;0
+20;cash;1
+20;cash;4
+-- bank.txt
+10;2391
+17;550
+20;550
+SUM;3491
+-- debts.txt
+== 2026-11-28
+
+2;cash;284
+2;cash;4
+20;card;4
+2;cash;5
+1;card;1425
+1;card;4
+2;cash;0
+1;card;4
+2;cash;5
+2;voucher;
+2;cash;1
+1;card;1861
+2;cash;693
+1;card;4
+1;card;1562
+1;card;2800
+2;cash;5
+20;card;0
+2;cash;1
+1;card;0
+1;card;5
+1;card;1358
+-- bank.txt
+1;7722
+20;4
+SUM;7726
+-- debts.txt
+2;197
+== 2026-11-24
+2;voucher;2452
+17;card;2287
+2;card;0
+2;cash;1010
+2;cash;1
+2;voucher;4
+2;card;5
+2;cash;1
+2;cash;1958
+2;cash;1414
+2;card;609
+2;voucher;0
+
+-- bank.txt
+17;2287
+SUM;2287
+-- debts.txt
+2;383
+== 2026-11-20
+2;cash;1298
+20;card;1
+2;cash;1
+17;card;4
+2;cash;4
+2;cash;5
+20;card;5
+17;card;0
+20;voucher;
+20;card;1
+2;cash;0
+17;card;2375
+20;card;5
+20;card;0
+17;card;0
+2;cash;1
+20;card;4
+17;card;0
+2;cash;5
+20;card;0
+17;card;1
+2;cash;1
+17;card;4
+2;cash;5
+1;card;0
+17;card;1
+17;card;4
+
+17;card;2196
+1;card;5
+20;card;0
+17;card;0
+2;cash;5
+20;card;5
+
+20;card;0
+-- bank.txt
+1;4
+17;5085
+2;237
+20;518
+SUM;5844
+-- debts.txt
+== 2026-11-01
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-20
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-18
+1;cash;866
+10;cash;0
+1;cash;5
+10;card
+10;cash;5
+-- bank.txt
+SUM;0
+-- debts.txt
+1;174
+10;1
+== 2026-11-12
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-05
+10;cash;5
+20;cash;4
+17;cash;1
+1;card;1550
+20;cash;0
+10;cash;5
+20;cash;1
+1;voucher;0
+17;cash;5
+20;cash;1531
+20;cash;319
+10;cash;1013
+1;card;0
+1;cash;5
+17;cash;0
+
+20;cash;0
+17;cash;0
+1;cash;2611
+20;cash;4
+17;cash;0
+10;cash;4
+20;voucher;
+17;cash;2911
+1;voucher;2172
+20;cash;4
+
+10;cash;4
+1;cash;1206
+17;cash;4
+
+20;cash;1
+10;cash;4
+17;cash;2508
+17;cash;845
+10;cash;4
+17;cash;0
+1;voucher;4
+10;cash;0
+20;cash;0
+10;cash;1565
+1;cash;1
+17;cash;0
+10;cash;5
+10;cash;5
+-- bank.txt
+1;476
+17;500
+20;131
+SUM;1107
+-- debts.txt
+10;19
+== 2026-11-16
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-14
+10;card;0
+10;card;5
+10;card;5
+10;card;727
+17;card;5
+10;card;1
+17;card;2508
+17;card;0
+10;card;4
+10;card;0
+2;cash;0
+17;card;1903
+17;card;5
+17;card;0
+17;card;1
+10;card;0
+17;card;1
+17;card;1
+10;card;1
+10;card;0
+17;card;0
+17;card;2811
+10;card;1196
+-- bank.txt
+10;2053
+17;7735
+SUM;9788
+-- debts.txt
+== 2026-11-09
+20;card;5
+10;card;2730
+17;card;2667
+10;card;5
+17;card;5
+17;card;5
+17;card;0
+20;cash;5
+17;card;5
+20;cash;2005
+17;card;2780
+10;card;781
+17;card;5
+10;card;5
+10;card;978
+17;card;5
+20;cash;588
+20;cash;5
+10;card;5
+10;card;0
+20;cash;1
+20;cash;5
+10;card;4
+17;card;4
+
+17;card;5
+10;card;5
+2;cash;5
+20;cash;5
+10;card;5
+20;cash;1
+10;card;0
+20;card;0
+17;card;5
+-- bank.txt
+10;4116
+17;5986
+SUM;10102
+-- debts.txt
+2;1
+20;18
+== 2026-11-27
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-06
+20;card;1
+20;card;5
+1;card;0
+
+20;card;1
+10;card;1
+20;card;5
+10;card;1
+1;cash;1785
+1;voucher;1
+10;card
+1;cash;2929
+1;voucher;1
+1;voucher;0
+1;cash;2812
+1;voucher;0
+20;card;0
+2;card
+20;card;4
+1;card;703
+20;card;1
+1;cash;777
+20;card;5
+20;card;2254
+2;cash;5
+20;card;1
+20;card;0
+-- bank.txt
+10;2
+20;2324
+SUM;2326
+-- debts.txt
+1;1096
+2;1
+== 2026-11-20
+2;cash;4
+17;card;1
+17;card;2522
+17;cash;4
+17;cash;1
+2;cash;4
+2;cash;4
+2;cash;1
+2;cash;873
+2;cash;4
+17;cash;4
+2;cash;4
+20;cash;0
+2;cash;5
+2;cash;1
+2;cash;5
+17;voucher;605
+17;voucher;5
+20;cash;4
+17;cash;1
+17;voucher;
+17;voucher;1
+20;card
+-- bank.txt
+17;2523
+2;324
+SUM;2847
+-- debts.txt
+== 2026-11-11
+20;card;92
+20;card;300
+20;card;4
+20;card;1
+20;card;0
+20;card;4
+10;card;4
+20;card;1
+20;card;0
+20;card;4
+20;card;1
+20;card;0
+-- bank.txt
+10;4
+20;829
+SUM;833
+-- debts.txt
+== 2026-11-28
+10;cash;1
+17;card;5
+10;cash;4
+17;card;469
+17;card;5
+10;cash;5
+17;card;4
+10;cash;2453
+17;card;0
+10;cash;4
+17;card;1
+17;card;5
+17;card;0
+10;cash;267
+10;cash;5
+17;card;4
+17;card;4
+10;cash;5
+17;card;0
+10;cash;5
+10;cash;4
+10;cash;0
+10;card
+-- bank.txt
+17;997
+SUM;997
+-- debts.txt
+10;47
+== 2026-11-28
+17;cash;4
+
+10;cash;1
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-15
+10;cash;0
+
+10;cash;1716
+-- bank.txt
+SUM;0
+-- debts.txt
+10;377
+== 2026-11-02
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-18
+20;cash;1
+17;cash;0
+1;card;4
+17;cash;4
+
+20;cash;4
+17;cash;5
+17;voucher;2847
+17;card;5
+17;card;4
+20;cash;2591
+20;cash;1072
+1;card;4
+1;voucher;497
+20;cash;2528
+20;cash;575
+17;card;4
+20;cash;5
+1;card;5
+1;cash;0
+20;cash;5
+1;cash;1869
+20;cash;5
+17;card;1854
+1;cash;4
+1;voucher;2681
+20;cash;0
+1;card;1
+1;cash;5
+2;cash;1
+17;cash;5
+1;cash;2611
+17;voucher;1
+-- bank.txt
+17;1867
+SUM;1867
+-- debts.txt
+1;883
+20;855
+== 2026-11-24
+1;card
+2;card;4
+1;card;4
+1;card;1
+2;card;491
+2;card;5
+20;cash;5
+20;cash;1
+1;card;0
+2;card;5
+1;card;5
+2;card;1
+20;cash;0
+2;card;2288
+20;cash;1
+1;card;1
+20;cash;4
+20;cash;0
+20;cash;4
+2;card;5
+2;card;4
+1;card;1
+1;card;4
+20;cash;5
+1;card;1572
+2;card;5
+20;cash;5
+1;card;1
+20;cash;0
+2;card;5
+20;card
+20;cash;1
+-- bank.txt
+1;1274
+2;2753
+20;497
+SUM;4524
+-- debts.txt
+== 2026-11-29
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-26
+20;voucher;5
+20;voucher;0
+20;cash;1381
+20;voucher;1
+20;voucher;134
+20;cash;4
+20;card;4
+20;cash;0
+20;cash;5
+20;cash;247
+-- bank.txt
+SUM;0
+-- debts.txt
+20;322
+== 2026-11-01
+10;cash;0
+2;cash;5
+10;cash;0
+10;cash;5
+10;cash;4
+10;card
+10;cash;5
+10;cash;1762
+2;card;4
+2;cash;1233
+10;cash;4
+2;card;2032
+2;cash;1371
+10;cash;5
+2;voucher;
+2;card;5
+2;voucher;45
+2;cash;4
+2;cash;519
+10;cash;0
+-- bank.txt
+2;1111
+SUM;1111
+-- debts.txt
+10;390
+== 2026-11-21
+20;card;1
+20;card;1
+20;cash;0
+20;card;4
+2;card;1
+2;card;186
+20;cash;0
+2;card;5
+20;voucher;460
+2;card;5
+2;card;5
+20;cash;5
+2;card;5
+2;card;5
+2;card;0
+20;cash;5
+20;cash;5
+20;voucher;0
+20;card;1447
+2;card;0
+-- bank.txt
+2;170
+20;1161
+SUM;1331
+-- debts.txt
+== 2026-11-23
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-02
+20;card;4
+2;card;0
+1;card;4
+
+1;card;1
+20;card;1705
+1;card;2910
+20;card;1
+1;card;0
+20;card;0
+2;card;1
+2;card;5
+20;card;1
+1;card;4
+2;card;2875
+2;card;0
+
+2;card;0
+17;voucher;2690
+20;card;5
+1;card;5
+2;card;5
+2;card;1963
+20;card;5
+2;card;5
+2;card;540
+1;card;0
+20;card;331
+20;card;2529
+1;card;5
+1;card;4
+
+-- bank.txt
+1;2349
+2;4816
+20;3667
+SUM;10832
+-- debts.txt
+== 2026-11-22
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-16
+20;card;1
+10;card;0
+20;voucher;1914
+10;card;0
+10;cash;4
+10;card;579
+20;card;1
+20;cash;2602
+10;cash;4
+10;cash;1
+20;cash;1663
+10;card;0
+20;voucher;0
+10;voucher;269
+20;cash;1
+20;card;4
+10;cash;5
+20;card;0
+20;voucher;1346
+10;card;4
+20;card;5
+
+10;cash;0
+-- bank.txt
+10;967
+SUM;967
+-- debts.txt
+20;842
+== 2026-11-20
+2;cash;5
+2;cash;5
+2;cash;0
+2;cash;4
+2;cash;5
+2;cash;1
+2;cash;5
+2;cash;4
+2;cash;1
+2;voucher;
+-- bank.txt
+SUM;0
+-- debts.txt
+2;4
+== 2026-11-11
+2;cash;900
+10;cash;4
+10;card;5
+10;voucher;4
+1;card;1
+10;voucher;1
+10;cash;1
+2;card
+10;cash;1187
+10;voucher;0
+10;card;5
+10;voucher;1304
+1;voucher;
+2;card;0
+-- bank.txt
+1;1
+SUM;1
+-- debts.txt
+10;229
+2;180
+== 2026-11-28
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-23
+2;card;1
+2;card;1
+20;card;5
+20;card;2759
+2;card;0
+20;card;0
+17;card;5
+20;card;0
+2;card;1594
+20;card;2607
+20;card;1
+2;card;1
+17;card;5
+2;card;4
+2;card;0
+20;card;4
+20;card;4
+2;card;4
+20;card;5
+17;card;1
+17;card;2589
+2;card;0
+17;card;1
+2;card
+17;card;4
+17;card;1
+
+17;card;4
+17;card;1
+17;card;5
+2;card;0
+
+2;card;5
+1;card;4
+20;card;0
+-- bank.txt
+1;4
+17;3116
+2;1791
+20;4811
+SUM;9722
+-- debts.txt
+== 2026-11-08
+10;card;4
+10;card;0
+10;card;0
+10;card;1
+10;card;2824
+
+10;card;5
+10;card;5
+10;card;0
+1;card;5
+10;card;4
+1;card
+-- bank.txt
+1;4
+10;2504
+SUM;2508
+-- debts.txt
+== 2026-11-21
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-24
+17;card;0
+1;voucher;
+1;cash;0
+2;cash;4
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-03
+10;voucher;
+10;card;418
+10;card;0
+-- bank.txt
+10;335
+SUM;335
+-- debts.txt
+== 2026-11-06
+20;voucher;
+17;cash;0
+17;card;1
+17;card
+20;card;0
+-- bank.txt
+17;1
+SUM;1
+-- debts.txt
+== 2026-11-29
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-20
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-20
+10;card;5
+10;voucher;4
+10;cash;1003
+
+10;cash;2209
+10;cash;4
+10;voucher;0
+17;card;1
+10;cash;5
+10;voucher;5
+17;card;4
+10;cash;0
+-- bank.txt
+17;5
+SUM;5
+-- debts.txt
+10;638
+== 2026-11-08
+1;card;1768
+1;card;5
+2;cash;4
+
+-- bank.txt
+1;1560
+SUM;1560
+-- debts.txt
+== 2026-11-26
+10;card;4
+10;voucher;0
+2;cash;5
+2;cash;5
+
+10;card;4
+1;card
+10;voucher;1
+10;card;5
+2;cash;1
+10;voucher;5
+2;cash;1
+10;cash;1
+2;cash;0
+2;cash;1
+2;cash;0
+2;cash;1
+2;cash;5
+1;cash;0
+10;card;1
+10;cash;1199
+-- bank.txt
+SUM;0
+-- debts.txt
+10;226
+2;3
+== 2026-11-19
+1;cash;5
+1;cash;4
+1;cash;5
+1;cash;1
+1;cash;2122
+1;cash;1929
+1;cash;4
+1;card
+1;cash;5
+1;cash;4
+1;cash;1
+1;cash;1
+10;card;572
+-- bank.txt
+10;458
+SUM;458
+-- debts.txt
+1;312
+== 2026-11-15
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-02
+1;cash;0
+10;cash;2840
+1;cash;1
+1;cash;0
+10;cash;0
+1;cash;1
+1;cash;5
+10;voucher;4
+10;voucher;4
+
+10;card
+10;card;1
+10;cash;0
+1;cash;2870
+1;cash;756
+10;card;5
+1;cash;1037
+1;cash;4
+1;cash;5
+1;cash;0
+10;cash;192
+10;voucher;0
+-- bank.txt
+SUM;0
+-- debts.txt
+1;434
+10;601
+== 2026-11-18
+2;voucher;
+2;voucher;1
+2;voucher;1864
+1;card;0
+1;card;1
+17;cash;5
+17;cash;1
+1;card;4
+2;voucher;5
+1;card;5
+2;voucher;4
+2;cash;5
+2;voucher;337
+1;card;4
+1;card;4
+2;voucher;2817
+2;card;2252
+2;cash;4
+17;voucher;
+1;card;0
+1;card;1
+1;card;1
+2;card;1
+2;card;2731
+1;voucher;
+-- bank.txt
+1;19
+2;3987
+SUM;4006
+-- debts.txt
+== 2026-11-09
+17;cash;616
+17;cash;0
+2;cash;1056
+2;cash;1
+17;cash;470
+17;cash;4
+17;cash;0
+17;cash;0
+17;cash;4
+17;cash;2186
+17;cash;0
+17;card
+2;voucher;
+17;cash;1
+-- bank.txt
+17;500
+SUM;500
+-- debts.txt
+2;211
+== 2026-11-26
+
+17;card;0
+1;card;2335
+10;cash;4
+1;card;434
+17;card;5
+17;card;1
+17;card;4
+1;card;846
+1;card;1
+17;card;4
+17;card;1
+1;card;1780
+17;card
+17;card;548
+1;card;1
+17;card;4
+1;card;1
+1;card;0
+17;card;5
+1;card;2045
+1;card;1
+1;card;5
+17;card;4
+10;cash;1
+17;card;1332
+-- bank.txt
+1;6461
+17;2408
+SUM;8869
+-- debts.txt
+== 2026-11-20
+10;cash;1
+20;card;1479
+20;card;5
+10;cash;1
+10;cash;4
+20;card;0
+
+10;cash;288
+20;card;2718
+10;cash;1
+17;card;5
+10;cash;182
+10;cash;4
+10;cash;5
+17;card;1
+20;card;0
+20;card;1993
+20;card;5
+10;cash;627
+20;card;0
+20;card;0
+10;cash;1237
+-- bank.txt
+10;34
+17;6
+20;4962
+SUM;5002
+-- debts.txt
+== 2026-11-12
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-20
+10;card;1079
+2;voucher;269
+10;card;1
+1;cash;1
+1;cash;1
+1;cash;5
+1;cash;5
+1;cash;4
+1;cash;1
+2;cash;1943
+10;card;1
+17;cash;1
+10;card;4
+17;cash;1
+1;card
+1;cash;1
+10;card;4
+1;cash;1766
+1;cash;5
+
+10;card;5
+10;card;4
+1;cash;5
+10;card;5
+1;cash;5
+10;card;1
+-- bank.txt
+1;142
+10;887
+SUM;1029
+-- debts.txt
+2;388
+== 2026-11-18
+
+20;cash;109
+1;voucher;
+1;cash;1156
+1;cash;0
+10;voucher;1
+20;cash;1
+-- bank.txt
+SUM;0
+-- debts.txt
+1;231
+20;21
+== 2026-11-26
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-07
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-14
+2;card;1
+2;card;139
+2;card;0
+2;card;274
+2;card;5
+2;card;5
+2;card;1
+2;card;868
+2;card;1
+2;card;0
+-- bank.txt
+2;1538
+SUM;1538
+-- debts.txt
+== 2026-11-05
+1;card;1789
+1;card;1
+1;card;4
+2;voucher;
+1;card;1
+1;card
+2;card;4
+1;card;1
+1;card;0
+1;card;1
+17;cash;5
+1;card;5
+20;cash;4
+17;cash;4
+1;card;0
+-- bank.txt
+1;1444
+2;4
+SUM;1448
+-- debts.txt
+== 2026-11-10
+2;card;1
+1;cash;2033
+20;card;0
+2;cash;0
+2;card;5
+1;cash;0
+20;card;1282
+1;voucher;
+20;voucher;5
+20;cash;1619
+20;cash;4
+1;cash;2516
+10;voucher;5
+2;voucher;5
+1;cash;1
+2;cash;1
+1;cash;2230
+2;voucher;
+2;voucher;1770
+2;cash;4
+20;voucher;0
+1;cash;0
+20;cash;0
+2;voucher;1
+1;cash;4
+10;voucher;
+1;cash;5
+1;cash;0
+20;card;1716
+1;cash;1
+2;cash;4
+20;card;0
+2;voucher;4
+-- bank.txt
+2;5
+20;2076
+SUM;2081
+-- debts.txt
+1;856
+== 2026-11-02
+17;cash;5
+10;card;0
+10;card;2134
+2;card
+10;card;1427
+2;cash;1
+10;cash;4
+10;cash;5
+
+10;voucher;4
+10;card;5
+10;card
+17;card
+10;cash;4
+17;card;0
+10;voucher;2260
+20;card;0
+-- bank.txt
+10;2853
+SUM;2853
+-- debts.txt
+== 2026-11-10
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-30
+2;card;305
+20;card;1
+
+2;card;1
+2;card;5
+1;card;2410
+20;card;1
+20;card;4
+20;card;4
+20;card;42
+1;card;4
+2;card;1
+2;card;0
+2;card;4
+20;card;1
+2;card;2079
+20;card;1
+
+2;card;1
+20;card;4
+20;card;5
+1;card;1866
+20;card;5
+2;card;2312
+1;card;2714
+1;card;5
+1;card;5
+1;card;1
+1;card;0
+20;card;804
+2;card;0
+1;card;0
+1;card;759
+20;voucher;
+-- bank.txt
+1;6714
+2;4269
+20;1202
+SUM;12185
+-- debts.txt
+== 2026-11-08
+10;card;1312
+10;card;2742
+10;voucher;
+20;card;0
+1;cash;5
+
+20;card;1711
+-- bank.txt
+10;3568
+20;1505
+SUM;5073
+-- debts.txt
+1;1
+== 2026-11-09
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-11
+17;cash;1092
+17;cash;5
+17;card
+17;cash;1
+
+17;cash;5
+17;cash;4
+17;cash;2280
+10;cash;982
+20;card
+17;cash;4
+17;cash;4
+20;card;1
+20;card;4
+17;cash;4
+17;cash;5
+-- bank.txt
+17;500
+20;5
+SUM;505
+-- debts.txt
+10;196
+== 2026-11-27
+2;card;4
+10;cash;4
+10;card
+2;card;4
+2;card;5
+2;card;1
+1;card;0
+2;card;1793
+1;cash;1
+10;cash;4
+2;card;1
+2;card;1685
+2;card;4
+
+2;card;1
+2;card;1
+-- bank.txt
+2;3303
+SUM;3303
+-- debts.txt
+== 2026-11-23
+17;card;5
+17;card;1016
+17;card;2611
+1;card;1
+2;voucher;5
+1;card;1
+2;card;1
+17;card;2955
+1;card;2677
+17;card;4
+1;card;4
+2;cash;5
+2;cash;1
+1;card;4
+1;card;1638
+2;cash;2122
+1;card;110
+2;cash;0
+17;card;1
+2;cash;4
+17;card;4
+2;voucher;5
+1;card;0
+17;card;1
+2;voucher;5
+17;card;5
+2;voucher;1807
+1;card;1
+17;card;5
+17;card;4
+-- bank.txt
+1;3552
+17;7111
+SUM;10663
+-- debts.txt
+2;424
+== 2026-11-15
+2;card;0
+2;card;1
+1;cash;5
+1;cash;4
+2;card;4
+2;card;4
+1;cash;5
+1;cash;0
+1;cash;5
+1;cash;1
+2;card;4
+1;cash;5
+2;card;1836
+2;card;913
+2;card;4
+1;cash;4
+1;cash;4
+1;cash;4
+2;card;5
+1;cash;1
+2;card;2047
+2;card
+2;card;0
+-- bank.txt
+1;545
+2;4794
+SUM;5339
+-- debts.txt
+== 2026-11-19
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-10
+20;card;1429
+20;card;1
+20;voucher;4
+20;cash;1
+20;card;1
+20;cash;5
+20;card;1229
+20;card;5
+20;card;4
+20;card;1
+-- bank.txt
+20;2138
+SUM;2138
+-- debts.txt
+== 2026-11-16
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-12
+
+1;card;0
+2;voucher;0
+1;card;5
+2;voucher;2257
+1;voucher;1
+2;voucher;1
+1;card;0
+2;card;0
+1;card
+1;card;4
+1;card;1
+1;voucher;0
+2;card;1
+1;cash;1
+1;voucher;5
+2;voucher;4
+2;cash;0
+2;card;4
+1;voucher;4
+1;voucher;1
+2;voucher;0
+2;cash;4
+-- bank.txt
+1;9
+2;5
+SUM;14
+-- debts.txt
+== 2026-11-22
+1;card;5
+1;card;4
+1;card;4
+1;card;1
+1;card;5
+1;card;5
+1;card;5
+1;card;5
+1;card;4
+1;card;5
+1;card
+1;card;1022
+-- bank.txt
+1;1490
+SUM;1490
+-- debts.txt
+== 2026-11-10
+20;cash;176
+10;cash;5
+20;cash;4
+10;cash;4
+10;cash;4
+20;cash;1
+10;cash;1
+10;cash;0
+10;cash;1020
+10;cash;1
+20;cash;1779
+20;cash;4
+20;cash;1767
+10;cash;1
+20;cash;5
+20;cash;2047
+10;cash;1
+20;cash;1725
+10;cash;5
+20;cash;4
+-- bank.txt
+10;294
+SUM;294
+-- debts.txt
+20;998
+== 2026-11-25
+2;card;0
+2;card;4
+2;card;0
+2;card;2883
+2;card;188
+2;card;4
+2;card;4
+2;card;5
+10;card;5
+2;card;2726
+-- bank.txt
+10;4
+2;4655
+SUM;4659
+-- debts.txt
+== 2026-11-26
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-07
+2;voucher;0
+2;card
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-07
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-05
+1;card;0
+10;cash;5
+1;card;626
+20;cash;4
+17;card;0
+1;card;4
+10;cash;1
+10;cash;1
+10;cash;4
+1;card;1
+20;voucher;
+10;cash;1
+10;cash;1
+1;card;1
+20;card;4
+1;card;1
+1;card;0
+10;card
+1;card
+20;cash;5
+20;cash;4
+20;cash;4
+10;cash;1719
+20;voucher;0
+1;card;1
+1;card;4
+10;cash;1
+10;cash;4
+20;cash;4
+20;cash;4
+17;voucher;1220
+20;card;4
+-- bank.txt
+1;513
+20;7
+SUM;520
+-- debts.txt
+10;344
+== 2026-11-28
+2;cash;1
+17;card
+17;cash;5
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-16
+10;cash;4
+10;cash;4
+2;cash;4
+10;cash;1
+2;voucher;5
+2;voucher;1
+2;voucher;4
+10;cash;4
+2;card;5
+2;voucher;2450
+10;cash;1
+10;cash;4
+10;cash;4
+
+2;voucher;961
+10;cash;0
+2;voucher;4
+2;card;1
+10;cash;4
+-- bank.txt
+2;5
+SUM;5
+-- debts.txt
+== 2026-11-06
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-02
+20;cash;1146
+10;cash;1
+20;card;420
+20;card
+10;voucher;2070
+
+-- bank.txt
+20;107
+SUM;107
+-- debts.txt
+== 2026-11-09
+10;card;5
+17;card
+10;card;5
+1;cash;4
+17;voucher;4
+17;cash;1
+17;card;5
+10;card;1590
+17;card;4
+17;card;5
+17;cash;4
+1;card;4
+10;card;0
+17;cash;4
+10;card;4
+17;card;1
+10;card;4
+17;card;1
+10;card;4
+17;cash;4
+10;card;4
+17;cash;4
+10;card;5
+10;card;0
+-- bank.txt
+1;4
+10;1800
+17;516
+SUM;2320
+-- debts.txt
+== 2026-11-11
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-07
+10;cash;1
+17;voucher;0
+17;card;4
+17;voucher;5
+10;cash;5
+
+17;card;4
+10;cash;1993
+17;cash;5
+1;card
+2;cash;5
+10;cash;1
+17;card;561
+10;cash;1
+17;card;5
+10;cash;0
+10;cash;0
+17;voucher;1
+10;cash;5
+10;cash;4
+1;cash;5
+10;cash;0
+17;card
+17;cash;1040
+17;cash;4
+17;voucher;5
+-- bank.txt
+10;100
+17;574
+SUM;674
+-- debts.txt
+1;1
+2;1
+== 2026-11-12
+1;cash;4
+2;card;1
+1;cash;1
+20;card;5
+
+1;card;5
+2;card;0
+20;card;5
+1;card;458
+20;card;4
+
+20;card;4
+1;card
+1;cash;1443
+1;card;668
+1;cash;0
+10;cash;4
+1;voucher;4
+20;card;1933
+1;voucher;5
+20;card;4
+20;card;1
+20;card;0
+20;card;4
+1;card;0
+1;card;5
+20;card;0
+-- bank.txt
+1;622
+2;1
+20;2072
+SUM;2695
+-- debts.txt
+== 2026-11-02
+
+10;card;1
+-- bank.txt
+10;1
+SUM;1
+-- debts.txt
+== 2026-11-03
+17;cash;1507
+17;cash;2530
+1;card;4
+10;voucher;1647
+10;cash;0
+17;cash;1
+1;voucher;0
+10;cash;1
+1;cash;4
+10;voucher;5
+17;cash;5
+10;card;1
+1;card;4
+17;cash;1408
+1;voucher;1
+10;voucher;4
+1;card;4
+1;voucher;1
+10;cash;4
+17;cash;1466
+17;cash;0
+1;card;4
+17;cash;2863
+17;cash;4
+17;cash;4
+10;voucher;5
+10;voucher;
+1;cash;1
+17;cash;0
+10;voucher;2428
+1;card;1
+
+1;cash;1
+-- bank.txt
+1;17
+10;1
+17;500
+SUM;518
+-- debts.txt
+== 2026-11-30
+2;card;4
+10;cash;2100
+10;cash;4
+
+10;cash;5
+10;voucher;
+10;cash;1364
+10;cash;4
+10;cash;1
+10;cash;59
+2;card;5
+10;cash;5
+10;cash;1
+-- bank.txt
+2;8
+SUM;8
+-- debts.txt
+10;705
+== 2026-11-07
+17;cash;1
+17;cash;5
+10;voucher;1
+17;cash;2092
+10;voucher;5
+10;cash;0
+10;card;4
+17;cash;1
+2;cash;5
+10;card;816
+17;cash;1307
+2;card
+10;cash;4
+
+17;cash;0
+10;voucher;5
+2;cash;1
+
+17;cash;1649
+10;cash;2003
+17;cash;276
+10;cash;1
+10;cash;1814
+17;cash;5
+10;cash;4
+17;cash;5
+-- bank.txt
+17;500
+SUM;500
+-- debts.txt
+10;105
+2;1
+== 2026-11-20
+
+2;card;4
+2;card;2399
+1;cash;1762
+2;voucher;0
+10;card;5
+1;cash;5
+1;cash;1
+2;voucher;0
+2;cash;4
+1;cash;0
+20;voucher;1
+10;card;0
+2;cash;1462
+20;card;5
+10;card;0
+10;card;4
+10;card;5
+1;cash;1
+20;cash;4
+1;cash;0
+20;cash;1808
+2;cash;1123
+1;cash;1
+10;card;1
+20;card;4
+2;voucher;5
+20;cash;1
+1;cash;1
+1;cash;1
+20;cash;4
+10;card;1
+1;cash;838
+20;voucher;152
+2;cash;0
+2;card;1957
+10;card;577
+2;card
+20;cash;1
+2;cash;5
+20;voucher;2737
+10;card;4
+-- bank.txt
+10;480
+2;2973
+SUM;3453
+-- debts.txt
+1;20
+20;353
+== 2026-11-17
+1;card
+1;card;2127
+1;card;4
+-- bank.txt
+1;1706
+SUM;1706
+-- debts.txt
+== 2026-11-13
+2;voucher;1
+1;card;5
+1;card;4
+2;cash;1
+1;card;1711
+2;card;5
+2;voucher;229
+2;voucher;0
+17;card;0
+2;voucher;4
+1;card;4
+1;card;2232
+2;cash;1
+1;card;5
+1;card;5
+1;card;5
+1;card;0
+2;card;0
+2;card
+2;voucher;583
+17;card;1
+2;voucher;5
+1;card;5
+1;card;1493
+-- bank.txt
+1;4878
+17;1
+2;4
+SUM;4883
+-- debts.txt
+== 2026-11-27
+10;cash;5
+10;cash;5
+10;cash;4
+10;cash;5
+17;cash;1115
+10;cash;1171
+10;cash;4
+10;cash;5
+10;cash;2807
+10;voucher;
+10;cash;0
+17;cash;4
+10;cash;1
+-- bank.txt
+SUM;0
+-- debts.txt
+10;299
+== 2026-11-03
+17;card;2839
+17;cash;0
+17;card;5
+17;card;0
+17;voucher;0
+17;voucher;4
+17;voucher;5
+17;card;4
+17;card
+17;cash;1
+17;card;2697
+-- bank.txt
+17;5545
+SUM;5545
+-- debts.txt
+== 2026-11-08
+10;voucher;1
+10;card
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-07
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-03
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-08
+2;card;4
+
+17;card;1
+2;card;2155
+17;card;0
+20;card;4
+20;card;4
+2;card;5
+2;card;1463
+20;card
+1;cash;1
+2;card;2005
+17;card;1
+2;card;1301
+17;card
+1;cash;0
+17;card;5
+17;card;0
+17;card;1
+17;card;5
+2;card;1
+17;card;1
+17;card;1
+2;card;4
+2;card;4
+17;card;0
+17;card;1003
+2;card;2757
+2;card;1005
+-- bank.txt
+17;1669
+2;9973
+20;8
+SUM;11650
+-- debts.txt
+== 2026-11-23
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-09
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-26
+17;voucher;4
+2;card;2975
+10;voucher;
+17;voucher;
+10;card;1236
+2;voucher;
+10;card;0
+-- bank.txt
+10;989
+2;2380
+SUM;3369
+-- debts.txt
+== 2026-11-18
+10;cash;0
+2;card;4
+2;card
+10;cash;1
+20;cash;4
+10;cash;1
+20;cash;4
+10;cash;5
+10;cash;1374
+10;cash;1694
+20;cash;0
+20;voucher;1
+10;cash;2509
+20;cash;1
+10;cash;0
+20;cash;4
+20;voucher;1538
+10;cash;5
+20;cash;191
+20;cash;1
+-- bank.txt
+2;4
+SUM;4
+-- debts.txt
+10;1115
+20;38
+== 2026-11-18
+2;card;1
+2;card;5
+2;cash;0
+2;cash;4
+2;voucher;4
+2;cash;1418
+2;card;1521
+2;voucher;0
+2;voucher;0
+-- bank.txt
+2;939
+SUM;939
+-- debts.txt
+== 2026-11-08
+2;voucher;
+2;cash;1
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-03
+20;cash;667
+10;card;4
+20;cash;1053
+10;voucher;2948
+10;card;0
+20;cash;344
+20;cash;0
+10;cash;0
+10;voucher;1
+10;cash;0
+10;cash;4
+10;card;4
+20;cash;5
+20;cash;1
+20;cash;1
+1;voucher;4
+17;card
+17;card;0
+17;card;5
+20;cash;0
+10;voucher;245
+20;cash;367
+10;card;1
+20;cash;5
+-- bank.txt
+10;9
+17;5
+20;14
+SUM;28
+-- debts.txt
+== 2026-11-08
+17;card;1771
+20;voucher;4
+17;card;1667
+17;card;1
+17;card
+20;voucher;192
+20;voucher;5
+20;cash;0
+17;card;0
+17;card;4
+20;card
+17;card;5
+17;card;5
+17;card;4
+20;card;1
+17;card;4
+17;card;1
+20;voucher;0
+20;card;0
+17;card;5
+20;cash;5
+20;cash;4
+20;voucher;170
+20;cash;4
+-- bank.txt
+17;4363
+SUM;4363
+-- debts.txt
+== 2026-11-30
+10;cash;5
+
+10;cash;0
+10;cash;5
+10;cash;2918
+10;cash;5
+20;card;4
+10;cash;179
+10;cash;1
+10;cash;5
+10;cash;1
+10;cash;1
+-- bank.txt
+20;4
+SUM;4
+-- debts.txt
+10;122
+== 2026-11-29
+1;card;1667
+1;voucher;
+
+10;cash;1
+10;cash;4
+1;card;4
+1;card;1
+1;cash;5
+20;cash;0
+1;card;1908
+1;cash;0
+1;voucher;5
+17;voucher;4
+1;cash;1
+1;cash;5
+-- bank.txt
+1;3150
+SUM;3150
+-- debts.txt
+== 2026-11-04
+20;cash;1
+20;cash;4
+20;cash;701
+20;cash;2385
+20;cash;5
+20;cash;4
+20;cash;1215
+20;voucher;
+20;cash;5
+20;cash;1
+20;cash;0
+20;cash;0
+-- bank.txt
+SUM;0
+-- debts.txt
+20;362
+== 2026-11-05
+10;card;0
+10;card;4
+10;card;1
+10;card;5
+10;card;5
+10;card;5
+10;card;1
+10;card;1
+10;card;5
+10;card;5
+10;card;4
+-- bank.txt
+10;531
+SUM;531
+-- debts.txt
+== 2026-11-22
+10;cash;1
+10;cash;5
+10;cash;1041
+10;cash;434
+10;cash;4
+10;card
+10;cash;5
+10;cash;5
+10;cash;1
+10;cash;0
+-- bank.txt
+SUM;0
+-- debts.txt
+10;326
+== 2026-11-19
+1;cash;4
+1;cash;4
+2;cash;2178
+17;card;4
+1;cash;0
+17;card;0
+1;cash;4
+2;cash;1
+2;cash;4
+2;cash;2131
+1;cash;1
+1;cash;5
+2;cash;4
+2;cash;2258
+17;card;4
+1;cash;5
+17;card;1
+1;cash;1
+17;card
+2;cash;4
+10;cash;1
+17;card;1
+17;card;4
+2;cash;4
+17;card;4
+1;cash;1
+1;card
+
+2;voucher;
+2;cash;5
+17;card;1
+2;cash;2653
+2;cash;5
+1;cash;1
+17;card;4
+-- bank.txt
+1;498
+17;23
+SUM;521
+-- debts.txt
+2;1344
+== 2026-11-19
+20;cash;5
+20;cash;2006
+1;card;1
+20;cash;2371
+1;voucher;5
+
+1;cash;1739
+20;cash;5
+20;cash;0
+20;voucher;
+20;cash;5
+1;voucher;4
+1;cash;4
+1;cash;1
+10;cash;5
+
+20;cash;1
+20;cash;4
+1;card;5
+1;voucher;4
+20;cash;2504
+1;cash;1
+20;cash;0
+1;voucher;0
+1;card;4
+-- bank.txt
+SUM;0
+-- debts.txt
+1;338
+10;1
+20;878
+== 2026-11-04
+20;voucher;1
+20;voucher;0
+2;card;0
+10;card;1
+10;card;1
+10;card;0
+2;card;1027
+1;voucher;
+20;card
+20;card;4
+2;card;0
+2;voucher;
+2;card;2646
+10;card;0
+10;card;4
+20;cash;1
+2;card;5
+20;cash;5
+2;card;2104
+1;card;0
+2;card;0
+20;voucher;1
+2;card;4
+10;card;1
+10;card;2997
+20;card;0
+10;card;1
+2;card;4
+20;card;0
+20;card;0
+10;card;4
+10;card;0
+20;voucher;1380
+20;voucher;2562
+-- bank.txt
+10;2910
+2;4635
+20;3
+SUM;7548
+-- debts.txt
+== 2026-11-11
+2;cash;0
+20;cash;5
+2;cash;5
+
+2;cash;1051
+20;card;0
+17;cash;0
+20;voucher;1
+2;cash;505
+20;cash;0
+17;cash;730
+2;cash;4
+2;cash;0
+2;cash;2673
+20;cash;0
+2;cash;0
+20;cash;5
+20;cash;0
+20;cash;4
+17;voucher;
+2;cash;4
+20;cash;5
+10;card;5
+10;card;4
+2;card
+-- bank.txt
+10;8
+SUM;8
+-- debts.txt
+2;846
+20;3
+== 2026-11-25
+20;card;1
+20;card;0
+2;card;4
+17;cash;0
+2;card;1
+20;card;1
+20;card;1
+17;cash;1
+2;voucher;5
+2;cash;5
+2;card;5
+2;card;1
+20;card;4
+20;card;5
+
+2;voucher;1
+20;card;0
+20;card;1339
+20;card;4
+2;cash;1
+20;card;4
+2;cash;5
+20;card;5
+-- bank.txt
+2;8
+20;1595
+SUM;1603
+-- debts.txt
+== 2026-11-05
+17;card;1
+20;card;0
+1;cash;1917
+17;cash;0
+1;cash;872
+20;card;414
+20;card;4
+10;cash;4
+20;voucher;1
+10;cash;0
+17;card
+20;voucher;2120
+20;voucher;0
+10;card
+17;cash;1
+17;card;1
+17;voucher;1
+17;voucher;1
+20;card;0
+17;card;0
+20;card;0
+20;cash;1791
+17;voucher;4
+17;card;5
+17;cash;2693
+20;voucher;5
+-- bank.txt
+17;7
+SUM;7
+-- debts.txt
+1;557
+20;22
+== 2026-11-15
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-11
+17;card
+17;card;0
+17;card;4
+-- bank.txt
+17;4
+SUM;4
+-- debts.txt
+== 2026-11-05
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-21
+10;card;5
+10;card;1465
+20;cash;0
+20;voucher;5
+
+20;voucher;0
+17;voucher;0
+10;card;0
+17;voucher;1
+20;card;0
+10;card;5
+2;card;1
+20;voucher;1
+17;cash;0
+17;voucher;1
+10;card;5
+2;voucher;
+17;card;0
+17;card;0
+20;card;1966
+10;card;5
+17;cash;5
+
+10;card;1
+17;cash;4
+17;card;1547
+17;voucher;4
+10;card;5
+20;card;1
+20;cash;1
+20;card;5
+10;card;1
+-- bank.txt
+10;1194
+17;1547
+2;1
+20;1578
+SUM;4320
+-- debts.txt
+== 2026-11-21
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-11
+2;voucher;
+1;cash;0
+10;cash;0
+10;card
+2;voucher;0
+2;cash;1
+1;cash;5
+-- bank.txt
+SUM;0
+-- debts.txt
+1;1
+== 2026-11-17
+2;card;4
+20;voucher;0
+2;card;4
+2;card;0
+2;card;0
+20;voucher;0
+1;card;169
+20;cash;5
+
+2;card;4
+2;card;1
+20;cash;4
+2;card;5
+20;cash;798
+2;card;5
+20;voucher;1907
+1;card;0
+2;card;0
+20;voucher;4
+20;card;1
+2;card;0
+20;voucher;2323
+20;card;5
+-- bank.txt
+1;136
+2;521
+SUM;657
+-- debts.txt
+20;155
+== 2026-11-09
+17;cash;5
+1;card;1
+1;card;1
+17;cash;1178
+1;card;2141
+1;card;695
+17;cash;1
+17;cash;5
+1;card;0
+17;cash;1507
+1;card;0
+1;card;5
+1;card;2020
+17;cash;4
+17;cash;0
+1;card;0
+17;cash;586
+17;cash;0
+1;voucher;
+1;card;5
+-- bank.txt
+1;4395
+SUM;4395
+-- debts.txt
+== 2026-11-14
+1;cash;1474
+1;cash;1
+10;card;0
+10;card;1
+10;card;5
+1;cash;1
+10;card;0
+10;card;5
+2;card
+1;cash;4
+2;card;1
+2;card;4
+10;card;5
+1;cash;0
+10;card;5
+10;card;0
+2;card;1
+2;card;1014
+1;cash;5
+2;card;1
+1;cash;1103
+2;card;0
+2;card;4
+2;card;1
+10;card;1
+2;card;4
+10;card;1514
+1;cash;0
+2;card;4
+10;card;1
+1;cash;2950
+2;card;4
+-- bank.txt
+10;1731
+2;1336
+SUM;3067
+-- debts.txt
+1;1105
+== 2026-11-30
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-21
+2;cash;1
+2;cash;5
+2;cash;1
+2;cash;5
+2;cash;5
+2;cash;5
+2;cash;1
+1;card;5
+2;cash;4
+1;card
+2;cash;0
+2;cash;1
+1;card;5
+20;card;2373
+20;card;0
+2;cash;884
+-- bank.txt
+1;8
+2;320
+20;1899
+SUM;2227
+-- debts.txt
+== 2026-11-01
+17;cash;5
+17;cash;2614
+17;cash;0
+17;cash;0
+17;cash;1
+17;cash;4
+17;cash;1
+17;cash;1
+17;cash;0
+17;cash;5
+-- bank.txt
+17;550
+SUM;550
+-- debts.txt
+== 2026-11-30
+1;card;0
+1;card;0
+1;voucher;5
+1;card;5
+1;cash;2525
+
+1;cash;202
+1;card;5
+1;voucher;4
+1;voucher;1
+-- bank.txt
+SUM;0
+-- debts.txt
+1;537
+== 2026-11-16
+20;card;4
+
+20;card;4
+20;card;5
+20;card;4
+20;card;2475
+2;cash;1
+20;card;5
+20;card;0
+2;cash;1
+2;cash;2332
+2;cash;5
+2;cash;1
+2;cash;4
+2;cash;2381
+2;cash;0
+20;card;2599
+20;card;5
+2;cash;5
+-- bank.txt
+20;4084
+SUM;4084
+-- debts.txt
+2;944
+== 2026-11-29
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-09
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-04
+20;voucher;1
+20;cash;2989
+20;card
+20;cash;1398
+20;voucher;2609
+20;cash;0
+20;card;1
+20;card;5
+20;voucher;1019
+20;voucher;5
+-- bank.txt
+SUM;0
+-- debts.txt
+20;871
+== 2026-11-07
+10;card;0
+20;voucher;4
+2;cash;0
+20;card;5
+20;cash;1
+10;card;0
+2;cash;1560
+20;cash;0
+20;voucher;5
+20;card
+2;cash;0
+10;card;1
+20;card;5
+2;cash;0
+10;card;4
+10;card;1
+
+20;card;5
+2;cash;910
+10;card;4
+2;cash;4
+10;card;1
+10;card;4
+10;card;5
+2;cash;923
+20;cash;0
+20;card;4
+20;card;5
+10;card;1
+10;card;1
+2;cash;0
+2;cash;4
+-- bank.txt
+10;521
+20;20
+SUM;541
+-- debts.txt
+2;678
+== 2026-11-01
+10;cash;5
+10;cash;0
+10;cash;1283
+1;card;1
+1;card;2089
+1;card;0
+10;cash;5
+1;card;4
+10;cash;0
+10;cash;1
+10;cash;5
+1;card;4
+10;cash;2656
+10;cash;0
+10;voucher;
+10;cash;1
+1;card;1
+1;card;848
+10;cash;0
+1;card;754
+1;card;5
+1;card;1310
+-- bank.txt
+1;4968
+SUM;4968
+-- debts.txt
+10;319
+== 2026-11-13
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-19
+10;voucher;0
+10;voucher;869
+10;cash;2038
+17;card
+10;card;1
+1;voucher;4
+17;card;4
+1;card;0
+1;card;1
+1;card;5
+1;card;1
+1;cash;4
+10;cash;0
+10;card;0
+10;voucher;5
+1;voucher;1
+10;voucher;1
+1;card;4
+10;cash;5
+10;voucher;5
+1;card;403
+-- bank.txt
+1;333
+17;4
+SUM;337
+-- debts.txt
+10;407
+== 2026-11-30
+1;voucher;4
+1;card;4
+1;voucher;2371
+1;card;5
+1;cash;0
+1;card;0
+1;voucher;0
+1;cash;4
+1;card;1
+10;cash;4
+10;cash;0
+-- bank.txt
+1;9
+SUM;9
+-- debts.txt
+== 2026-11-12
+2;card;5
+1;card;4
+10;cash;2414
+10;cash;1
+2;card;1
+1;card;2252
+10;cash;4
+1;card;1
+1;cash;0
+2;voucher;
+10;cash;0
+2;cash;5
+1;voucher;1
+2;voucher;5
+2;card;0
+1;card;2739
+2;card;0
+10;cash;1573
+2;voucher;0
+2;voucher;1
+10;cash;0
+10;cash;5
+10;cash;1
+1;voucher;
+2;cash;4
+1;card;5
+10;cash;5
+10;cash;1
+10;card
+1;card;0
+1;cash;4
+1;card;2815
+2;cash;4
+10;cash;121
+-- bank.txt
+1;6255
+2;4
+SUM;6259
+-- debts.txt
+10;322
+== 2026-11-30
+17;card;1
+20;cash;880
+20;cash;5
+10;card;1217
+20;cash;4
+17;card;785
+17;card;0
+17;card;1
+2;card;1
+2;card;0
+20;cash;4
+10;card;1
+20;cash;149
+10;card;2670
+10;card;0
+2;card;4
+17;card;4
+17;card;4
+20;cash;5
+2;voucher;
+10;card;1
+10;card;227
+2;card;4
+2;card;4
+17;card;230
+2;card;0
+2;card;2998
+10;card;2354
+10;card;2349
+20;cash;1
+2;card;0
+20;cash;5
+20;cash;5
+17;card;2069
+20;cash;449
+2;card;1301
+10;card;1
+17;card;0
+-- bank.txt
+10;7059
+17;3094
+2;3453
+20;202
+SUM;13808
+-- debts.txt
+== 2026-11-21
+17;card;0
+17;card;0
+20;card;2975
+17;voucher;
+-- bank.txt
+20;2380
+SUM;2380
+-- debts.txt
+== 2026-11-14
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-04
+1;cash;1
+1;cash;5
+10;cash;5
+10;cash;118
+1;cash;1
+10;cash;5
+2;cash;0
+2;cash;1
+2;cash;0
+2;cash;0
+1;cash;0
+1;cash;1
+10;cash;1
+1;cash;0
+10;cash;39
+10;cash;0
+1;card
+1;cash;879
+10;cash;0
+10;cash;4
+10;cash;2664
+10;cash;1224
+1;cash;0
+2;cash;1856
+
+2;cash;4
+2;cash;5
+2;cash;1156
+10;cash;1
+2;cash;2105
+1;cash;4
+2;cash;0
+2;cash;5
+-- bank.txt
+SUM;0
+-- debts.txt
+1;176
+10;308
+2;525
+== 2026-11-14
+17;card;4
+17;card
+17;cash;4
+-- bank.txt
+17;4
+SUM;4
+-- debts.txt
+== 2026-11-05
+20;card;999
+2;card;5
+10;card;5
+20;card;0
+20;card;4
+10;card;4
+10;card;5
+20;card;1
+2;card;4
+10;card;5
+2;card;0
+20;card;4
+2;card;0
+10;card;1
+10;card;5
+2;card;0
+10;card;0
+20;card;0
+20;card;1
+10;card;2325
+20;card;1
+10;card;2748
+10;card;0
+2;card;1
+2;card;0
+10;card;2061
+2;card;1
+20;card;863
+2;card;1
+-- bank.txt
+10;6229
+2;11
+20;1502
+SUM;7742
+-- debts.txt
+== 2026-11-25
+1;card;0
+1;card;1078
+20;card;57
+20;card;4
+1;card;4
+1;card;4
+20;voucher;
+2;voucher;
+1;card;5
+20;card;1
+1;card;0
+20;card;1913
+20;card;0
+20;card;0
+1;card;0
+20;card;1
+20;card;4
+20;card;1
+2;cash;0
+2;cash;4
+1;card;0
+20;card;1
+1;card;4
+20;card;1
+1;card;5
+1;card;997
+-- bank.txt
+1;2181
+20;2090
+SUM;4271
+-- debts.txt
+== 2026-11-18
+2;card;4
+
+2;card;0
+
+2;card;4
+2;card;1
+2;card;4
+2;card;2296
+20;cash;4
+2;card;0
+2;card;0
+20;cash;2858
+2;card;537
+-- bank.txt
+2;2280
+SUM;2280
+-- debts.txt
+20;571
+== 2026-11-12
+1;card;4
+1;card
+1;card;1
+-- bank.txt
+1;5
+SUM;5
+-- debts.txt
+== 2026-11-13
+17;card;1
+
+17;card;1
+1;voucher;0
+17;card;1
+17;card;1
+17;voucher;4
+17;cash;5
+17;cash;1
+17;cash;0
+17;voucher;
+17;voucher;1
+17;voucher;1497
+17;voucher;33
+-- bank.txt
+17;4
+SUM;4
+-- debts.txt
+== 2026-11-26
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-05
+17;voucher;0
+10;card;0
+10;card;5
+2;card;4
+2;card;779
+10;voucher;2237
+17;card
+2;card;4
+2;card;1025
+10;voucher;5
+10;cash;2461
+17;voucher;5
+10;voucher;0
+10;card;1
+2;card;4
+2;card;1673
+2;card;5
+2;card;575
+10;cash;0
+2;card;1
+10;cash;0
+2;card;1
+
+-- bank.txt
+2;3761
+SUM;3761
+-- debts.txt
+10;487
+== 2026-11-08
+20;voucher;
+17;card;1
+17;card;4
+10;cash;5
+1;cash;4
+1;voucher;
+10;cash;4
+20;card;4
+1;cash;1
+17;card;2895
+1;cash;1
+10;cash;5
+17;card;0
+10;cash;1633
+17;card;707
+1;cash;5
+17;card;1
+1;cash;1346
+17;card;4
+10;cash;1
+1;cash;0
+10;cash;1
+1;cash;1
+17;card;2961
+1;cash;5
+10;cash;927
+10;cash;4
+17;card;0
+1;cash;1
+10;cash;1454
+1;cash;1
+17;voucher;
+-- bank.txt
+1;251
+17;7230
+20;4
+SUM;7485
+-- debts.txt
+10;883
+== 2026-11-07
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-21
+2;cash;168
+1;cash;5
+1;cash;1
+2;cash;0
+1;cash;0
+2;cash;0
+2;cash;4
+1;cash;2283
+2;cash;5
+1;cash;530
+1;cash;0
+2;cash;0
+1;cash;4
+1;cash;1
+
+2;card
+1;cash;1647
+2;cash;269
+2;cash;4
+2;cash;1
+2;cash;1
+-- bank.txt
+2;413
+SUM;413
+-- debts.txt
+1;892
+== 2026-11-30
+17;card;0
+17;card;4
+17;card;978
+17;card;1
+17;card;1
+17;card;2959
+17;card;5
+17;card;0
+
+17;card;5
+17;card;2458
+17;card;1
+-- bank.txt
+17;6912
+SUM;6912
+-- debts.txt
+== 2026-11-24
+10;card;5
+10;card;4
+2;voucher;5
+2;card;1
+2;card;0
+10;card;0
+10;card;4
+2;cash;5
+17;cash;4
+2;voucher;1
+10;card;1
+17;card
+10;card;5
+2;card
+2;card;5
+2;cash;156
+2;voucher;0
+10;card;0
+10;card;0
+10;card;4
+2;cash;1
+10;card;5
+-- bank.txt
+10;525
+SUM;525
+-- debts.txt
+2;27
+== 2026-11-07
+2;card;0
+20;cash;2765
+1;voucher;5
+1;card
+1;cash;0
+1;card;4
+2;card;1
+2;card;5
+2;card;2302
+1;card;5
+2;card;1
+1;card;0
+1;card;5
+1;cash;1929
+20;voucher;
+1;cash;1
+1;card;0
+2;card;347
+2;card;1637
+2;card;0
+1;card;1
+2;card;4
+-- bank.txt
+2;3440
+SUM;3440
+-- debts.txt
+1;372
+20;553
+== 2026-11-22
+17;cash;4
+2;card;4
+10;cash;1940
+2;card;0
+2;card;1
+17;cash;4
+2;card;467
+2;card;4
+17;cash;5
+17;cash;4
+17;cash;0
+2;card;1
+1;card
+17;cash;4
+
+2;card;5
+17;cash;4
+10;cash;0
+17;cash;5
+17;cash;1
+1;card;1802
+1;card;2026
+17;cash;4
+2;card;5
+2;card;1
+17;cash;5
+17;voucher;
+-- bank.txt
+1;3369
+17;550
+2;432
+SUM;4351
+-- debts.txt
+10;426
+== 2026-11-30
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-09
+1;card;0
+1;card;4
+1;card;4
+1;card;4
+1;card;5
+1;card;0
+10;card;1
+1;card;1
+1;card;4
+10;voucher;
+1;card;4
+10;card;4
+-- bank.txt
+1;25
+10;5
+SUM;30
+-- debts.txt
+== 2026-11-16
+20;card
+17;card;0
+20;cash;1
+20;cash;4
+17;card;5
+17;card;2731
+20;cash;4
+17;card;1
+17;card;1
+20;voucher;4
+17;card;5
+17;card;4
+17;card;1
+20;card;4
+20;card;4
+17;card;1
+17;card;4
+20;voucher;399
+20;voucher;1
+20;card;2991
+20;card;4
+17;card;5
+-- bank.txt
+17;3258
+20;2405
+SUM;5663
+-- debts.txt
+== 2026-11-14
+
+10;card;1
+1;cash;4
+10;card;2127
+1;cash;5
+1;cash;4
+10;card;0
+20;cash;1
+20;voucher;1
+10;card;0
+20;card;0
+10;card;0
+10;card;5
+1;cash;5
+20;cash;5
+1;cash;1
+1;cash;1
+20;card;4
+20;cash;4
+10;card;4
+
+1;cash;4
+10;card;349
+2;voucher;1
+2;cash;0
+1;cash;0
+1;card
+20;cash;4
+20;card;1
+20;voucher;5
+10;card;1
+1;cash;4
+1;cash;5
+20;card;5
+10;card;2835
+-- bank.txt
+1;497
+10;4760
+20;8
+SUM;5265
+-- debts.txt
+== 2026-11-18
+10;card
+10;card;0
+2;cash;5
+10;card;0
+
+-- bank.txt
+SUM;0
+-- debts.txt
+2;1
+== 2026-11-04
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-07
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-14
+2;cash;0
+2;cash;4
+2;cash;4
+2;cash;5
+2;cash;5
+2;cash;0
+2;voucher;
+2;cash;5
+2;cash;4
+2;cash;1
+-- bank.txt
+SUM;0
+-- debts.txt
+2;3
+== 2026-11-18
+1;voucher;1
+1;voucher;4
+17;cash;1
+1;card;5
+1;card;1
+1;voucher;4
+17;cash;0
+17;cash;0
+1;cash;1
+17;cash;1
+20;voucher;
+17;cash;0
+1;voucher;1
+1;cash;1
+17;cash;5
+1;cash;2736
+1;voucher;5
+17;cash;221
+17;cash;1
+
+20;card;5
+1;card;1
+17;cash;0
+-- bank.txt
+20;4
+SUM;4
+-- debts.txt
+1;541
+== 2026-11-11
+17;cash;4
+20;card;5
+2;voucher;1878
+1;card;0
+2;cash;2999
+2;card;5
+1;card;5
+1;card;4
+20;card;0
+17;card;4
+1;card;1
+20;card;4
+20;card;5
+17;cash;5
+1;card;1363
+1;card;2727
+17;cash;4
+2;cash;4
+20;card;1
+20;card;1065
+2;voucher;4
+17;card;1
+2;voucher;2017
+20;card;0
+1;card;0
+1;card;4
+20;card;4
+
+2;cash;0
+17;cash;1
+17;voucher;1265
+2;voucher;4
+1;card;2494
+20;card;2079
+20;card;1
+1;card
+2;voucher;1
+1;card;1433
+1;card;0
+2;voucher;5
+17;cash;5
+17;voucher;5
+
+20;card;4
+17;cash;188
+-- bank.txt
+1;6929
+17;5
+20;3038
+SUM;9972
+-- debts.txt
+2;595
+== 2026-11-08
+1;card;2359
+1;card;1
+1;card
+1;card;5
+1;card;0
+1;card;1
+1;card;2859
+1;card;5
+1;card;1
+1;card;0
+-- bank.txt
+1;4605
+SUM;4605
+-- debts.txt
+== 2026-11-18
+20;cash;4
+20;cash;5
+10;card;1
+20;cash;1
+
+2;card;446
+10;card;0
+20;cash;1
+2;voucher;4
+2;card;2743
+2;card;4
+20;cash;4
+1;voucher;924
+2;card;1
+2;cash;4
+20;cash;1
+2;cash;0
+10;card;2363
+20;cash;0
+2;voucher;4
+10;card;1196
+20;cash;1341
+20;cash;4
+10;card;5
+1;voucher;1
+2;voucher;4
+10;card;1563
+10;card;0
+10;card;1
+10;card;5
+20;cash;4
+10;card;1852
+-- bank.txt
+10;6091
+2;2557
+20;231
+SUM;8879
+-- debts.txt
+== 2026-11-06
+17;cash;0
+17;voucher;
+17;card;5
+17;cash;1
+17;card;5
+
+17;card;0
+2;cash;4
+17;cash;5
+17;voucher;0
+17;card;4
+17;card;0
+2;cash;0
+17;card;0
+-- bank.txt
+17;14
+SUM;14
+-- debts.txt
+== 2026-11-15
+2;card;5
+1;card;1040
+10;cash;852
+10;cash;492
+10;card;0
+2;voucher;0
+1;card;4
+2;card;5
+10;card;5
+1;card;0
+
+2;voucher;0
+
+10;cash;4
+1;card;4
+1;card;1992
+1;card;0
+2;voucher;716
+1;card;2641
+10;voucher;1
+1;card;5
+10;cash;957
+2;card;4
+10;cash;5
+2;voucher;5
+10;voucher;4
+2;cash;0
+10;card;5
+20;cash;1
+2;card;0
+10;cash;5
+1;card;1
+-- bank.txt
+1;5007
+2;13
+SUM;5020
+-- debts.txt
+10;498
+== 2026-11-29
+10;voucher;
+10;cash;5
+-- bank.txt
+SUM;0
+-- debts.txt
+10;1
+== 2026-11-22
+1;card;4
+2;voucher;1
+1;card;679
+1;card;4
+1;card;0
+1;card;4
+2;cash;5
+2;voucher;5
+2;card;5
+17;cash;1
+2;voucher;0
+2;voucher;1
+2;cash;0
+2;cash;5
+1;card;1
+1;card;5
+
+1;card;1407
+2;cash;1990
+2;cash;4
+1;card;30
+2;card;4
+-- bank.txt
+1;1882
+SUM;1882
+-- debts.txt
+2;431
+== 2026-11-25
+2;cash;2475
+2;cash;466
+2;cash;818
+20;voucher;
+2;cash;0
+2;cash;1
+2;cash;1296
+20;card;4
+2;voucher;
+2;cash;1125
+2;cash;2392
+2;cash;0
+-- bank.txt
+20;4
+SUM;4
+-- debts.txt
+2;1713
+== 2026-11-30
+2;card;0
+2;card;4
+2;voucher;4
+1;cash;2033
+17;voucher;0
+17;card;4
+2;voucher;1
+17;voucher;5
+17;voucher;1
+2;voucher;2802
+17;voucher;0
+2;card;124
+2;voucher;4
+2;voucher;4
+17;card;1985
+2;card;4
+17;card;5
+17;card;1
+2;cash;4
+17;card;1
+2;voucher;
+-- bank.txt
+17;1996
+2;108
+SUM;2104
+-- debts.txt
+1;406
+== 2026-11-21
+10;voucher;
+10;card;1651
+10;cash;5
+10;voucher;2726
+2;voucher;
+2;cash;4
+10;card;4
+10;voucher;2523
+2;cash;0
+10;voucher;1
+10;card;4
+10;cash;1
+10;voucher;0
+-- bank.txt
+10;1328
+SUM;1328
+-- debts.txt
+== 2026-11-24
+1;cash;0
+2;card;5
+20;card
+1;card;1100
+1;voucher;2342
+1;card;5
+1;cash;4
+1;cash;1333
+1;cash;774
+1;voucher;0
+20;card;4
+2;card;0
+1;card;723
+1;cash;0
+-- bank.txt
+1;1043
+2;4
+20;4
+SUM;1051
+-- debts.txt
+== 2026-11-17
+1;cash;0
+1;cash;196
+20;cash;4
+1;cash;4
+1;cash;5
+1;cash;1
+20;cash;206
+20;cash;1
+20;cash;4
+20;cash;5
+20;card
+1;cash;4
+17;voucher;
+17;card;761
+20;cash;1
+1;cash;5
+1;cash;1498
+20;cash;4
+20;cash;698
+20;cash;1422
+17;cash;153
+1;cash;4
+20;cash;5
+20;cash;625
+-- bank.txt
+17;761
+SUM;761
+-- debts.txt
+1;340
+20;91
+== 2026-11-27
+10;card;2471
+2;card;5
+1;cash;4
+10;card;0
+10;card;5
+10;card;1742
+2;card;1
+10;card;5
+1;cash;2901
+10;card;5
+
+10;card;0
+2;card;0
+10;card;544
+2;card;712
+2;card;4
+1;cash;4
+1;cash;4
+1;cash;4
+10;card;4
+2;card;4
+1;cash;4
+1;cash;5
+1;cash;1962
+10;voucher;
+2;card;2560
+1;cash;1
+10;card;5
+2;card;5
+2;card;4
+-- bank.txt
+10;4327
+2;2639
+SUM;6966
+-- debts.txt
+1;973
+== 2026-11-29
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-15
+20;cash;1948
+
+1;card;1
+1;voucher;1
+1;voucher;4
+1;card;5
+1;cash;4
+1;card;0
+20;cash;1142
+1;card;0
+1;cash;4
+1;cash;5
+1;cash;4
+
+17;card;1
+1;cash;1
+20;voucher;
+10;voucher;1
+-- bank.txt
+1;4
+17;1
+SUM;5
+-- debts.txt
+20;678
+== 2026-11-01
+1;cash;1627
+20;card;1
+1;cash;0
+1;voucher;1
+20;card;4
+20;voucher;
+17;cash;1699
+1;voucher;1
+1;card;5
+20;card;0
+20;card;5
+20;card;1
+20;card;4
+1;voucher;0
+1;card;1
+1;voucher;5
+20;card;1
+1;cash;5
+20;card;5
+20;card;5
+20;card;0
+20;card;1
+-- bank.txt
+20;576
+SUM;576
+-- debts.txt
+1;353
+== 2026-11-06
+10;cash;5
+10;cash;5
+10;card
+-- bank.txt
+SUM;0
+-- debts.txt
+10;2
+== 2026-11-20
+2;cash;1
+2;cash;2967
+2;cash;2497
+2;card;1423
+2;card
+2;cash;5
+2;voucher;4
+2;voucher;1
+2;voucher;4
+2;voucher;197
+2;cash;1
+2;card;1
+-- bank.txt
+2;47
+SUM;47
+-- debts.txt
+== 2026-11-06
+20;card;2478
+10;card;0
+10;card;4
+20;card;4
+1;card;4
+1;card;0
+20;card;5
+2;card;4
+1;card;1
+1;card;4
+20;card;4
+1;card;2722
+20;card;4
+20;card;0
+20;card;0
+20;card;8
+1;card;4
+20;card;1271
+20;card;4
+1;voucher;
+1;card;0
+1;card;5
+1;card;4
+
+-- bank.txt
+1;2199
+10;4
+2;4
+20;3527
+SUM;5734
+-- debts.txt
+== 2026-11-29
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-28
+20;card;1
+20;voucher;
+-- bank.txt
+20;1
+SUM;1
+-- debts.txt
+== 2026-11-10
+1;cash;447
+1;cash;2561
+1;voucher;
+-- bank.txt
+SUM;0
+-- debts.txt
+1;601
+== 2026-11-04
+20;voucher;1581
+20;voucher;4
+20;voucher;0
+20;cash;4
+20;card;5
+
+20;voucher;5
+2;card;1
+2;card;5
+2;card;2526
+20;card;376
+2;card;292
+
+20;card;1
+1;cash;5
+20;card;4
+2;card;1
+2;card;1
+2;card;5
+2;card;5
+2;card;0
+2;card;1
+20;card;281
+-- bank.txt
+2;2771
+20;535
+SUM;3306
+-- debts.txt
+1;1
+== 2026-11-11
+2;cash;1702
+2;cash;1553
+2;cash;4
+2;cash;1
+2;cash;800
+2;cash;2728
+2;cash;1078
+2;cash;0
+2;cash;2820
+2;cash;0
+2;cash;0
+-- bank.txt
+SUM;0
+-- debts.txt
+2;1634
+== 2026-11-11
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-07
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-09
+2;card;5
+2;cash;4
+2;voucher;
+-- bank.txt
+2;4
+SUM;4
+-- debts.txt
+== 2026-11-16
+1;card;0
+1;card;4
+1;card;277
+1;card;0
+2;card;0
+1;card;1
+1;card;4
+1;card;5
+1;card;5
+1;card;5
+1;card;1
+1;card;4
+2;voucher;
+-- bank.txt
+1;748
+SUM;748
+-- debts.txt
+== 2026-11-27
+20;card;0
+20;cash;1
+20;voucher;
+20;voucher;1
+20;voucher;1
+20;voucher;0
+20;cash;0
+20;voucher;0
+20;card;4
+20;card;1
+20;voucher;1
+-- bank.txt
+20;5
+SUM;5
+-- debts.txt
+== 2026-11-25
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-27
+17;cash;2319
+10;card;0
+10;card;2935
+10;card;0
+10;card;4
+1;cash;5
+1;cash;2309
+10;card;0
+1;cash;0
+1;cash;4
+1;cash;4
+1;cash;5
+1;cash;5
+10;card;5
+1;cash;1
+10;card;5
+1;cash;5
+10;card;0
+17;voucher;
+20;card;0
+1;cash;2543
+10;card;1814
+
+10;card;1
+10;card;5
+1;cash;2014
+-- bank.txt
+10;4317
+SUM;4317
+-- debts.txt
+1;875
+== 2026-11-19
+20;cash;1
+2;voucher;
+20;cash;1
+
+20;cash;1
+2;voucher;0
+1;voucher;5
+20;voucher;1
+20;voucher;211
+2;card;5
+20;cash;0
+20;card;0
+20;voucher;1
+20;voucher;0
+20;voucher;
+20;card;1
+1;voucher;4
+-- bank.txt
+2;4
+20;1
+SUM;5
+-- debts.txt
+== 2026-11-11
+1;card;5
+1;card;1
+-- bank.txt
+1;5
+SUM;5
+-- debts.txt
+== 2026-11-02
+1;card;1
+10;card;1622
+2;cash;0
+1;card;4
+1;card;5
+1;card;5
+1;card;0
+2;cash;4
+1;card;0
+2;cash;1
+2;voucher;0
+1;card;4
+2;cash;2399
+2;card;4
+2;voucher;2399
+1;card;4
+10;voucher;1
+2;voucher;
+1;card;4
+1;card;37
+1;card;1471
+2;voucher;2252
+2;cash;4
+10;voucher;
+-- bank.txt
+1;1732
+10;1298
+SUM;3030
+-- debts.txt
+2;475
+== 2026-11-05
+2;card;1944
+17;cash;1
+20;card;0
+20;card;1421
+20;card;1
+20;card;0
+17;cash;1
+20;card;5
+17;voucher;1571
+17;cash;4
+20;card;5
+2;card;178
+20;card;0
+17;card;1
+17;voucher;
+17;voucher;5
+20;card;0
+17;voucher;5
+20;card;2513
+17;card;0
+2;voucher;
+17;card;4
+17;cash;1
+20;card;4
+-- bank.txt
+17;5
+2;1699
+20;3661
+SUM;5365
+-- debts.txt
+== 2026-11-06
+17;card;1
+17;card;1
+17;card;5
+17;card;0
+1;card;1
+17;card;0
+17;card;1
+17;card;4
+17;card;2692
+1;card
+17;card;4
+17;card
+17;card;4
+-- bank.txt
+1;1
+17;3212
+SUM;3213
+-- debts.txt
+== 2026-11-06
+2;card;5
+1;card;0
+2;voucher;1
+2;voucher;0
+1;voucher;5
+17;card;5
+1;voucher;4
+1;card;1
+1;card;2765
+20;cash;5
+20;cash;4
+2;voucher;1
+2;cash;4
+17;card;1
+17;card;5
+17;card;5
+1;voucher;5
+1;voucher;4
+1;cash;5
+1;voucher;0
+2;card;576
+17;card;2927
+2;cash;0
+17;card;776
+17;card;0
+2;card
+17;card;4
+
+2;card;5
+17;card;4
+17;card
+2;card;1
+-- bank.txt
+1;2212
+17;3727
+2;470
+SUM;6409
+-- debts.txt
+20;1
+== 2026-11-08
+20;cash;1
+20;cash;1
+20;cash;1
+20;cash;4
+20;cash;4
+20;cash;1
+20;cash;2592
+20;cash;2243
+20;cash;4
+-- bank.txt
+SUM;0
+-- debts.txt
+20;1062
+== 2026-11-17
+20;cash;5
+20;voucher;0
+1;cash;505
+17;card;2527
+2;cash;1624
+20;card;0
+20;voucher;5
+20;cash;1
+
+20;cash;842
+20;card;0
+20;card;0
+2;cash;4
+2;card
+20;voucher;1
+20;voucher;5
+20;card;5
+1;cash;4
+
+-- bank.txt
+17;2527
+SUM;2527
+-- debts.txt
+1;101
+2;324
+20;165
+== 2026-11-17
+1;card;5
+1;voucher;
+-- bank.txt
+1;4
+SUM;4
+-- debts.txt
+== 2026-11-18
+20;cash;4
+20;cash;1
+20;cash;0
+2;cash;2580
+17;cash;1
+2;cash;0
+20;cash;4
+2;cash;391
+20;cash;0
+17;cash;0
+17;cash;0
+17;cash;0
+20;cash;4
+2;cash;4
+17;cash;5
+20;cash;5
+2;cash;5
+17;cash;55
+20;cash;5
+2;cash;5
+17;cash;0
+2;cash;5
+17;cash;1
+2;cash;1
+17;cash;1
+20;cash;0
+20;cash;4
+17;cash;2206
+20;cash;5
+2;cash;5
+17;cash;4
+-- bank.txt
+17;500
+20;497
+SUM;997
+-- debts.txt
+2;598
+== 2026-11-11
+1;voucher;5
+1;cash;0
+1;voucher;1
+10;cash;5
+1;cash;1681
+10;voucher;
+10;cash;0
+1;cash;5
+1;cash;0
+1;card;4
+10;cash;4
+1;cash;1212
+
+10;cash;4
+10;cash;1
+10;cash;4
+2;card;0
+1;card;368
+1;card;5
+2;card;1
+10;cash;1
+10;cash;0
+10;cash;1
+10;cash;1379
+1;cash;5
+-- bank.txt
+10;224
+2;1
+SUM;225
+-- debts.txt
+1;277
+== 2026-11-14
+10;cash;1
+10;cash;4
+2;voucher;5
+2;cash;953
+2;cash;4
+10;cash;5
+2;card;4
+2;voucher;0
+2;cash;0
+10;voucher;
+1;card;0
+
+1;card
+2;voucher;5
+10;cash;2164
+1;voucher;4
+10;cash;4
+10;cash;0
+1;card;0
+10;cash;4
+10;cash;1
+1;card;4
+1;cash;1361
+1;voucher;4
+10;cash;4
+1;voucher;1
+1;voucher;5
+2;card;4
+2;cash;5
+1;voucher;2149
+2;cash;5
+10;cash;2238
+-- bank.txt
+SUM;0
+-- debts.txt
+1;268
+10;380
+2;184
+== 2026-11-03
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-05
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-27
+2;card;5
+2;voucher;
+1;voucher;
+2;card;1
+1;voucher;5
+17;cash;0
+-- bank.txt
+2;5
+SUM;5
+-- debts.txt
+== 2026-11-12
+2;card;4
+20;card;0
+17;cash;185
+1;cash;4
+17;cash;0
+
+2;card;4
+2;card;5
+17;cash;1732
+17;cash;5
+17;cash;1160
+17;cash;0
+20;card;1
+20;voucher;5
+20;card;5
+2;card;5
+17;cash;5
+2;card;1
+20;voucher;0
+2;card;1
+2;card;1480
+2;card;810
+17;cash;5
+17;cash;1
+2;card;5
+2;card;4
+20;voucher;5
+17;cash;5
+20;card;5
+20;voucher;5
+20;card;4
+17;cash;5
+-- bank.txt
+17;500
+2;2358
+20;13
+SUM;2871
+-- debts.txt
+== 2026-11-01
+20;card;5
+20;card;1
+20;card;4
+17;cash;5
+20;card;676
+17;card
+20;card;734
+
+10;card;2427
+10;voucher;0
+20;card;0
+10;cash;5
+17;cash;0
+17;cash;0
+20;card;4
+10;voucher;0
+20;card;2383
+20;card;2762
+10;voucher;1
+20;card;0
+17;cash;0
+17;cash;491
+10;card;4
+10;voucher;1
+17;cash;5
+17;cash;0
+17;cash;1
+10;voucher;2455
+10;cash;4
+17;cash;1
+10;card;5
+17;cash;1
+2;card;5
+-- bank.txt
+10;2143
+17;550
+2;4
+20;6334
+SUM;9031
+-- debts.txt
+== 2026-11-12
+20;cash;1
+1;card;5
+20;cash;1
+1;card;0
+1;card;0
+20;cash;0
+20;cash;4
+
+1;card;0
+1;card;712
+10;cash;0
+20;cash;4
+20;cash;5
+1;card;5
+1;card;5
+1;card;1
+
+20;cash;363
+1;card;1
+20;cash;5
+1;card;1
+20;cash;4
+1;card;2887
+-- bank.txt
+1;3395
+SUM;3395
+-- debts.txt
+20;74
+== 2026-11-29
+2;cash;4
+2;cash;4
+2;cash;1
+17;card;1
+17;card
+2;cash;5
+2;cash;0
+17;card;4
+2;cash;4
+2;cash;0
+2;cash;217
+2;cash;0
+-- bank.txt
+17;5
+SUM;5
+-- debts.txt
+2;48
+== 2026-11-12
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-11
+17;cash;0
+1;card;4
+17;cash;0
+17;card;0
+17;card;5
+17;voucher;
+1;card
+17;card;1
+17;card;0
+17;cash;5
+17;card;1290
+17;cash;1
+-- bank.txt
+1;4
+17;1296
+SUM;1300
+-- debts.txt
+== 2026-11-30
+2;voucher;0
+10;card;679
+10;voucher;0
+10;card
+2;card;5
+10;card;4
+2;voucher;0
+2;card;4
+1;cash;1435
+20;cash;1
+20;cash;2186
+20;cash;1
+
+2;card;5
+10;card;4
+1;cash;1885
+1;cash;5
+10;voucher;0
+10;card;27
+20;cash;778
+20;cash;4
+1;cash;1
+20;cash;4
+10;card;5
+10;voucher;765
+1;cash;4
+10;voucher;1
+1;cash;5
+10;card;4
+2;cash;1322
+2;card;1
+1;cash;1058
+2;card;5
+20;cash;0
+1;cash;0
+2;cash;0
+1;cash;101
+1;cash;5
+20;cash;1
+1;cash;1036
+2;voucher;
+10;cash;4
+2;cash;5
+20;cash;5
+2;cash;0
+20;cash;4
+-- bank.txt
+10;582
+SUM;582
+-- debts.txt
+1;605
+2;248
+20;93
+== 2026-11-22
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-19
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-15
+2;card;5
+2;card;1
+1;voucher;
+2;card;1542
+10;voucher;
+2;card;36
+10;cash;724
+10;cash;4
+10;cash;1
+2;card;5
+2;card;0
+10;cash;0
+2;card;4
+10;cash;4
+10;cash;5
+2;card;4
+10;cash;1361
+2;voucher;
+2;card;5
+1;cash;0
+10;cash;182
+2;card;4
+10;cash;5
+-- bank.txt
+2;1966
+SUM;1966
+-- debts.txt
+10;499
+== 2026-11-16
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-24
+2;card
+2;card;1243
+2;card;5
+2;card;0
+2;card;4
+2;card;4
+2;card;4
+10;cash;1621
+2;card;5
+2;card;4
+2;card;4
+2;card;0
+-- bank.txt
+2;1523
+SUM;1523
+-- debts.txt
+10;324
+== 2026-11-27
+20;card;0
+20;card;245
+20;card;5
+
+20;card;0
+20;card;112
+20;card;4
+20;card;4
+20;card;0
+20;card;2166
+20;card;1737
+20;card;2741
+-- bank.txt
+20;6114
+SUM;6114
+-- debts.txt
+== 2026-11-03
+17;card;1
+1;card;1579
+17;card;5
+1;cash;1
+10;voucher;0
+1;card;2996
+20;cash;1
+17;card;0
+10;card;5
+17;card;0
+1;voucher;5
+20;voucher;5
+10;cash;1
+17;card;1
+1;card;768
+1;voucher;1
+20;card;1
+10;cash;736
+20;card;1
+1;voucher;
+17;voucher;
+10;voucher;1913
+1;cash;4
+20;voucher;4
+20;card;1596
+1;voucher;1
+10;cash;0
+17;card;1
+17;card;1
+20;card;626
+10;voucher;1
+10;card;5
+17;card;0
+20;cash;0
+20;cash;4
+1;cash;1
+10;card
+10;cash;1
+17;card;0
+-- bank.txt
+1;4276
+17;9
+20;1780
+SUM;6065
+-- debts.txt
+10;139
+== 2026-11-16
+1;cash;5
+1;cash;158
+1;voucher;
+-- bank.txt
+SUM;0
+-- debts.txt
+1;32
+== 2026-11-12
+10;card;0
+10;card;0
+10;card;1
+10;card;5
+20;card;1
+10;card;4
+10;card;1
+10;card;0
+
+10;card;4
+2;card;4
+10;card;5
+-- bank.txt
+10;18
+2;4
+20;1
+SUM;23
+-- debts.txt
+== 2026-11-10
+2;cash;1869
+2;cash;2350
+2;cash;0
+2;cash;1
+2;cash;2744
+2;card
+2;cash;4
+2;cash;5
+2;cash;1
+2;cash;4
+-- bank.txt
+SUM;0
+-- debts.txt
+2;1392
+== 2026-11-29
+1;cash;968
+17;card;4
+1;cash;5
+1;cash;2110
+
+17;card;5
+20;cash;1085
+17;card;0
+1;cash;0
+1;cash;4
+17;card;216
+1;cash;0
+20;cash;5
+1;cash;0
+1;cash;2098
+20;cash;2896
+1;cash;5
+1;cash;1
+17;card;0
+1;cash;602
+17;card;5
+20;cash;1
+17;card;1165
+20;cash;4
+20;cash;1
+17;card;578
+20;cash;1
+17;card;5
+17;card;5
+20;cash;4
+20;cash;1
+17;card;4
+
+-- bank.txt
+17;2735
+SUM;2735
+-- debts.txt
+1;721
+20;876
+== 2026-11-18
+1;cash;1
+1;cash;1
+
+1;cash;5
+1;cash;1287
+2;cash;0
+2;cash;5
+20;card;1
+20;card;1
+1;cash;0
+1;cash;4
+
+1;cash;5
+2;cash;1
+20;card;1
+1;cash;1
+20;card;373
+1;cash;1
+20;card;5
+2;card
+2;cash;0
+2;cash;0
+2;cash;4
+20;card;1
+2;cash;4
+20;card;0
+20;card;1479
+1;cash;1
+2;cash;2126
+2;cash;5
+1;cash;1
+20;card;4
+2;cash;0
+20;card;1
+-- bank.txt
+1;241
+2;73
+20;1996
+SUM;2310
+-- debts.txt
+== 2026-11-09
+20;cash;5
+20;cash;0
+20;cash;1
+1;voucher;
+20;cash;4
+20;cash;4
+1;card;4
+20;cash;1
+1;card;4
+17;cash;5
+20;cash;1733
+17;cash;0
+1;card;0
+1;card;0
+20;cash;2904
+1;card;553
+1;card;651
+1;card;4
+20;cash;0
+1;card;2630
+20;cash;1
+20;cash;4
+1;card;5
+1;card;4
+1;card;5
+-- bank.txt
+1;3592
+SUM;3592
+-- debts.txt
+20;427
+== 2026-11-26
+20;card;5
+1;card;1
+1;card;5
+2;voucher;5
+1;card;0
+1;card;0
+2;card;4
+1;card;0
+2;card;333
+2;voucher;1420
+20;card;4
+20;card;0
+1;card;1
+2;card;0
+1;card;1
+1;card;1
+2;voucher;0
+20;card;0
+2;cash;0
+20;card;4
+17;voucher;1803
+20;card;1
+2;cash;0
+
+20;card;5
+1;card;1
+1;card;4
+2;card;0
+20;card;2029
+20;card;1081
+1;card;0
+20;card;0
+-- bank.txt
+1;513
+2;271
+20;3006
+SUM;3790
+-- debts.txt
+== 2026-11-03
+17;card;0
+
+17;card;5
+-- bank.txt
+17;5
+SUM;5
+-- debts.txt
+== 2026-11-02
+2;cash;5
+2;cash;1902
+2;card
+-- bank.txt
+SUM;0
+-- debts.txt
+2;381
+== 2026-11-13
+10;cash;5
+17;card;5
+17;card;4
+17;card;613
+20;voucher;4
+10;cash;0
+10;cash;5
+17;card;1
+10;cash;1518
+20;card;5
+10;cash;4
+17;card;0
+17;card;1
+10;cash;1
+20;cash;1
+10;cash;1040
+20;card;1
+10;voucher;
+17;card;1
+10;cash;33
+17;card;0
+17;card;0
+20;voucher;4
+20;card;1
+10;cash;4
+17;card;5
+17;card
+20;cash;0
+20;card;0
+20;card;0
+20;voucher;1
+-- bank.txt
+17;1130
+20;6
+SUM;1136
+-- debts.txt
+10;519
+== 2026-11-05
+2;voucher;4
+2;card;1629
+-- bank.txt
+2;1304
+SUM;1304
+-- debts.txt
+== 2026-11-16
+20;card;4
+20;card;0
+20;card;4
+20;card;0
+20;card
+20;card;5
+20;card;1
+20;card;1
+20;card;1
+20;card;51
+-- bank.txt
+20;56
+SUM;56
+-- debts.txt
+== 2026-11-07
+2;cash;625
+20;cash;1388
+17;voucher;
+2;cash;0
+20;cash;0
+2;card;4
+17;cash;0
+10;voucher;
+2;card;5
+2;cash;1
+17;cash;1
+20;cash;2970
+20;cash;4
+20;cash;5
+10;cash;5
+2;voucher;
+20;cash;156
+2;card;87
+2;cash;0
+20;cash;2202
+20;cash;1
+2;card;4
+2;cash;4
+20;cash;4
+20;cash;1403
+20;cash;1
+2;cash;5
+-- bank.txt
+2;456
+SUM;456
+-- debts.txt
+10;1
+20;1123
+== 2026-11-14
+10;cash;4
+17;voucher;1
+10;cash;0
+
+20;voucher;0
+20;cash;0
+10;cash;5
+10;cash;4
+1;card;5
+1;card;5
+1;cash;0
+1;card;0
+17;cash;0
+10;cash;4
+10;cash;2001
+10;cash;0
+1;voucher;5
+17;cash;4
+1;voucher;4
+17;cash;4
+17;card;4
+
+20;voucher;5
+10;cash;1
+20;cash;2548
+17;voucher;0
+1;voucher;5
+17;voucher;0
+20;voucher;4
+20;voucher;4
+10;cash;0
+17;cash;5
+1;voucher;0
+20;cash;4
+17;card;4
+17;voucher;0
+10;cash;1253
+20;voucher;1
+1;card;1882
+17;card;4
+20;voucher;5
+1;card;1
+1;card;4
+20;card;858
+-- bank.txt
+1;1519
+17;12
+20;178
+SUM;1709
+-- debts.txt
+10;151
+== 2026-11-15
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-29
+20;card;5
+1;card;1
+1;card;4
+2;cash;1571
+2;cash;4
+17;cash;0
+17;card
+2;cash;2370
+20;card;2666
+2;cash;2629
+2;cash;4
+2;cash;0
+20;card;1
+20;card;0
+20;card;1379
+2;cash;0
+20;card;5
+2;cash;0
+20;card;5
+17;cash;2419
+2;cash;0
+20;card;1425
+2;cash;4
+20;card;5
+2;cash;1
+20;card;2409
+20;card;4
+-- bank.txt
+1;5
+20;7508
+SUM;7513
+-- debts.txt
+2;894
+== 2026-11-18
+10;cash;4
+1;cash;5
+10;cash;1
+1;cash;4
+20;cash;5
+10;cash;0
+20;cash;1
+1;cash;5
+10;cash;630
+20;cash;1
+10;cash;4
+10;cash;0
+20;cash;5
+1;cash;5
+1;cash;0
+20;cash;1
+1;cash;2978
+10;cash;5
+20;cash;0
+10;cash;4
+20;cash;5
+1;cash;4
+20;cash;5
+1;cash;2006
+2;cash;0
+10;cash;1
+20;cash;0
+20;cash;5
+10;voucher;
+1;cash;4
+10;cash;1
+1;cash;4
+10;cash;0
+-- bank.txt
+10;373
+20;495
+SUM;868
+-- debts.txt
+1;499
+== 2026-11-23
+1;card;0
+20;card;4
+20;card;2120
+20;cash;0
+17;cash;1
+20;cash;5
+17;cash;4
+20;cash;547
+2;cash;4
+20;cash;0
+
+1;card;4
+17;cash;1
+20;card;0
+20;cash;0
+17;cash;596
+1;card
+17;cash;1
+20;cash;4
+20;voucher;4
+1;card;0
+20;card
+17;cash;4
+1;card;1
+1;card;5
+1;card;4
+17;cash;4
+1;card;5
+17;cash;1
+1;card;1199
+17;cash;0
+1;card;252
+17;cash;1
+17;cash;5
+-- bank.txt
+1;1179
+17;500
+20;1590
+SUM;3269
+-- debts.txt
+== 2026-11-13
+2;voucher;
+2;cash;5
+-- bank.txt
+SUM;0
+-- debts.txt
+2;1
+== 2026-11-18
+10;voucher;5
+10;card;0
+10;voucher;1
+10;voucher;264
+2;cash;4
+10;cash;0
+10;voucher;0
+1;card;4
+10;voucher;5
+10;cash;1
+10;voucher;5
+10;card;5
+10;cash;1
+-- bank.txt
+1;4
+10;4
+SUM;8
+-- debts.txt
+== 2026-11-29
+20;card;5
+20;card;1
+20;card;5
+20;card;1
+20;card;1
+20;card;4
+
+20;card;0
+20;card;1
+20;card;4
+20;card;5
+-- bank.txt
+20;576
+SUM;576
+-- debts.txt
+== 2026-11-06
+10;card;4
+10;card;1
+10;card;1
+10;card;1
+1;voucher;
+10;card;2545
+2;card;4
+10;card;988
+10;card;0
+2;cash;2362
+17;card;4
+10;card;5
+1;cash;1272
+10;card;4
+10;card;0
+10;card;0
+17;cash;1
+-- bank.txt
+10;3342
+17;4
+SUM;3346
+-- debts.txt
+1;254
+2;468
+== 2026-11-22
+17;voucher;
+10;card;2571
+2;card;132
+10;card;0
+17;cash;4
+17;cash;2302
+2;card;4
+2;card;0
+17;cash;5
+17;cash;1
+2;card;956
+2;card;94
+2;card;0
+2;card;4
+2;card
+2;card;5
+2;card;5
+17;cash;4
+17;cash;5
+2;card;813
+17;cash;1816
+17;cash;0
+20;cash;5
+2;card;1
+17;cash;4
+-- bank.txt
+10;2262
+2;2326
+SUM;4588
+-- debts.txt
+20;1
+== 2026-11-23
+10;card;1808
+10;cash;1
+10;voucher;4
+10;cash;0
+10;voucher;1
+10;card;1
+10;card;1358
+10;cash;0
+10;cash;0
+10;cash;0
+10;cash;5
+-- bank.txt
+10;2534
+SUM;2534
+-- debts.txt
+== 2026-11-13
+20;cash;5
+1;card;2277
+20;cash;1
+1;card;2126
+1;card;0
+20;cash;4
+1;card;5
+20;cash;5
+20;cash;0
+20;cash;389
+20;cash;5
+20;cash;5
+
+20;cash;0
+
+1;card;5
+17;card;2605
+1;card;5
+20;cash;796
+20;cash;1
+1;card;1
+1;card;2695
+1;card;6
+1;card;0
+-- bank.txt
+1;6197
+17;2605
+20;260
+SUM;9062
+-- debts.txt
+== 2026-11-18
+17;cash;1
+17;cash;4
+17;cash;1254
+17;cash;1
+
+17;cash;1
+17;cash;1
+17;cash;1
+17;cash;1
+17;cash;5
+17;cash;1
+17;cash;1
+-- bank.txt
+17;500
+SUM;500
+-- debts.txt
+== 2026-11-10
+2;cash;1
+2;voucher;1
+2;cash;775
+2;card;0
+
+2;cash;0
+2;card;1353
+2;cash;1618
+2;card;516
+2;card;1
+2;voucher;4
+2;card;0
+-- bank.txt
+2;1019
+SUM;1019
+-- debts.txt
+== 2026-11-03
+1;card;1
+
+1;card;4
+1;card;5
+1;card;4
+1;card;1
+1;card;0
+1;card;2428
+1;card;0
+1;card;1
+1;card;4
+1;card;4
+-- bank.txt
+1;2466
+SUM;2466
+-- debts.txt
+== 2026-11-28
+17;card;4
+2;card
+17;card;105
+17;card;1061
+17;card
+17;card;4
+17;card;0
+17;card;4
+17;card;226
+17;card;4
+17;card;0
+17;card;5
+2;cash;1
+2;cash;4
+17;card;5
+-- bank.txt
+17;1918
+SUM;1918
+-- debts.txt
+== 2026-11-30
+2;card;4
+2;card;4
+2;card;2767
+2;card;4
+2;card;1910
+2;card;4
+2;card;4
+2;card;4
+2;card;1
+-- bank.txt
+2;3767
+SUM;3767
+-- debts.txt
+== 2026-11-30
+1;cash;1543
+2;cash;5
+17;card;4
+17;card;0
+17;card;4
+1;cash;5
+
+1;cash;1
+17;cash;0
+17;voucher;4
+2;cash;0
+17;card;2511
+20;card;1649
+17;voucher;1
+1;cash;5
+17;card;0
+17;card;5
+1;cash;1556
+1;cash;0
+17;voucher;1
+20;card;5
+1;cash;4
+1;cash;0
+
+17;voucher;1840
+1;cash;1037
+-- bank.txt
+17;2524
+20;1324
+SUM;3848
+-- debts.txt
+1;828
+2;1
+== 2026-11-05
+1;voucher;5
+1;card;0
+1;card;1
+2;cash;996
+10;cash;4
+1;voucher;5
+10;cash;1
+1;cash;1
+2;voucher;1138
+10;voucher;5
+1;voucher;5
+10;card;4
+1;card;4
+10;card;1669
+2;card;5
+2;card;5
+1;voucher;0
+2;card;5
+
+1;cash;1
+10;card;5
+2;card;677
+1;cash;5
+10;card;5
+2;voucher;5
+1;cash;124
+
+10;voucher;2827
+2;card;5
+2;cash;4
+10;voucher;5
+-- bank.txt
+10;1348
+2;359
+SUM;1707
+-- debts.txt
+1;20
+== 2026-11-13
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-10
+
+20;card;5
+17;card;1
+10;cash;4
+20;card;1
+
+10;card;5
+-- bank.txt
+10;4
+17;1
+20;5
+SUM;10
+-- debts.txt
+== 2026-11-14
+20;card;0
+20;voucher;
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-24
+17;voucher;4
+10;card;1
+10;cash;4
+17;voucher;1889
+10;card;5
+17;cash;4
+1;cash;2156
+10;voucher;5
+2;card;436
+2;card;5
+2;card;4
+17;card;1
+17;card;4
+1;cash;910
+10;card;0
+17;card;5
+17;card;5
+2;card
+1;cash;1
+2;card;0
+17;voucher;5
+17;cash;5
+2;card;1
+10;voucher;1
+10;card;0
+1;cash;457
+17;voucher;4
+1;cash;4
+2;card;0
+2;card;5
+1;cash;0
+1;cash;4
+1;cash;1
+10;cash;0
+10;card;4
+17;cash;1
+1;cash;0
+2;card;1
+2;card;1
+-- bank.txt
+10;9
+17;15
+2;364
+SUM;388
+-- debts.txt
+1;704
+== 2026-11-15
+2;card;1462
+2;card;5
+1;card;5
+2;card;0
+1;card;0
+2;card;5
+2;card;974
+2;card;4
+2;card;0
+1;card;4
+1;voucher;4
+1;cash;0
+1;card;2692
+17;voucher;
+1;cash;0
+2;card;5
+1;voucher;1839
+1;voucher;
+2;card;1463
+1;cash;1830
+17;cash;4
+20;cash;1
+2;card;4
+1;cash;4
+1;card;4
+
+2;card
+2;card;0
+-- bank.txt
+1;1980
+2;4005
+SUM;5985
+-- debts.txt
+== 2026-11-22
+
+10;card;5
+-- bank.txt
+10;4
+SUM;4
+-- debts.txt
+== 2026-11-12
+17;card;4
+17;cash;5
+17;card;4
+17;voucher;599
+17;cash;1
+17;voucher;1
+17;voucher;1
+17;card;1
+17;cash;1
+-- bank.txt
+17;9
+SUM;9
+-- debts.txt
+== 2026-11-04
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-05
+20;cash;0
+20;cash;0
+2;voucher;
+2;voucher;4
+2;card;5
+2;voucher;0
+10;cash;1
+20;cash;5
+2;card;4
+2;cash;5
+20;cash;0
+20;cash;5
+
+10;cash;1
+2;card;5
+20;cash;0
+17;card;66
+2;cash;2335
+2;cash;0
+20;cash;4
+2;cash;4
+20;cash;5
+2;card;0
+17;card;5
+20;cash;0
+-- bank.txt
+17;71
+SUM;71
+-- debts.txt
+2;456
+20;3
+== 2026-11-04
+20;voucher;
+20;cash;5
+-- bank.txt
+SUM;0
+-- debts.txt
+20;1
+== 2026-11-19
+1;card;1
+1;card;387
+17;cash;1
+17;cash;664
+1;card;1925
+1;card;1
+17;voucher;1
+17;cash;5
+17;voucher;1042
+17;voucher;509
+1;card;4
+1;card;5
+17;cash;0
+17;card;0
+
+1;card;4
+1;card;2619
+17;cash;1
+1;card;1
+20;cash;1
+1;card
+1;card;0
+1;card;0
+-- bank.txt
+1;4461
+SUM;4461
+-- debts.txt
+== 2026-11-16
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-05
+1;card;1
+17;voucher;4
+17;cash;1
+17;card;4
+17;card;4
+1;card;947
+17;card;0
+17;voucher;0
+17;card;5
+10;card;5
+10;card;5
+
+17;voucher;5
+17;cash;1
+17;cash;0
+-- bank.txt
+1;759
+10;8
+17;13
+SUM;780
+-- debts.txt
+== 2026-11-08
+-- bank.txt
+SUM;0
+-- debts.txt
+== 2026-11-07
+2;cash;5
+20;card;0
+17;card;2800
+2;card;1
+10;cash;5
+2;voucher;0
+10;voucher;
+2;cash;1
+
+10;cash;0
+10;cash;0
+10;cash;4
+20;card;5
+10;cash;0
+10;cash;4
+2;voucher;5
+
+20;card;4
+20;card;5
+2;card;4
+20;card;5
+20;card;1
+2;cash;4
+20;card;5
+2;card;1
+2;cash;1
+10;cash;4
+20;card;5
+10;cash;1
+2;voucher;0
+10;cash;1
+20;card;0
+10;cash;2223
+-- bank.txt
+10;55
+17;2800
+2;5
+20;25
+SUM;2885
+-- debts.txt
+== 2026-11-16
+20;cash;5
+2;card;1
+2;card;0
+20;cash;5
+20;cash;2013
+2;card;4
+2;voucher;0
+2;voucher;0
+17;cash;0
+
+2;card;2071
+20;cash;5
+20;cash;4
+20;cash;1
+2;card;4
+20;cash;1084
+20;cash;0
+20;cash;1
+20;cash;1
+2;voucher;1
+2;voucher;9
+-- bank.txt
+2;1666
+SUM;1666
+-- debts.txt
+20;121

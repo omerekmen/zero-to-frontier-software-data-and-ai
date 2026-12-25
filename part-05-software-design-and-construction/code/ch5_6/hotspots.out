@@ -1,0 +1,8 @@
+79 modules, and 929 changes since 2024-10-14
+the first  5 get 31% of the changes
+the first 10 get 46% of the changes
+the first 20 get 66% of the changes
+the first 40 get 89% of the changes
+21 modules have changed twice at most
+a day pays off after 24 changes: 10 modules
+  config, fixtures, python, config.argparsing, mark.structures, _code.code, terminal, assertion.rewrite, deprecated, main

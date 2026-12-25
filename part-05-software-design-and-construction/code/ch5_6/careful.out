@@ -1,0 +1,15 @@
+152 files, 11,994 variables, 1,000 of them drawn by lot
+                         the same  another program       no program          refused
+all letters                   338              571               91                0
+whole words                   522              470                8                0
+in the function               810              190                0                0
+our tool                      881                0                0              119
+
+why our tool has refused:
+  64 the program would not be the same any more
+      29 import
+      17 a function or a class inside
+      16 except ... as
+       2 only the name matters
+  28 a function inside of this one uses the same name
+  27 this function can look up its own names
