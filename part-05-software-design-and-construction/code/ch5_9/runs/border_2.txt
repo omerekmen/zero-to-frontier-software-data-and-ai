@@ -1,0 +1,3 @@
+over the shoulder             86 ns
+written on paper           5,409 ns
+over the road            575,136 ns

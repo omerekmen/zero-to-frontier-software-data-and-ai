@@ -1,0 +1,6 @@
+12 files, 0 remarks
+
+and with three shortcuts by Oscar
+  booking/__init__.py, line 1: this is the back door of billing
+  maps/streets.py, line 1: the table bills belongs to billing
+  post/__init__.py, line 1: post may not ask booking

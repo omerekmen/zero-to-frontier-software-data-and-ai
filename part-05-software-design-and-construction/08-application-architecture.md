@@ -1,6 +1,6 @@
 # 5.8 Application architecture
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.7 Domain-driven design](07-domain-driven-design.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.7 Domain-driven design](07-domain-driven-design.md) · [5.9 Architectural styles →](09-architectural-styles.md) · [Code](code/)
 
 In 1977, a museum opened in the middle of Paris, and many people thought that it was not ready yet. The pipes were on the outside. So were the cables, the lifts and the stairs. Some called it *the refinery*, and others [*Notre-Dame of the Pipes*](https://www.centrepompidou.fr/en/pompidou-plus/magazine/article/architectural-secrets-the-pipes-of-the-centre-pompidou). And every pipe [has a colour](https://www.centrepompidou.fr/en/collection/our-building): blue for air, green for water, yellow for electricity, and red where people go up.
 
@@ -1157,6 +1157,6 @@ Rides is now a program with three doors, two shelves and a clean middle. All of 
 
 ---
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.7 Domain-driven design](07-domain-driven-design.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.7 Domain-driven design](07-domain-driven-design.md) · [5.9 Architectural styles →](09-architectural-styles.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

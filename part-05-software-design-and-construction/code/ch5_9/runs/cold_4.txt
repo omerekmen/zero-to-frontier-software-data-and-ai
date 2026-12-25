@@ -1,0 +1,2 @@
+awake            0.49 ms
+comes first     23.80 ms

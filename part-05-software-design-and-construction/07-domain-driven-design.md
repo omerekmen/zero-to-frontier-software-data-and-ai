@@ -868,7 +868,7 @@ It is tempting to do it the other way round. For good programmers, a login of th
 
 ### A context is not a computer
 
-Does every context need a program and a database of its own? No. In this chapter, all three of them live in a single program. A context is a border for *words*. A service is a border for *computers*, and it has a price of its own (chapter 5.9).
+Does every context need a program and a database of its own? No. In this chapter, all three of them live in a single program. A context is a border for *words*. A service is a border for *computers*, and it has a price of its own (chapter [5.9](09-architectural-styles.md)).
 
 And it does not work the other way round, either. In 2020, Uber had [about 2,200 services](https://www.uber.com/en-us/blog/microservice-architecture/). To find the cause of a single problem, an engineer sometimes had to look into 50 of them, which belonged to 12 teams. So Uber began to draw borders around groups of services. There were 70 such domains, and each of them has only a few doors. The article names domain-driven design as one of its sources. Many small programs do not give you clear words. You have to draw the borders yourself.
 

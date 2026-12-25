@@ -1,0 +1,4 @@
+test tests::a_late_answer_is_not_taken_for_the_next_one ... ok
+test tests::if_the_house_is_closed_nobody_answers ... ok
+test tests::near_and_far_say_the_same ... ok
+test tests::nonsense_is_not_a_price ... ok

@@ -356,12 +356,48 @@ no other crate, and contains no `unsafe`.
 
 `sh run_all.sh python3.15 /tmp/out` repeats everything in about twelve seconds. Only the files in `runs/` depend on the clock.
 
+## 5.9 Architectural styles: `ch5_9/`
+
+Somebody falls over. Who can still do his work? Begin with `python3.15 half_open.py`. It starts real programs, and kills one of
+them in the middle of its work. Then read `rides/one.py`, `rides/village.py` and `rides/slips.py`, three houses for the same
+four parts.
+
+**This code is for learning.** The programs talk to each other over the small web server of Python, only on your own computer,
+and nobody has to show a key. Do not put them on the internet.
+
+No program needs a package. Only the tests need pytest. The Friday in `cold.py` comes from chapter 5.7, so the folder `ch5_7/`
+must stand next to this one.
+
+| File | What it is |
+| --- | --- |
+| `rides/maps/`, `rides/billing/`, `rides/post/`, `rides/booking/` | The four parts. The `__init__.py` is the front door of each room |
+| `rides/one.py` | All four in one house |
+| `rides/village.py`, `rides/road.py` | Four houses, and the road between them |
+| `rides/slips.py`, `rides/rail.py` | The same houses with slips on a rail |
+| `half_open.py` | Three houses, four scenes: nobody is missing, or the map, the billing, or the post |
+| `chain.py` | How often does a wish come true if many have to be awake? |
+| `border.py`, `cook.py`, `cold.py`, `runs/` | What a border costs, how often a cook has to be woken up, and the times in four rounds |
+| `fridge.py` | Two programs with one common table |
+| `fence.toml`, `fence.py` | A guard for the front doors and for the tables |
+| `machine/`, `attach.py` | A core with attachments, and one of them is broken |
+| `train.py` | Many teams want to deliver something. A game with dice |
+| `houses.csv`, `houses.py` | What you have to start for twelve open programs. The folder `houses/` shows how it was counted. The table holds only names, nothing of these programs is copied here, and nothing of them is started |
+| `exercises.py` | The programs behind some of the answers |
+| `refused/` | A program in Rust that the compiler does not accept any more, because somebody has moved out |
+| `test_village.py` | 24 tests. Some of them start real programs |
+
+The package `village/` (four tests) asks the same question near and far in Rust. It needs no other crate, and contains no
+`unsafe`.
+
+`sh run_all.sh python3.15 /tmp/out` repeats everything in about 40 seconds. Only the files in `runs/` depend on the clock. To
+count the twelve programs anew, you need [PyYAML](https://pyyaml.org) 6.0.3 and the network.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.10 GHz). The
 Python files pass `ruff format`, `ruff check` and `mypy --strict`, and the Rust files pass `cargo fmt` and `cargo clippy`.
 The outputs of 5.2 to 5.4, of 5.6 and of 5.8 also come from mypy (2.3.1 and 2.5.0 say the same), those of 5.2 from ruff
-0.17.7, gcc 13.3.0 and clang-format 18.1.3, those of 5.3 to 5.8 from pytest 9.2.0, those of 5.5 from Hypothesis 6.170.28,
+0.17.7, gcc 13.3.0 and clang-format 18.1.3, those of 5.3 to 5.9 from pytest 9.2.0, those of 5.5 from Hypothesis 6.170.28,
 and those of 5.6 from Git 2.43.0. The names in 5.4 come from OpenJDK 25.0.5.1 and from the libraries of Python and Rust. The programs
 that are bad on purpose are the exception: those in the folders `refused/`, `red/`, `twice/` and `cellar/`, the old program
 of 5.2, its first four steps, the first eight steps of 5.6, and the tests that call them.

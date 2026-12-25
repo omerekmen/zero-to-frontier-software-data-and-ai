@@ -2,7 +2,7 @@
 
 **A guide from the first line of code to the edge of research.** Every method is explained in simple words, derived step by step, built from scratch in Python and in Rust, and compared with the standard libraries. The measured numbers in the text come from the programs in this repository.
 
-78 of 262 chapters are written, with 1007 Python files, 79 Rust packages and 291 pictures. The [Roadmap](ROADMAP.md) shows the whole plan.
+79 of 262 chapters are written, with 1037 Python files, 80 Rust packages and 299 pictures. The [Roadmap](ROADMAP.md) shows the whole plan.
 
 ![Four foundations, then three tracks that meet in MLOps and architecture](images/roadmap-1-four-foundations-then-three-tracks-that.png)
 
@@ -26,7 +26,7 @@
 | [II. Programming and tools](part-02-programming-and-tools/README.md) | 11 | Written, in review |
 | [III. Data](part-03-data/README.md) | 9 | Written, in review |
 | [IV. How software works](part-04-how-software-works/README.md) | 12 | Written, in review |
-| [V. Software design and construction](part-05-software-design-and-construction/README.md) | 13 | 8 of 13 written, in review |
+| [V. Software design and construction](part-05-software-design-and-construction/README.md) | 13 | 9 of 13 written, in review |
 | VI. Backend engineering with Rust | 18 | Planned |
 | VII. Front-end engineering | 15 | Planned |
 | VIII. Distributed systems and system design | 14 | Planned |

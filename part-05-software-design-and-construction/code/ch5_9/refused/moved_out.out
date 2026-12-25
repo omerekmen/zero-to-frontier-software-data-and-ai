@@ -1,0 +1,17 @@
+error[E0005]: refutable pattern in local binding
+  --> moved_out.rs:22:9
+   |
+22 |     let Ok(after) = far(42);
+   |         ^^^^^^^^^ pattern `Err(_)` not covered
+   |
+   = note: `let` bindings require an "irrefutable pattern", like a `struct` or an `enum` with only one variant
+   = note: for more information, visit https://doc.rust-lang.org/book/ch19-02-refutability.html
+   = note: the matched value is of type `Result<u64, NoAnswer>`
+help: you might want to use `let...else` to handle the variant that isn't matched
+   |
+22 |     let Ok(after) = far(42) else { todo!() };
+   |                             ++++++++++++++++
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0005`.

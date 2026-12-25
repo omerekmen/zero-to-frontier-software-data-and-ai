@@ -1,0 +1,13 @@
+project     own programs  running  from others  together
+paperless              1        1            2         3
+plausible              1        1            2         3
+immich                 2        2            2         4
+netbox                 1        2            3         5
+mastodon               2        3            2         5
+superset               2        4            3         7
+langfuse               3        3            4         7
+erpnext                1        6            3         9
+supabase               7        7            4        11
+boutique              10       10            1        11
+plane                  6        8            4        12
+sentry                 8       44            9        53

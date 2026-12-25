@@ -1,0 +1,9 @@
+attachments: airport, night, rain
+  castle   15:00          5.25 EUR
+  airport  23:00         12.81 EUR
+  airport  00:00, rain   15.37 EUR
+  castle   01:00, rain    6.30 EUR
+switched off: rain, because of ZeroDivisionError('division by zero')
+
+pytest 9.2.0 brings 30 attachments
+  it cannot work without: mark, main, runner, fixtures, helpconfig

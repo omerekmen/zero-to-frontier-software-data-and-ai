@@ -1,0 +1,6 @@
+both programs read the same table
+  Monday   the report says: 15.06 EUR
+  Tuesday  the report says: no such column: cents
+the table has a front door
+  Monday   the report says: 15.06 EUR
+  Tuesday  the report says: 15.06 EUR

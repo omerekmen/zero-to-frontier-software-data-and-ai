@@ -1,0 +1,3 @@
+over the shoulder            1.3 ns
+over an open line          27059 ns
+a new line each time       62348 ns

@@ -1,0 +1,16 @@
+# Whom may a part ask, and which tables are its own? Everybody else is behind a front door.
+[maps]
+asks = []
+tables = []
+
+[booking]
+asks = []  # it gets everything that it needs from outside
+tables = ["rides"]
+
+[billing]
+asks = []
+tables = ["bills"]
+
+[post]
+asks = []
+tables = ["letters"]
