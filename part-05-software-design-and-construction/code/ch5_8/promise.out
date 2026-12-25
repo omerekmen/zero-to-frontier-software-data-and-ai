@@ -1,0 +1,10 @@
+django/db: 123 files. They know: 4 forms, 0 template, 0 http, 0 views
+    models/fields/__init__.py
+    models/fields/files.py
+    models/fields/json.py
+    models/fields/related.py
+django/template: 27 files. They know: 2 http, 2 middleware, 0 views
+    backends/utils.py
+    context_processors.py
+    defaulttags.py
+    response.py

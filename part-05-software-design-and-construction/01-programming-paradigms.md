@@ -676,7 +676,7 @@ def main() -> None:
     print(letter("Ben", rides))
 ```
 
-The function `letter` returns a text, and does not print it. So a test only has to compare two texts. It needs no printer, no file, and no trick. In chapter 5.8, whole applications are built in this way.
+The function `letter` returns a text, and does not print it. So a test only has to compare two texts. It needs no printer, no file, and no trick. In chapter [5.8](08-application-architecture.md), whole applications are built in this way.
 
 And inside of one function, you may still use a blackboard. The procedure of Paula has two variables that change all the time. But they are born inside of the function, and they die there. From the outside, `payout` is as pure as the one of Fatma. **What nobody can see does not disturb anybody.**
 

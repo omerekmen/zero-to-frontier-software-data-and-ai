@@ -191,7 +191,7 @@ You now know the four parts: a name, a problem that comes back, an answer that h
 
 - **It is not a library.** You cannot install it. It looks a little different in every program, just as no two balconies are the same.
 - **It is not a rule.** Nobody has to use one. A program without any pattern can be a very good program.
-- **It is not an architecture.** A pattern says how a few pieces work together, usually two to five. How a whole system is built is the topic of the chapters 5.8 and 5.9.
+- **It is not an architecture.** A pattern says how a few pieces work together, usually two to five. How a whole system is built is the topic of the chapters [5.8](08-application-architecture.md) and 5.9.
 
 ### One morning in the Café Padrão
 

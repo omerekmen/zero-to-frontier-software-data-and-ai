@@ -1,0 +1,11 @@
+[package]
+name = "model"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+# There is no list of dependencies. The model knows nobody.
+
+[lints]
+workspace = true

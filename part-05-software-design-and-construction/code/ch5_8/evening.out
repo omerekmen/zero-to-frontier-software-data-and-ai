@@ -1,0 +1,26 @@
+22:04 ask ana 4.2 shared       request 1 costs 5.07 EUR
+22:05 ask carl 7.0 shared      request 2 costs 6.93 EUR
+22:06 accept 1 8 9             driver 8 is on his way
+22:06 accept 2 8 9             driver 8 is on his way
+22:07 ask dana 3.0             request 3 costs 6.10 EUR
+22:08 accept 3 8 6             no: somebody does not want to share the car
+22:09 accept 3 17 5            driver 17 is on his way
+22:13 get_in 1                 the guest sits in the car
+22:14 get_in 3                 the guest sits in the car
+22:16 cancel 2                 this costs 4.00 EUR
+22:23 get_out 3                the guest pays 6.10 EUR
+22:24 get_out 1                the guest pays 5.07 EUR
+22:30 board                    driver 8: 1 guest, 5.07 EUR; driver 17: 1 guest, 6.10 EUR
+
+with a database
+  the same answers:  True
+  the same payments: True
+through the network
+  <h1>A car for ana</h1><p>Your price: <b>5.07 €</b></p>
+  {"request": 2, "cents": 693}
+  {}
+  {}
+  <h1>A car for dana</h1><p>Your price: <b>6.10 €</b></p>
+  409 {"problem": "somebody does not want to share the car"}
+  the same payments: True
+  the same board:    True

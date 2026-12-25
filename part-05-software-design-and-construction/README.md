@@ -15,7 +15,7 @@ A program is written once, and then it is read and changed for many years, often
 | 5.5 | [Testing software](05-testing-software.md) | Unit, integration and end-to-end tests, test doubles, property-based, contract and mutation testing | L2–L5 | In review |
 | 5.6 | [Refactoring and legacy code](06-refactoring-and-legacy-code.md) | Code smells, safe steps, and working with code that you did not write | L2–L4 | In review |
 | 5.7 | [Domain-driven design](07-domain-driven-design.md) | A common language, entities, value objects, aggregates, repositories, bounded contexts | L3–L5 | In review |
-| 5.8 | Application architecture | Layered, hexagonal and clean architecture, dependency injection, CQRS inside one service | L3–L5 | Planned |
+| 5.8 | [Application architecture](08-application-architecture.md) | Layered, hexagonal and clean architecture, dependency injection, CQRS inside one service | L3–L5 | In review |
 | 5.9 | Architectural styles | Monolith, modular monolith, microservices, event-driven, serverless, and when each of them fits | L3–L5 | Planned |
 | 5.10 | API design | Resources, REST, gRPC and GraphQL, versions, pages, errors, idempotency keys, OpenAPI | L2–L5 | Planned |
 | 5.11 | Documenting and deciding | Requirements, C4 diagrams, architecture decision records, design documents and reviews | L2–L5 | Planned |

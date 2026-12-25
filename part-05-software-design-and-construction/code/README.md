@@ -319,12 +319,49 @@ The crate `rides/` (seven tests) is the same model in Rust. It plays the same Fr
 `sh run_all.sh python3.15 /tmp/out` repeats everything in about ten seconds. Nothing here depends on the clock, so every
 output has to stay the same.
 
+## 5.8 Application architecture: `ch5_8/`
+
+A guest cancels a car, once on the page and once through a hotel. Does she pay the same? Begin with `python3.15 two_doors.py`.
+Then read `page/page.py`, one function that knows everything, and after it the folder `rides/`: `needs.py`, `office.py`, and
+then a door and a tool of your choice.
+
+**This code is for learning.** The web server is the small one of Python, nobody has to log in, and the bank does not exist.
+Do not put it on the internet.
+
+No program needs a package. Only the tests need pytest, and `run_all.sh` also calls mypy. The model of `rides/` and the Friday
+in `board.py` come from chapter 5.7, so the folder `ch5_7/` must stand next to this one.
+
+| File | What it is |
+| --- | --- |
+| `page/` | The first weekend: a page that knows everything, and Oscar's copy for hotels |
+| `two_doors.py` | The same guest at both doors, before and after |
+| `rides/model/` | The rules, letter by letter as in chapter 5.7 |
+| `rides/needs.py`, `rides/office.py` | What the office needs from the world, and what one can ask it to do |
+| `rides/doors/` | A page for people, JSON for programs, and the keyboard |
+| `rides/tools/` | Two shelves, one in memory and one in SQLite, and two banks, one of paper and one behind a network |
+| `rides/main.py` | Plugs everything together: `python3.15 -m rides.main rides.db http://address.of.the.bank` |
+| `evening.txt`, `evening.py` | One evening, played at the keyboard, with a database, and through the network |
+| `rings.toml`, `rings.py` | Who may know whom, and a guard who reads every `import` |
+| `promise/`, `promise.csv`, `promise.py` | Do the layers of [Django](https://github.com/django/django) 6.1.4 keep their promise? The folder counts, and the table holds only the names of files and parts. Nothing of Django is copied here, and nothing of it is started |
+| `plug.py` | A small container that reads type hints |
+| `captive.py` | Two guests with one connection to the database |
+| `crash.py` | The power fails after every step. What happens to the money? |
+| `board.py`, `runs/` | Three ways to fill the same screen, and their times in four rounds |
+| `exercises.py` | The programs behind some of the answers |
+| `refused/` | Three programs in Rust and one in Python that the tools do not accept, and what they say |
+| `test_rides.py` | 51 tests. Every test with a shelf runs twice, once for each shelf |
+
+The workspace `rings/` (four tests) is the same program in Rust, with a crate for every ring. It plays the same evening, needs
+no other crate, and contains no `unsafe`.
+
+`sh run_all.sh python3.15 /tmp/out` repeats everything in about twelve seconds. Only the files in `runs/` depend on the clock.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.10 GHz). The
 Python files pass `ruff format`, `ruff check` and `mypy --strict`, and the Rust files pass `cargo fmt` and `cargo clippy`.
-The outputs of 5.2 to 5.4 and of 5.6 also come from mypy (2.3.1 and 2.5.0 say the same), those of 5.2 from ruff 0.17.7,
-gcc 13.3.0 and clang-format 18.1.3, those of 5.3 to 5.7 from pytest 9.2.0, those of 5.5 from Hypothesis 6.170.28, and those
-of 5.6 from Git 2.43.0. The names in 5.4 come from OpenJDK 25.0.5.1 and from the libraries of Python and Rust. The programs
+The outputs of 5.2 to 5.4, of 5.6 and of 5.8 also come from mypy (2.3.1 and 2.5.0 say the same), those of 5.2 from ruff
+0.17.7, gcc 13.3.0 and clang-format 18.1.3, those of 5.3 to 5.8 from pytest 9.2.0, those of 5.5 from Hypothesis 6.170.28,
+and those of 5.6 from Git 2.43.0. The names in 5.4 come from OpenJDK 25.0.5.1 and from the libraries of Python and Rust. The programs
 that are bad on purpose are the exception: those in the folders `refused/`, `red/`, `twice/` and `cellar/`, the old program
 of 5.2, its first four steps, the first eight steps of 5.6, and the tests that call them.

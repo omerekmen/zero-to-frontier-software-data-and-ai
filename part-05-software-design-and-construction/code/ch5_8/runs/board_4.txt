@@ -1,0 +1,3 @@
+through the model      22.411 ms
+one question            2.321 ms
+a table of its own      0.127 ms

@@ -1,0 +1,4 @@
+test a_door_finds_words_for_every_no ... ok
+test if_the_bank_says_no_the_bill_stays_open ... ok
+test if_the_car_says_no_nothing_has_happened ... ok
+test whoever_asks_twice_pays_once ... ok

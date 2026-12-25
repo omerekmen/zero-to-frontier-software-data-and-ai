@@ -1,0 +1,20 @@
+error[E0382]: borrow of moved value: `work`
+  --> twice.rs:21:5
+   |
+18 |     let mut work = Work { lines: vec![] };
+   |         -------- move occurs because `work` has type `Work`, which does not implement the `Copy` trait
+19 |     work.write("the trip");
+20 |     work.keep();
+   |          ------ `work` moved due to this method call
+21 |     work.write("the bill");
+   |     ^^^^ value borrowed here after move
+   |
+note: `Work::keep` takes ownership of the receiver `self`, which moves `work`
+  --> twice.rs:12:13
+   |
+12 |     fn keep(self) {
+   |             ^^^^
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0382`.

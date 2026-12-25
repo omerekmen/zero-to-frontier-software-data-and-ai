@@ -1,0 +1,19 @@
+one connection for all, and the bank answers Ana first
+  Ana: we ask the bank
+  Carl: we ask the bank
+  Ana: your car is coming
+  Carl: the bank says no
+  in the database: Ana, Carl
+one connection for all, and the bank answers Carl first
+  Ana: we ask the bank
+  Carl: we ask the bank
+  Carl: the bank says no
+  Ana: your car is coming
+  in the database: nobody
+a new connection for every guest
+  Ana: we ask the bank
+  Carl: please wait
+  Ana: your car is coming
+  Carl: we ask the bank
+  Carl: the bank says no
+  in the database: Ana

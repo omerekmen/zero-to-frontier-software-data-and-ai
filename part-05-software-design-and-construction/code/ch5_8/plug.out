@@ -1,0 +1,10 @@
+at the first guest: Office needs Bank, and nobody offers it
+
+Office: Office
+  Shelf: open_shelf
+    Settings: settings
+  Bank: call_the_bank
+    Settings: settings
+  Clock: clock
+
+it works: request 1 costs 5.07 EUR

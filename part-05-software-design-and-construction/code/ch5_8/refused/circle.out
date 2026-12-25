@@ -1,0 +1,4 @@
+error: cyclic package dependency: package `model v0.1.0 (.../model)` depends on itself. Cycle:
+package `model v0.1.0 (.../model)`
+    ... which satisfies path dependency `model` of package `tools v0.1.0 (.../tools)`
+    ... which satisfies path dependency `tools` of package `model v0.1.0 (.../model)`

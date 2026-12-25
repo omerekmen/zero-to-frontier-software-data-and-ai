@@ -1,0 +1,11 @@
+error[E0432]: unresolved import `outside`
+ --> outwards.rs:2:5
+  |
+2 | use outside::MemoryShelf;
+  |     ^^^^^^^ use of unresolved module or unlinked crate `outside`
+  |
+  = help: you might be missing a crate named `outside`
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0432`.

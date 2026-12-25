@@ -1,6 +1,6 @@
 # 5.7 Domain-driven design
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.6 Refactoring and legacy code](06-refactoring-and-legacy-code.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.6 Refactoring and legacy code](06-refactoring-and-legacy-code.md) · [5.8 Application architecture →](08-application-architecture.md) · [Code](code/)
 
 In 2003, Germany and Switzerland were building a bridge across the Rhine, in the small town of Laufenburg. Each country built one half, and in the middle, both halves were to meet. But they did not fit. One of them was [54 centimetres](https://www.sciencedaily.com/releases/2013/10/131002103036.htm) higher than the other.
 
@@ -658,7 +658,7 @@ The easiest way is one row for each box. Our `SqliteTrips` writes the whole trip
 
 But do not let the tables decide what your classes look like. Many tools that turn tables into objects, the so-called ORMs, want exactly this: a class for each table, and every field open to everybody. Leave them behind the shelf.
 
-And not every question needs a box. *Show me all trips of today, sorted by time* changes nothing, so no rule can break. Ask the database directly (more about this in chapter 5.8).
+And not every question needs a box. *Show me all trips of today, sorted by time* changes nothing, so no rule can break. Ask the database directly (more about this in chapter [5.8](08-application-architecture.md)).
 
 ### What goes wrong
 
@@ -1013,6 +1013,6 @@ Lena’s program now speaks the language of Maya, Ben and Marta. Nothing in it s
 
 ---
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.6 Refactoring and legacy code](06-refactoring-and-legacy-code.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.6 Refactoring and legacy code](06-refactoring-and-legacy-code.md) · [5.8 Application architecture →](08-application-architecture.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

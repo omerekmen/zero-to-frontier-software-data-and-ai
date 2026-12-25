@@ -1,0 +1,21 @@
+ring    files  lines  may know
+main        1     24  doors, tools, office, needs, model
+doors       4    147  office, needs, model
+tools       5    247  needs, model
+office      1     90  needs, model
+needs       1     52  model
+model       4    141  nobody
+
+44 arrows, 0 against the rules
+
+if this file changes, so many of the 16 files may notice it
+  model/money.py          14
+  needs.py                10
+  office.py                5
+  doors/guests.py          2
+  tools/sqlite_shelf.py    2
+  main.py                  1
+
+and with two shortcuts by Oscar
+  model/billing.py, line 1: model must not know sqlite3
+  office.py, line 1: office must not know tools

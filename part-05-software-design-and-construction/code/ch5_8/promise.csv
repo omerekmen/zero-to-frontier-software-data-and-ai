@@ -1,0 +1,151 @@
+part,file,knows
+db,__init__.py,core utils
+db,backends/__init__.py,
+db,backends/base/__init__.py,
+db,backends/base/base.py,conf core utils
+db,backends/base/client.py,
+db,backends/base/creation.py,apps conf core utils
+db,backends/base/features.py,utils
+db,backends/base/introspection.py,apps
+db,backends/base/operations.py,conf utils
+db,backends/base/schema.py,conf core utils
+db,backends/base/validation.py,
+db,backends/ddl_references.py,
+db,backends/dummy/__init__.py,
+db,backends/dummy/base.py,core
+db,backends/dummy/features.py,
+db,backends/mysql/__init__.py,
+db,backends/mysql/base.py,core utils
+db,backends/mysql/client.py,
+db,backends/mysql/compiler.py,core
+db,backends/mysql/creation.py,
+db,backends/mysql/features.py,utils
+db,backends/mysql/introspection.py,utils
+db,backends/mysql/operations.py,conf utils
+db,backends/mysql/schema.py,
+db,backends/mysql/validation.py,core utils
+db,backends/oracle/__init__.py,
+db,backends/oracle/base.py,conf core utils
+db,backends/oracle/client.py,
+db,backends/oracle/creation.py,conf utils
+db,backends/oracle/features.py,utils
+db,backends/oracle/functions.py,
+db,backends/oracle/introspection.py,
+db,backends/oracle/operations.py,conf utils
+db,backends/oracle/schema.py,utils
+db,backends/oracle/utils.py,
+db,backends/oracle/validation.py,core
+db,backends/postgresql/__init__.py,
+db,backends/postgresql/base.py,conf core utils
+db,backends/postgresql/client.py,
+db,backends/postgresql/compiler.py,
+db,backends/postgresql/creation.py,core
+db,backends/postgresql/features.py,utils
+db,backends/postgresql/introspection.py,
+db,backends/postgresql/operations.py,conf utils
+db,backends/postgresql/psycopg_any.py,
+db,backends/postgresql/schema.py,
+db,backends/signals.py,dispatch
+db,backends/sqlite3/__init__.py,
+db,backends/sqlite3/_functions.py,utils
+db,backends/sqlite3/base.py,core utils
+db,backends/sqlite3/client.py,
+db,backends/sqlite3/creation.py,
+db,backends/sqlite3/features.py,utils
+db,backends/sqlite3/introspection.py,utils
+db,backends/sqlite3/operations.py,conf core utils
+db,backends/sqlite3/schema.py,apps
+db,backends/utils.py,apps utils
+db,migrations/__init__.py,
+db,migrations/autodetector.py,conf utils
+db,migrations/exceptions.py,
+db,migrations/executor.py,apps
+db,migrations/graph.py,utils
+db,migrations/loader.py,apps conf core
+db,migrations/migration.py,
+db,migrations/operations/__init__.py,
+db,migrations/operations/base.py,utils
+db,migrations/operations/fields.py,utils
+db,migrations/operations/models.py,utils
+db,migrations/operations/special.py,
+db,migrations/optimizer.py,
+db,migrations/questioner.py,apps core utils
+db,migrations/recorder.py,apps utils
+db,migrations/serializer.py,conf utils
+db,migrations/state.py,apps conf core utils
+db,migrations/utils.py,
+db,migrations/writer.py,apps conf get_version utils
+db,models/__init__.py,core
+db,models/aggregates.py,core
+db,models/base.py,apps conf core utils
+db,models/constants.py,
+db,models/constraints.py,core utils
+db,models/deletion.py,
+db,models/enums.py,utils
+db,models/expressions.py,core utils
+db,models/fetch_modes.py,core
+db,models/fields/__init__.py,apps conf core forms utils
+db,models/fields/composite.py,core utils
+db,models/fields/files.py,core forms utils
+db,models/fields/generated.py,core utils
+db,models/fields/json.py,core forms utils
+db,models/fields/mixins.py,core utils
+db,models/fields/proxy.py,
+db,models/fields/related.py,apps conf core forms utils
+db,models/fields/related_descriptors.py,core utils
+db,models/fields/related_lookups.py,
+db,models/fields/reverse_related.py,core utils
+db,models/fields/tuple_lookups.py,core
+db,models/functions/__init__.py,
+db,models/functions/comparison.py,utils
+db,models/functions/datetime.py,conf utils
+db,models/functions/json.py,
+db,models/functions/math.py,
+db,models/functions/mixins.py,
+db,models/functions/text.py,
+db,models/functions/uuid.py,
+db,models/functions/window.py,
+db,models/indexes.py,core utils
+db,models/lookups.py,core utils
+db,models/manager.py,
+db,models/options.py,apps conf core utils
+db,models/query.py,conf core utils
+db,models/query_utils.py,core utils
+db,models/signals.py,dispatch
+db,models/sql/__init__.py,
+db,models/sql/compiler.py,core utils
+db,models/sql/constants.py,
+db,models/sql/datastructures.py,core
+db,models/sql/query.py,core utils
+db,models/sql/subqueries.py,core
+db,models/sql/where.py,core utils
+db,models/utils.py,conf
+db,transaction.py,utils
+db,utils.py,conf core utils
+template,__init__.py,
+template,autoreload.py,dispatch forms utils
+template,backends/__init__.py,
+template,backends/base.py,core utils
+template,backends/django.py,apps conf core
+template,backends/dummy.py,core utils
+template,backends/jinja2.py,conf utils
+template,backends/utils.py,middleware utils
+template,base.py,utils
+template,context.py,
+template,context_processors.py,conf db middleware utils
+template,defaultfilters.py,utils
+template,defaulttags.py,conf http urls utils
+template,engine.py,core utils
+template,exceptions.py,
+template,library.py,utils
+template,loader.py,
+template,loader_tags.py,utils
+template,loaders/__init__.py,
+template,loaders/app_directories.py,
+template,loaders/base.py,
+template,loaders/cached.py,
+template,loaders/filesystem.py,core utils
+template,loaders/locmem.py,
+template,response.py,http
+template,smartif.py,
+template,utils.py,apps conf core utils

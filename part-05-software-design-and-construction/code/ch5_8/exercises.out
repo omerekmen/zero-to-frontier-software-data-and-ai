@@ -1,0 +1,15 @@
+4.
+   cancel 1  Request 1 is cancelled. You pay 0.00 EUR.
+   cancel 1  Sorry, this request has already been cancelled.
+   cancel 7  We do not know request 7.
+   help      Please write CANCEL and your number, for example CANCEL 7.
+   0 arrows against the rules
+5.
+   after 0:05:00: 0.00 EUR
+   after 0:05:01: 4.00 EUR
+9.
+   as it is:                       5.2 of 16 files, 33%
+   if the office knows its shelf:  5.8 of 16 files, 36%
+   and if a bill knows the office: 7.1 of 16 files, 45%
+10.
+   a circle: Office needs Bank needs Office

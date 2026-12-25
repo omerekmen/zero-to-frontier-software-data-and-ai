@@ -1,0 +1,14 @@
+# Who may know whom? Everybody may know the files in his own folder, too.
+[knows]
+main = ["doors", "tools", "office", "needs", "model"]
+doors = ["office", "needs", "model"]
+tools = ["needs", "model"]
+office = ["needs", "model"]
+needs = ["model"]
+model = []
+
+# Technology also comes in through the library of Python. The inner rings only need this:
+[library]
+office = ["datetime"]
+needs = ["collections", "dataclasses", "datetime", "types", "typing"]
+model = ["dataclasses", "datetime", "typing"]

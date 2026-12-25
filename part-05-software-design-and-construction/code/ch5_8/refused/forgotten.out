@@ -1,0 +1,2 @@
+refused/forgotten.py:8: error: Missing positional argument "bank" in call to "Office"  [call-arg]
+Found 1 error in 1 file (checked 1 source file)
