@@ -1,0 +1,13 @@
+error[E0499]: cannot borrow `trip` as mutable more than once at a time
+  --> two_hands.rs:10:17
+   |
+ 9 |     let one = &mut trip;
+   |               --------- first mutable borrow occurs here
+10 |     let other = &mut trip;
+   |                 ^^^^^^^^^ second mutable borrow occurs here
+11 |     one.guests.push("Carl");
+   |     ---------- first borrow later used here
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0499`.

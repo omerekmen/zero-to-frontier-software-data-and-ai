@@ -1,0 +1,6 @@
+669 files, 1,609 class names, 80 with several homes
+Error     9  concurrent configparser copy ftplib mailbox shutil wave webbrowser xmlrpc
+Event     5  _pyrepl asyncio multiprocessing threading tkinter
+Message   4  email importlib mailbox tkinter
+Protocol  2  asyncio typing
+Generator 2  _collections_abc email

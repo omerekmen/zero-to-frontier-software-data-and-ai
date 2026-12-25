@@ -1,0 +1,14 @@
+the class Order has 76 fields
+ 64 of them are read at home
+ 14 tax
+ 11 discount
+ 11 plugins
+ 10 payment
+  8 core
+  8 webhook
+  5 checkout
+  4 graphql/checkout
+  3 giftcard
+  3 warehouse
+ 38 fields are read by others, 19 by more than one
+tax and payment have in common: ['billing_address', 'channel', 'shipping_address']

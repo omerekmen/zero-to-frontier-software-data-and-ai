@@ -1,0 +1,24 @@
+error[E0004]: non-exhaustive patterns: `News::GuestForgotUmbrella` not covered
+  --> news.rs:10:11
+   |
+10 |     match news {
+   |           ^^^^ pattern `News::GuestForgotUmbrella` not covered
+   |
+note: `News` defined here
+  --> news.rs:3:6
+   |
+ 3 | enum News {
+   |      ^^^^
+...
+ 6 |     GuestForgotUmbrella,
+   |     ------------------- not covered
+   = note: the matched value is of type `News`
+help: ensure that all possible cases are being handled by adding a match arm with a wildcard pattern or an explicit pattern as shown
+   |
+12 ~         News::LateNo => 400,
+13 ~         News::GuestForgotUmbrella => todo!(),
+   |
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0004`.

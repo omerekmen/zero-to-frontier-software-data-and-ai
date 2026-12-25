@@ -278,12 +278,53 @@ no `unsafe`.
 stand next to this one. The folder `runs/` holds the four rounds of the programs with times, and `runs/ranges.txt` the
 ranges.
 
+## 5.7 Domain-driven design: `ch5_7/`
+
+How many rides were there on Friday? Three people look into the same file, and give three answers. Begin with
+`python3.15 friday.py`. Then read `one.py`, one class for everybody, and after it the folder `three/`: `booking.py`,
+`driving.py` and `billing.py`, each with a language of its own, and `office.py`, which carries the news between them.
+
+**This code is for learning.** The office keeps everything in the memory of one program. A real one would need a safe way for
+its news, so that nothing gets lost when a computer stops.
+
+No program needs a package. Only the tests need pytest. `interpreter.py` calls the finished program of chapter 5.6, so the
+folder `ch5_6/` must stand next to this one.
+
+| File | What it is |
+| --- | --- |
+| `dice.py`, `friday.csv` | Throws the Friday with dice. No real person is in it |
+| `friday.py` | Three people count its rides |
+| `one.py`, `empty.py` | One class with 19 fields, and how many of its 8,192 patterns make sense |
+| `shop/`, `shop.csv`, `shop.py` | Who reads which field of an order in [Saleor](https://github.com/saleor/saleor) 3.23.50, a real shop program? The folder counts, and the table holds only the numbers. Nothing of Saleor is copied here, and nothing of it is started |
+| `names.py` | Names of classes that have several homes in Python's own library |
+| `three/` | Three contexts, a common `money.py`, and an office between them |
+| `before/`, `wish.py` | The contexts before two strangers could share a car, and what this wish has cost |
+| `share.py`, `replay.py` | Ana and Carl share a car, and the whole Friday once more, with the new words |
+| `islands.py` | Which things belong together? Strict rules make islands |
+| `seat.py` | Two or three guests want the last seat, in every order |
+| `shelf.py` | Two shelves for whole trips, one in memory and one in SQLite, both with a number on the box |
+| `crowd.py`, `crowd.csv` | How often do guests disturb each other? The data of the picture |
+| `moment.py` | Ana cancels at the moment when she gets into the car, and the news comes late and twice |
+| `guard.py` | Which rules need a guard, and which ones do not |
+| `dictionary.toml`, `words.py` | A dictionary for every context, and a program that listens to the names in the code |
+| `interpreter.py` | Translates trips and bills for the old program in the cellar |
+| `exercises.py` | The programs behind some of the answers |
+| `refused/` | Three programs in Rust that the compiler does not accept, and what it says |
+| `test_rides.py`, `aloud.py` | 17 rules as sentences, and a program that reads their names aloud |
+| `test_tools.py` | 27 tests for everything else |
+
+The crate `rides/` (seven tests) is the same model in Rust. It plays the same Friday, needs no other crate, and contains no
+`unsafe`.
+
+`sh run_all.sh python3.15 /tmp/out` repeats everything in about ten seconds. Nothing here depends on the clock, so every
+output has to stay the same.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.10 GHz). The
 Python files pass `ruff format`, `ruff check` and `mypy --strict`, and the Rust files pass `cargo fmt` and `cargo clippy`.
 The outputs of 5.2 to 5.4 and of 5.6 also come from mypy (2.3.1 and 2.5.0 say the same), those of 5.2 from ruff 0.17.7,
-gcc 13.3.0 and clang-format 18.1.3, those of 5.3 to 5.6 from pytest 9.2.0, those of 5.5 from Hypothesis 6.170.28, and those
+gcc 13.3.0 and clang-format 18.1.3, those of 5.3 to 5.7 from pytest 9.2.0, those of 5.5 from Hypothesis 6.170.28, and those
 of 5.6 from Git 2.43.0. The names in 5.4 come from OpenJDK 25.0.5.1 and from the libraries of Python and Rust. The programs
 that are bad on purpose are the exception: those in the folders `refused/`, `red/`, `twice/` and `cellar/`, the old program
 of 5.2, its first four steps, the first eight steps of 5.6, and the tests that call them.

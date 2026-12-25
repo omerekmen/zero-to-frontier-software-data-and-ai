@@ -1,6 +1,6 @@
 # 5.6 Refactoring and legacy code
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.5 Testing software](05-testing-software.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.5 Testing software](05-testing-software.md) · [5.7 Domain-driven design →](07-domain-driven-design.md) · [Code](code/)
 
 In 1930, the telephone company of Indianapolis needed a larger building. The old one stood exactly where the new one had to go. So the plan was [to pull it down](https://en.wikipedia.org/wiki/AT%26T_Building_%28Indianapolis%29). But in this house, all the telephone lines came together. Without it, there would have been no calls for a while.
 
@@ -1018,6 +1018,6 @@ Only one word still bothers Lena: `Ride`. What is a ride? For Maya, it begins wh
 
 ---
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.5 Testing software](05-testing-software.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.5 Testing software](05-testing-software.md) · [5.7 Domain-driven design →](07-domain-driven-design.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

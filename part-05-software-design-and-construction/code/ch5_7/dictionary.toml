@@ -1,0 +1,54 @@
+# The dictionary of Rides. A new word comes in only after a talk with the people who use it.
+
+[booking]
+request = "what a guest wishes, from the tap on the button until a driver takes it"
+guest = "somebody who wants to go somewhere"
+offer = "the price that we promise before the guest says yes"
+price = "what the guest will pay"
+accept = "a driver takes the request"
+reopen = "the driver cannot come after all, and we ask the others"
+cancel = "the guest does not want it any more"
+late = "after the first five minutes, and while the driver is not very late"
+free = "how long a guest may cancel without paying"
+promised = "when the driver will be there"
+patience = "how late a driver may be before cancelling is free again"
+shared = "the guest shares the car with strangers, and pays less"
+driver = "whoever has accepted the request"
+
+[driving]
+trip = "one way of a car through the city, from the first guest to the last"
+driver = "whoever sits at the wheel. Has one trip at a time"
+request = "only a number: which guest is it?"
+guest = "somebody who has a seat"
+seat = "a place for one guest"
+take = "a seat is kept for a guest"
+"get in" = "the guest sits down, and the car leaves"
+"get out" = "the guest has arrived"
+expected = "has a seat, but is not in the car yet"
+"on board" = "is in the car"
+arrived = "has got out"
+"does not come" = "the seat is free again"
+over = "nobody is expected, and nobody is on board"
+shared = "strangers may sit in this car together"
+
+[billing]
+bill = "what has to be paid, and for what"
+reason = "a trip, or a late no"
+"late no" = "a request that was cancelled too late"
+amount = "all that has to be paid"
+part = "what one person pays of it"
+split = "several people pay together"
+pay = "the money for a part has come in"
+
+# Words that sound right, and mean something else here
+[say_instead]
+booking = { ride = "request", customer = "guest", passenger = "guest" }
+driving = { ride = "trip", passenger = "guest", cancel = "does not come" }
+billing = { ride = "bill", invoice = "bill", price = "amount" }
+
+# Words that a program needs, whatever it is about
+[every_program]
+words = [
+    "init", "is", "not", "possible", "number", "now", "km", "people", "self",
+    "asked", "cost", "something", "guests",
+]

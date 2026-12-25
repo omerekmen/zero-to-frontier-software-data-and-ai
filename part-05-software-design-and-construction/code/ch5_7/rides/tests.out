@@ -1,0 +1,7 @@
+test a_full_car_takes_nobody ... ok
+test euros_and_francs_cannot_be_added ... ok
+test if_one_guest_cancels_the_trip_of_the_other_goes_on ... ok
+test nobody_has_to_sit_next_to_a_stranger ... ok
+test the_parts_of_a_bill_always_add_up ... ok
+test whoever_cancels_late_pays_unless_the_driver_is_very_late ... ok
+test whoever_sits_in_the_car_pays_for_the_trip_and_only_once ... ok

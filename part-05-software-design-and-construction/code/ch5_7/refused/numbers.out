@@ -1,0 +1,22 @@
+error[E0308]: arguments to this function are incorrect
+  --> numbers.rs:12:5
+   |
+12 |     accept(ben, ana);
+   |     ^^^^^^ ---  --- expected `DriverId`, found `RequestId`
+   |            |
+   |            expected `RequestId`, found `DriverId`
+   |
+note: function defined here
+  --> numbers.rs:6:4
+   |
+ 6 | fn accept(request: RequestId, driver: DriverId) {
+   |    ^^^^^^
+help: swap these arguments
+   |
+12 -     accept(ben, ana);
+12 +     accept(ana, ben);
+   |
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0308`.

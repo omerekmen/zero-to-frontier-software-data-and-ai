@@ -1,0 +1,8 @@
+if all rules are strict:
+  amount, bonus, guests, parts, payments, screen, seats, stops, trips today
+  request
+if three of them may be late:
+  amount, parts, payments
+  guests, seats, stops
+  bonus, trips today
+  request

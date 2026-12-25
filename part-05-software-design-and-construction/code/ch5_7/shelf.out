@@ -1,0 +1,4 @@
+Ana has a seat
+Carl has to look again
+Carl: the car is full
+(1, 5, '{"driver": 17, "shared": true, "seats": 4, "expected": [101, 102, 103, 104], "on_board": [], "arrived": []}')

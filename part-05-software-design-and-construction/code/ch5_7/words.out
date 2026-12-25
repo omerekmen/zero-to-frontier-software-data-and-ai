@@ -1,0 +1,8 @@
+booking  25 names, 0 remarks
+driving  18 names, 0 remarks
+billing  14 names, 0 remarks
+driving, line 2: 'cancel' in cancel_ride: say 'does not come'
+driving, line 2: 'ride' in cancel_ride: say 'trip'
+driving, line 2: 'passenger' in passenger: say 'guest'
+driving, line 2: 'price' in price: a word of booking
+34 entries. With more than one meaning: driver, guest, request, shared

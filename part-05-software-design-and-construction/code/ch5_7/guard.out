@@ -1,0 +1,14 @@
+GUARD never more than 4 guests in a car
+         Ana, Carl, Dana | + Eva | + Finn
+GUARD a driver has one trip at a time
+         nothing yet | + trip 1 | + trip 2
+GUARD a wallet never goes below zero, and money goes out
+         10 in | + 10 out | + another 10 out
+free  a wallet never goes below zero, and money only comes in
+free  every rating has one to five stars
+GUARD no two bills have the same number: 1, 2, 3 ...
+         nothing yet | + Marta writes 1 | + Lena writes 1
+free  the same, but Marta has the even numbers, and Lena the odd ones
+free  every bill has a trip, and nothing is deleted
+GUARD every bill has a trip, and trips may be deleted
+         trip 1 | - trip 1 | + bill 1
