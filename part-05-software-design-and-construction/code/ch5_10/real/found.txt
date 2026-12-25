@@ -1,0 +1,144 @@
+! DELETE /app/installations/{}: the answer 204 is gone
+! GET /installation/repositories 200.repositories[].has_downloads: this field is gone
+! GET /installation/repositories 200.repositories[].master_branch: this field is gone
+! GET /installation/repositories 200.repositories[].use_squash_pr_title_as_default: this field is gone
+! GET /orgs/{}/attestations/{} 200.attestations[].bundle: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].allow_forking: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].archived: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].clone_url: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].code_of_conduct: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].created_at: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].custom_properties: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].default_branch: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].delete_branch_on_merge: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].disabled: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].forks: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].forks_count: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].git_url: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].has_discussions: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].has_downloads: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].has_issues: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].has_pages: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].has_projects: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].has_pull_requests: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].has_wiki: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].homepage: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].is_template: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].language: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].license: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].mirror_url: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].network_count: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].open_issues: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].open_issues_count: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].permissions: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].pull_request_creation_policy: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].pushed_at: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].role_name: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].security_and_analysis: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].size: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].ssh_url: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].stargazers_count: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].subscribers_count: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].svn_url: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].temp_clone_token: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].topics: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].updated_at: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].visibility: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].watchers: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].watchers_count: this field is gone
+! GET /orgs/{}/migrations/{}/repositories 200[].web_commit_signoff_required: this field is gone
+! GET /repos/{}/{}/attestations/{} 200.attestations[].bundle: this field is gone
+! GET /user/installations/{}/repositories 200.repositories[].has_downloads: this field is gone
+! GET /user/installations/{}/repositories 200.repositories[].master_branch: this field is gone
+! GET /user/installations/{}/repositories 200.repositories[].use_squash_pr_title_as_default: this field is gone
+! GET /users/{}/attestations/{} 200.attestations[].bundle: this field is gone
+! PATCH /orgs/{} body.secret_scanning_push_protection_custom_link_enabled: this field is gone
+! PATCH /repos/{}/{}/issues/{} 200.assignee: this field is gone
+! PATCH /repos/{}/{}/issues/{} body.assignee: this field is gone
+! POST /orgs/{}/teams body.permission: this field is gone
+! POST /repos/{}/{}/actions/workflows/{}/dispatches: the answer 204 is gone
+! POST /repos/{}/{}/actions/workflows/{}/dispatches body.return_run_details: this field is gone
+! POST /repos/{}/{}/issues body.assignee: this field is gone
+! PUT /orgs/{}/dependabot/secrets/{} body.selected_repository_ids[]: it does not take string any more
+! base-gist.forks: this field is gone
+! base-gist.history: this field is gone
+! base-gist.user: this field is gone
+! dependabot-alert-security-advisory.cvss: this field is gone
+! full-repository.has_downloads: this field is gone
+! full-repository.use_squash_pr_title_as_default: this field is gone
+! gist-simple.forks: this field is gone
+! gist-simple.history: this field is gone
+! global-advisory.cvss: this field is gone
+! issue-search-result-item.assignee: this field is gone
+! issue.assignee: this field is gone
+! migration.repositories[].allow_auto_merge: this field is gone
+! migration.repositories[].allow_forking: this field is gone
+! migration.repositories[].allow_merge_commit: this field is gone
+! migration.repositories[].allow_rebase_merge: this field is gone
+! migration.repositories[].allow_squash_merge: this field is gone
+! migration.repositories[].allow_update_branch: this field is gone
+! migration.repositories[].anonymous_access_enabled: this field is gone
+! migration.repositories[].archived: this field is gone
+! migration.repositories[].clone_url: this field is gone
+! migration.repositories[].code_search_index_status: this field is gone
+! migration.repositories[].created_at: this field is gone
+! migration.repositories[].default_branch: this field is gone
+! migration.repositories[].delete_branch_on_merge: this field is gone
+! migration.repositories[].disabled: this field is gone
+! migration.repositories[].forks: this field is gone
+! migration.repositories[].forks_count: this field is gone
+! migration.repositories[].git_url: this field is gone
+! migration.repositories[].has_discussions: this field is gone
+! migration.repositories[].has_downloads: this field is gone
+! migration.repositories[].has_issues: this field is gone
+! migration.repositories[].has_pages: this field is gone
+! migration.repositories[].has_projects: this field is gone
+! migration.repositories[].has_pull_requests: this field is gone
+! migration.repositories[].has_wiki: this field is gone
+! migration.repositories[].homepage: this field is gone
+! migration.repositories[].is_template: this field is gone
+! migration.repositories[].language: this field is gone
+! migration.repositories[].license: this field is gone
+! migration.repositories[].master_branch: this field is gone
+! migration.repositories[].merge_commit_message: this field is gone
+! migration.repositories[].merge_commit_title: this field is gone
+! migration.repositories[].mirror_url: this field is gone
+! migration.repositories[].open_issues: this field is gone
+! migration.repositories[].open_issues_count: this field is gone
+! migration.repositories[].permissions: this field is gone
+! migration.repositories[].pull_request_creation_policy: this field is gone
+! migration.repositories[].pushed_at: this field is gone
+! migration.repositories[].size: this field is gone
+! migration.repositories[].squash_merge_commit_message: this field is gone
+! migration.repositories[].squash_merge_commit_title: this field is gone
+! migration.repositories[].ssh_url: this field is gone
+! migration.repositories[].stargazers_count: this field is gone
+! migration.repositories[].starred_at: this field is gone
+! migration.repositories[].svn_url: this field is gone
+! migration.repositories[].temp_clone_token: this field is gone
+! migration.repositories[].topics: this field is gone
+! migration.repositories[].updated_at: this field is gone
+! migration.repositories[].use_squash_pr_title_as_default: this field is gone
+! migration.repositories[].visibility: this field is gone
+! migration.repositories[].watchers: this field is gone
+! migration.repositories[].watchers_count: this field is gone
+! migration.repositories[].web_commit_signoff_required: this field is gone
+! minimal-repository.has_downloads: this field is gone
+! nullable-issue.assignee: this field is gone
+! nullable-minimal-repository.has_downloads: this field is gone
+! nullable-repository.has_downloads: this field is gone
+! nullable-repository.master_branch: this field is gone
+! nullable-repository.use_squash_pr_title_as_default: this field is gone
+! organization-full.secret_scanning_push_protection_custom_link_enabled: this field is gone
+! pull-request-simple.assignee: this field is gone
+! pull-request-simple.merge_commit_sha: this field is gone
+! pull-request.assignee: this field is gone
+! pull-request.merge_commit_sha: this field is gone
+! rate-limit-overview.rate: this field is gone
+! repository-advisory.cvss: this field is gone
+! repository.has_downloads: this field is gone
+! repository.master_branch: this field is gone
+! repository.use_squash_pr_title_as_default: this field is gone
+! root.authorizations_url: this field is gone
+! root.hub_url: this field is gone
+! team-repository.has_downloads: this field is gone

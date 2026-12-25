@@ -1,0 +1,3 @@
+since 2026-12-01  {"number": "17", "driver": {"name": "Ben"}, "cents": 525}
+since 2027-03-01  {"number": "17", "price": {"amount": 525, "currency": "EUR"}, "driver": {"name": "Ben"}}
+since 2027-09-01  {"number": "17", "price": {"amount": 525, "currency": "EUR"}, "drivers": [{"name": "Ben"}, {"name": "Eva"}]}

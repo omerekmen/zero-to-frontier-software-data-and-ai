@@ -1,0 +1,13 @@
+the first page: [9, 8, 7]
+a new ride comes, number 10
+  skip three    [7, 6, 5]
+  after ride 7  [6, 5, 4]
+
+the first page: [9, 8, 7]
+ride 9 disappears
+  skip three    [5, 4, 3]
+  after ride 7  [6, 5, 4]
+
+1,000 guests read 1,000 rides each, 20 on a page
+  skip   18,835 rides twice  6,167 never seen, 1,000 guests with a wrong list
+  after       0 rides twice      0 never seen,     0 guests with a wrong list

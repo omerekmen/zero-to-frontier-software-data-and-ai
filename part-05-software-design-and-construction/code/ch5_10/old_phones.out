@@ -1,0 +1,19 @@
+                            app      hotel    table    careful  
+a new field                 fine     breaks   fine     fine
+another order               fine     fine     breaks   fine
+no spaces                   fine     fine     breaks   fine
+a new state                 breaks   fine     fine     fine
+no driver yet               wrong    wrong    fine     fine
+the number is a text        fine     breaks   fine     fine
+525.0 instead of 525        fine     wrong    breaks   fine
+cents are now called price  breaks   breaks   breaks   gap
+the time in UTC             wrong    wrong    wrong    fine
+the time with milliseconds  fine     breaks   fine     fine
+
+wrong, and nobody gets an error:
+  no driver yet         app    None is coming at 23:52, 5.25 EUR
+  no driver yet         hotel  0017 None at 23:52, 5.25 EUR
+  525.0 instead of 525  hotel  0017 Ben at 23:52, 5.0.25.0 EUR
+  the time in UTC       app    Ben is coming at 22:52, 5.25 EUR
+  the time in UTC       hotel  0017 Ben at 22:52, 5.25 EUR
+  the time in UTC       table  22:52, 5.25

@@ -1,0 +1,11 @@
+[package]
+name = "phone"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+rides_api = { path = "../rides_api" }
+
+[lints]
+workspace = true

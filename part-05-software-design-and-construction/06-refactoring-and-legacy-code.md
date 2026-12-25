@@ -645,7 +645,7 @@ line 23: return fee(1240)   <- take fee_for(driver, cents)
 line 27: return fee(800)   <- take fee_for(driver, cents)
 ```
 
-The same three steps will come back with tables in a database (chapter 6.6), and with interfaces between services (chapter 5.10).
+The same three steps will come back with tables in a database (chapter 6.6), and with interfaces between services (chapter [5.10](10-api-design.md)).
 
 ### One commit, one hat
 

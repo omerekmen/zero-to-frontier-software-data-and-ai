@@ -392,12 +392,53 @@ The package `village/` (four tests) asks the same question near and far in Rust.
 `sh run_all.sh python3.15 /tmp/out` repeats everything in about 40 seconds. Only the files in `runs/` depend on the clock. To
 count the twelve programs anew, you need [PyYAML](https://pyyaml.org) 6.0.3 and the network.
 
+## 5.10 API design: `ch5_10/`
+
+Who will notice if we change this? Begin with `python3.15 old_phones.py`: ten small changes of one answer, and four programs
+that read it. Then read `door/rides.py`, a door for strangers, and `python3.15 talk.py`, which opens it and asks a few
+questions.
+
+**This code is for learning.** The door does not ask who you are, it has no limits, and it never forgets a key. Use it only on
+your own computer, and do not put it on the internet.
+
+No program needs a package. Only the tests need pytest.
+
+| File | What it is |
+| --- | --- |
+| `old_phones.py` | Ten changes, four readers, and who notices what |
+| `scroll.py`, `runs/` | A list that moves while somebody reads it: skipping against a bookmark, and the times in four rounds |
+| `door/` | The door: a small web server (`web.py`), errors as problem details (`problem.py`), bookmarks (`pages.py`), one key for each wish (`keys.py`), the shelf in SQLite (`shelf.py`), and the four endpoints (`rides.py`) |
+| `talk.py` | Opens the door, and asks it a few questions |
+| `lost.py` | A road that loses one letter in ten, and three telephones |
+| `openapi.json` | The promise in writing, in the form of OpenAPI 3.2.0 |
+| `contract.py` | Does the door do what the description says? |
+| `compat.py`, `oscar.py` | A guard that compares an old description with a new one, and eight ideas of Oscar |
+| `wire.py` | The bytes of Protocol Buffers, written and read by hand |
+| `graph.py` | The idea of GraphQL in a hundred lines: the N+1 problem, and a limit |
+| `one_screen.py` | One screen, and four ways to ask for it |
+| `versions.py` | One door, and old forms for old guests |
+| `real/`, `real.csv`, `real.py` | The guard in front of two real doors, GitHub and Stripe, in four years. The folder holds our counts and our notes, and nothing of the descriptions is copied here |
+| `regrets.csv`, `regrets.py` | Why GitHub has changed 26 things in March 2026, in our own words, and which of them the guard has found |
+| `exercises.py` | The programs behind some of the answers |
+| `refused/` | Two programs in Rust that the compiler does not accept, because more may come |
+| `test_door.py` | 42 tests |
+
+The workspace `promise/` (two crates, four tests) holds a promise with `#[non_exhaustive]`, and a telephone that was built two
+years ago. It needs no other crate, and contains no `unsafe`.
+
+The guard also reads descriptions of other doors: `python3.15 compat.py old.json new.json`. It is short, and it knows only the
+most common parts of OpenAPI.
+
+`sh run_all.sh python3.15 /tmp/out` repeats everything in about 15 seconds. Only the files in `runs/` depend on the clock. To
+count the two real doors anew, you need Git, the network and about 150 MB: `sh real/fetch.sh python3.15 FOLDER`, with an empty
+folder.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.10 GHz). The
 Python files pass `ruff format`, `ruff check` and `mypy --strict`, and the Rust files pass `cargo fmt` and `cargo clippy`.
 The outputs of 5.2 to 5.4, of 5.6 and of 5.8 also come from mypy (2.3.1 and 2.5.0 say the same), those of 5.2 from ruff
-0.17.7, gcc 13.3.0 and clang-format 18.1.3, those of 5.3 to 5.9 from pytest 9.2.0, those of 5.5 from Hypothesis 6.170.28,
+0.17.7, gcc 13.3.0 and clang-format 18.1.3, those of 5.3 to 5.10 from pytest 9.2.0, those of 5.5 from Hypothesis 6.170.28,
 and those of 5.6 from Git 2.43.0. The names in 5.4 come from OpenJDK 25.0.5.1 and from the libraries of Python and Rust. The programs
 that are bad on purpose are the exception: those in the folders `refused/`, `red/`, `twice/` and `cellar/`, the old program
 of 5.2, its first four steps, the first eight steps of 5.6, and the tests that call them.

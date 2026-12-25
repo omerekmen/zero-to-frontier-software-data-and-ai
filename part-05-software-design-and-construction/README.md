@@ -17,7 +17,7 @@ A program is written once, and then it is read and changed for many years, often
 | 5.7 | [Domain-driven design](07-domain-driven-design.md) | A common language, entities, value objects, aggregates, repositories, bounded contexts | L3–L5 | In review |
 | 5.8 | [Application architecture](08-application-architecture.md) | Layered, hexagonal and clean architecture, dependency injection, CQRS inside one service | L3–L5 | In review |
 | 5.9 | [Architectural styles](09-architectural-styles.md) | Monolith, modular monolith, microservices, event-driven, serverless, and when each of them fits | L3–L5 | In review |
-| 5.10 | API design | Resources, REST, gRPC and GraphQL, versions, pages, errors, idempotency keys, OpenAPI | L2–L5 | Planned |
+| 5.10 | [API design](10-api-design.md) | Resources, REST, gRPC and GraphQL, versions, pages, errors, idempotency keys, OpenAPI | L2–L5 | In review |
 | 5.11 | Documenting and deciding | Requirements, C4 diagrams, architecture decision records, design documents and reviews | L2–L5 | Planned |
 | 5.12 | Working as a software team | Branches, code review, agile and Kanban, estimation, technical debt | L1–L4 | Planned |
 | 5.13 | AI-assisted software development | Coding agents, context files, skills and hooks, reviewing generated code, where agents fail | L1–L5 | Planned |

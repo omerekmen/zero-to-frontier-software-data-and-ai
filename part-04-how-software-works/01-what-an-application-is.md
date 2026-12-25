@@ -40,7 +40,7 @@ Why is one program on Ana’s phone not enough? Because Rides has many phones, a
 - The **client** is the program that asks. It always speaks first. Here it is the app or the browser on Ana’s phone. Its message is called a **request**.
 - The **server** is the program that answers. It is started early, waits, and serves many clients at the same time. Its message is called a **response**, or simply the answer.
 
-Think of a restaurant. The guest orders, and the kitchen cooks. The guest does not walk into the kitchen, and the kitchen does not guess what the guest would like. What both sides share is the menu: the list of what can be ordered, and how. In software, this menu is called an **API**, short for application programming interface (chapter 5.10).
+Think of a restaurant. The guest orders, and the kitchen cooks. The guest does not walk into the kitchen, and the kitchen does not guess what the guest would like. What both sides share is the menu: the list of what can be ordered, and how. In software, this menu is called an **API**, short for application programming interface (chapter [5.10](../part-05-software-design-and-construction/10-api-design.md)).
 
 Three things about servers surprise many people:
 
@@ -416,7 +416,7 @@ The back end does not care who is asking. So one back end can serve many front e
 
 The borders are open. A web application can be installed like an app, and many desktop applications are web pages in a window of their own (chapter 7.14). Rides starts with two web applications: Part VII builds the app of the riders with React and the app of the drivers with Svelte.
 
-The second line of the table is the expensive one. When people install an application, old versions of it live on for months or years, and they all keep sending requests to the same server. So an API may grow, but it must not break what older clients expect from it (chapter 5.10).
+The second line of the table is the expensive one. When people install an application, old versions of it live on for months or years, and they all keep sending requests to the same server. So an API may grow, but it must not break what older clients expect from it (chapter [5.10](../part-05-software-design-and-construction/10-api-design.md)).
 
 ## Summary
 

@@ -1136,7 +1136,7 @@ def test_the_app_gets_what_its_book_says(book: Any, tmp_path: Path) -> None:
 
 The helper `shape` only compares names and kinds. There must be something called `cents`, and it must be a whole number. Its value may change. Otherwise, the book would be wrong whenever Maya changes a price.
 
-In 2006, Ian Robinson gave this idea the name [consumer-driven contracts](https://www.martinfowler.com/articles/consumerDrivenContracts.html). Whoever uses a service says what he needs from it. This changes the conversation between teams. You do not ask *may I change this field?*, and wait two weeks for an answer. You try it, and the books of all the others tell you in a second. A well-known tool for this is [Pact](https://docs.pact.io/). You will read more about it in chapters 5.10 and 6.15.
+In 2006, Ian Robinson gave this idea the name [consumer-driven contracts](https://www.martinfowler.com/articles/consumerDrivenContracts.html). Whoever uses a service says what he needs from it. This changes the conversation between teams. You do not ask *may I change this field?*, and wait two weeks for an answer. You try it, and the books of all the others tell you in a second. A well-known tool for this is [Pact](https://docs.pact.io/). You will read more about it in chapters [5.10](10-api-design.md) and 6.15.
 
 ### The first night is a test, too
 

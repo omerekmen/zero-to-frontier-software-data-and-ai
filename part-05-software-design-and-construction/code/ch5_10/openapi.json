@@ -1,0 +1,170 @@
+{
+  "openapi": "3.2.0",
+  "info": {
+    "title": "Rides",
+    "version": "1.0.0",
+    "description": "Order a car. In every object, new fields may appear at any time. Ignore the ones that you do not know."
+  },
+  "paths": {
+    "/rides": {
+      "post": {
+        "summary": "Order a car",
+        "parameters": [{"$ref": "#/components/parameters/Key"}],
+        "requestBody": {
+          "required": true,
+          "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Order"}}}
+        },
+        "responses": {
+          "201": {
+            "description": "A car is on its way to you, or we are looking for one",
+            "headers": {"Location": {"schema": {"type": "string"}}},
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Ride"}}}
+          },
+          "default": {"$ref": "#/components/responses/Problem"}
+        }
+      },
+      "get": {
+        "summary": "Your rides, the newest one first",
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "How many on one page. You never get more than 100",
+            "schema": {"type": "integer", "minimum": 1, "default": 20}
+          },
+          {
+            "name": "after",
+            "in": "query",
+            "description": "Do not build this yourself. It is a part of `next`",
+            "schema": {"type": "string"}
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "One page",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Page"}}}
+          },
+          "default": {"$ref": "#/components/responses/Problem"}
+        }
+      }
+    },
+    "/rides/{number}": {
+      "parameters": [{"$ref": "#/components/parameters/Number"}],
+      "get": {
+        "summary": "One ride",
+        "responses": {
+          "200": {
+            "description": "The ride",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Ride"}}}
+          },
+          "default": {"$ref": "#/components/responses/Problem"}
+        }
+      }
+    },
+    "/rides/{number}/cancellation": {
+      "parameters": [{"$ref": "#/components/parameters/Number"}],
+      "put": {
+        "summary": "Cancel a ride. Twice is the same as once",
+        "responses": {
+          "200": {
+            "description": "The cancelled ride",
+            "content": {"application/json": {"schema": {"$ref": "#/components/schemas/Ride"}}}
+          },
+          "default": {"$ref": "#/components/responses/Problem"}
+        }
+      }
+    }
+  },
+  "components": {
+    "parameters": {
+      "Number": {
+        "name": "number",
+        "in": "path",
+        "required": true,
+        "schema": {"type": "string"}
+      },
+      "Key": {
+        "name": "Idempotency-Key",
+        "in": "header",
+        "required": true,
+        "description": "One key for each wish. If you do not hear an answer, ask again with the same key",
+        "schema": {"type": "string"}
+      }
+    },
+    "responses": {
+      "Problem": {
+        "description": "It did not work",
+        "content": {
+          "application/problem+json": {"schema": {"$ref": "#/components/schemas/Problem"}}
+        }
+      }
+    },
+    "schemas": {
+      "Place": {
+        "type": "string",
+        "enum": ["station", "market", "castle", "airport"]
+      },
+      "Order": {
+        "type": "object",
+        "required": ["from", "to"],
+        "properties": {
+          "from": {"$ref": "#/components/schemas/Place"},
+          "to": {"$ref": "#/components/schemas/Place"}
+        }
+      },
+      "Ride": {
+        "type": "object",
+        "required": ["number", "state", "from", "to", "price", "asked_at"],
+        "properties": {
+          "number": {"type": "string"},
+          "state": {
+            "type": "string",
+            "enum": ["waiting", "on_the_way", "arrived", "cancelled"],
+            "description": "More states may come. If you do not know one, say that the ride goes on"
+          },
+          "from": {"$ref": "#/components/schemas/Place"},
+          "to": {"$ref": "#/components/schemas/Place"},
+          "price": {"$ref": "#/components/schemas/Money"},
+          "asked_at": {"type": "string", "description": "In UTC, such as 2026-12-18T22:52:00Z"}
+        }
+      },
+      "Money": {
+        "type": "object",
+        "required": ["amount", "currency"],
+        "properties": {
+          "amount": {"type": "integer", "description": "In the smallest unit, so 525 are 5.25 EUR"},
+          "currency": {"type": "string", "description": "Three letters, such as EUR"}
+        }
+      },
+      "Page": {
+        "type": "object",
+        "required": ["rides", "next"],
+        "properties": {
+          "rides": {"type": "array", "items": {"$ref": "#/components/schemas/Ride"}},
+          "next": {
+            "type": ["string", "null"],
+            "description": "The address of the next page. After the last one, it is null"
+          }
+        }
+      },
+      "Problem": {
+        "type": "object",
+        "required": ["type", "title", "status"],
+        "properties": {
+          "type": {"type": "string", "description": "It never changes. Your program may rely on it"},
+          "title": {"type": "string", "description": "For people. The words may change"},
+          "status": {"type": "integer"},
+          "state": {"type": "string"},
+          "errors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["field", "problem"],
+              "properties": {"field": {"type": "string"}, "problem": {"type": "string"}}
+            }
+          }
+        }
+      }
+    }
+  }
+}

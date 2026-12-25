@@ -1,0 +1,19 @@
+4.
+   the first page [10, 9, 8, 7], then 11 and 12 come
+   skip four      [8, 7, 6, 5]
+   after ride 7   [6, 5, 4, 3]
+5.
+   earlier than the last one    [6, 5, 2]
+   not later than the last one  [6, 5, 5, 4, 3, 2]
+   time and number              [6, 5, 4, 3, 2]
+9.
+   + GET /places: this door is new
+   + Order.note: this field is new
+   + Place: the value harbour is new
+   ? Place: the value harbour is new
+   ! Ride.to: suddenly, it can be null
+10.
+   300 is ac 02
+   field 3 with the text ok is 1a 02 6f 6b
+12.
+   1,100 things

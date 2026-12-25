@@ -1,0 +1,4 @@
+test tests::a_ride_is_seven_bytes_long ... ok
+test tests::a_ride_that_ends_too_early_is_broken ... ok
+test tests::an_unknown_state_is_not_an_error ... ok
+test tests::unknown_fields_are_stepped_over ... ok

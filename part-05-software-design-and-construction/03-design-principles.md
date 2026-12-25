@@ -964,7 +964,7 @@ If only one idea in three is good, as in the study of Microsoft, waiting is righ
 
 But for some things, k is very large. Do not wait with these:
 
-- **What strangers rely on.** If other companies use your interface, you cannot simply change it (chapter 5.10).
+- **What strangers rely on.** If other companies use your interface, you cannot simply change it (chapter [5.10](10-api-design.md)).
 - **What you do not write down.** Data that nobody stores today is gone next year, whatever you pay for it.
 - **What can never be taken back.** A secret that has got out stays out.
 

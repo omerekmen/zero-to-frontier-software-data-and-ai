@@ -1,6 +1,6 @@
 # 5.9 Architectural styles
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.8 Application architecture](08-application-architecture.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.8 Application architecture](08-application-architecture.md) · [5.10 API design →](10-api-design.md) · [Code](code/)
 
 In March 2020, a man wanted to buy two night shirts in the village of Baarle. The shop was open. The shirts were there. But the assistant had to say: I am sorry, [the shirts are in Belgium](https://www.dutchnews.nl/2020/03/border-shop-split-in-two-sorry-no-shirts-theyre-in-belgium).
 
@@ -940,6 +940,6 @@ Rides has made its decision, too. It stays one house with clean rooms, and a gua
 
 ---
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.8 Application architecture](08-application-architecture.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.8 Application architecture](08-application-architecture.md) · [5.10 API design →](10-api-design.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

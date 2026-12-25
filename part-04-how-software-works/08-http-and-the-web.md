@@ -1008,7 +1008,7 @@ The program on the page has asked once. The person has tapped once. And still, t
 
 The connection had already carried another answer. Servers close such lines whenever they like, and it can always happen that a question is on its way at this very moment. So Chrome believes that its question came too late, opens a new line, and sends it again. Usually, this is right and helpful. Here, it orders a second car.
 
-You have met this problem before. Nobody can know whether the last message has arrived (chapter [4.6](06-networks.md)). HTTP cannot solve it, but your application can. Every order gets a key of its own, and the server remembers which keys it has already seen. Exercise 12 does it in a few lines, and chapter 5.10 makes it a part of the design.
+You have met this problem before. Nobody can know whether the last message has arrived (chapter [4.6](06-networks.md)). HTTP cannot solve it, but your application can. Every order gets a key of its own, and the server remembers which keys it has already seen. Exercise 12 does it in a few lines, and chapter [5.10](../part-05-software-design-and-construction/10-api-design.md) makes it a part of the design.
 
 ### A visitor who never finishes
 
@@ -1041,7 +1041,7 @@ While you bring a new version to your servers, two versions live at the same tim
 
 1. First bring the new files to all servers, and only then the new page that mentions them.
 2. Keep the old files for some weeks. They cost almost nothing.
-3. The new program must still understand the letters of the old page for a while (chapter 5.10).
+3. The new program must still understand the letters of the old page for a while (chapter [5.10](../part-05-software-design-and-construction/10-api-design.md)).
 
 ### Which version should you offer?
 

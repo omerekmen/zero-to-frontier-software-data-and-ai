@@ -1,0 +1,14 @@
+error[E0639]: cannot create non-exhaustive struct using struct expression
+  --> by_hand.rs:6:16
+   |
+ 6 |       let ride = Ride {
+   |  ________________^
+ 7 | |         number: 17,
+ 8 | |         state: Ok(State::Waiting),
+ 9 | |         cents: 525,
+10 | |     };
+   | |_____^
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0639`.

@@ -1,0 +1,10 @@
+! GET /rides.after: this field is gone
++ Order.child_seat: this field is new
+! Order.phone: this field is new, and necessary
+! PUT /rides/{}/cancellation: the answer 200 is gone
+! Ride.asked_at: this field can be missing now
+! Ride.price: suddenly, it can be integer
++ Ride.seats: this field is new
+? Ride.state: the value in_traffic is new
+
+2 nobody notices, 1 it depends, 5 not like this

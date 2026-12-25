@@ -1,0 +1,97 @@
+POST /rides
+Idempotency-Key: room 12, friday, 1
+{"from": "station", "to": "castle"}
+
+    201 Created
+    Location: /rides/1
+    Content-Type: application/json
+    {
+      "number": "1",
+      "state": "waiting",
+      "from": "station",
+      "to": "castle",
+      "price": {
+        "amount": 525,
+        "currency": "EUR"
+      },
+      "asked_at": "2026-12-18T22:52:00Z"
+    }
+
+POST /rides
+Idempotency-Key: room 12, friday, 1
+{"from": "station", "to": "castle"}
+
+    201 Created
+    Location: /rides/1
+    Content-Type: application/json
+    (the same words as before)
+
+POST /rides
+Idempotency-Key: room 14, friday, 1
+{"from": "castel", "to": "airprt"}
+
+    422 Unprocessable Content
+    Content-Type: application/problem+json
+    {
+      "type": "https://rides.example/problems/order-is-wrong",
+      "title": "We cannot send a car",
+      "status": 422,
+      "errors": [
+        {
+          "field": "from",
+          "problem": "we do not know the place 'castel'"
+        },
+        {
+          "field": "to",
+          "problem": "we do not know the place 'airprt'"
+        }
+      ]
+    }
+
+GET /rides/17
+
+    404 Not Found
+    Content-Type: application/problem+json
+    {
+      "type": "https://rides.example/problems/no-such-ride",
+      "title": "There is no ride 17",
+      "status": 404
+    }
+
+PUT /rides/1/cancellation
+
+    200 OK
+    Content-Type: application/json
+    {
+      "number": "1",
+      "state": "cancelled",
+      "from": "station",
+      "to": "castle",
+      "price": {
+        "amount": 525,
+        "currency": "EUR"
+      },
+      "asked_at": "2026-12-18T22:52:00Z"
+    }
+
+GET /rides?limit=1
+
+    200 OK
+    Content-Type: application/json
+    {
+      "rides": [
+        {
+          "number": "4",
+          "state": "waiting",
+          "from": "station",
+          "to": "castle",
+          "price": {
+            "amount": 525,
+            "currency": "EUR"
+          },
+          "asked_at": "2026-12-18T22:52:00Z"
+        }
+      ],
+      "next": "/rides?limit=1&after=eyJsYXN0IjogNH0"
+    }
+

@@ -1,0 +1,12 @@
+with names    {"number": 17, "cents": 525, "guest": "ana"}  44 bytes
+with numbers  08 11 10 8d 04 1a 03 61 6e 61  10 bytes
+
+the old phone reads what the new door writes
+  nothing is new            ana, ride 17, 5.25 EUR
+  a new field, number 4     ana, ride 17, 5.25 EUR
+  cents are gone            ana, ride 17, 0.00 EUR
+  number 2 now means seats  ana, ride 17, 0.02 EUR
+
+a thousand rides            bytes    squeezed
+  with names, JSON        156,872       9,410
+  with numbers             38,373       8,072

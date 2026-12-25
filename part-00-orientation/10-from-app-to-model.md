@@ -161,7 +161,7 @@ This method of `service.py` is the heart of the service:
 
 Three ideas in it return in many later parts.
 
-- **The key.** The phone makes up a key for each tap and sends it along. When the connection breaks, the phone cannot know whether its message arrived, so it sends the message again, with the same key. The service finds the key and returns the ride that it already has. Without the key, Ana would get two cars. An operation that can be repeated without harm is called **idempotent** (chapters 5.10 and 6.12).
+- **The key.** The phone makes up a key for each tap and sends it along. When the connection breaks, the phone cannot know whether its message arrived, so it sends the message again, with the same key. The service finds the key and returns the ride that it already has. Without the key, Ana would get two cars. An operation that can be repeated without harm is called **idempotent** (chapters [5.10](../part-05-software-design-and-construction/10-api-design.md) and 6.12).
 - **The transaction.** Everything under `with self.lock, self.db:` is stored together, or nothing is. One of the tests in `test_tour.py` breaks the last step on purpose, and checks that no ride is left behind (chapter 6.5).
 - **The model is data.** `self.model` holds two numbers. To use a new model, Rides replaces the numbers, and the program stays as it is (chapter 18.5).
 

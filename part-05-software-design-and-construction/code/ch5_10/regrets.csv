@@ -1,0 +1,27 @@
+what,why,look_for
+the rate of calls stands in two places,said twice,rate-limit-overview\.rate
+an old wish for new teams,it is gone,POST /orgs/\{\}/teams body\.permission
+a submodule was called a file,the wrong word,submodule
+a file had a type that does not exist,the wrong word,sarif
+yes or no became a choice of titles,one became many,use_squash_pr_title_as_default
+the address of a door that is closed,it is gone,root\.authorizations_url
+user is now owner; master_branch is now default_branch,said twice,master_branch
+two fields that nobody had wanted,an accident,base-gist\.history
+removing an app now happens in the background,the answer said too little,DELETE /app/installations/\{\}: the answer 204
+is there a link? the link itself says it,said twice,custom_link_enabled
+two languages that are always read together,the wrong word,javascript
+has_downloads: downloads are long gone,it is gone,has_downloads
+422 became 451: a law forbids it (new repository),the wrong word,451
+403 became 451: a law forbids it (organization),the wrong word,451
+403 became 451: a law forbids it (member),the wrong word,451
+403 became 451: a law forbids it (membership),the wrong word,451
+403 became 451: a law forbids it (invitation),the wrong word,451
+the address of an old hub,it is gone,root\.hub_url
+one score for a danger became two,one became many,global-advisory\.cvss
+a whole repository inside of a moving box,the answer said too much,migration\.repositories
+the old hub itself,it is gone,/hub:
+one commit with three meanings,the wrong word,pull-request\.merge_commit_sha
+starting a job had no answer,the answer said too little,dispatches: the answer 204
+one assignee became many,one became many,issue\.assignee
+numbers were allowed to be texts,too many ways to ask,selected_repository_ids
+a large bundle instead of its address,the answer said too much,attestations\[\]\.bundle

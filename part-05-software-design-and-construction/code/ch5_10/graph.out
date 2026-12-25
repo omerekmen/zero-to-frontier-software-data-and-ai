@@ -1,0 +1,10 @@
+{ rides(first: 10) { number cents driver { name } } }
+  one_by_one   11 questions to the database
+  collected     2 questions to the database
+
+how many things can one question ask for?
+  a hundred rides                                          100
+  ... their drivers, and a hundred rides of each        10,200
+  ... and once more                                  1,020,200
+  ... and once more                                102,020,200
+the door: this could be 10,202,020,200 things, and we only give 10,000

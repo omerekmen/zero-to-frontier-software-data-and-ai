@@ -776,7 +776,7 @@ Two thoughts are behind it. First, only the load balancer has a public address. 
 ### Five habits
 
 1. Give every connection and every answer a limit.
-2. Try again only if this is safe, and with growing pauses. Asking twice for a price is harmless. Ordering twice is not, unless the server can recognise the second order (chapter 5.10).
+2. Try again only if this is safe, and with growing pauses. Asking twice for a price is harmless. Ordering twice is not, unless the server can recognise the second order (chapter [5.10](../part-05-software-design-and-construction/10-api-design.md)).
 3. Keep connections open, and use them again.
 4. Never trust a number that comes from the network.
 5. Open a door to the world only if the world needs it.
@@ -945,7 +945,7 @@ Maya orders a ride, and no answer comes. Did the order get lost, or the answer? 
 
 Could the two sides agree on a better way, so that in the end both are sure? The phone could confirm the answer. But this confirmation can get lost as well, and now the server does not know. It could confirm the confirmation, and so on. The last message can always get lost, and whoever has sent it never knows. It has been proved that no protocol can solve this. It is known as the problem of the **two generals**, who can win only if they attack together, and whose messengers must pass through the land of the enemy.
 
-The way out is not certainty, but a repetition that does no harm. The phone gives its order a number, and sends it again with the same number until an answer comes. The server remembers the numbers, and sends only one car (chapters 5.10 and 6.12).
+The way out is not certainty, but a repetition that does no harm. The phone gives its order a number, and sends it again with the same number until an answer comes. The server remembers the numbers, and sends only one car (chapters [5.10](../part-05-software-design-and-construction/10-api-design.md) and 6.12).
 
 ### A dead line looks like a quiet one
 
