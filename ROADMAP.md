@@ -640,7 +640,7 @@ The series has 262 chapters in 22 parts, plus 13 appendices. This doc is its hom
 | [II. Programming and tools](part-02-programming-and-tools/README.md) | 11 | In review |
 | [III. Data](part-03-data/README.md) | 9 | In review |
 | [IV. How software works](part-04-how-software-works/README.md) | 12 | In review |
-| [V. Software design and construction](part-05-software-design-and-construction/README.md) | 13 | Drafting |
+| [V. Software design and construction](part-05-software-design-and-construction/README.md) | 13 | In review |
 | VI. Backend engineering with Rust | 18 | Planned |
 | VII. Front-end engineering | 15 | Planned |
 | VIII. Distributed systems and system design | 14 | Planned |
