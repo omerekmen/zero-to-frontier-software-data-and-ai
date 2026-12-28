@@ -674,7 +674,7 @@ Many steps are so dull that a program can take them. `ruff format` does the layo
 
 Coding assistants refactor, too. Researchers have looked at [more than 51,000 refactorings](https://arxiv.org/pdf/2511.04824) that assistants had made in 1,613 Java projects. Most of them were small, such as a new name or another type. When people refactor, about 14 percent of the reasons are that something stands there twice. With assistants, it was 1 percent. And in the middle, the number of smells had not changed at all.
 
-So do not say *clean this up*. Say which step you want. One step, all nights, a look at the change, a commit. And the recorded nights belong to you. No assistant may touch them (more about this in chapter 5.13).
+So do not say *clean this up*. Say which step you want. One step, all nights, a look at the change, a commit. And the recorded nights belong to you. No assistant may touch them (more about this in chapter [5.13](13-ai-assisted-software-development.md)).
 
 ## [L3] Rust: the compiler writes the list
 

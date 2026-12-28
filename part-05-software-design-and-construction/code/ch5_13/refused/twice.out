@@ -1,0 +1,13 @@
+error[E0382]: use of moved value: `key`
+ --> twice.rs:7:13
+  |
+5 |     if let Ok(key) = ask(Wish::Run("git push".into()), yes) {
+  |               --- move occurs because `key` has type `Key`, which does not implement the `Copy` trait
+6 |         act(key);
+  |             --- value moved here
+7 |         act(key);
+  |             ^^^ value used here after move
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0382`.

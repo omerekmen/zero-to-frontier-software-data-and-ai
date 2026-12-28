@@ -1,6 +1,6 @@
 # 5.12 Working as a software team
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.11 Documenting and deciding](11-documenting-and-deciding.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.11 Documenting and deciding](11-documenting-and-deciding.md) · [5.13 AI-assisted software development →](13-ai-assisted-software-development.md) · [Code](code/)
 
 On the Greek island of Samos, a mountain stands between a spring and a town. In the sixth century before Christ, the people of the town wanted the water of this spring, and no enemy was to see where it came from. So the way had to lead right through the mountain. An engineer from Megara, [Eupalinos](https://en.wikipedia.org/wiki/Tunnel_of_Eupalinos), let two crews begin at the same time, one on each side. There was only room for two people side by side, and with hammer and chisel, they made 12 to 15 centimetres a day.
 
@@ -1299,10 +1299,10 @@ The tunnel of Eupalinos brought water into the town for about 1,100 years. Then 
 
 On Friday evening, Selim is not finished. Nobody is surprised, because on Monday, he had said: *Wednesday, with 80 percent*. Rui and Fatma count in metres, both of them. Of the five wishes, one is with the guests, one is waiting for the door, and three have not been begun. Oscar stands in front of the board, and says that it has never been so empty. He means it as a complaint. Then he thinks for a moment, and smiles.
 
-But since this week, an eighth one is sitting at the table. It never gets tired. It writes a whole change while Lena fetches a coffee. And tomorrow morning, it will have forgotten everything that we have told it today. In the next chapter, 5.13, we look at how one builds software together with an assistant: what it has to know, what it may do alone, and who reads what it has written.
+But since this week, an eighth one is sitting at the table. It never gets tired. It writes a whole change while Lena fetches a coffee. And tomorrow morning, it will have forgotten everything that we have told it today. In the next chapter, [5.13](13-ai-assisted-software-development.md), we look at how one builds software together with an assistant: what it has to know, what it may do alone, and who reads what it has written.
 
 ---
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.11 Documenting and deciding](11-documenting-and-deciding.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.11 Documenting and deciding](11-documenting-and-deciding.md) · [5.13 AI-assisted software development →](13-ai-assisted-software-development.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

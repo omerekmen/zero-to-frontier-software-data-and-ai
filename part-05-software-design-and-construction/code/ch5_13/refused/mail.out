@@ -1,0 +1,6 @@
+error[E0004]: non-exhaustive patterns: `&Wish::Mail(_)` not covered
+  --> src/lib.rs:52:11
+   |
+52 |     match wish {
+   |           ^^^^ pattern `&Wish::Mail(_)` not covered
+   |

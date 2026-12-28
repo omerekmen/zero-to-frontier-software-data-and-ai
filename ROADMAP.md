@@ -262,7 +262,7 @@ Part V is about writing code that a team can change for years, from clean functi
 | 5.10 | [API design](part-05-software-design-and-construction/10-api-design.md) | Resource modelling, REST, gRPC and GraphQL, versioning, pagination, errors as problem details (RFC 9457), idempotency keys, OpenAPI | L2–L5 |
 | 5.11 | [Documenting and deciding](part-05-software-design-and-construction/11-documenting-and-deciding.md) | Requirements, C4 diagrams, architecture decision records, design docs and reviews | L2–L5 |
 | 5.12 | [Working as a software team](part-05-software-design-and-construction/12-working-as-a-software-team.md) | Branching workflows, code review, agile and Kanban, estimation, technical debt | L1–L4 |
-| 5.13 | AI-assisted software development | Coding agents such as Claude Code, context files, skills and hooks, reviewing generated code, where agents fail | L1–L5 |
+| 5.13 | [AI-assisted software development](part-05-software-design-and-construction/13-ai-assisted-software-development.md) | Coding agents such as Claude Code, context files, skills and hooks, reviewing generated code, where agents fail | L1–L5 |
 
 ## Part VI: Backend engineering with Rust
 
@@ -665,9 +665,11 @@ Parts 0 to III are drafted and in review: all ten chapters of [Part 0](part-00-o
 
 Part IV, the foundation that every new track needs, is complete as well. All twelve chapters are written and in review, in [Part IV](part-04-how-software-works/README.md): 4.1, What an application is, 4.2, How a computer runs a program, 4.3, Operating systems, 4.4, Linux and the shell, 4.5, Concurrency, 4.6, Networks, 4.7, DNS, domains and hosting, 4.8, HTTP and the web, 4.9, Cryptography and HTTPS, 4.10, What a server is, 4.11, Data structures and algorithms, and 4.12, Algorithmic problem solving.
 
+Part V, about design and construction, is complete, too. All thirteen chapters are written and in review, in [Part V](part-05-software-design-and-construction/README.md): 5.1, Programming paradigms, 5.2, Clean code, 5.3, Design principles, 5.4, Design patterns, 5.5, Testing software, 5.6, Refactoring and legacy code, 5.7, Domain-driven design, 5.8, Application architecture, 5.9, Architectural styles, 5.10, API design, 5.11, Documenting and deciding, 5.12, Working as a software team, and 5.13, AI-assisted software development.
+
 Writing continues in this order, the backend before the data parts because their capstones ingest from it:
 
-1. Parts V, VI and VII: software design, the Rides backend, then its web apps. Part V has begun: 5.1, Programming paradigms, 5.2, Clean code, 5.3, Design principles, 5.4, Design patterns, 5.5, Testing software, 5.6, Refactoring and legacy code, 5.7, Domain-driven design, 5.8, Application architecture, 5.9, Architectural styles, 5.10, API design, 5.11, Documenting and deciding, and 5.12, Working as a software team, are written and in review in [Part V](part-05-software-design-and-construction/README.md). The next chapter is 5.13, AI-assisted software development.
+1. Parts VI and VII: the Rides backend, then its web apps. The next chapter is 6.1, The backend engineer's job.
 2. Part X: data engineering on top of the running backend.
 3. Parts XIII to XVI: deep learning and LLMs.
 4. Parts VIII, IX and XI: scale, operations and data platforms.

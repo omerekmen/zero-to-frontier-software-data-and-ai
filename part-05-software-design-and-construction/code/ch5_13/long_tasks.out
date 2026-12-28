@@ -1,0 +1,25 @@
+24,008 runs with 228 tasks
+
+Of 100 tries, so many go well:
+                             March 2023    October 2024     August 2025   February 2026
+under 4 minutes                      90              94              98              98
+4 to 15 minutes                      38              55              93              91
+15 minutes to 1 hour                 18              60              93              96
+1 to 4 hours                          0              19              46              71
+4 to 16 hours                         0              12              40              59
+over 16 hours                         0               0               5              27
+
+Tasks of this length go well
+GPT-4, March 2023                in half of all cases:    4 minutes, in 80 of 100:   1
+Claude 3.5 Sonnet, October 2024  in half of all cases:   21 minutes, in 80 of 100:   3
+GPT-5, August 2025               in half of all cases:  203 minutes, in 80 of 100:  38
+Claude Opus 4.6, February 2026   in half of all cases:  719 minutes, in 80 of 100:  70
+In 35 months, this length has doubled 7.5 times, once in 4.7 months
+
+Claude Opus 4.6, and the tasks that were tried at least four times:
+up to one hour: 155 tasks, 144 always right, 8 sometimes, 3 never
+   right after 1, 2, 3 and 4 tries:    96   97   97   98
+   if every try were a new throw:      96  100  100  100
+more than one hour: 73 tasks, 32 always right, 21 sometimes, 20 never
+   right after 1, 2, 3 and 4 tries:    60   66   68   70
+   if every try were a new throw:      60   84   93   97

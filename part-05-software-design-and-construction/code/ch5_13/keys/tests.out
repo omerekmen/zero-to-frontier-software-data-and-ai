@@ -1,0 +1,6 @@
+test src/lib.rs - (line 11) - compile fail ... ok
+test src/lib.rs - (line 5) - compile fail ... ok
+test tests::a_person_decides_about_the_tests ... ok
+test tests::it_reads_and_changes_alone ... ok
+test tests::some_doors_have_no_key ... ok
+test tests::what_nobody_has_thought_of_is_a_question ... ok

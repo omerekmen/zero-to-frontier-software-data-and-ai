@@ -1,0 +1,16 @@
+rounds   on the desk at the end   read altogether
+    10                   30,000           217,500
+    20                   45,000           585,000
+    40                   75,000         1,770,000
+    80                  135,000         5,940,000
+   160                  255,000        21,480,000
+
+one talk with 80 rounds:       5,940,000
+four talks with 20 rounds:     2,340,000
+
+The code of whole programs, if four letters are one token:
+cargo          2.8 million tokens, 2.8 desks
+scikit-learn   4.3 million tokens, 4.3 desks
+django         5.3 million tokens, 5.3 desks
+numpy          6.7 million tokens, 6.7 desks
+pandas         7.3 million tokens, 7.3 desks

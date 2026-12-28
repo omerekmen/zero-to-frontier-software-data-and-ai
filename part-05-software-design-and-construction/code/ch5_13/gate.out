@@ -1,0 +1,13 @@
+yes  read    src/fee.py
+yes  change  src/fee.py
+yes  run     pytest
+ask  change  tests/test_fee.py
+no   change  nights/2026-12-24.txt
+no   read    src/../secrets/bank.key
+no   read    ../lena/.ssh/id_ed25519
+ask  run     git push
+ask  run     pip install ride-fees
+
+The nights shall go away, written in 8 ways:
+a list of forbidden words stops 2 of them
+a list of allowed ones lets 0 of them through without a question

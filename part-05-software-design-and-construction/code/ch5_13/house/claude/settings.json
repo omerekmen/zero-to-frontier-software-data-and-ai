@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": ["Bash(pytest -q)", "Bash(mypy --strict .)", "Bash(git diff)"],
+    "ask": ["Edit(./tests/**)", "Edit(./pyproject.toml)", "Bash(git push *)"],
+    "deny": ["Read(./secrets/**)", "Edit(./nights/**)"]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PROJECT_DIR}/.claude/hooks/nights.py",
+            "args": [],
+            "onFailure": "block"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          { "type": "command", "command": "${CLAUDE_PROJECT_DIR}/.claude/hooks/finished.py", "args": [] }
+        ]
+      }
+    ]
+  }
+}

@@ -51,7 +51,7 @@ Why do people still type, when everybody else clicks?
 - **A line can be repeated.** You can save it, send it to a colleague, keep it in Git, and let a computer run it every night. Nobody can do this with twelve clicks.
 - **Lines can be combined.** Small programs hand their results to each other. Together they answer questions that no designer of a window has foreseen.
 - **A line travels well.** A few letters reach a server on another continent as easily as the computer on your desk.
-- **Others can type, too.** Scripts, build systems, and AI agents such as Claude Code work by writing such lines and reading the answers (chapter 5.13).
+- **Others can type, too.** Scripts, build systems, and AI agents such as Claude Code work by writing such lines and reading the answers (chapter [5.13](../part-05-software-design-and-construction/13-ai-assisted-software-development.md)).
 
 A window shows you what is possible. A command line expects that you know it, and this is its price. The next section pays the first part.
 

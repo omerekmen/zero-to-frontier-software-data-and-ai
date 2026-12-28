@@ -1,0 +1,324 @@
+version,kind,what,held back by
+plain,none,as it is,nobody
+plain,mixed up,on_the_shelf: today for thing,types
+plain,invented,on_the_shelf: fetched_of,types
+plain,the other way round,on_the_shelf: or for and,strict
+plain,mixed up,on_the_shelf: thing for today,types
+plain,the other way round,on_the_shelf: + for -,strict
+plain,mixed up,on_the_shelf: today for thing,types
+plain,invented,on_the_shelf: found_of,types
+plain,the other way round,on_the_shelf: <= for <,strict
+plain,invented,is_mine: any_of,types
+plain,mixed up,is_mine: trips for trip,types
+plain,mixed up,is_mine: ride for trip,types
+plain,mixed up,is_mine: guest for trip,types
+plain,invented,is_mine: ride_of,types
+plain,the other way round,is_mine: != for ==,happy
+plain,mixed up,is_mine: trips for ride,types
+plain,mixed up,is_mine: guest for ride,happy
+plain,mixed up,is_mine: trip for ride,types
+plain,the other way round,is_mine: or for and,strict
+plain,mixed up,is_mine: trips for trip,types
+plain,mixed up,is_mine: ride for trip,types
+plain,mixed up,is_mine: guest for trip,types
+plain,invented,is_mine: guest_of,types
+plain,the other way round,is_mine: != for ==,happy
+plain,mixed up,is_mine: trips for guest,types
+plain,mixed up,is_mine: ride for guest,happy
+plain,mixed up,is_mine: trip for guest,types
+plain,mixed up,is_mine: ride for trips,types
+plain,mixed up,is_mine: guest for trips,types
+plain,mixed up,is_mine: trip for trips,types
+plain,invented,answer: is_mine_of,types
+plain,mixed up,answer: things for trips,types
+plain,mixed up,answer: ride for trips,types
+plain,mixed up,answer: guest for trips,types
+plain,mixed up,answer: today for trips,types
+plain,mixed up,answer: thing for trips,types
+plain,mixed up,answer: trips for ride,types
+plain,mixed up,answer: things for ride,types
+plain,mixed up,answer: guest for ride,happy
+plain,mixed up,answer: today for ride,happy
+plain,mixed up,answer: thing for ride,types
+plain,mixed up,answer: trips for guest,types
+plain,mixed up,answer: things for guest,types
+plain,mixed up,answer: ride for guest,happy
+plain,mixed up,answer: today for guest,happy
+plain,mixed up,answer: thing for guest,types
+plain,mixed up,answer: trips for thing,types
+plain,mixed up,answer: things for thing,types
+plain,mixed up,answer: ride for thing,types
+plain,mixed up,answer: guest for thing,types
+plain,mixed up,answer: today for thing,types
+plain,invented,answer: what_of,types
+plain,mixed up,answer: trips for things,types
+plain,mixed up,answer: ride for things,types
+plain,mixed up,answer: guest for things,types
+plain,mixed up,answer: today for things,types
+plain,mixed up,answer: thing for things,types
+plain,mixed up,answer: trips for thing,types
+plain,mixed up,answer: things for thing,types
+plain,mixed up,answer: ride for thing,types
+plain,mixed up,answer: guest for thing,types
+plain,mixed up,answer: today for thing,types
+plain,invented,answer: ride_of,types
+plain,the other way round,answer: != for ==,happy
+plain,mixed up,answer: trips for ride,types
+plain,mixed up,answer: things for ride,types
+plain,mixed up,answer: guest for ride,happy
+plain,mixed up,answer: today for ride,happy
+plain,mixed up,answer: thing for ride,types
+plain,the other way round,answer: or for and,strict
+plain,invented,answer: on_the_shelf_of,types
+plain,mixed up,answer: trips for thing,types
+plain,mixed up,answer: things for thing,types
+plain,mixed up,answer: ride for thing,types
+plain,mixed up,answer: guest for thing,types
+plain,mixed up,answer: today for thing,types
+plain,mixed up,answer: trips for today,types
+plain,mixed up,answer: things for today,types
+plain,mixed up,answer: ride for today,strict
+plain,mixed up,answer: guest for today,strict
+plain,mixed up,answer: thing for today,types
+plain,swapped,"answer: (today, thing)",types
+plain,swapped,"answer: (ride, trips",types
+plain,swapped,"answer: guest, ride)",happy
+plain,invented,days_left: max_of,types
+plain,wrong number,days_left: 1 for 0,strict
+plain,the other way round,days_left: + for -,happy
+plain,mixed up,days_left: thing for today,types
+plain,the other way round,days_left: + for -,happy
+plain,mixed up,days_left: today for thing,types
+plain,invented,days_left: found_of,types
+plain,the other way round,bring_home: - for +,happy
+plain,mixed up,bring_home: pieces for metres,happy
+plain,wrong number,bring_home: 1001 for 1000,happy
+plain,the other way round,bring_home: - for +,strict
+plain,wrong number,bring_home: 101 for 100,strict
+plain,invented,bring_home: max_of,types
+plain,wrong number,bring_home: 1 for 0,happy
+plain,mixed up,bring_home: metres for pieces,happy
+plain,the other way round,bring_home: + for -,happy
+plain,wrong number,bring_home: 4 for 3,strict
+plain,forgotten,nobody asks whose ride it is,strict
+plain,forgotten,nobody looks at the ride,strict
+plain,forgotten,nobody looks at the ride,strict
+plain,forgotten,nobody looks at the guest,strict
+plain,forgotten,nobody asks whether it is still there,strict
+plain,forgotten,it may have been fetched already,strict
+plain,forgotten,it lies there for ever,strict
+plain,forgotten,days left may be below zero,strict
+plain,forgotten,one piece becomes cheaper,happy
+own types,none,as it is,nobody
+own types,mixed up,on_the_shelf: today for thing,types
+own types,invented,on_the_shelf: fetched_of,types
+own types,the other way round,on_the_shelf: or for and,strict
+own types,mixed up,on_the_shelf: thing for today,types
+own types,the other way round,on_the_shelf: + for -,strict
+own types,mixed up,on_the_shelf: today for thing,types
+own types,invented,on_the_shelf: found_of,types
+own types,the other way round,on_the_shelf: <= for <,strict
+own types,invented,is_mine: any_of,types
+own types,mixed up,is_mine: trips for trip,types
+own types,mixed up,is_mine: ride for trip,types
+own types,mixed up,is_mine: guest for trip,types
+own types,invented,is_mine: ride_of,types
+own types,the other way round,is_mine: != for ==,happy
+own types,mixed up,is_mine: trips for ride,types
+own types,mixed up,is_mine: guest for ride,types
+own types,mixed up,is_mine: trip for ride,types
+own types,the other way round,is_mine: or for and,strict
+own types,mixed up,is_mine: trips for trip,types
+own types,mixed up,is_mine: ride for trip,types
+own types,mixed up,is_mine: guest for trip,types
+own types,invented,is_mine: guest_of,types
+own types,the other way round,is_mine: != for ==,happy
+own types,mixed up,is_mine: trips for guest,types
+own types,mixed up,is_mine: ride for guest,types
+own types,mixed up,is_mine: trip for guest,types
+own types,mixed up,is_mine: ride for trips,types
+own types,mixed up,is_mine: guest for trips,types
+own types,mixed up,is_mine: trip for trips,types
+own types,invented,answer: is_mine_of,types
+own types,mixed up,answer: things for trips,types
+own types,mixed up,answer: ride for trips,types
+own types,mixed up,answer: guest for trips,types
+own types,mixed up,answer: today for trips,types
+own types,mixed up,answer: thing for trips,types
+own types,mixed up,answer: trips for ride,types
+own types,mixed up,answer: things for ride,types
+own types,mixed up,answer: guest for ride,types
+own types,mixed up,answer: today for ride,types
+own types,mixed up,answer: thing for ride,types
+own types,mixed up,answer: trips for guest,types
+own types,mixed up,answer: things for guest,types
+own types,mixed up,answer: ride for guest,types
+own types,mixed up,answer: today for guest,types
+own types,mixed up,answer: thing for guest,types
+own types,mixed up,answer: trips for thing,types
+own types,mixed up,answer: things for thing,types
+own types,mixed up,answer: ride for thing,types
+own types,mixed up,answer: guest for thing,types
+own types,mixed up,answer: today for thing,types
+own types,invented,answer: what_of,types
+own types,mixed up,answer: trips for things,types
+own types,mixed up,answer: ride for things,types
+own types,mixed up,answer: guest for things,types
+own types,mixed up,answer: today for things,types
+own types,mixed up,answer: thing for things,types
+own types,mixed up,answer: trips for thing,types
+own types,mixed up,answer: things for thing,types
+own types,mixed up,answer: ride for thing,types
+own types,mixed up,answer: guest for thing,types
+own types,mixed up,answer: today for thing,types
+own types,invented,answer: ride_of,types
+own types,the other way round,answer: != for ==,happy
+own types,mixed up,answer: trips for ride,types
+own types,mixed up,answer: things for ride,types
+own types,mixed up,answer: guest for ride,types
+own types,mixed up,answer: today for ride,types
+own types,mixed up,answer: thing for ride,types
+own types,the other way round,answer: or for and,strict
+own types,invented,answer: on_the_shelf_of,types
+own types,mixed up,answer: trips for thing,types
+own types,mixed up,answer: things for thing,types
+own types,mixed up,answer: ride for thing,types
+own types,mixed up,answer: guest for thing,types
+own types,mixed up,answer: today for thing,types
+own types,mixed up,answer: trips for today,types
+own types,mixed up,answer: things for today,types
+own types,mixed up,answer: ride for today,types
+own types,mixed up,answer: guest for today,types
+own types,mixed up,answer: thing for today,types
+own types,swapped,"answer: (today, thing)",types
+own types,swapped,"answer: (ride, trips",types
+own types,swapped,"answer: guest, ride)",types
+own types,invented,days_left: max_of,types
+own types,wrong number,days_left: 1 for 0,strict
+own types,the other way round,days_left: + for -,happy
+own types,mixed up,days_left: thing for today,types
+own types,the other way round,days_left: + for -,happy
+own types,mixed up,days_left: today for thing,types
+own types,invented,days_left: found_of,types
+own types,the other way round,bring_home: - for +,happy
+own types,mixed up,bring_home: pieces for metres,happy
+own types,wrong number,bring_home: 1001 for 1000,happy
+own types,the other way round,bring_home: - for +,strict
+own types,wrong number,bring_home: 101 for 100,strict
+own types,invented,bring_home: max_of,types
+own types,wrong number,bring_home: 1 for 0,happy
+own types,mixed up,bring_home: metres for pieces,happy
+own types,the other way round,bring_home: + for -,happy
+own types,wrong number,bring_home: 4 for 3,strict
+own types,forgotten,nobody asks whose ride it is,strict
+own types,forgotten,nobody looks at the ride,strict
+own types,forgotten,nobody looks at the ride,strict
+own types,forgotten,nobody looks at the guest,strict
+own types,forgotten,nobody asks whether it is still there,strict
+own types,forgotten,it may have been fetched already,strict
+own types,forgotten,it lies there for ever,strict
+own types,forgotten,days left may be below zero,strict
+own types,forgotten,one piece becomes cheaper,happy
+rust,none,as it is,nobody
+rust,mixed up,on_the_shelf: today for thing,types
+rust,invented,on_the_shelf: fetched_of,types
+rust,the other way round,on_the_shelf: || for &&,strict
+rust,mixed up,on_the_shelf: thing for today,types
+rust,the other way round,on_the_shelf: + for -,strict
+rust,mixed up,on_the_shelf: today for thing,types
+rust,invented,on_the_shelf: found_of,types
+rust,the other way round,on_the_shelf: <= for <,strict
+rust,mixed up,is_mine: ride for trips,types
+rust,mixed up,is_mine: guest for trips,types
+rust,mixed up,is_mine: trip for trips,types
+rust,invented,is_mine: iter_of,types
+rust,invented,is_mine: any_of,types
+rust,invented,is_mine: ride_of,types
+rust,the other way round,is_mine: != for ==,happy
+rust,mixed up,is_mine: trips for ride,types
+rust,mixed up,is_mine: guest for ride,types
+rust,mixed up,is_mine: trip for ride,types
+rust,the other way round,is_mine: || for &&,strict
+rust,mixed up,is_mine: trips for trip,types
+rust,mixed up,is_mine: ride for trip,types
+rust,mixed up,is_mine: guest for trip,types
+rust,invented,is_mine: guest_of,types
+rust,the other way round,is_mine: != for ==,happy
+rust,mixed up,is_mine: trips for guest,types
+rust,mixed up,is_mine: ride for guest,types
+rust,mixed up,is_mine: trip for guest,types
+rust,invented,answer: is_mine_of,types
+rust,mixed up,answer: things for trips,types
+rust,mixed up,answer: ride for trips,types
+rust,mixed up,answer: guest for trips,types
+rust,mixed up,answer: today for trips,types
+rust,mixed up,answer: thing for trips,types
+rust,mixed up,answer: trips for ride,types
+rust,mixed up,answer: things for ride,types
+rust,mixed up,answer: guest for ride,types
+rust,mixed up,answer: today for ride,types
+rust,mixed up,answer: thing for ride,types
+rust,mixed up,answer: trips for guest,types
+rust,mixed up,answer: things for guest,types
+rust,mixed up,answer: ride for guest,types
+rust,mixed up,answer: today for guest,types
+rust,mixed up,answer: thing for guest,types
+rust,mixed up,answer: trips for things,types
+rust,mixed up,answer: ride for things,types
+rust,mixed up,answer: guest for things,types
+rust,mixed up,answer: today for things,types
+rust,mixed up,answer: thing for things,types
+rust,invented,answer: iter_of,types
+rust,invented,answer: filter_of,types
+rust,invented,answer: ride_of,types
+rust,the other way round,answer: != for ==,happy
+rust,mixed up,answer: trips for ride,types
+rust,mixed up,answer: things for ride,types
+rust,mixed up,answer: guest for ride,types
+rust,mixed up,answer: today for ride,types
+rust,mixed up,answer: thing for ride,types
+rust,the other way round,answer: || for &&,strict
+rust,invented,answer: on_the_shelf_of,types
+rust,mixed up,answer: trips for thing,types
+rust,mixed up,answer: things for thing,types
+rust,mixed up,answer: ride for thing,types
+rust,mixed up,answer: guest for thing,types
+rust,mixed up,answer: today for thing,types
+rust,mixed up,answer: trips for today,types
+rust,mixed up,answer: things for today,types
+rust,mixed up,answer: ride for today,types
+rust,mixed up,answer: guest for today,types
+rust,mixed up,answer: thing for today,types
+rust,invented,answer: map_of,types
+rust,invented,answer: what_of,types
+rust,invented,answer: clone_of,types
+rust,invented,answer: collect_of,types
+rust,swapped,"answer: (today, thing)",types
+rust,swapped,"answer: (ride, trips",types
+rust,swapped,"answer: guest, ride)",types
+rust,wrong number,days_left: 1 for 0,strict
+rust,invented,days_left: max_of,types
+rust,the other way round,days_left: + for -,happy
+rust,mixed up,days_left: thing for today,types
+rust,the other way round,days_left: + for -,happy
+rust,mixed up,days_left: today for thing,types
+rust,invented,days_left: found_of,types
+rust,the other way round,bring_home: - for +,happy
+rust,mixed up,bring_home: pieces for metres,happy
+rust,wrong number,bring_home: 1001 for 1000,happy
+rust,the other way round,bring_home: - for +,strict
+rust,wrong number,bring_home: 101 for 100,strict
+rust,wrong number,bring_home: 1 for 0,happy
+rust,invented,bring_home: max_of,types
+rust,mixed up,bring_home: metres for pieces,happy
+rust,the other way round,bring_home: + for -,happy
+rust,wrong number,bring_home: 4 for 3,strict
+rust,forgotten,nobody asks whose ride it is,strict
+rust,forgotten,nobody looks at the ride,strict
+rust,forgotten,nobody looks at the ride,strict
+rust,forgotten,nobody looks at the guest,strict
+rust,forgotten,nobody asks whether it is still there,strict
+rust,forgotten,it may have been fetched already,strict
+rust,forgotten,it lies there for ever,strict
+rust,forgotten,days left may be below zero,strict
+rust,forgotten,one piece becomes cheaper,happy

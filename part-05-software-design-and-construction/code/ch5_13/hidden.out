@@ -1,0 +1,12 @@
+tests     the tests that it     as many tests that     in truth, it
+          has seen: red         it has not seen: red   is wrong in
+    1             0 of 100               48 of 100             48 of 100
+    2             0 of 100               18 of 100             18 of 100
+    3             0 of 100               12 of 100             12 of 100
+    5             0 of 100                8 of 100              8 of 100
+   10             0 of 100                4 of 100              4 of 100
+   20             0 of 100                1 of 100              1 of 100
+
+So many tests have to be green, until it is wrong in less than 5 of 100 cases:
+for one program, written before anybody has seen a test:       60
+for the best of 33,952 programs, tried until it is green: 269

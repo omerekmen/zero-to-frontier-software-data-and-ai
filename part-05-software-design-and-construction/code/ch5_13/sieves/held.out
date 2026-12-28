@@ -1,0 +1,37 @@
+Python, everything is an int     types   happy tests   strict tests   nobody
+   invented              12        12             0              0        0
+   mixed up              67        55            10              2        0
+   swapped                3         2             1              0        0
+   the other way round    13         0             7              6        0
+   wrong number           5         0             2              3        0
+   forgotten              9         0             1              8        0
+   all of them          109        69            21             19        0
+
+Python, with types of its own    types   happy tests   strict tests   nobody
+   invented              12        12             0              0        0
+   swapped                3         3             0              0        0
+   mixed up              67        65             2              0        0
+   the other way round    13         0             7              6        0
+   wrong number           5         0             2              3        0
+   forgotten              9         0             1              8        0
+   all of them          109        80            12             17        0
+
+Rust, with types of its own      types   happy tests   strict tests   nobody
+   invented              18        18             0              0        0
+   swapped                3         3             0              0        0
+   mixed up              54        52             2              0        0
+   the other way round    13         0             7              6        0
+   wrong number           5         0             2              3        0
+   forgotten              9         0             1              8        0
+   all of them          102        73            12             17        0
+
+What it had forgotten, in Python with types of its own:
+   nobody asks whose ride it is             held back by: strict
+   nobody looks at the ride                 held back by: strict
+   nobody looks at the ride                 held back by: strict
+   nobody looks at the guest                held back by: strict
+   nobody asks whether it is still there    held back by: strict
+   it may have been fetched already         held back by: strict
+   it lies there for ever                   held back by: strict
+   days left may be below zero              held back by: strict
+   one piece becomes cheaper                held back by: happy

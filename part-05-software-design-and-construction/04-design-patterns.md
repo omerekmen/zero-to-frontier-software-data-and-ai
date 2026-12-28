@@ -1045,7 +1045,7 @@ There are experiments with patterns, and they are honest enough to contradict ea
 - **In 2001, patterns looked good.** 29 professionals [changed small programs](https://ps.ipd.kit.edu/english/176_778.php), some with a pattern and some with a simpler solution. In most of the nine tasks, the pattern helped, or at least it did no harm. In a few of them, it did.
 - **In 2004, it depended on the pattern.** [44 paid participants](https://ps.ipd.kit.edu/886.php) did similar tasks at the computer. After a short course, the groups with an observer and with a decorator needed only about half as much time. The composite was hard for many of them, because of the recursion. And with the visitor, things got worse. Only 7 of 22 people used it at all, although it was already there, and there were more mistakes.
 - **In 2011, the first experiment was repeated three times.** [Two results were mixed, and one did not fit at all](https://forrt.org/flora-replication-atlas/doi/10.1109/32.988711/).
-- **Coding assistants know the names.** But when they have to continue a project, they [often miss the patterns](https://arxiv.org/abs/2501.04835) that it already has. So tell them (chapter 5.13).
+- **Coding assistants know the names.** But when they have to continue a project, they [often miss the patterns](https://arxiv.org/abs/2501.04835) that it already has. So tell them (chapter [5.13](13-ai-assisted-software-development.md)).
 
 One thing fits together here. The visitor, which is only a disguised `match`, is also the pattern that people found hardest.
 

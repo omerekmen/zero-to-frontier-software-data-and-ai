@@ -1,0 +1,22 @@
+It knows 33,952 programs with at most five pieces.
+
+One more test: 10 minutes cost 210 cents
+   145 programs are green. The shortest one: (30 * (m - 3))
+   What is wrong with it: for m = 0, it says -90, and not 0
+
+One more test: 0 minutes cost 0 cents
+   43 programs are green. The shortest one: (m + (m * (m + m)))
+   What is wrong with it: for m = 1, it says 3, and not 0
+
+One more test: 3 minutes cost 0 cents
+   12 programs are green. The shortest one: (m * (3 * (m - 3)))
+   What is wrong with it: for m = 1, it says -6, and not 0
+
+One more test: 4 minutes cost 30 cents
+   5 programs are green. The shortest one: max(0, (30 * (m - 3)))
+   What is wrong with it: nothing, it is right
+
+And with two tests that somebody has chosen well, 4 and 2 minutes:
+   7 programs are green. The shortest one: max(0, (30 * (m - 3)))
+With 10 and 2 minutes:
+   5 programs are green. The shortest one: max(0, (30 * (m - 3)))

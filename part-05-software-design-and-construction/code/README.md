@@ -511,12 +511,54 @@ scikit-learn in one folder, and then `python3.15 history/measure.py FOLDER stale
 to 15 minutes for each table. It only reads the histories, and never starts anything in them. The commits of December 28,
 2026 stand in the program. For Rust, the list of commits is enough: `git clone --filter=tree:0 --no-checkout`.
 
+## 5.13 AI-assisted software development: `ch5_13/`
+
+Who told it that? Begin with `python3.15 exam.py`. A small helper writes programs until our tests are green, and you see what
+it does where nobody has asked. Then read `loop.py`. It is a whole coding agent, only smaller than the others, and the helper
+plays the model in it.
+
+You need no assistant, no key and no money for any of these programs, and no package. Only the tests need pytest, and the
+sieves need mypy and Rust.
+
+| File | What it is |
+| --- | --- |
+| `helper.py`, `exam.py` | 33,952 programs made of a few pieces, and which of them pass our tests |
+| `loop.py` | The loop around the model, with two tools |
+| `card.md`, `house/` | A card with which an assistant can work, and the page, the skill, the rules and the hooks of Rides |
+| `desk.py`, `history/sizes.py` | How much it has read until it has finished, and how large real programs are |
+| `long_tasks.py` | 24,008 real tries: how long may a task be? |
+| `gate.py`, `stranger.py`, `names.py` | What it may do alone, a note from a stranger, and packages that nobody knows |
+| `sieves/` | 109 mistakes in Python and 102 in Rust, and which check holds back which of them |
+| `steps.py`, `worth.py` | What a green light is worth, and when it is worth it to give something away |
+| `who.py`, `history/` | Ten histories: how many changes say that an assistant has helped? |
+| `sixteen.py` | Sixteen people, 246 tasks, and what the clock has said |
+| `drafts.py`, `hidden.py` | What a late green light is worth, and tests that nobody has seen |
+| `keys/` | A Rust crate in which nothing happens without a key |
+| `refused/` | What the compiler says to a thief, to somebody who uses a key twice, and to a wish without a rule |
+| `exercises.py` | The programs behind some of the answers |
+| `test_assistant.py` | 28 tests |
+
+The folder `house/claude` has no dot in front of its name, and this is on purpose. So nothing in it runs by itself when you
+open this repository with an assistant. Read it first, and then copy it as `.claude` into a program of your own.
+
+The crate `keys` has four tests, and two examples that must not compile. It needs no other crate, and contains no `unsafe`.
+The file `rust-toolchain.toml` asks for Rust 1.100.1, and `rustup` loads it if it is missing.
+
+`sh run_all.sh python3.15 /tmp/out` repeats everything in about a minute and a half, and nothing here depends on the clock. On
+its first run, `long_tasks.py` and `sixteen.py` load two tables (15 MB) from their authors, and compare them with a saved
+SHA-256. They come without a licence, so they are not in this repository.
+
+The tables in `history/` are not made anew. For this, you need the histories of the ten programs in one folder, and the list
+of commits is enough: `git clone --bare --single-branch --filter=tree:0 --shallow-since=2025-01-01 ADDRESS NAME`. Then run
+`python3.15 history/measure.py FOLDER`. It only reads the messages, and never starts anything. The commits of December 2026
+stand in `programs.csv`. For `sizes.py`, five of them need their files, too.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.10 GHz). The
 Python files pass `ruff format`, `ruff check` and `mypy --strict`, and the Rust files pass `cargo fmt` and `cargo clippy`.
-The outputs of 5.2 to 5.4, of 5.6 and of 5.8 also come from mypy (2.3.1 and 2.5.0 say the same), those of 5.2 from ruff
-0.17.7, gcc 13.3.0 and clang-format 18.1.3, those of 5.3 to 5.12 from pytest 9.2.0, those of 5.5 from Hypothesis 6.170.28,
-and those of 5.6 and 5.12 from Git 2.43.0. The names in 5.4 come from OpenJDK 25.0.5.1 and from the libraries of Python and Rust. The programs
-that are bad on purpose are the exception: those in the folders `refused/`, `red/`, `twice/` and `cellar/`, the old program
+The outputs of 5.2 to 5.4, of 5.6 and of 5.8 also come from mypy (2.3.1 and 2.5.0 say the same), those of 5.13 from mypy
+2.4.1, those of 5.2 from ruff 0.17.7, gcc 13.3.0 and clang-format 18.1.3, those of 5.3 to 5.13 from pytest 9.2.0, those of
+5.5 from Hypothesis 6.170.28, and those of 5.6 and 5.12 from Git 2.43.0. The names in 5.4 come from OpenJDK 25.0.5.1 and from
+the libraries of Python and Rust. The programs that are bad on purpose are the exception: those in the folders `refused/`, `red/`, `twice/` and `cellar/`, the old program
 of 5.2, its first four steps, the first eight steps of 5.6, and the tests that call them.

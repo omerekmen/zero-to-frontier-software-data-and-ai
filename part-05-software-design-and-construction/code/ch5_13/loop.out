@@ -1,0 +1,9 @@
+it wants:  write m                              it hears: written
+it wants:  test                                 it hears: red: 3 minutes should cost 0, and not 3
+it wants:  write 0                              it hears: written
+it wants:  test                                 it hears: red: 4 minutes should cost 30, and not 0
+it wants:  write (30 * (m - 3))                 it hears: written
+it wants:  test                                 it hears: red: 0 minutes should cost 0, and not -90
+it wants:  write max(0, (30 * (m - 3)))         it hears: written
+it wants:  test                                 it hears: all tests are green
+it says:   I have finished. All tests are green.

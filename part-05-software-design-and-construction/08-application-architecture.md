@@ -1030,7 +1030,7 @@ What does not work is the way in between, where every class is half a row and ha
 
 ### A colleague who never gets tired
 
-More and more code is written by assistants (chapter 5.13). They are fast, and they like to take the shortest way. If the database is easy to reach from the model, sooner or later one of them will do it. You can write *please do not do this* into a document, and hope that it will be read.
+More and more code is written by assistants (chapter [5.13](13-ai-assisted-software-development.md)). They are fast, and they like to take the shortest way. If the database is easy to reach from the model, sooner or later one of them will do it. You can write *please do not do this* into a document, and hope that it will be read.
 
 Or you give them `rings.toml`. The guard runs after every change, and says in a single line what is wrong and where. Most assistants can repair this themselves. The same is true for people, by the way. A rule that answers within a second is learned much faster than one that comes in a review three days later.
 

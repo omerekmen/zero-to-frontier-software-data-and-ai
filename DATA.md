@@ -11,6 +11,7 @@ Most programs create their data themselves, or download them from their source o
 | What 5,174 people mean by words such as *probably*, counted, in `words/` | 5.11 | Adam Kucharski, *CAPphrase*, 2026, [10.5281/zenodo.18750055](https://doi.org/10.5281/zenodo.18750055) | CC BY 4.0 |
 | Numbers and titles of 749 PEPs and 647 RFCs, in `log/` | 5.11 | [python/peps](https://github.com/python/peps) and [rust-lang/rfcs](https://github.com/rust-lang/rfcs) | Public domain or CC0, and MIT or Apache 2.0 |
 | Numbers from the histories of six programs, in `history/`: no code, and no names of people | 5.12 | [cargo](https://github.com/rust-lang/cargo), [Django](https://github.com/django/django), [NumPy](https://github.com/numpy/numpy), [pandas](https://github.com/pandas-dev/pandas), [Rust](https://github.com/rust-lang/rust) and [scikit-learn](https://github.com/scikit-learn/scikit-learn) | MIT or Apache 2.0 (cargo, Rust), BSD 3-Clause (the others) |
+| Numbers from the histories of ten programs, in `history/`: no code, and no names of people | 5.13 | The six of chapter 5.12, and [CPython](https://github.com/python/cpython), [Linux](https://github.com/torvalds/linux), [PyTorch](https://github.com/pytorch/pytorch) and [ruff](https://github.com/astral-sh/ruff) | PSF License 2.0 (CPython), GPL 2.0 (Linux), BSD 3-Clause (PyTorch), MIT (ruff), the others as above |
 | Flights from New York in 2013, an excerpt | 12.9 | nycflights13 | CC0 |
 | Penguins of the Palmer Archipelago | 12.10 | Horst, Hill and Gorman, palmerpenguins, 2020 | CC0 |
 | An electrocardiogram, an excerpt of record 208 | 12.11 | Moody and Mark, MIT-BIH Arrhythmia Database, PhysioNet, through SciPy | ODC-BY 1.0 |
@@ -22,6 +23,8 @@ Most programs create their data themselves, or download them from their source o
 | Animals and geyser eruptions, two small tables | 12.15 | R packages robustbase and MASS | Published measurements |
 
 The 8,252 tasks of chapter 5.12 are not here, because their licence does not allow changed copies. `estimates.py` loads them from their authors: *SiP Task Effort Estimation*, 2019, Dr Stephen Cullum / Software in Partnership Limited, [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/), [Derek-Jones/SiP_dataset](https://github.com/Derek-Jones/SiP_dataset).
+
+The 24,008 runs and the 246 tasks of chapter 5.13 are not here either, because they come without a licence. `long_tasks.py` and `sixteen.py` load them from their authors, [METR/eval-analysis-public](https://github.com/METR/eval-analysis-public) and [METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs](https://github.com/METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs), and compare them with a saved SHA-256. `long_tasks.csv` holds what we have worked out from them.
 
 The rides of Parts II and III are invented: `make_rides.py` writes them. The other `.csv`, `.json` and `.npz` files next to the programs are results that the programs computed.
 

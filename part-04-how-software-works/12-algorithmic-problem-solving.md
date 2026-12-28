@@ -717,7 +717,7 @@ This happens to everybody, and it belongs to the interview. What helps:
 
 An assistant writes `one_walk` in a few seconds. Do such interviews still make sense? The companies seem to think so. In 2025, [a survey](https://interviewing.io/blog/how-is-ai-changing-interview-processes-not-much-and-a-whole-lot) asked 52 interviewers from the largest technology companies whether their company had given up questions about algorithms. Not one of them said yes. But the form is changing in two directions. Google [has brought back interviews in the office](https://analyticsindiamag.com/global-tech/big-tech-brings-back-in-person-interviews-for-technical-rounds/), where nobody else can help you. And in 2026, it announced a round in which [an assistant is allowed](https://finance.yahoo.com/sectors/technology/articles/asking-kid-math-test-without-151500986.html), as [Meta](https://www.entrepreneur.com/business-news/google-is-testing-a-new-rule-transform-job-interviews) had done before. In this round, you read and repair a program that you have not written.
 
-For both forms, you need the same thing. The assistant does not know whether two rides at 10:00 are one car or two. It does not notice that nobody has asked. This remains your work, also after the interview (chapter 5.13).
+For both forms, you need the same thing. The assistant does not know whether two rides at 10:00 are one car or two. It does not notice that nobody has asked. This remains your work, also after the interview (chapter [5.13](../part-05-software-design-and-construction/13-ai-assisted-software-development.md)).
 
 ### How to practise
 

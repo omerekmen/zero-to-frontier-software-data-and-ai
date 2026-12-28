@@ -869,7 +869,7 @@ A guest writes that two cents are missing on her bill. What do you do first? Not
 
 It is late, and one test is red. It would be so easy to change the number in the test until it is green. Perhaps it is even right, and the mistake is really in the test. But find this out first. The people with the mirror also had two red instruments, and they were sure that the instruments were wrong.
 
-Coding assistants know this temptation, too. If you only say *make the tests green*, they may change the test. More about this in chapter 5.13.
+Coding assistants know this temptation, too. If you only say *make the tests green*, they may change the test. More about this in chapter [5.13](13-ai-assisted-software-development.md).
 
 ## [L3] Rust: tests next to the code
 

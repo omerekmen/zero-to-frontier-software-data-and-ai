@@ -601,7 +601,7 @@ The last remark is the best one. It is not about a nicer word. It says that Osca
 
 This check is one of our tests, so it runs after every change. A new word is not forbidden. It only needs an entry in the dictionary, and before you write one, you have to talk to somebody. This is the whole purpose.
 
-The tool has about 70 lines, and it is rough. It cannot tell whether a name is a good one. But it never gets tired. And your dictionary has a second reader. A coding assistant has learned its words from the whole world, where people say *customer*, *order* and *booking*. If you give it your dictionary, it says *guest* and *request* (more about this in chapter 5.13).
+The tool has about 70 lines, and it is rough. It cannot tell whether a name is a good one. But it never gets tired. And your dictionary has a second reader. A coding assistant has learned its words from the whole world, where people say *customer*, *order* and *booking*. If you give it your dictionary, it says *guest* and *request* (more about this in chapter [5.13](13-ai-assisted-software-development.md)).
 
 ## [L4] In practice
 

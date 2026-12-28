@@ -1,0 +1,28 @@
+              changes      say so, of 100    how many    of these, from
+           since 2025    in autumn 2026      people    a single person
+pandas          4,373              70.7          41          94 of 100
+scikit-learn    2,287               9.8          10          40 of 100
+cpython        10,180               8.9          41          74 of 100
+pytorch        34,048              13.4         243          17 of 100
+linux         183,570              11.1         972           4 of 100
+ruff           10,318               0.3          27          23 of 100
+numpy           3,856               2.8          14          44 of 100
+rust           43,630               0.1          19          12 of 100
+django          2,037               0.0           0           -
+cargo           3,527               0.0           0           -
+
+pandas          all changes    say so      Linux    all changes    say so
+2026-01              222         0      2026-01        8,170         0
+2026-02              147         3      2026-02        4,535         4
+2026-03              334       151      2026-03        8,960        45
+2026-04              247       142      2026-04        6,519       102
+2026-05              189        97      2026-05        8,216       308
+2026-06              192       115      2026-06        7,757       589
+2026-07              253       178      2026-07       10,198       815
+2026-08              275       167      2026-08        7,992       799
+2026-09              420       288      2026-09       10,810     1,574
+2026-10              476       348      2026-10       10,488     1,714
+2026-11              294       205      2026-11       12,455       447
+2026-12              227       111      2026-12       10,530       299
+pandas in 2025: 91 changes a month
+pandas in autumn 2026, without those that name an assistant: 116 a month

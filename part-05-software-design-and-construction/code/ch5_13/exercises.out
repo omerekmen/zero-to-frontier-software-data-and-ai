@@ -1,0 +1,9 @@
+2. (m * (3 * (m - 3))): one minute costs -6 cents. One of these minutes would help: [1, 2, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+4. After 12 answers, the loop stops it. The last thing that it has heard: there is no tool called test
+6. In one talk 7,357,500 tokens, in three talks 3,307,500
+7. One step 97.8 %, twenty steps 64 %
+8. Without a question: ['python -c "import shutil; shutil.rmtree(\'nights\')"']
+9. ['happy: green', 'strict: green']
+12. 25 %, and 64 %
+15. at most 0.42 % (three divided by 720 is 0.42 %)
+16. 71 % if we know nothing, 39 % for the long real tasks. One program needs 150 new tests, the best of 50 needs 346

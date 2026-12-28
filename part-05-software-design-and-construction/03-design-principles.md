@@ -782,7 +782,7 @@ YAGNI is not an excuse for bad code, though. You may only wait if you can add th
 5. Can I test it without the network, without files and without the clock?
 6. What is here only for *one day*?
 
-If you read the code of a colleague, or of an assistant (chapter 5.13), these six are worth more than all five letters of SOLID.
+If you read the code of a colleague, or of an assistant (chapter [5.13](13-ai-assisted-software-development.md)), these six are worth more than all five letters of SOLID.
 
 ## [L3] Rust: the compiler looks at the plug
 
