@@ -1,0 +1,6 @@
+cargo check: fine
+error: `todo` should not be present in production code
+  --> hotels/src/lib.rs:19:5
+   |
+19 |     todo!("ask Fatma how {name} is written")
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

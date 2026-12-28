@@ -1,0 +1,14 @@
+one change in …   best batch   runs for 100 changes   with halves
+      10 is bad            4                     59            61
+      20 is bad            5                     43            42
+      50 is bad            8                     27            24
+     100 is bad           11                     20            16
+     200 is bad           15                     14            10
+
+the compiler of Rust: changes, runs that let them in, changes in one run
+2016   3,279   1,974    1.7   44% came in a batch, half of the batches had 8 or more
+2018   3,964   2,048    1.9   53% came in a batch, half of the batches had 11 or more
+2020   5,538   2,132    2.6   70% came in a batch, half of the batches had 7 or more
+2022   6,346   2,391    2.7   73% came in a batch, half of the batches had 7 or more
+2024   7,374   2,603    2.8   76% came in a batch, half of the batches had 7 or more
+2026   8,072   1,656    4.9   90% came in a batch, half of the batches had 7 or more

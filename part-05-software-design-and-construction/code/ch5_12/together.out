@@ -1,0 +1,5 @@
+main           all is well
+metres         all is well
+hotels         all is well
+git merge      Merge made by the 'ort' strategy.
+both together  AssertionError: 501.0

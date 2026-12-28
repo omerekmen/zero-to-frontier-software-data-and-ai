@@ -1,0 +1,72 @@
+program,year,kind,lines,left,put_off
+cargo,2020,code,61228,38561,0
+cargo,2020,a note,65,25,0
+cargo,2021,code,68972,46015,0
+cargo,2021,a note,69,34,0
+cargo,2022,code,81928,56589,0
+cargo,2022,a note,100,37,0
+cargo,2023,code,100501,74518,0
+cargo,2023,a note,94,58,0
+cargo,2024,code,122690,107659,0
+cargo,2024,a note,97,73,0
+cargo,2025,code,136577,124600,0
+cargo,2025,a note,90,81,0
+django,2020,code,233571,144726,0
+django,2020,a note,61,33,0
+django,2021,code,245291,154574,0
+django,2021,a note,57,35,0
+django,2022,code,261842,245897,0
+django,2022,a note,60,39,0
+django,2023,code,269795,257583,0
+django,2023,a note,53,40,0
+django,2024,code,282577,272141,0
+django,2024,a note,55,42,0
+django,2025,code,295021,289688,0
+django,2025,a note,53,49,0
+numpy,2020,code,311038,245844,0
+numpy,2020,a note,325,170,0
+numpy,2021,code,328130,265284,0
+numpy,2021,a note,378,242,0
+numpy,2022,code,343873,282569,0
+numpy,2022,a note,442,309,0
+numpy,2023,code,347971,301839,0
+numpy,2023,a note,452,336,0
+numpy,2024,code,358348,325303,0
+numpy,2024,a note,463,361,0
+numpy,2025,code,350673,339243,0
+numpy,2025,a note,410,381,0
+scikit-learn,2020,code,189790,112775,0
+scikit-learn,2020,a note,311,140,0
+scikit-learn,2021,code,203882,156311,0
+scikit-learn,2021,a note,492,157,0
+scikit-learn,2021,with a version,1,0,0
+scikit-learn,2022,code,216676,179222,0
+scikit-learn,2022,a note,325,206,0
+scikit-learn,2022,with a version,122,0,0
+scikit-learn,2023,code,233628,205305,0
+scikit-learn,2023,a note,340,259,0
+scikit-learn,2023,with a version,89,0,0
+scikit-learn,2024,code,244803,226428,0
+scikit-learn,2024,a note,414,351,0
+scikit-learn,2024,with a version,152,0,1
+scikit-learn,2025,code,259047,247256,0
+scikit-learn,2025,a note,506,449,0
+scikit-learn,2025,with a version,86,2,9
+pandas,2020,code,280875,173543,0
+pandas,2020,a note,839,346,0
+pandas,2020,with a version,2,0,0
+pandas,2021,code,311863,210030,0
+pandas,2021,a note,808,427,0
+pandas,2021,with a version,35,0,0
+pandas,2022,code,330115,240169,0
+pandas,2022,a note,933,532,0
+pandas,2022,with a version,19,1,0
+pandas,2023,code,363109,285422,0
+pandas,2023,a note,1022,721,0
+pandas,2023,with a version,26,2,2
+pandas,2024,code,360732,304084,0
+pandas,2024,a note,1013,765,0
+pandas,2024,with a version,7,3,2
+pandas,2025,code,374165,322854,0
+pandas,2025,a note,965,801,0
+pandas,2025,with a version,7,4,2

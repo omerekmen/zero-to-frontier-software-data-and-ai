@@ -1,0 +1,7 @@
+error: this lint expectation is unfulfilled
+  --> prices/src/lib.rs:22:10
+   |
+22 | #[expect(dead_code, reason = "the bonus comes back on March 1, ask Fatma")]
+   |          ^^^^^^^^^
+   |
+   = note: the bonus comes back on March 1, ask Fatma

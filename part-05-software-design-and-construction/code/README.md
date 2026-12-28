@@ -472,12 +472,51 @@ files in the folder.
 about 900 MB of packed sources from PyPI and only reads them. `python3.15 log/count.py PEPS RFCS` reads copies of the two
 repositories. Ours are from December 28, 2026, at the commits `e003f7d7` and `8d546453`.
 
+## 5.12 Working as a software team: `ch5_12/`
+
+How soon will we find out? Begin with `python3.15 together.py`. It builds a repository in a temporary folder, lets two people
+work on their branches, and brings both together with real Git: there is no conflict, and nothing works. Then `python3.15
+door.py` shows how to keep such changes outside.
+
+No program needs a package. Only the tests need pytest. Many programs call Git (2.38 or newer), and they never touch a
+repository of yours.
+
+| File | What it is |
+| --- | --- |
+| `three_jobs.py`, `fourth_minute.py` | One by one or all at once, and a change that looks harmless |
+| `workshop.py` | A repository in a temporary folder, for all the others |
+| `one_line.py`, `merge3.py`, `same_as_git.py` | A conflict, a merge of three versions in twenty lines, and 1,500 comparisons with Git |
+| `together.py`, `door.py`, `morning.py` | Two changes that do not work together, a door in front of the main line, and who is in whose way |
+| `history/`, `stale.py` | 4,000 real changes: how quickly do they stop fitting, and how long did they wait? |
+| `estimates.py` | 8,252 real tasks: what was said, and how long it took |
+| `friday.py` | A forecast with dice that are made of the past |
+| `board.py`, `order.py` | Seven people and a limit for open cards, and which wish comes first |
+| `notes.py`, `due.py`, `shortcuts/` | How long a TODO stays, and a test that turns red on its day |
+| `look.py`, `batches.py`, `people.py` | How often one should look, how many changes go through the door at once, and when new people help |
+| `change.md`, `agreement.md` | The letter that comes with a change, and the rules of the team on one page |
+| `agreements/` | Two Rust crates in one workspace, with rules that hold for both |
+| `refused/` | What the compiler says when somebody breaks an agreement |
+| `exercises.py` | The programs behind some of the answers |
+| `test_team.py` | 23 tests |
+
+The two crates have two examples that run as tests. They need no other crate, and contain no `unsafe`. The file
+`rust-toolchain.toml` asks for Rust 1.100.1, and `rustup` loads it if it is missing.
+
+`sh run_all.sh python3.15 /tmp/out` repeats everything in about twenty seconds, and nothing here depends on the clock. On its
+first run, `estimates.py` loads two tables (2 MB) from their authors, and compares them with a saved SHA-256. Their licence
+(CC BY-NC-ND 4.0) does not allow changed copies, so they are not in this repository.
+
+The tables in `history/` are not made anew. For this, you need complete clones of cargo, Django, NumPy, pandas, Rust and
+scikit-learn in one folder, and then `python3.15 history/measure.py FOLDER stale` (or `merged`, `notes`, `door`). It takes up
+to 15 minutes for each table. It only reads the histories, and never starts anything in them. The commits of December 28,
+2026 stand in the program. For Rust, the list of commits is enough: `git clone --filter=tree:0 --no-checkout`.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.10 GHz). The
 Python files pass `ruff format`, `ruff check` and `mypy --strict`, and the Rust files pass `cargo fmt` and `cargo clippy`.
 The outputs of 5.2 to 5.4, of 5.6 and of 5.8 also come from mypy (2.3.1 and 2.5.0 say the same), those of 5.2 from ruff
-0.17.7, gcc 13.3.0 and clang-format 18.1.3, those of 5.3 to 5.11 from pytest 9.2.0, those of 5.5 from Hypothesis 6.170.28,
-and those of 5.6 from Git 2.43.0. The names in 5.4 come from OpenJDK 25.0.5.1 and from the libraries of Python and Rust. The programs
+0.17.7, gcc 13.3.0 and clang-format 18.1.3, those of 5.3 to 5.12 from pytest 9.2.0, those of 5.5 from Hypothesis 6.170.28,
+and those of 5.6 and 5.12 from Git 2.43.0. The names in 5.4 come from OpenJDK 25.0.5.1 and from the libraries of Python and Rust. The programs
 that are bad on purpose are the exception: those in the folders `refused/`, `red/`, `twice/` and `cellar/`, the old program
 of 5.2, its first four steps, the first eight steps of 5.6, and the tests that call them.

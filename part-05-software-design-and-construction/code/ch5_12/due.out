@@ -1,0 +1,7 @@
+$ python3.15 due.py 2027-02-01
+hotel.py:8  no day: what if somebody writes it differently?
+
+$ python3.15 due.py 2027-03-01
+bill.py:5  since 2027-02-15: old phones still send kilometres. Then take this away.
+hotel.py:8  no day: what if somebody writes it differently?
+

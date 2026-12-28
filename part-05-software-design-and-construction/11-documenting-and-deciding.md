@@ -1,6 +1,6 @@
 # 5.11 Documenting and deciding
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.10 API design](10-api-design.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.10 API design](10-api-design.md) · [5.12 Working as a software team →](12-working-as-a-software-team.md) · [Code](code/)
 
 In the north of Japan, a narrow valley runs down to the sea. The village in it is called Aneyoshi. In 1896, a great wave came up the valley, and only [two people](https://www.ancient-origins.net/node/9491) were left. Others moved in, and built their houses in the same place, because the way to the boats was short there. In 1933, the next wave came. This time, four people were left.
 
@@ -1160,10 +1160,10 @@ The people of Aneyoshi who set up the stone knew that one day, nobody would be a
 
 In the folder of Rides, there are eleven pages now. It was a good month for them. When somebody asks why the price is a whole number, nobody looks at the ceiling any more. And on Thursday, somebody asked *Clara* something, and she knew where it was written.
 
-But a page does not build anything. On Monday, five wishes lie on the table, there are seven people, and three of them want to begin with the same one. Selim says that his part will be finished on Friday. *Probably*, he adds. In the next chapter, 5.12, we look at how a few good people become a team: how they work on the same code without getting into each other’s way, how they read what the others have written, and why *Friday* is nearly always wrong.
+But a page does not build anything. On Monday, five wishes lie on the table, there are seven people, and three of them want to begin with the same one. Selim says that his part will be finished on Friday. *Probably*, he adds. In the next chapter, [5.12](12-working-as-a-software-team.md), we look at how a few good people become a team: how they work on the same code without getting into each other’s way, how they read what the others have written, and why *Friday* is nearly always wrong.
 
 ---
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.10 API design](10-api-design.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.10 API design](10-api-design.md) · [5.12 Working as a software team →](12-working-as-a-software-team.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

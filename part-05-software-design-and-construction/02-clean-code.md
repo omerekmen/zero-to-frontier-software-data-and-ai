@@ -621,7 +621,7 @@ This warning [came in 2016](https://developers.redhat.com/blog/2016/02/26/gcc-6-
 
 ### What no linter can see
 
-A linter only knows the form. It cannot know that a function named `price` returns kilometres. And for every linter in the world, *after 23:00* is a perfect comment. Whether a program tells the truth is a question for tests (chapter [5.5](05-testing-software.md)), and for a colleague who reads it (chapter 5.12).
+A linter only knows the form. It cannot know that a function named `price` returns kilometres. And for every linter in the world, *after 23:00* is a perfect comment. Whether a program tells the truth is a question for tests (chapter [5.5](05-testing-software.md)), and for a colleague who reads it (chapter [5.12](12-working-as-a-software-team.md)).
 
 ## [L3] How it works inside: who decides where a line ends?
 

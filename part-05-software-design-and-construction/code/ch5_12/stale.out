@@ -1,0 +1,22 @@
+of 100 changes, so many do not fit any more after … days
+                       1    2    4    7   14   30   60   90  180  365
+cargo                 11   15   20   26   34   48   59   64   73   81
+numpy                  8   11   15   19   26   34   43   49   59   72
+scikit-learn           7    9   12   17   24   34   44   51   60   71
+pandas                12   17   23   30   40   52   60   65   73   82
+1 to 10 lines          5    6    8   11   15   21   29   35   43   55
+11 to 100 lines       10   14   18   23   33   43   53   59   69   80
+101 to 1,000 lines    14   18   26   34   45   60   72   79   87   94
+even more             19   26   33   47   61   79   87   91   96   99
+
+after a week, of 100 changes           do not fit   meet in the list
+pandas, one list for all                       30                 13
+scikit-learn, with one list for all            23                  9
+scikit-learn, with one file for each           10                  1
+
+5,554 changes of cargo and numpy, from the first commit to the door
+1 to 10 lines       1,673   half within  0.1 days,   2 of 100 later than a month
+11 to 100 lines     2,120   half within  0.5 days,   6 of 100 later than a month
+101 to 1,000 lines  1,559   half within  2.0 days,  10 of 100 later than a month
+even more             194   half within  5.0 days,  18 of 100 later than a month
+cargo: half have 50 lines or less, numpy: half have 23 lines or less

@@ -19,7 +19,7 @@ A program is written once, and then it is read and changed for many years, often
 | 5.9 | [Architectural styles](09-architectural-styles.md) | Monolith, modular monolith, microservices, event-driven, serverless, and when each of them fits | L3–L5 | In review |
 | 5.10 | [API design](10-api-design.md) | Resources, REST, gRPC and GraphQL, versions, pages, errors, idempotency keys, OpenAPI | L2–L5 | In review |
 | 5.11 | [Documenting and deciding](11-documenting-and-deciding.md) | Requirements, C4 diagrams, architecture decision records, design documents and reviews | L2–L5 | In review |
-| 5.12 | Working as a software team | Branches, code review, agile and Kanban, estimation, technical debt | L1–L4 | Planned |
+| 5.12 | [Working as a software team](12-working-as-a-software-team.md) | Branches, code review, agile and Kanban, estimation, technical debt | L1–L4 | In review |
 | 5.13 | AI-assisted software development | Coding agents, context files, skills and hooks, reviewing generated code, where agents fail | L1–L5 | Planned |
 
 ## From one function to a whole team

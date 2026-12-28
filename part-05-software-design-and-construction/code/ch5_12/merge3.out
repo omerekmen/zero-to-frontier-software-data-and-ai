@@ -1,0 +1,11 @@
+START = 300
+WAITING = 30
+PER_KILOMETRE = 120
+LUGGAGE = 100
+<<<<<<<
+NIGHT = 250
+=======
+NIGHT = 300
+>>>>>>>
+
+1 place where somebody has to decide

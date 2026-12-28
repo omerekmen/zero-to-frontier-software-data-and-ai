@@ -1,0 +1,4 @@
+metres   is in
+hotels   stays outside: AssertionError: 501.0
+hotels   is in
+main     all is well

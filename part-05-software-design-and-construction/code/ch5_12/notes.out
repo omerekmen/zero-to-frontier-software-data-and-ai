@@ -1,0 +1,14 @@
+of 100 notes that stood there … years ago, so many still do, word for word
+                   1     2     3     4     5     6
+cargo             90    75    62    37    49    38
+django            92    76    75    65    61    54
+numpy             93    78    74    70    64    52
+scikit-learn      89    85    76    63    32    45
+pandas            83    76    71    57    53    41
+
+scikit-learn   with a version   without one
+1 year ago        2 of  86 left     449 of 506 left
+2 years ago       0 of 152 left     351 of 414 left
+3 years ago       0 of  89 left     259 of 340 left
+4 years ago       0 of 122 left     206 of 325 left
+of the 449 with a version, 10 got a later one

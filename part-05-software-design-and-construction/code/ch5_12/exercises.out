@@ -1,0 +1,36 @@
+exercise 1: jobs of 1, 2 and 3 days
+  small first   1, 3, 6   on average 3.33
+  large first   3, 5, 6   on average 4.67
+  all at once   3, 5, 6   on average 4.67
+exercise 2: a merge by hand
+  A = 9, B = 2, C = 7, D = 4, <<<<<<<, E = 6, =======, E = 8, >>>>>>>
+  questions: 1
+exercise 6: steps that are on time in 9 of 10 cases
+  four of them: 66%
+  one half is reached after 6.6 steps
+exercise 7: ten steps of half a day
+  five steps      until Friday   8%, 80 of 100 within 8.0 days
+  ten half steps  until Friday   1%, 80 of 100 within 7.7 days
+exercise 8: cards finished in a week, by the size of the team
+   3 people, limit  3,  4 and  6: 11.2, 12.6, 13.3
+   7 people, limit  7,  8 and 14: 28.9, 31.0, 31.1
+  12 people, limit 12, 13 and 24: 51.2, 53.5, 53.5
+exercise 9: 62 open cards, 31 finished in a week
+  a card takes 2 weeks
+  for three days, at most 18.6 cards may be open
+exercise 10: a new wish
+  one app for all cities, a tip in the app, a second language
+exercise 11: two new lines in one list
+  both at the end: 1 question
+  sorted: 0 questions
+exercise 12: notes with a version, and we are at 1.11
+  # TODO(1.9): away with it
+exercise 14: tests of ten minutes, and not of one
+  every 35 minutes, and 53% are lost, not 18%
+exercise 15: 40 changes a day, 3 hours for one run
+  one in  20 is bad: 17.0 runs,  51 hours
+  one in 100 is bad:  7.8 runs,  23 hours
+  with halves, one in 20: 51 hours
+exercise 16: when do new people help?
+  two weeks to learn, a quarter of an old hand: 2.5 weeks
+  seven new ones for seven old ones, 12 weeks left: 8.2

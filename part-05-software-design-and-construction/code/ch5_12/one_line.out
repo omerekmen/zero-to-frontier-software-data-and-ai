@@ -1,0 +1,13 @@
+Auto-merging list.py
+CONFLICT (content): Merge conflict in list.py
+Automatic merge failed; fix conflicts and then commit the result.
+
+START = 300
+WAITING = 30
+PER_KILOMETRE = 120
+LUGGAGE = 100
+<<<<<<< HEAD
+NIGHT = 250
+=======
+NIGHT = 300
+>>>>>>> selim
