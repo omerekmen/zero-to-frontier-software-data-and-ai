@@ -1,0 +1,29 @@
+# One folder for everything that runs behind the wall.
+[workspace]
+members = ["crates/*"]
+default-members = ["crates/rides"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT"
+publish = false
+
+# Every part is written down once, here. The parts only say whom they need.
+[workspace.dependencies]
+accounts = { path = "crates/accounts" }
+door = { path = "crates/door" }
+kept = { path = "crates/kept" }
+things = { path = "crates/things" }
+trips = { path = "crates/trips" }
+watch = { path = "crates/watch" }
+words = { path = "crates/words" }
+
+[workspace.lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "warn" # a server that stops because of one letter is no server

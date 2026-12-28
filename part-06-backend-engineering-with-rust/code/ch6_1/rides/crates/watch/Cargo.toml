@@ -1,0 +1,11 @@
+[package]
+name = "watch"
+description = "What happens in one request, and how long does it take?"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true

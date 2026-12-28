@@ -1,0 +1,20 @@
+[package]
+name = "rides"
+description = "The server and the worker of Rides"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+accounts.workspace = true
+door.workspace = true
+kept.workspace = true
+things.workspace = true
+trips.workspace = true
+watch.workspace = true
+words.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,46 @@
+João writes:
+
+GET /things HTTP/1.1
+host: localhost
+authorization: Bearer joao-04
+
+and Rides answers:
+
+HTTP/1.1 200 OK
+content-type: application/json
+content-length: 59
+connection: close
+
+[{"thing":4,"what":"a \"red\" wallet","home":"5.55 euros"}] 
+
+Ana                 GET /things            200  [{"thing":3,"what":"black umbrella","home":"7.20 euros"}]
+Ana                 POST /things/3/bring   201  {"on its way":"black umbrella","home":"7.20 euros"}
+Ana, once more      POST /things/3/bring   200  {"on its way":"black umbrella","home":"7.20 euros"}
+Ana: João's wallet  POST /things/4/bring   404  {"error":"nothing here"}
+Ana: no such thing  POST /things/99/bring  404  {"error":"nothing here"}
+a stranger          GET /things            401  {"error":"who are you?"}
+
+Somebody pulls the plug (kill -9), and a new server starts.
+
+Ana, once more      POST /things/3/bring   200  {"on its way":"black umbrella","home":"7.20 euros"}
+
+What stands in day.log:
+
+found 3 7 10 black umbrella
+found 4 8 11 a "red" wallet
+bring 3 1 720 black umbrella
+
+What the worker has made of it:
+
+To the courier: please bring thing 3 (black umbrella) to guest 1
+
+What the server has written into its log, in millionths of a second:
+
+request=1 "GET" "/things" status=200 read=7 answer=16
+request=2 "GET" "/things" status=200 read=5 answer=12
+request=3 "POST" "/things/3/bring" status=201 read=3 who=0 decide=2 store=559 answer=13
+request=4 "POST" "/things/3/bring" status=200 read=3 who=0 decide=0 store=0 answer=11
+request=5 "POST" "/things/4/bring" status=404 read=2 who=0 decide=0 answer=11
+request=6 "POST" "/things/99/bring" status=404 read=2 who=0 decide=0 answer=10
+request=7 "GET" "/things" status=401 read=2 answer=10
+request=1 "POST" "/things/3/bring" status=200 read=5 who=0 decide=0 store=0 answer=14

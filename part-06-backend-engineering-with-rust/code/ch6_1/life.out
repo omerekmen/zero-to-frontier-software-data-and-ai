@@ -1,0 +1,11 @@
+5,000 letters, 5,000 promises in day.log
+
+station   what happens                                 typical    1 of 100 needs more than
+read      read the letter                                 1 µs                   3 µs
+who       who is she?                                     0 µs                   0 µs
+decide    is it hers? what does it cost? is it free?      1 µs                   1 µs
+store     wait until the disk has it                     88 µs                 253 µs
+answer    write the answer                               11 µs                  31 µs
+
+inside the house, all together 101 µs
+and for a phone on the same table 191 µs

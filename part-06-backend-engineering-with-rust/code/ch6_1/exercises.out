@@ -1,0 +1,38 @@
+2. sixty guests in an hour, three doors, at most 5 of 100 may wait
+   16 pieces ahead, 0.1 of 100 thrown away
+   on a rainy day with 10 guests in an hour: 69 of 100 thrown away
+5. João's wallet
+   in a row 772 ms, 35 of 1,000 fail
+   the rest later 92 ms, 0 of 1,000 fail
+6. a faster bank
+   the bank needs 250 ms: Ana waits 340 ms
+   the bank needs 125 ms: Ana waits 215 ms
+   the bank needs  90 ms: Ana waits 180 ms
+   the bank needs  60 ms: Ana waits 180 ms
+   the bank needs  10 ms: Ana waits 180 ms
+7. a second try
+   one try: 1.50 of 1,000 fail
+   two tries: 0.0012 of 1,000 fail
+9. three changes, and the tests that become red
+   a: it is remembered after it is stored
+      twenty_taps_are_one_wish
+   b: the place first, and then the mails
+      if_a_mail_cannot_be_written_the_job_is_not_forgotten
+   c: the first tap also gets the answer 200
+      the_next_server_knows_what_the_last_one_has_promised
+      twenty_taps_are_one_wish
+10. so many wishes are in the house at the same time
+   10,000 in a second, 0.34 s each: 3,400
+   10,000 in a second, 3.09 s each: 30,900
+11. the gate of the yard stays closed while the truck is away
+   0 red tests, and 8,020 trips for 10,000 people
+12. so long may the house be closed in a month
+   99 percent: 438.3 minutes
+   99.9 percent: 43.8 minutes
+   99.99 percent: 4.4 minutes
+   closed for 5 minutes every night: 99.65 percent
+13. nobody waits for the disk any more, and then two servers on one folder
+   0 red tests, and after kill -9, the new server still says 200
+   201 and 201, and 2 promises for one umbrella
+15. a stranger sends one sign every four seconds
+   8,192 signs are 9.1 hours

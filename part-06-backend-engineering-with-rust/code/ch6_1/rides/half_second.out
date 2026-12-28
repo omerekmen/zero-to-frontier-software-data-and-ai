@@ -1,0 +1,55 @@
+1 everything in a row: yes after 918 ms, and everything is done after 918 ms
+way in                    40 ms  ##
+who, what, is it hers?     7 ms    #
+map: how far?            120 ms    ######
+bank: hold the money     250 ms          #############
+a free courier?           90 ms                       ####
+write it down              0 ms                           #
+letter to the courier    180 ms                           #########
+mail to Ana              160 ms                                    ########
+board of the office       30 ms                                            ##
+way back                  40 ms                                              ##
+
+2 the rest after the answer: yes after 548 ms, and everything is done after 878 ms
+way in                    40 ms  ##
+who, what, is it hers?     7 ms    #
+map: how far?            120 ms    ######
+bank: hold the money     250 ms          #############
+a free courier?           90 ms                       ####
+write it down              0 ms                           #
+way back                  40 ms                           ##
+letter to the courier    180 ms                           #########
+mail to Ana              160 ms                                    ########
+board of the office       30 ms                                            ##
+
+3 bank and courier side by side: yes after 458 ms, and everything is done after 788 ms
+way in                    40 ms  ##
+who, what, is it hers?     7 ms    #
+map: how far?            120 ms    ######
+a free courier?           90 ms          #####
+bank: hold the money     250 ms          #############
+write it down              0 ms                       #
+way back                  40 ms                       ##
+letter to the courier    180 ms                       #########
+mail to Ana              160 ms                                ########
+board of the office       30 ms                                        #
+
+4 the distance before the tap: yes after 338 ms, and everything is done after 668 ms
+way in                    40 ms  ##
+who, what, is it hers?     7 ms    #
+a free courier?           90 ms    #####
+bank: hold the money     250 ms    #############
+write it down              0 ms                 #
+way back                  40 ms                 ##
+letter to the courier    180 ms                 #########
+mail to Ana              160 ms                          ########
+board of the office       30 ms                                  #
+
+4 again, but no courier is free: sorry after 587 ms, and everything is done after 587 ms
+way in                    40 ms  ##
+who, what, is it hers?     7 ms    #
+a free courier?           90 ms    #####
+bank: hold the money     250 ms    #############
+bank: give it back       250 ms                 ############
+way back                  40 ms                             ##
+

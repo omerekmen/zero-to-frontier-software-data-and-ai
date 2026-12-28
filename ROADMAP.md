@@ -270,7 +270,7 @@ Part VI builds the services of Rides in Rust, from a raw socket to a tested, obs
 
 | Ch | Chapter | What it covers | Levels |
 | --- | --- | --- | --- |
-| 6.1 | The backend engineer's job | What runs behind an app, the life of a request, the Rides backend, a cargo workspace for services | L1–L3 |
+| 6.1 | [The backend engineer's job](part-06-backend-engineering-with-rust/01-the-backend-engineers-job.md) | What runs behind an app, the life of a request, the Rides backend, a cargo workspace for services | L1–L3 |
 | 6.2 | Async Rust | Futures, async and await, the tokio runtime, tasks, channels, cancellation, pinning | L3–L5 |
 | 6.3 | An HTTP service from scratch | HTTP parsed on a TCP socket, then hyper, then axum: routing, extractors, middleware with tower | L2–L4 |
 | 6.4 | REST and gRPC APIs in Rust | Handlers, validation, error types, generated OpenAPI, tonic for gRPC, streaming responses | L2–L4 |
@@ -641,7 +641,7 @@ The series has 262 chapters in 22 parts, plus 13 appendices. This doc is its hom
 | [III. Data](part-03-data/README.md) | 9 | In review |
 | [IV. How software works](part-04-how-software-works/README.md) | 12 | In review |
 | [V. Software design and construction](part-05-software-design-and-construction/README.md) | 13 | In review |
-| VI. Backend engineering with Rust | 18 | Planned |
+| [VI. Backend engineering with Rust](part-06-backend-engineering-with-rust/README.md) | 18 | Drafting |
 | VII. Front-end engineering | 15 | Planned |
 | VIII. Distributed systems and system design | 14 | Planned |
 | IX. Infrastructure, DevOps and SRE | 12 | Planned |
@@ -667,9 +667,11 @@ Part IV, the foundation that every new track needs, is complete as well. All twe
 
 Part V, about design and construction, is complete, too. All thirteen chapters are written and in review, in [Part V](part-05-software-design-and-construction/README.md): 5.1, Programming paradigms, 5.2, Clean code, 5.3, Design principles, 5.4, Design patterns, 5.5, Testing software, 5.6, Refactoring and legacy code, 5.7, Domain-driven design, 5.8, Application architecture, 5.9, Architectural styles, 5.10, API design, 5.11, Documenting and deciding, 5.12, Working as a software team, and 5.13, AI-assisted software development.
 
+Part VI, the backend in Rust, has begun. The first of its eighteen chapters is written and in review, in [Part VI](part-06-backend-engineering-with-rust/README.md): 6.1, The backend engineer's job.
+
 Writing continues in this order, the backend before the data parts because their capstones ingest from it:
 
-1. Parts VI and VII: the Rides backend, then its web apps. The next chapter is 6.1, The backend engineer's job.
+1. Parts VI and VII: the Rides backend, then its web apps. The next chapter is 6.2, Async Rust.
 2. Part X: data engineering on top of the running backend.
 3. Parts XIII to XVI: deep learning and LLMs.
 4. Parts VIII, IX and XI: scale, operations and data platforms.

@@ -1,0 +1,30 @@
+rust-lang/crates.io, 18ce7c5c148b2719a4818378d3dc9ae680a829c0 2026-12-28
+
+   88,916  lines of Rust
+       29  crates of its own
+      876  packages of others and its own
+       66  wishes that it knows
+       35  kinds of work for later
+       35  tables
+      301  changes of the tables so far
+    1,528  tests
+
+The main crate needs 25 of the 28 others.
+14 of these 28 need none of the others.
+Most often needed: crates_io_version (5), crates_io_cargo_toml (4), crates_io_env_vars (4)
+
+Changes from 2025-12-28 to 2026-12-28:
+    1,826  by programs
+    2,264  by people
+    1,146  by people, in the backend
+
+Of 100 changes in the backend, so many touched:
+       47  tests
+       35  helper crates
+       29  doors: who may do what
+       18  work for later
+       14  database
+        9  packages of others
+        9  pages for the browser
+        6  watching
+        3  documents

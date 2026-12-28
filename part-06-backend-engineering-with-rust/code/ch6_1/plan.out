@@ -1,0 +1,15 @@
+version                              Ana waits   of 1,000 taps fail
+1 one after the other                  920 ms          13.4
+2 the rest after the answer            550 ms           2.5
+3 bank and courier side by side        460 ms           2.5
+4 the distance before the tap          340 ms           1.5
+
+in version 4, somebody makes one station twice as fast:
+  way in                  40 ms ->  20 ms   Ana waits  20 ms less
+  who is she?              2 ms ->   1 ms   Ana waits   1 ms less
+  find it                  3 ms ->   1 ms   Ana waits   2 ms less
+  is it hers?              2 ms ->   1 ms   Ana waits   1 ms less
+  bank: hold 7.20        250 ms -> 125 ms   Ana waits 125 ms less
+  a free courier?         90 ms ->  45 ms   Ana waits   0 ms less
+  write it down            3 ms ->   1 ms   Ana waits   2 ms less
+  way back                40 ms ->  20 ms   Ana waits  20 ms less

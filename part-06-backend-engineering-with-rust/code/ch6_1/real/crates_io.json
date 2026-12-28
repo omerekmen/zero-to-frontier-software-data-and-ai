@@ -1,0 +1,121 @@
+{
+ "commit": "18ce7c5c148b2719a4818378d3dc9ae680a829c0 2026-12-28",
+ "size": {
+  "lines of Rust": 88916,
+  "crates of its own": 29,
+  "packages of others and its own": 876,
+  "wishes that it knows": 66,
+  "kinds of work for later": 35,
+  "tables": 35,
+  "changes of the tables so far": 301,
+  "tests": 1528
+ },
+ "needs": {
+  "crates_io": [
+   "crates_io_api_types",
+   "crates_io_cargo_toml",
+   "crates_io_cdn_logs",
+   "crates_io_crate_zip",
+   "crates_io_database",
+   "crates_io_database_dump",
+   "crates_io_docs_rs",
+   "crates_io_encryption",
+   "crates_io_env_vars",
+   "crates_io_fastly",
+   "crates_io_github",
+   "crates_io_github_app",
+   "crates_io_heroku",
+   "crates_io_index",
+   "crates_io_linecount",
+   "crates_io_markdown",
+   "crates_io_real_ip",
+   "crates_io_session",
+   "crates_io_tarball",
+   "crates_io_team_repo",
+   "crates_io_trustpub",
+   "crates_io_validation",
+   "crates_io_version",
+   "crates_io_worker",
+   "crates_io_zulip"
+  ],
+  "crates_io_api_types": [
+   "crates_io_cargo_toml",
+   "crates_io_database"
+  ],
+  "crates_io_cargo_toml": [],
+  "crates_io_cdn_logs": [],
+  "crates_io_crate_zip": [],
+  "crates_io_database": [
+   "crates_io_cargo_toml",
+   "crates_io_index",
+   "crates_io_validation"
+  ],
+  "crates_io_database_dump": [
+   "crates_io_version"
+  ],
+  "crates_io_docs_rs": [
+   "crates_io_env_vars",
+   "crates_io_version"
+  ],
+  "crates_io_encryption": [],
+  "crates_io_env_vars": [],
+  "crates_io_fastly": [
+   "crates_io_version"
+  ],
+  "crates_io_github": [],
+  "crates_io_github_app": [],
+  "crates_io_heroku": [
+   "crates_io_env_vars"
+  ],
+  "crates_io_index": [
+   "crates_io_env_vars"
+  ],
+  "crates_io_linecount": [],
+  "crates_io_markdown": [],
+  "crates_io_real_ip": [],
+  "crates_io_session": [],
+  "crates_io_smoke_test": [
+   "crates_io_index"
+  ],
+  "crates_io_tarball": [
+   "crates_io_cargo_toml"
+  ],
+  "crates_io_team_repo": [],
+  "crates_io_test_db": [
+   "crates_io_env_vars"
+  ],
+  "crates_io_test_utils": [
+   "crates_io_api_types",
+   "crates_io_cargo_toml",
+   "crates_io_database",
+   "crates_io_encryption",
+   "crates_io_linecount",
+   "crates_io_tarball"
+  ],
+  "crates_io_trustpub": [
+   "crates_io_version"
+  ],
+  "crates_io_validation": [],
+  "crates_io_version": [
+   "crates_io_heroku"
+  ],
+  "crates_io_worker": [],
+  "crates_io_zulip": [
+   "crates_io_version"
+  ]
+ },
+ "year": {
+  "by programs": 1826,
+  "by people": 2264,
+  "by people, in the backend": 1146,
+  "tests": 542,
+  "doors: who may do what": 332,
+  "database": 164,
+  "watching": 69,
+  "helper crates": 403,
+  "documents": 32,
+  "packages of others": 105,
+  "pages for the browser": 100,
+  "work for later": 202
+ }
+}

@@ -1,0 +1,44 @@
+1. The words want to know the things
+
+error: cyclic package dependency: package `words v0.1.0 (.../crates/words)` depends on itself. Cycle:
+package `words v0.1.0 (.../crates/words)`
+    ... which satisfies path dependency `words` (locked to 0.1.0) of package `things v0.1.0 (.../crates/things)`
+    ... which satisfies path dependency `things` (locked to 0.1.0) of package `words v0.1.0 (.../crates/words)`
+    ... which satisfies path dependency `words` (locked to 0.1.0) of package `accounts v0.1.0 (.../crates/accounts)`
+
+2. The things want to know who is asking, and nobody has allowed it
+
+error[E0432]: unresolved import `accounts`
+ --> crates/things/src/lib.rs:5:5
+  |
+5 | use accounts::Accounts;
+  |     ^^^^^^^^ use of unresolved module or unlinked crate `accounts`
+  |
+  = help: if you wanted to use a crate named `accounts`, use `cargo add accounts` to add it to your `Cargo.toml`
+For more information about this error, try `rustc --explain E0432`.
+error: could not compile `things` (lib) due to 1 previous error
+
+3. The office writes a receipt of its own, because the disk is slow
+
+error[E0423]: cannot initialize a tuple struct which contains private fields
+   --> crates/rides/src/office.rs:117:23
+    |
+117 |         let receipt = Receipt(());
+    |                       ^^^^^^^
+    |
+    = note: a struct named `Receipt` exists in another namespace
+note: constructor is not visible here due to private fields
+   --> crates/kept/src/lib.rs:28:20
+    |
+ 28 | pub struct Receipt(());
+    |                    ^^ private field
+
+a change in   is a reason to build again
+accounts      2 of 8: accounts, rides
+door          2 of 8: door, rides
+kept          2 of 8: kept, rides
+rides         1 of 8: rides
+things        2 of 8: rides, things
+trips         2 of 8: rides, trips
+watch         2 of 8: rides, watch
+words         5 of 8: accounts, rides, things, trips, words
