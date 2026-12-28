@@ -360,6 +360,8 @@ Nobody has changed a fact. An SMS is as expensive as before. Only one point has 
 
 *A triangle of 66 dots, one for every way to give ten points to three wishes. Where the cost counts, the note in the app wins. Where reaching everybody counts, SMS wins. In between lies a small field for the e-mail. Our point lies directly at the border*
 
+The program `table.py` tries all 66 ways to give ten points. Our own point lies directly at the border. So the table has not decided anything. **We** have decided it, at the moment when we wrote down the weights, and nobody has noticed.
+
 Still, such a table is useful, if you use it in another way:
 
 1. Fill in the points together. These are facts, and one can measure or look them up.
@@ -599,6 +601,8 @@ After one year, every eighth arrow is missing on the wall. After seven years, it
 
 *Nine lines begin at zero and rise with the age of a picture. After seven years, 13 to 14 percent of all arrows are missing for Celery and Django, 35 to 57 percent for five other programs, and more than 90 percent for Airflow and Superset*
 
+Two things can be learnt from this:
+
 - **An old picture does not lie. It keeps silent.** After seven years, four of five arrows on the paper are still right. But nearly half of what there is does not stand on it, and it does not say so. This is why old pictures are so dangerous. Whoever checks one arrow finds it, and believes the rest.
 - **It depends on the age of the house.** Whoever builds fast needs a program that draws. In a house like Django, a picture made by hand is still good after many years.
 
@@ -668,6 +672,8 @@ four fifths                  72%         3%    1.9 people      22% as far apart
 ![Whoever speaks first counts the most. Three bars, each cut into seven parts, one for each person. If nobody moves, all parts are equal. If everybody moves half the way towards what he has heard, the first speaker has 42 percent, and with four fifths of the way, 72 percent](images/11-6-whoever-speaks-first-counts-the-most.png)
 
 *Three bars, each cut into seven parts, one for each person. If nobody moves, all parts are equal. If everybody moves half the way towards what he has heard, the first speaker has 42 percent, and with four fifths of the way, 72 percent*
+
+If everybody moves only half the way, seven people are worth four. And the last column is the really bad one. They *seem* to agree twice as much as they really do. The room knows less, and it is more sure.
 
 ### Write first, then talk
 

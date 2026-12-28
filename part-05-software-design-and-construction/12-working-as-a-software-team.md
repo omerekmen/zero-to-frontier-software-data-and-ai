@@ -47,7 +47,7 @@ The programs were run with Python 3.15.2, pytest 9.2.0, Git 2.43.0 and Rust 1.10
 
 ### Seven people are not seven times one person
 
-If you work alone, you know everything about your program. You know what you have changed yesterday, and why. You never have to ask anybody.
+If you work alone, you know everything about your program. You know what you changed yesterday, and why. You never have to ask anybody.
 
 With two people, there is one path on which something can be said, or forgotten. With three people, there are three paths. With seven, there are 21, because each of the seven has six others, and every path connects two of them:
 
@@ -184,7 +184,7 @@ There are three well-known ways to work with branches. They mostly differ in one
 | **GitHub flow** | As long as one change needs. A branch, a review, and back to `main` | Most teams, if their changes are small |
 | **Git flow** | Often weeks. Next to `main`, there are branches such as `develop`, `release` and `hotfix` | Programs of which several versions are out in the world at the same time |
 
-For many years, Git flow was what everybody did. Vincent Driessen had described it in 2010. Ten years later, he put [a note above his own article](https://nvie.com/posts/a-successful-git-branching-model). He had not been thinking of web apps at that time, he wrote, because these are renewed all the time. Teams that build them should take something simpler, such as GitHub flow. Not many people write such a note on their own success.
+For many years, Git flow was almost a standard. Vincent Driessen had described it in 2010. Ten years later, he put [a note above his own article](https://nvie.com/posts/a-successful-git-branching-model). He had not been thinking of web apps at that time, he wrote, because these are renewed all the time. Teams that build them should take something simpler, such as GitHub flow. Not many people write such a note on their own success.
 
 The researchers of DORA have been asking teams for years how they work. Their advice is [at most three active branches, and a merge at least once a day](https://dora.dev/capabilities/trunk-based-development/).
 
@@ -452,6 +452,8 @@ pandas                12   17   23   30   40   52   60   65   73   82
 
 *Four rising curves, one for each program. After one day, 7 to 12 of 100 changes do not fit any more, after a week 17 to 30, after a month 34 to 52, and after a year 71 to 82*
 
+After a single day, about one change in ten does not fit any more. After a week, it is between one in six and nearly one in three. After a month, it is between a third and a half.
+
 Look at the beginning. In all four programs, the first day alone costs about as much as the whole second week. So it does not help much to bring everything together every two weeks. The days that count are the first ones.
 
 ### Small fits longer
@@ -494,6 +496,8 @@ scikit-learn, with one file for each           10                  1
 
 *After a week, 11 of 100 small changes do not fit any more, and 47 of 100 very large ones. With one list of news for all, it is 30 of 100 in pandas and 23 in scikit-learn. Since every change has a file of its own, it is only 10 in scikit-learn*
 
+This is not a perfect experiment. The fall from 23 to 10 is larger than the list alone can explain, so other things must have changed as well. But the column on the right is clear.
+
 So look for the places at which everybody passes by: a list of news, a file with all settings, a table with all addresses. **Give everybody a file of his own, and let a program put them together.** This may be the cheapest rule of the whole chapter.
 
 ### Every morning
@@ -526,7 +530,7 @@ In 2013, Alberto Bacchelli and Christian Bird asked people at Microsoft why they
 
 This is no disappointment. After a review, two people know this place in the program. If Selim is ill, Lena knows what the fourth minute costs.
 
-At Google, nearly every change is read by somebody before it counts. When [five researchers](https://doi.org/10.1145/3183519.3183525) looked at this in 2018, [half of the changes had at most 24 lines](https://fileadmin.cs.lth.se/events/SWatLTH/20201008/SoderbergGoogle.pdf). Half of them had their yes in less than four hours. And in three of four cases, one single reader was enough. These numbers belong together. Whoever can read a change in ten minutes does it between two other things. In our own measurement, half of the changes of NumPy have at most 23 lines.
+At Google, nearly every change is read by somebody before it counts. When [five researchers](https://doi.org/10.1145/3183519.3183525) looked at this in 2018, [half of the changes had at most 24 lines](https://fileadmin.cs.lth.se/events/SWatLTH/20201008/SoderbergGoogle.pdf). Half of them had their yes in less than four hours. And in more than three of four cases, one single reader was enough. These numbers belong together. Whoever can read a change in ten minutes does it between two other things. In our own measurement, half of the changes of NumPy have at most 23 lines.
 
 ### How to ask for it
 
@@ -839,6 +843,8 @@ of the 449 with a version, 10 got a later one
 
 *Five falling lines for notes without a date. After one year, 83 to 93 of 100 are still there, and after six years, 38 to 54. The line for notes with a version lies at 2 after one year, and at 0 after two years*
 
+It is the same program, with the same people. Of the notes with a version, not a single one is left after two years, and only ten of them were put off. Of the notes without one, 85 of 100 are still there.
+
 Let us be fair. These are not the same notes. Whoever writes down a version already knows what has to be done, for example taking away an old function. *This could be nicer* has no date, because nobody can say when it would be nice enough. But we can learn something from this, too. **If you cannot say what has to be done, and when, it is not a debt. It is a sigh.** Take it away, or turn it into a card on the board.
 
 ### A note that turns red
@@ -901,7 +907,7 @@ Nobody knows his *m* exactly, so do not believe the numbers. Believe the form. R
 
 - **If a look becomes four times cheaper, look twice as often, and lose half as much.** This is why good teams spend so much time on fast tests, and on a button that brings the newest version to the hotel.
 - **If you are new in a field, look more often.** Your *m* is small there.
-- **What is right for others may be wrong for you.** For the program in a pacemaker, showing it does not cost half a day.
+- **What is right for others may be wrong for you.** If your program runs in a pacemaker, a look may cost months, and not half a day.
 
 ### The man who did not want the waterfall
 
@@ -938,9 +944,9 @@ one change in …   best batch   runs for 100 changes   with halves
      200 is bad           15                     14            10
 ```
 
-If one change in fifty is bad, eight at once are best, and 100 changes need 27 runs, and not 100. The last column has a better idea for the red batches. Cut them in the middle, and test both halves, again and again, until the culprits stand alone. The rarer mistakes are, the more this helps.
+If one change in fifty is bad, eight at once are best, and 100 changes need 27 runs, and not 100. The last column has a better idea for the red batches. Cut them in the middle, and test both halves, again and again, until the culprits stand alone. The rarer the mistakes are, the more this helps.
 
-Now look at the first line. If one in ten is bad, the whole trick does not bring very much. So a wide door begins in front of the door. **Whoever gets into the line should have his own tests behind him**, and the common run should only find what nobody could have known alone.
+Now look at the first line. If one in ten is bad, we still need about 60 runs, with or without halves. So a wide door begins in front of the door. **Whoever gets into the line should have his own tests behind him**, and the common run should only find what nobody could have known alone.
 
 ### What Rust really does
 
@@ -1169,7 +1175,7 @@ The letters on the wall of the tunnel did not stand there to find out who was di
 ### What our measurements do not show
 
 - **The branches.** We have only seen conflicts between lines, and not the invisible ones, so in reality, it is worse. On the other hand, two changes by the same person, one on top of the other, count as a conflict here, although nobody would quarrel about them. And many conflicts are solved in a minute.
-- **The programs.** Six large open programs are not your team. If there are only seven of you, less is going on. But your repository also has a history, and `history/measure.py` can read it.
+- **The programs.** Six large open programs are not your team. If there are only seven of you, less is going on. But your repository also has a history. Add it to the lists in `history/measure.py`, and look for yourself.
 - **The estimates** come from a single company, and from the years 2004 to 2014.
 - **The notes with a version** are other notes than those without one. We have said this already, but it is easily forgotten.
 - **Git itself.** For one of the 4,000 changes, Git 2.43.0 fell over its own feet four times, and gave no answer at all. We have counted this as *does not fit*.
