@@ -1,0 +1,6 @@
+error: unresolved link to `Cents::from_text`
+  --> src/lib.rs:24:71
+   |
+24 | /// Only at the very end, a number with a point becomes money, with [`Cents::from_text`].
+   |                                                                       ^^^^^^^^^^^^^^^^ the struct `Cents` has no field or associated item named `from_text`
+   |

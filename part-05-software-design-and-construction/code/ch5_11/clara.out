@@ -1,0 +1,17 @@
+Why is the price in cents?
+   page 2: On the list in the morning, three rides cost 10.30 EUR together. On the list in the evening, the same three rides stood in another order, and cost 10.299999999999999 EUR.
+Why is there no GraphQL?
+   page 9: - **GraphQL:** It is good for many different screens of our own. For strangers, one line has to be enough for a first try.
+Why does the map live in a house of its own?
+   page 5: There are eleven cities now. The map needs 9 GB of memory, and all the rest needs 600 MB.
+
+Clara puts page 11 into the folder
+   page 11: decision 2 does not know that this one takes its place
+   page 11: rides/prices.py does not say that there is a reason
+
+Clara changes one line of page 2, and nothing else in it
+   page 11: rides/prices.py does not say that there is a reason
+   rides/prices.py names decision 2, but now, 11 counts
+
+Clara changes the first line of prices.py
+   everything is in order

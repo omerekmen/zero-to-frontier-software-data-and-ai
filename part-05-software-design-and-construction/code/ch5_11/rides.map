@@ -1,0 +1,37 @@
+# Everything that Rides consists of, and who talks to whom. The pictures come from here (zoom.py).
+#
+# kind      name                    what it does                             made of
+
+person      Guest                 | wants to get from here to there
+person      Driver                | drives
+outside     Hotel program         | orders cars for the guests of a hotel
+outside     Bank                  | moves the money
+system      Rides                 | brings guests and drivers together
+
+box         Rides/App             | shows cars and prices                  | Kotlin and Swift
+box         Rides/Program         | takes orders and writes bills          | Python
+box         Rides/Database        | keeps rides, keys and bills            | PostgreSQL
+box         Rides/Map             | knows all streets of eleven cities     | Rust
+
+room        Rides/Program/door    | speaks with the app and with strangers
+room        Rides/Program/orders  | sends a car
+room        Rides/Program/prices  | says what it costs
+room        Rides/Program/maps    | asks the map
+room        Rides/Program/bills   | adds up a month
+room        Rides/Program/post    | writes letters
+room        Rides/Program/shelf   | puts things away, and finds them again
+
+Guest                 -> Rides/App              | orders a car with
+Driver                -> Rides/App              | sees where to go in
+Hotel program         -> Rides/Program/door     | orders a car at               | JSON over HTTPS
+Rides/App             -> Rides/Program/door     | sends orders to               | JSON over HTTPS
+Rides/Program/door    -> Rides/Program/orders   | passes on every order to
+Rides/Program/door    -> Rides/Program/shelf    | gets the list of rides from
+Rides/Program/orders  -> Rides/Program/prices   | asks for the price from
+Rides/Program/orders  -> Rides/Program/shelf    | puts rides and keys on
+Rides/Program/orders  -> Rides/Program/post     | tells the guest that a car is coming, by
+Rides/Program/prices  -> Rides/Program/maps     | asks for the way from
+Rides/Program/maps    -> Rides/Map              | asks for metres from          | JSON over HTTPS
+Rides/Program/bills   -> Rides/Program/shelf    | gets the rides of a month from
+Rides/Program/bills   -> Bank                   | asks for money from           | a file every night
+Rides/Program/shelf   -> Rides/Database         | reads and writes in           | SQL

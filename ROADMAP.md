@@ -260,7 +260,7 @@ Part V is about writing code that a team can change for years, from clean functi
 | 5.8 | [Application architecture](part-05-software-design-and-construction/08-application-architecture.md) | Layered, hexagonal and clean architecture, MVC, dependency injection, CQRS inside one service | L3–L5 |
 | 5.9 | [Architectural styles](part-05-software-design-and-construction/09-architectural-styles.md) | Monolith, modular monolith, service-oriented, microservices, event-driven, serverless, microkernel; when each fits | L3–L5 |
 | 5.10 | [API design](part-05-software-design-and-construction/10-api-design.md) | Resource modelling, REST, gRPC and GraphQL, versioning, pagination, errors as problem details (RFC 9457), idempotency keys, OpenAPI | L2–L5 |
-| 5.11 | Documenting and deciding | Requirements, C4 diagrams, architecture decision records, design docs and reviews | L2–L5 |
+| 5.11 | [Documenting and deciding](part-05-software-design-and-construction/11-documenting-and-deciding.md) | Requirements, C4 diagrams, architecture decision records, design docs and reviews | L2–L5 |
 | 5.12 | Working as a software team | Branching workflows, code review, agile and Kanban, estimation, technical debt | L1–L4 |
 | 5.13 | AI-assisted software development | Coding agents such as Claude Code, context files, skills and hooks, reviewing generated code, where agents fail | L1–L5 |
 
@@ -667,7 +667,7 @@ Part IV, the foundation that every new track needs, is complete as well. All twe
 
 Writing continues in this order, the backend before the data parts because their capstones ingest from it:
 
-1. Parts V, VI and VII: software design, the Rides backend, then its web apps. Part V has begun: 5.1, Programming paradigms, 5.2, Clean code, 5.3, Design principles, 5.4, Design patterns, 5.5, Testing software, 5.6, Refactoring and legacy code, 5.7, Domain-driven design, 5.8, Application architecture, 5.9, Architectural styles, and 5.10, API design, are written and in review in [Part V](part-05-software-design-and-construction/README.md). The next chapter is 5.11, Documenting and deciding.
+1. Parts V, VI and VII: software design, the Rides backend, then its web apps. Part V has begun: 5.1, Programming paradigms, 5.2, Clean code, 5.3, Design principles, 5.4, Design patterns, 5.5, Testing software, 5.6, Refactoring and legacy code, 5.7, Domain-driven design, 5.8, Application architecture, 5.9, Architectural styles, 5.10, API design, and 5.11, Documenting and deciding, are written and in review in [Part V](part-05-software-design-and-construction/README.md). The next chapter is 5.12, Working as a software team.
 2. Part X: data engineering on top of the running backend.
 3. Parts XIII to XVI: deep learning and LLMs.
 4. Parts VIII, IX and XI: scale, operations and data platforms.

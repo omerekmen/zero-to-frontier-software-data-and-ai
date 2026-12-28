@@ -1,0 +1,172 @@
+one,other,people,changed
+about even,almost certain,40,0
+about even,almost no chance,39,0
+about even,better than even,25,0
+about even,chances are slight,10,0
+about even,could happen,9,0
+about even,highly likely,88,2
+about even,highly unlikely,22,2
+about even,improbable,9,0
+about even,likely,19,0
+about even,little chance,38,0
+about even,may happen,9,0
+about even,might happen,23,6
+about even,probable,8,0
+about even,realistic possibility,19,1
+about even,remote chance,23,0
+about even,unlikely,30,0
+about even,very good chance,24,0
+about even,will happen,46,0
+almost certain,almost no chance,28,0
+almost certain,better than even,8,0
+almost certain,chances are slight,11,0
+almost certain,could happen,25,0
+almost certain,highly likely,19,0
+almost certain,highly unlikely,41,0
+almost certain,improbable,9,0
+almost certain,likely,29,0
+almost certain,little chance,39,0
+almost certain,may happen,12,0
+almost certain,might happen,8,0
+almost certain,probable,12,1
+almost certain,realistic possibility,13,0
+almost certain,remote chance,8,0
+almost certain,unlikely,12,0
+almost certain,very good chance,10,0
+almost certain,will happen,60,4
+almost no chance,better than even,69,0
+almost no chance,chances are slight,71,0
+almost no chance,could happen,7,0
+almost no chance,highly likely,43,0
+almost no chance,highly unlikely,97,8
+almost no chance,improbable,17,1
+almost no chance,likely,15,0
+almost no chance,little chance,55,2
+almost no chance,may happen,28,1
+almost no chance,might happen,19,0
+almost no chance,probable,12,2
+almost no chance,realistic possibility,17,0
+almost no chance,remote chance,4,0
+almost no chance,unlikely,16,3
+almost no chance,very good chance,114,1
+almost no chance,will happen,26,0
+better than even,chances are slight,13,0
+better than even,could happen,22,1
+better than even,highly likely,14,0
+better than even,highly unlikely,18,0
+better than even,improbable,92,2
+better than even,likely,12,0
+better than even,little chance,13,0
+better than even,may happen,7,1
+better than even,might happen,29,0
+better than even,probable,6,0
+better than even,realistic possibility,26,2
+better than even,remote chance,12,0
+better than even,unlikely,20,0
+better than even,very good chance,28,3
+better than even,will happen,88,2
+chances are slight,could happen,20,0
+chances are slight,highly likely,45,0
+chances are slight,highly unlikely,5,0
+chances are slight,improbable,60,4
+chances are slight,likely,62,0
+chances are slight,little chance,13,0
+chances are slight,may happen,20,0
+chances are slight,might happen,8,0
+chances are slight,probable,18,0
+chances are slight,realistic possibility,197,1
+chances are slight,remote chance,23,1
+chances are slight,unlikely,19,2
+chances are slight,very good chance,51,0
+chances are slight,will happen,11,0
+could happen,highly likely,140,1
+could happen,highly unlikely,18,1
+could happen,improbable,19,0
+could happen,likely,23,0
+could happen,little chance,10,1
+could happen,may happen,19,1
+could happen,might happen,16,5
+could happen,probable,28,0
+could happen,realistic possibility,24,0
+could happen,remote chance,15,0
+could happen,unlikely,88,6
+could happen,very good chance,7,1
+could happen,will happen,51,0
+highly likely,highly unlikely,142,3
+highly likely,improbable,55,3
+highly likely,likely,27,0
+highly likely,little chance,10,0
+highly likely,may happen,55,0
+highly likely,might happen,10,0
+highly likely,probable,4,0
+highly likely,realistic possibility,7,0
+highly likely,remote chance,56,0
+highly likely,unlikely,20,1
+highly likely,very good chance,9,1
+highly likely,will happen,29,2
+highly unlikely,improbable,31,2
+highly unlikely,likely,22,0
+highly unlikely,little chance,26,4
+highly unlikely,may happen,12,1
+highly unlikely,might happen,36,1
+highly unlikely,probable,19,0
+highly unlikely,realistic possibility,8,0
+highly unlikely,remote chance,14,3
+highly unlikely,unlikely,10,0
+highly unlikely,very good chance,22,0
+highly unlikely,will happen,19,0
+improbable,likely,43,0
+improbable,little chance,15,0
+improbable,may happen,6,0
+improbable,might happen,28,0
+improbable,probable,24,0
+improbable,realistic possibility,30,0
+improbable,remote chance,26,0
+improbable,unlikely,63,7
+improbable,very good chance,9,0
+improbable,will happen,15,0
+likely,little chance,68,0
+likely,may happen,8,0
+likely,might happen,15,0
+likely,probable,116,23
+likely,realistic possibility,21,1
+likely,remote chance,45,0
+likely,unlikely,50,1
+likely,very good chance,116,18
+likely,will happen,27,2
+little chance,may happen,23,0
+little chance,might happen,23,0
+little chance,probable,25,0
+little chance,realistic possibility,32,0
+little chance,remote chance,13,0
+little chance,unlikely,23,4
+little chance,very good chance,11,0
+little chance,will happen,11,0
+may happen,might happen,12,2
+may happen,probable,4,0
+may happen,realistic possibility,43,4
+may happen,remote chance,13,1
+may happen,unlikely,68,1
+may happen,very good chance,4,0
+may happen,will happen,11,1
+might happen,probable,74,2
+might happen,realistic possibility,42,4
+might happen,remote chance,17,1
+might happen,unlikely,11,0
+might happen,very good chance,17,0
+might happen,will happen,31,0
+probable,realistic possibility,50,0
+probable,remote chance,22,0
+probable,unlikely,26,0
+probable,very good chance,13,1
+probable,will happen,24,0
+realistic possibility,remote chance,75,2
+realistic possibility,unlikely,36,0
+realistic possibility,very good chance,9,0
+realistic possibility,will happen,26,0
+remote chance,unlikely,69,8
+remote chance,very good chance,14,0
+remote chance,will happen,20,0
+unlikely,very good chance,14,0
+unlikely,will happen,20,0
+very good chance,will happen,35,1

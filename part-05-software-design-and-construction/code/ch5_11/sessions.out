@@ -1,0 +1,9 @@
+>>> 3.10 + 3.10 + 4.10
+10.3
+>>> 4.10 + 3.10 + 3.10
+10.299999999999999
+
+>>> price = frozendict(start=250, per_kilometre=110)
+>>> price["start"] = 1
+TypeError: 'frozendict' object does not support item assignment
+

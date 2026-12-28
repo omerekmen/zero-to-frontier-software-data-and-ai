@@ -1,0 +1,30 @@
+Rides, seen from far away
+  Guest          orders a car with  ->  Rides
+  Driver         sees where to go in  ->  Rides
+  Hotel program  orders a car at (JSON over HTTPS)  ->  Rides
+  Rides          asks for money from (a file every night)  ->  Bank
+
+Inside of Rides
+  Guest          orders a car with  ->  App
+  Driver         sees where to go in  ->  App
+  Hotel program  orders a car at (JSON over HTTPS)  ->  Program
+  App            sends orders to (JSON over HTTPS)  ->  Program
+  Program        asks for metres from (JSON over HTTPS)  ->  Map
+  Program        asks for money from (a file every night)  ->  Bank
+  Program        reads and writes in (SQL)  ->  Database
+
+Inside of Rides/Program
+  Hotel program  orders a car at (JSON over HTTPS)  ->  door
+  App            sends orders to (JSON over HTTPS)  ->  door
+  door           passes on every order to  ->  orders
+  door           gets the list of rides from  ->  shelf
+  orders         asks for the price from  ->  prices
+  orders         puts rides and keys on  ->  shelf
+  orders         tells the guest that a car is coming, by  ->  post
+  prices         asks for the way from  ->  maps
+  maps           asks for metres from (JSON over HTTPS)  ->  Map
+  bills          gets the rides of a month from  ->  shelf
+  bills          asks for money from (a file every night)  ->  Bank
+  shelf          reads and writes in (SQL)  ->  Database
+
+a stranger would have no questions

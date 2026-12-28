@@ -1,0 +1,19 @@
+9 programs, the mean over all of them
+
+the picture is     not on it yet     not true any more
+  1 year old            13%                   4%     (9 programs)
+  2 years old           22%                   8%     (9 programs)
+  3 years old           28%                  12%     (9 programs)
+  5 years old           38%                  17%     (9 programs)
+  7 years old           46%                  20%     (9 programs)
+
+the oldest picture and the newest program
+  Airflow      2017 -> 2024     37 -> 235 arrows   93% missing   54% gone
+  Celery       2014 -> 2026      34 -> 39 arrows   23% missing   12% gone
+  Django       2014 -> 2026      74 -> 97 arrows   31% missing    9% gone
+  SQLAlchemy   2014 -> 2026      29 -> 46 arrows   39% missing    3% gone
+  Scrapy       2014 -> 2026      24 -> 51 arrows   71% missing   38% gone
+  Sphinx       2014 -> 2026      22 -> 63 arrows   68% missing    9% gone
+  Superset     2019 -> 2026     28 -> 372 arrows   94% missing   14% gone
+  pandas       2014 -> 2026      40 -> 55 arrows   78% missing   70% gone
+  scikit-learn 2014 -> 2026     55 -> 118 arrows   57% missing    7% gone

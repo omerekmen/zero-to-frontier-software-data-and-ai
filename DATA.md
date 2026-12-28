@@ -8,6 +8,8 @@ Most programs create their data themselves, or download them from their source o
 | Breast cancer, 569 tumours | 12.3, 12.6 to 12.9 | Wolberg, Mangasarian, Street and Street, *Breast Cancer Wisconsin (Diagnostic)*, UCI Machine Learning Repository, through scikit-learn | CC BY 4.0 |
 | Diabetes, 442 patients | 12.2 | Efron, Hastie, Johnstone and Tibshirani, “Least angle regression”, 2004, through scikit-learn | The source names none |
 | Doctor visits, RAND Health Insurance Experiment | 12.3, 12.4 | RAND Corporation, through statsmodels | Public domain |
+| What 5,174 people mean by words such as *probably*, counted, in `words/` | 5.11 | Adam Kucharski, *CAPphrase*, 2026, [10.5281/zenodo.18750055](https://doi.org/10.5281/zenodo.18750055) | CC BY 4.0 |
+| Numbers and titles of 749 PEPs and 647 RFCs, in `log/` | 5.11 | [python/peps](https://github.com/python/peps) and [rust-lang/rfcs](https://github.com/rust-lang/rfcs) | Public domain or CC0, and MIT or Apache 2.0 |
 | Flights from New York in 2013, an excerpt | 12.9 | nycflights13 | CC0 |
 | Penguins of the Palmer Archipelago | 12.10 | Horst, Hill and Gorman, palmerpenguins, 2020 | CC0 |
 | An electrocardiogram, an excerpt of record 208 | 12.11 | Moody and Mark, MIT-BIH Arrhythmia Database, PhysioNet, through SciPy | ODC-BY 1.0 |

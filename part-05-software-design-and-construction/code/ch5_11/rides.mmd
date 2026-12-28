@@ -1,0 +1,19 @@
+---
+title: Inside of Rides
+---
+flowchart LR
+  Guest(["<b>Guest</b><br>wants to get from here to there"])
+  Driver(["<b>Driver</b><br>drives"])
+  Hotel_program>"<b>Hotel program</b><br>orders cars for the guests of a hotel"]
+  Bank>"<b>Bank</b><br>moves the money"]
+  Rides_App["<b>App</b><br>shows cars and prices<br>Kotlin and Swift"]
+  Rides_Program["<b>Program</b><br>takes orders and writes bills<br>Python"]
+  Rides_Database["<b>Database</b><br>keeps rides, keys and bills<br>PostgreSQL"]
+  Rides_Map["<b>Map</b><br>knows all streets of eleven cities<br>Rust"]
+  Guest -->|"orders a car with"| Rides_App
+  Driver -->|"sees where to go in"| Rides_App
+  Hotel_program -->|"orders a car at (JSON over HTTPS)"| Rides_Program
+  Rides_App -->|"sends orders to (JSON over HTTPS)"| Rides_Program
+  Rides_Program -->|"asks for metres from (JSON over HTTPS)"| Rides_Map
+  Rides_Program -->|"asks for money from (a file every night)"| Bank
+  Rides_Program -->|"reads and writes in (SQL)"| Rides_Database

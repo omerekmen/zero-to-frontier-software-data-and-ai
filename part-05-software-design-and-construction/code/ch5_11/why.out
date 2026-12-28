@@ -1,0 +1,37 @@
+  1. We write down what we decide                 accepted on 2026-11-30
+  2. We count money in cents                      accepted on 2024-05-06
+  3. One house with rooms                         accepted on 2025-02-10
+  4. The map is a room like all the others        superseded by 5 on 2025-11-24
+  5. The map gets a house of its own              accepted on 2025-11-24
+  6. The list of rides has page numbers           superseded by 7 on 2026-01-19
+  7. Bookmarks instead of page numbers            accepted on 2026-01-19
+  8. Every order has a key                        accepted on 2026-01-21
+  9. Strangers get REST, and no GraphQL           accepted on 2026-01-26
+ 10. No new language for the bills                rejected on 2025-06-16
+10 pages, and everything is in order
+
+$ python3.15 why.py cents
+  2. We count money in cents
+     accepted on 2024-05-06, written down on 2026-11-30
+     Inside of our programs, money is always a whole number of cents. Only the last line before a person turns it into euros.
+
+
+$ python3.15 why.py map house
+  5. The map gets a house of its own
+     accepted on 2025-11-24, written down on 2026-11-30
+     The map becomes a program of its own, on computers of its own. We ask it over the network.
+
+  3. One house with rooms
+     accepted on 2025-02-10, written down on 2026-11-30
+     It stays one program. Inside of it, every part gets a room with one front door, and a guard looks after every change.
+
+
+$ python3.15 why.py --code rides/door.py
+  7. Bookmarks instead of page numbers
+     accepted on 2026-01-19, written down on 2026-11-30
+     Every page ends with a bookmark: *continue after this ride*.
+
+  9. Strangers get REST, and no GraphQL
+     accepted on 2026-01-26, written down on 2026-11-30
+     They get four addresses with JSON, and a description in the form of OpenAPI.
+

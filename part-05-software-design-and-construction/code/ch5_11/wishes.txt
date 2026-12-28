@@ -1,0 +1,11 @@
+1  The app must be fast.
+2  Drivers should get their money soon.
+3  Cancelling must be easy, and guests can rate their driver, etc.
+4  When a guest asks for a price, the app shows it within 800 milliseconds, for 99 of 100 guests.
+   check: fast.py, with the numbers of last Friday
+5  When a ride has ended, the driver has his money by noon of the next working day.
+   check: the list of the bank, every day at 12:05
+6  If the map does not answer, the app shows the price of last week, and says so.
+   check: a test in which the map is asleep
+7  While a guest is in the car, nobody else can see where the car is.
+   check: a test that asks as a stranger

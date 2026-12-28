@@ -1,0 +1,6 @@
+error: missing documentation for an associated function
+  --> src/lib.rs:29:5
+   |
+29 |     pub fn from_euros(typed: &str) -> Option<Self> {
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |

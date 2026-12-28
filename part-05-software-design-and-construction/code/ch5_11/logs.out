@@ -1,0 +1,27 @@
+Python: 749 pages, 377 final, 131 rejected, 75 withdrawn, 53 draft
+  206 are a no, and 117 of them are named by another page
+  36 times, more than five years later:
+    18.8 years   PEP 275, Switching on Multiple Values
+               <- PEP 635, Structural Pattern Matching: Motivation and Rationale
+    14.2 years   PEP 3103, A Switch/Case Statement
+               <- PEP 635, Structural Pattern Matching: Motivation and Rationale
+    13.7 years   PEP 416, Add a frozendict builtin type
+               <- PEP 814, Add frozendict built-in type
+  of 72 decisions, the one in the middle took 155 days
+
+who writes about the ideas that were not chosen?
+  2000 to 2002    16 of 120 PEPs   13%
+  2003 to 2005    15 of  54 PEPs   28%
+  2006 to 2008    11 of  65 PEPs   17%
+  2009 to 2011    14 of  48 PEPs   29%
+  2012 to 2014    33 of  79 PEPs   42%
+  2015 to 2017    39 of  85 PEPs   46%
+  2018 to 2020    54 of  94 PEPs   57%
+  2021 to 2023    71 of  90 PEPs   79%
+  2024 to 2026    88 of 112 PEPs   79%
+
+Rust: 644 accepted pages, the page in the middle has
+  2014          127 pages    897 words,  68 of them about other ways
+  2018           65 pages  1,578 words, 247 of them about other ways
+  2022 to 2023   61 pages  2,333 words, 322 of them about other ways
+  2024 to 2026   63 pages  2,798 words, 336 of them about other ways

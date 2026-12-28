@@ -1,0 +1,6 @@
+test src/../README.md - (line 5) ... ok
+test src/lib.rs - Cents (line 10) ... ok
+test src/lib.rs - Cents (line 18) - compile fail ... ok
+test src/lib.rs - Cents::from_euros (line 31) ... ok
+test tests::refuses_what_is_no_price ... ok
+test tests::writes_small_and_negative_sums ... ok

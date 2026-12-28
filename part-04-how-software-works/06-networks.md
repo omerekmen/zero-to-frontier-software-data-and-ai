@@ -954,7 +954,7 @@ What happens when somebody cuts the cable? The program `cut.py` needs 18 minutes
 ```text
 The wire is cut for 10 seconds, and the phone sends a message.
     sendall returns after 0.1 ms
-    the message arrives after 15.9 s
+    the message arrives after 16.5 s
 The wire is cut for ever. What does the phone notice?
     only waits, with signs of life  Connection timed out after 6 s
     sends, with a limit of 10 s     Connection timed out after 11 s

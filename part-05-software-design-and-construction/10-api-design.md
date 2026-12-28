@@ -1,6 +1,6 @@
 # 5.10 API design
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.9 Architectural styles](09-architectural-styles.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.9 Architectural styles](09-architectural-styles.md) · [5.11 Documenting and deciding →](11-documenting-and-deciding.md) · [Code](code/)
 
 When a lamp is broken, you buy a new one, and screw it in. Nobody asks you which company has built the lamp, or how old the house is. It fits.
 
@@ -1157,10 +1157,10 @@ Somewhere in your home, there is a lamp. If you switch it off tonight, let it ge
 
 Rides has a door now. Nuno orders his cars with it, four or five in a night, and once with a dog. Behind the door, we have changed nearly everything in the meantime, and he has never noticed. For a door, there is no greater praise.
 
-But last week, somebody new came to the team, and she asked questions. *Why is the price in cents? Why is there no GraphQL? Why does the map live in a house of its own?* Everybody looked at Oscar, and Oscar looked at the ceiling. There had been good reasons, he was sure of it. He only did not remember them. In the next chapter, 5.11, we learn how to decide something, and how to write it down, so that it can still be understood in two years.
+But last week, somebody new came to the team, and she asked questions. *Why is the price in cents? Why is there no GraphQL? Why does the map live in a house of its own?* Everybody looked at Oscar, and Oscar looked at the ceiling. There had been good reasons, he was sure of it. He only did not remember them. In the next chapter, [5.11](11-documenting-and-deciding.md), we learn how to decide something, and how to write it down, so that it can still be understood in two years.
 
 ---
 
-[Contents](../README.md) · [Part V](README.md) · [← 5.9 Architectural styles](09-architectural-styles.md) · [Code](code/)
+[Contents](../README.md) · [Part V](README.md) · [← 5.9 Architectural styles](09-architectural-styles.md) · [5.11 Documenting and deciding →](11-documenting-and-deciding.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

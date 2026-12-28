@@ -1,0 +1,18 @@
+1  The app must be fast.
+     fast: how fast, and for how many of a hundred?
+     no check: how will we see that it is done?
+2  Drivers should get their money soon.
+     soon: until when?
+     should: must it, or may it?
+     no check: how will we see that it is done?
+3  Cancelling must be easy, and guests can rate their driver, etc.
+     easy: for whom, and how do we see it?
+     etc.: what else?
+     and: are these two wishes?
+     no check: how will we see that it is done?
+4  When a guest asks for a price, the app shows it within 800 milliseconds, for 99 of 100 guests.
+5  When a ride has ended, the driver has his money by noon of the next working day.
+6  If the map does not answer, the app shows the price of last week, and says so.
+7  While a guest is in the car, nobody else can see where the car is.
+
+4 of 7 can be built

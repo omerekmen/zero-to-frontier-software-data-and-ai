@@ -433,12 +433,51 @@ most common parts of OpenAPI.
 count the two real doors anew, you need Git, the network and about 150 MB: `sh real/fetch.sh python3.15 FOLDER`, with an empty
 folder.
 
+## 5.11 Documenting and deciding: `ch5_11/`
+
+Why is it like this? Begin with `python3.15 why.py`: ten decisions of Rides, one page for each. Read one of the pages in
+`decisions/`, and then ask the folder: `python3.15 why.py map house`. After this, `python3.15 zoom.py` shows the same program
+from three distances, and `python3.15 drift.py` says whether the picture is still true.
+
+No program needs a package. Only the tests need pytest.
+
+| File | What it is |
+| --- | --- |
+| `decisions/`, `why.py` | Ten pages, and a program that lists, searches and checks them |
+| `later/`, `clara.py` | Page 11, and how the check leads somebody through the change |
+| `rides/` | A very small Rides, only as large as the pages and the pictures need it |
+| `rides.map`, `zoom.py`, `rides.mmd` | One description, three pictures, and one of them for Mermaid |
+| `drift.py` | Are the arrows on the picture the imports of the program? |
+| `aging/`, `aging.py` | How quickly a picture grows old: nine programs from PyPI, 2014 to 2026 |
+| `words/`, `words.py` | What 5,174 people mean by *probably* |
+| `wishes.txt`, `wishes.py`, `fast.py` | Wishes that one can check, and a Friday with 10,000 guests |
+| `when.py` | How long one should think about a decision |
+| `table.py` | All 66 ways to give ten points to three wishes |
+| `first.py` | Who speaks first, and how many people seven people are |
+| `log/`, `logs.py` | What Python and Rust have decided since 2000, and who names whom |
+| `honest.py` | Does a page show the code that is really there? |
+| `sessions.py` | The two short conversations with Python from the text |
+| `exercises.py` | The programs behind some of the answers |
+| `refused/` | What Rust says when somebody has forgotten the page, and two mistakes that it does not notice |
+| `test_deciding.py` | 38 tests |
+
+The crate `cents/` puts decision 2 into a type. It has two tests, and four examples that run as tests as well, one of them in
+its README. It needs no other crate, and contains no `unsafe`.
+
+`honest.py` also reads your own pages: `python3.15 honest.py README.md .` compares every block of code in the page with the
+files in the folder.
+
+`sh run_all.sh python3.15 /tmp/out` repeats everything in a few seconds, and nothing here depends on the clock. The tables in
+`aging/`, `log/` and `words/` are not made anew. For this, you need the network: `python3.15 aging/fetch.py FOLDER` loads
+about 900 MB of packed sources from PyPI and only reads them. `python3.15 log/count.py PEPS RFCS` reads copies of the two
+repositories. Ours are from December 28, 2026, at the commits `e003f7d7` and `8d546453`.
+
 ## Versions
 
 Python 3.15.2 and Rust 1.100.1 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.10 GHz). The
 Python files pass `ruff format`, `ruff check` and `mypy --strict`, and the Rust files pass `cargo fmt` and `cargo clippy`.
 The outputs of 5.2 to 5.4, of 5.6 and of 5.8 also come from mypy (2.3.1 and 2.5.0 say the same), those of 5.2 from ruff
-0.17.7, gcc 13.3.0 and clang-format 18.1.3, those of 5.3 to 5.10 from pytest 9.2.0, those of 5.5 from Hypothesis 6.170.28,
+0.17.7, gcc 13.3.0 and clang-format 18.1.3, those of 5.3 to 5.11 from pytest 9.2.0, those of 5.5 from Hypothesis 6.170.28,
 and those of 5.6 from Git 2.43.0. The names in 5.4 come from OpenJDK 25.0.5.1 and from the libraries of Python and Rust. The programs
 that are bad on purpose are the exception: those in the folders `refused/`, `red/`, `twice/` and `cellar/`, the old program
 of 5.2, its first four steps, the first eight steps of 5.6, and the tests that call them.

@@ -951,7 +951,7 @@ central difference of exp at 1, error against e
 best h: f64 1e-5 (5.9e-11), f32 1e-2 (3.6e-5)
 theory, h ~ cbrt(eps): f64 6.1e-6, f32 4.9e-3
 
-gradient check, logistic loss: relative error 3.0e-11
+gradient check, logistic loss: relative error 1.3e-11
 Simpson, integral of exp(-x^2) on [-8, 8]: 1.772453850906 (sqrt(pi) = 1.772453850906)
 Newton, sqrt(2) = 1.414213562373095 in 6 steps
 ```

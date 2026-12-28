@@ -1,0 +1,750 @@
+number,created,decided,status,words,not_chosen,names,title
+1,2000-06-13,,Active,6654,0,2 7 8 12 13 411 676 694 729 772,PEP Purpose and Guidelines
+2,2001-07-07,,Active,291,0,1 4,Procedure for Adding New Modules
+3,2000-09-25,,Withdrawn,346,0,42,Guidelines for Handling Bug Reports
+4,2000-10-01,,Active,179,0,387,Deprecation of Standard Modules
+5,2000-10-26,,Superseded,402,0,,Guidelines for Language Evolution
+6,2001-03-15,,Superseded,1338,0,3 101 235,Bug Fix Releases
+7,2001-07-05,,Active,1174,0,8,Style Guide for C Code
+8,2001-07-05,,Active,7101,0,7 20 207 257 484 526 3131 3151,Style Guide for Python Code
+9,2001-08-14,,Withdrawn,1427,0,1 12,Sample Plaintext PEP Template
+10,2002-03-07,,Active,273,0,,Voting Guidelines
+11,2002-07-07,,Active,2717,0,816,CPython platform support
+12,2002-08-05,,Active,4188,0,1,Sample reStructuredText PEP Template
+13,2018-12-16,,Active,2084,0,8000 8001 8002 8016 8100 8101 8102 8103 8104 8105 8106 8107 8108,Python Language Governance
+20,2004-08-19,,Active,223,0,,The Zen of Python
+42,2000-09-12,,Withdrawn,1748,0,,Feature Requests
+100,2000-03-10,,Final,5626,0,,Python Unicode Integration
+101,2001-08-22,,Active,5363,0,761,Doing Python Releases 101
+102,2002-01-09,,Superseded,3411,0,101,Doing Python Micro Releases
+103,2015-06-01,,Withdrawn,6422,0,,Collecting information about git
+160,2000-07-25,,Final,304,0,,Python 1.6 Release Schedule
+200,2000-07-12,,Final,2109,1,214 223,Python 2.0 Release Schedule
+201,2000-07-13,,Final,1416,0,202,Lockstep Iteration
+202,2000-07-13,,Final,308,0,,List Comprehensions
+203,2000-07-13,,Final,1918,0,211,Augmented Assignments
+204,2000-07-14,,Rejected,1607,0,202,Range Literals
+205,2000-07-14,,Final,2953,0,,Weak References
+206,2000-07-14,,Withdrawn,418,0,,Python Advanced Library
+207,2000-07-25,,Final,2747,0,,Rich Comparisons
+208,2000-12-04,,Final,1539,0,207,Reworking the Coercion Model
+209,2001-01-03,,Withdrawn,4234,0,207 208 211 225 228,Multi-dimensional Arrays
+210,2000-07-15,,Rejected,1,0,,Decoupling the Interpreter Loop
+211,2000-07-15,,Rejected,980,1,201 209 225 465,Adding A New Outer Product Operator
+212,2000-08-22,,Rejected,702,0,201 279,Loop Counter Iteration
+213,2000-07-21,,Deferred,1170,0,252,Attribute Access Handlers
+214,2000-07-24,,Final,2011,1,,Extended Print Statement
+215,2000-07-24,,Superseded,660,0,,String Interpolation
+216,2000-07-31,,Withdrawn,796,1,287,Docstring Format
+217,2000-07-31,,Final,207,0,,Display Hook for Interactive Use
+218,2000-07-31,,Final,1117,0,289 3000,Adding a Built-In Set Object Type
+219,2000-08-14,,Deferred,1271,0,220,Stackless Python
+220,2000-08-14,,Rejected,67,0,,"Coroutines, Generators, Continuations"
+221,2000-08-15,,Final,549,0,,Import As
+222,2000-08-18,,Deferred,1114,1,,Web Library Enhancements
+223,2000-08-20,,Final,1157,0,,Change the Meaning of ``\x`` Escapes
+224,2000-08-23,,Rejected,1275,0,,Attribute Docstrings
+225,2000-09-19,,Rejected,4182,1,211 465,Elementwise/Objectwise Operators
+226,2000-10-16,,Final,707,0,1,Python 2.1 Release Schedule
+227,2000-11-01,,Final,3120,0,236,Statically Nested Scopes
+228,2000-11-04,,Withdrawn,656,0,3141,Reworking Python's Numeric Model
+229,2000-11-16,,Final,601,0,,Using Distutils to Build Python
+230,2000-11-28,,Final,2052,1,,Warning Framework
+231,2000-11-30,,Rejected,2337,0,213,__findattr__()
+232,2000-12-02,,Final,1133,0,,Function Attributes
+233,2000-12-11,,Deferred,383,0,,Python Online Help
+234,2001-01-30,,Final,3070,0,,Iterators
+235,2001-02-21,,Final,968,0,,Import on Case-Insensitive Platforms
+236,2001-02-26,,Final,1964,1,5 227 230 264,Back to the __future__
+237,2001-03-11,,Final,2147,0,,Unifying Long Integers and Integers
+238,2001-03-11,,Final,3436,1,228 236 239 264,Changing the Division Operator
+239,2001-03-11,,Rejected,674,0,240 327 3141,Adding a Rational Type to Python
+240,2001-03-11,,Rejected,426,0,239 327,Adding a Rational Literal to Python
+241,2001-03-12,,Superseded,1005,0,,Metadata for Python Software Packages
+242,2001-03-17,,Withdrawn,1295,0,,Numeric Kinds
+243,2001-03-18,,Withdrawn,852,0,241,Module Repository Upload Mechanism
+244,2001-03-20,,Rejected,854,0,5 227 236,The ``directive`` statement
+245,2001-01-11,,Rejected,2450,0,230 232 233 236 246,Python Interface Syntax
+246,2001-03-21,,Rejected,4464,0,245,Object Adaptation
+247,2001-03-23,,Final,889,0,,API for Cryptographic Hash Functions
+248,1996-05-08,,Final,1614,0,,Python Database API Specification v1.0
+249,1999-04-12,,Final,6551,0,,Python Database API Specification v2.0
+250,2001-03-30,,Final,716,0,,Using site-packages on Windows
+251,2001-04-17,,Final,342,0,101 234 237 238 252 253 255,Python 2.2 Release Schedule
+252,2001-04-19,,Final,4773,0,253,Making Types Look More Like Classes
+253,2001-05-14,,Final,6444,0,252 254,Subtyping Built-in Types
+254,2001-06-18,,Rejected,53,0,,Making Classes Look More Like Types
+255,2001-05-18,,Final,2855,1,219 234 236,Simple Generators
+256,2001-06-01,,Rejected,1382,0,257 258 287,Docstring Processing System Framework
+257,2001-05-29,,Active,1534,0,8 256 258,Docstring Conventions
+258,2001-05-31,,Rejected,4824,0,12 216 224 256 287,Docutils Design Specification
+259,2001-06-11,,Rejected,547,0,,Omit printing newline after newline
+260,2001-06-26,,Final,309,0,,Simplify xrange()
+261,2001-06-27,,Final,1433,1,,"Support for ""wide"" Unicode characters"
+262,2001-07-08,,Rejected,1796,1,241 345 376,A Database of Installed Python Packages
+263,2001-06-06,,Final,1207,0,,Defining Python Source Code Encodings
+264,2001-07-30,,Final,674,0,236,Future statements in simulated shells
+265,2001-08-08,,Rejected,1066,0,,Sorting Dictionaries by Value
+266,2001-08-13,,Withdrawn,2790,0,,Optimizing Global Variable/Attribute Access
+267,2001-05-23,,Deferred,1393,0,266 280,Optimized Access to Module Namespaces
+268,2001-08-20,,Rejected,1273,0,,Extended HTTP functionality and WebDAV
+269,2001-08-24,,Deferred,959,0,245,Pgen Module for Python
+270,2001-08-21,,Rejected,329,0,218,uniq method for list objects
+271,2001-08-15,,Rejected,158,0,,Prefixing sys.path by command line option
+272,2001-09-18,,Final,1259,0,,API for Block Encryption Algorithms v1.0
+273,2001-10-11,,Final,1443,0,302,Import Modules from Zip Archives
+274,2001-10-25,,Final,619,0,202,Dict Comprehensions
+275,2001-11-10,,Rejected,1429,0,3103,Switching on Multiple Values
+276,2001-11-12,,Rejected,2377,0,204 212 234,Simple Iterator for ints
+277,2002-01-11,,Final,605,0,,Unicode file name support for Windows NT
+278,2002-01-14,,Final,1396,0,,Universal Newline Support
+279,2002-01-30,,Final,1202,0,212 234 255,The enumerate() built-in function
+280,2002-02-10,,Deferred,2707,0,266 267,Optimizing access to globals
+281,2002-02-11,,Rejected,612,1,212 279,Loop Counter Iteration with range and xrange
+282,2002-02-04,,Final,3092,0,,A Logging System
+283,2002-02-27,,Final,1647,0,218 237 263 266 267 269 273 278 280 282 285 286 293 302 304 305 307 311,Python 2.3 Release Schedule
+284,2002-03-01,,Rejected,1528,0,204 212 276 281,Integer for-loops
+285,2002-03-08,,Final,2507,0,,Adding a bool type
+286,2002-03-03,,Deferred,555,0,426,Enhanced Argument Tuples
+287,2002-03-25,,Active,4560,0,1 9 20 216 256,reStructuredText Docstring Format
+288,2002-03-21,,Withdrawn,673,0,255 343,Generators Attributes and Exceptions
+289,2002-01-30,,Final,1488,0,202 255,Generator Expressions
+290,2002-06-06,,Active,1876,0,4,Code Migration and Modernization
+291,2002-06-06,,Superseded,689,0,,Backward Compatibility for the Python 2 Standard Library
+292,2002-06-18,,Final,1090,0,215,Simpler String Substitutions
+293,2002-06-18,,Final,2110,0,,Codec Error Handling Callbacks
+294,2002-06-19,,Rejected,402,0,4,Type Names in the types Module
+295,2002-07-22,,Rejected,369,1,,Interpretation of multiline string constants
+296,2002-07-12,,Withdrawn,2544,0,358,Adding a bytes Object Type
+297,2001-07-19,,Rejected,475,0,,Support for System Upgrades
+298,2002-07-26,,Withdrawn,1068,0,296,The Locked Buffer Interface
+299,2002-08-12,,Rejected,455,0,,Special __main__() function in modules
+301,2002-10-24,,Final,1920,1,243 262,Package Index and Metadata for Distutils
+302,2002-12-19,,Final,4275,0,273 338 366,New Import Hooks
+303,2002-12-31,,Rejected,1100,0,,Extend divmod() for Multiple Divisors
+304,2003-01-22,,Withdrawn,2153,1,302 3147,Controlling Generation of Bytecode Files
+305,2003-01-26,,Final,2127,0,,CSV File API
+306,2003-01-29,,Withdrawn,461,0,,How to Change Python's Grammar
+307,2003-01-31,,Final,5087,0,,Extensions to the pickle protocol
+308,2003-02-07,,Final,2583,1,,Conditional Expressions
+309,2003-02-08,,Final,1480,0,,Partial Function Application
+310,2002-12-18,,Rejected,1191,1,319 343,Reliable Acquisition/Release Pairs
+311,2003-02-05,,Final,1291,0,,Simplified Global Interpreter Lock Acquisition for Extensions
+312,2003-02-11,,Deferred,802,0,308,Simple Implicit Lambda
+313,2003-04-01,,Rejected,667,0,8 239 240,Adding Roman Numeral Literals to Python
+314,2003-04-12,,Superseded,1258,0,241 301,Metadata for Python Software Packages 1.1
+315,2003-04-25,,Rejected,605,0,,Enhanced While Loop
+316,2003-05-02,,Deferred,2046,0,,Programming by Contract for Python
+317,2003-05-06,,Rejected,2063,0,5 230 236,Eliminate Implicit Exception Instantiation
+318,2003-06-05,,Final,4544,1,308 3129,Decorators for Functions and Methods
+319,2003-02-24,,Rejected,1697,0,230 236 310 343,Python Synchronize/Asynchronize Block
+320,2003-07-29,,Final,1036,0,4 11 218 262 266 267 269 280 286 289 292 304 318 322 327 328,Python 2.4 Release Schedule
+321,2003-09-16,,Withdrawn,591,0,,Date/Time Parsing and Formatting
+322,2003-09-24,,Final,802,1,,Reverse Iteration
+323,2003-10-25,,Deferred,2754,0,289,Copyable Iterators
+324,2003-11-19,,Final,2515,0,,subprocess - New process module
+325,2003-08-25,,Rejected,1376,1,255 288 342,Resource-Release Support for Generators
+326,2003-12-20,,Rejected,2607,0,,A Case for Top and Bottom Values
+327,2003-10-17,,Final,6070,1,239,Decimal Data Type
+328,2003-12-21,,Final,1530,0,,Imports: Multi-Line and Absolute/Relative
+329,2004-04-18,,Rejected,1271,0,266,Treating Builtins as Constants in the Standard Library
+330,2004-06-17,,Rejected,1300,0,,Python Bytecode Verification
+331,2003-07-19,,Final,1057,0,,Locale-Independent Float/String Conversions
+332,2004-08-11,,Rejected,311,0,,Byte vectors and String/Unicode Unification
+333,2003-12-07,,Final,10828,0,234 325 3333,Python Web Server Gateway Interface v1.0
+334,2004-08-26,,Withdrawn,1691,0,234 255,Simple Coroutines via SuspendIteration
+335,2004-08-29,,Rejected,2211,1,,Overloadable Boolean Operators
+336,2004-10-28,,Rejected,329,0,,Make None Callable
+337,2004-10-02,,Deferred,644,0,282,Logging Usage in the Standard Library
+338,2004-10-16,,Final,2029,1,299 302 328,Executing modules as scripts
+339,2005-02-02,,Withdrawn,3481,0,,Design of the CPython Compiler
+340,2005-04-27,,Rejected,3193,1,255 288 310 325 342 343,Anonymous Block Statements
+341,2005-05-04,,Final,318,0,,Unifying try-except and try-finally
+342,2005-05-10,,Final,3461,0,288 325 340 343,Coroutines via Enhanced Generators
+343,2005-05-13,,Final,5068,1,310 319 340 342 346,"The ""with"" Statement"
+344,2005-05-12,,Superseded,2847,0,340 343 3000 3134,Exception Chaining and Embedded Tracebacks
+345,2005-04-28,,Superseded,2454,0,241 301 314 440,Metadata for Python Software Packages 1.2
+346,2005-05-06,,Withdrawn,5737,1,288 310 325 340 342 343,"User Defined (""``with``"") Statements"
+347,2004-07-14,,Final,1585,0,,Migrating the Python CVS to Subversion
+348,2005-07-28,,Rejected,2629,1,20 290 342 344,Exception Reorganization for Python 3.0
+349,2005-08-02,,Rejected,722,1,,Allow str() to return unicode strings
+350,2005-06-27,,Rejected,3720,0,,Codetags
+351,2005-04-14,,Rejected,659,0,218,The freeze protocol
+352,2005-10-27,,Final,1553,0,348,Required Superclass for Exceptions
+353,2005-12-18,,Final,1426,1,,Using ssize_t as the index type
+354,2005-12-20,,Superseded,1063,1,435,Enumerations in Python
+355,2006-01-24,,Rejected,2469,0,,Path - Object oriented filesystem paths
+356,2006-02-07,,Final,759,0,302 308 309 314 328 338 341 342 343 352 353 357,Python 2.5 Release Schedule
+357,2006-02-09,,Final,1284,1,,Allowing Any Object to be Used for Slicing
+358,2006-02-15,,Final,1435,0,3112 3137,"The ""bytes"" Object"
+359,2006-04-05,,Withdrawn,2405,0,,"The ""make"" Statement"
+360,2006-05-30,,Final,510,0,,Externally Maintained Packages
+361,2006-06-29,,Final,1175,0,4 352 358 366 370 371 3000 3100 3108 3112 3127,Python 2.6 and 3.0 Release Schedule
+362,2006-08-21,,Final,2271,0,,Function Signature Object
+363,2007-01-29,,Rejected,1228,0,,Syntax For Dynamic Attribute Access
+364,2007-03-01,,Withdrawn,1537,0,8 302 3108,Transitioning to the Py3K Standard Library
+365,2007-04-30,,Rejected,648,0,,Adding the pkg_resources module
+366,2007-05-01,,Final,852,1,302 328 338 3122,Main module explicit relative imports
+367,2007-04-28,,Superseded,2466,1,3130 3135,New Super
+368,2007-06-28,,Deferred,5160,0,3108 3118,Standard image protocol and class
+369,2008-01-02,,Withdrawn,1205,0,302,Post import hooks
+370,2008-01-11,,Final,1173,0,,Per user site-packages directory
+371,2008-05-06,,Final,2385,0,8,Addition of the multiprocessing package to the standard library
+372,2008-06-15,,Final,1725,0,3115,Adding an ordered dictionary to collections
+373,2008-11-03,,Final,597,0,404 466,Python 2.7 Release Schedule
+374,2008-11-07,,Final,8678,0,101 385,Choosing a distributed VCS for the Python project
+375,2009-02-08,,Final,246,0,372,Python 3.1 Release Schedule
+376,2009-02-22,,Final,3351,0,241 262 273 278 314 345,Database of Installed Python Distributions
+377,2009-03-08,,Rejected,1256,0,343,Allow __enter__() methods to skip the statement body
+378,2009-03-12,,Final,1327,1,3101,Format Specifier for Thousands Separator
+379,2009-03-14,,Withdrawn,626,0,,Adding an Assignment Expression
+380,2009-02-13,,Final,2511,1,,Syntax for Delegating to a Subgenerator
+381,2009-03-21,,Withdrawn,1918,0,305,Mirroring infrastructure for PyPI
+382,2009-04-02,,Rejected,1371,0,302 402,Namespace Packages
+383,2009-04-22,,Final,1208,0,277 293,Non-decodable Bytes in System Character Interfaces
+384,2009-05-17,,Final,1857,0,3149,Defining a Stable ABI
+385,2009-05-25,,Final,2930,0,347,Migrating from Subversion to Mercurial
+386,2009-06-04,,Superseded,2678,0,345 440,Changing the version comparison module in Distutils
+387,2009-06-18,,Active,1299,0,1 411 602 702,Backwards Compatibility Policy
+389,2009-09-25,,Final,1782,1,,argparse - New Command Line Parsing Module
+390,2009-10-10,,Rejected,1120,0,314 386 426,Static metadata for Distutils
+391,2009-10-15,,Final,3845,0,8,Dictionary-Based Configuration For Logging
+392,2009-12-30,,Final,440,0,3003,Python 3.2 Release Schedule
+393,2010-01-24,,Final,2651,0,384,Flexible String Representation
+394,2011-03-02,,Active,2443,0,373 397 404 405,"The ""python"" Command on Unix-Like Systems"
+395,2011-03-04,,Withdrawn,4420,1,328 366 382 402 420 451 3155,Qualified Names for Modules
+396,2011-03-16,,Withdrawn,1732,1,8 345 376 386,Module Version Numbers
+397,2011-03-15,,Final,3154,0,394,Python launcher for Windows
+398,2011-03-23,,Final,740,0,362 380 393 395 397 399 405 409 412 414 415 417 418 420 421 3118 3143 3144 3151 3154 3155,Python 3.3 Release Schedule
+399,2011-04-04,,Final,1285,0,,Pure Python/C Accelerator Module Compatibility Requirements
+400,2011-05-28,,Deferred,1628,1,100 3116,Deprecate codecs.StreamReader and codecs.StreamWriter
+401,2009-04-01,,April Fool!,611,0,,BDFL Retirement
+402,2011-07-12,,Rejected,4494,0,302 382,Simplified Package Layout and Partitioning
+403,2011-10-13,,Deferred,2708,1,8 3150 3155,"General purpose decorator clause (aka ""@in"" clause)"
+404,2011-11-09,,Final,972,0,,Python 2.8 Un-release Schedule
+405,2011-06-13,,Final,3215,0,370,Python Virtual Environments
+406,2011-07-04,,Withdrawn,1371,0,302 402 420 451,Improved Encapsulation of Import State
+407,2012-01-12,,Deferred,849,0,3003,New release cycle and introducing long-term support versions
+408,2012-01-07,,Rejected,1912,1,2 368 407 444 3143 3144 3153,Standard library __preview__ package
+409,2012-01-26,,Final,747,1,415 3134,Suppressing exception context
+410,2012-02-01,,Rejected,3005,1,,Use decimal.Decimal type for timestamps
+411,2012-02-10,,Superseded,1278,1,2 368 406 408 444 3143 3144 3153,Provisional packages in the Python standard library
+412,2012-02-08,,Final,1023,1,,Key-Sharing Dictionary
+413,2012-02-24,,Withdrawn,5776,1,384 399 407 453,Faster evolution of the Python Standard Library
+414,2012-02-15,,Final,3025,0,3333,Explicit Unicode Literal for Python 3.3
+415,2012-02-26,,Final,348,0,409,Implement context suppression with exception attributes
+416,2012-02-29,,Rejected,1598,1,351 412,Add a frozendict builtin type
+417,2012-03-12,,Final,344,0,,Including mock in the Standard Library
+418,2012-03-26,,Final,8338,1,,"Add monotonic time, performance counter, and process time functions"
+419,2012-04-06,,Deferred,2281,1,,Protecting cleanup statements from interruptions
+420,2012-04-19,,Final,3712,0,302 382 395 402,Implicit Namespace Packages
+421,2012-04-26,,Final,2718,1,399 3137 3139 3147,Adding sys.implementation
+422,2012-06-05,,Withdrawn,3158,1,487 3115 3135,Simpler customisation of class creation
+423,2012-05-24,,Deferred,3957,0,8 20 345 420 426 3108,Naming conventions and recipes related to packaging
+424,2012-07-14,,Final,322,0,,A method for exposing a length hint
+425,2012-07-27,,Final,1650,0,,Compatibility Tags for Built Distributions
+426,2012-08-30,,Withdrawn,8812,1,241 314 345 386 425 427 440 453 459 477 503 508 518 566,Metadata for Python Software Packages 2.0
+427,2012-09-20,,Final,2777,0,376 425,The Wheel Binary Package Format 1.0
+428,2012-07-30,,Final,2721,0,355 411,The pathlib module -- object-oriented filesystem paths
+429,2012-10-17,,Final,540,0,428 431 435 436 441 442 443 445 446 447 448 450 451 453 454 455 456 3154 3156,Python 3.4 Release Schedule
+430,2012-10-27,,Final,1210,0,,Migrating to Python 3 as the default online documentation
+431,2012-12-11,,Superseded,1862,0,615,Time zone support improvements
+432,2012-12-28,,Withdrawn,8232,0,405 421 540 587,Restructuring the CPython startup sequence
+433,2013-01-10,,Superseded,3683,1,,Easier suppression of file descriptor inheritance
+434,2013-02-16,,Active,1376,0,,IDLE Enhancement Exception for All Branches
+435,2013-02-23,,Final,2787,0,354,Adding an Enum type to the Python standard library
+436,2013-02-22,,Final,4526,0,,The Argument Clinic DSL
+437,2013-03-11,,Rejected,1848,0,436 3118,"A DSL for specifying signatures, annotations and argument converters"
+438,2013-03-15,,Superseded,2959,0,381,Transitioning to release-file hosting on PyPI
+439,2013-03-18,,Rejected,1508,0,370 394 405 427 453,Inclusion of implicit pip bootstrap in Python installation
+440,2013-03-18,,Final,9939,0,241 314 345 386 459,Version Identification and Dependency Specification
+441,2013-03-30,,Final,2171,1,,Improving Python ZIP Application Support
+442,2013-05-18,,Final,1541,0,,Safe object finalization
+443,2013-05-22,,Final,2106,1,8 3124,Single-dispatch generic functions
+444,2010-07-19,,Deferred,10283,0,333 383 3333,Python Web3 Interface
+445,2013-06-15,,Final,3492,1,432,Add new APIs to customize Python memory allocators
+446,2013-08-05,,Final,3658,1,433,Make newly created file descriptors non-inheritable
+447,2013-06-12,,Deferred,3636,1,,Add __getdescriptor__ method to metaclass
+448,2013-06-29,,Final,1069,0,,Additional Unpacking Generalizations
+449,2013-08-04,,Final,1074,0,381,Removal of the PyPI Mirror Auto Discovery and Naming Scheme
+450,2013-08-01,,Final,3152,1,,Adding A Statistics Module To The Standard Library
+451,2013-08-08,,Final,5562,1,302 406 420 3147,A ModuleSpec Type for the Import System
+452,2013-08-15,,Final,1287,0,,API for Cryptographic Hash Functions v2.0
+453,2013-08-10,,Final,7452,1,101 427 429 439,Explicit bootstrapping of pip in Python installations
+454,2013-09-03,,Final,2416,1,445,Add a new tracemalloc module to trace Python memory allocations
+455,2013-09-13,,Rejected,1160,1,,Adding a key-transforming dictionary to collections
+456,2013-09-27,,Final,3762,1,393,Secure and interchangeable hash algorithm
+457,2013-10-08,,Final,1361,0,570,Notation For Positional-Only Parameters
+458,2013-09-27,,Accepted,10879,0,381 449 470 480,Secure PyPI downloads with signed repository metadata
+459,2013-11-11,,Withdrawn,3067,0,301 426,Standard Metadata Extensions for Python Software Packages
+460,2014-01-06,,Withdrawn,878,0,461,Add binary interpolation and formatting
+461,2014-01-13,,Final,1199,0,460,Adding % formatting to bytes and bytearray
+462,2014-01-23,,Withdrawn,5444,0,347 474 507,Core development workflow automation for CPython
+463,2014-02-15,,Rejected,4936,1,8 308,Exception-catching expressions
+464,2014-03-02,,Final,369,0,381 458,Removal of the PyPI Mirror Authenticity API
+465,2014-02-20,,Final,10166,1,211 225 238 3099,A dedicated infix operator for matrix multiplication
+466,2014-03-23,,Final,4939,1,,Network Security Enhancements for Python 2.7.x
+467,2014-03-30,,Draft,1190,1,461 3137,Minor API improvements for binary sequences
+468,2014-04-05,,Final,2019,0,,Preserving the order of \*\*kwargs in a function.
+469,2014-04-18,,Withdrawn,2426,0,3106,Migration of dict iteration code to Python 3
+470,2014-05-12,,Final,3731,1,438,Removing External Hosting Support on PyPI
+471,2014-05-30,,Final,4467,1,,os.scandir() function -- a better and faster directory iterator
+472,2014-06-24,,Rejected,3979,1,468,Support for indexing with keyword arguments
+473,2014-03-29,,Rejected,1165,0,,Adding structured data to built-in exceptions
+474,2014-07-19,,Withdrawn,3341,0,1 462 507,Creating forge.python.org
+475,2014-07-29,,Final,2216,0,,Retry system calls failing with EINTR
+476,2014-08-28,,Final,1213,0,466,Enabling certificate verification by default for stdlib http clients
+477,2014-08-26,,Final,892,0,453,Backport ensurepip (PEP 453) to Python 2.7
+478,2014-09-22,,Final,493,0,441 448 461 465 471 475 479 484 485 486 488 489 492,Python 3.5 Release Schedule
+479,2014-11-15,,Final,3436,1,380,Change StopIteration handling inside generators
+480,2014-10-08,,Draft,6938,0,458,Surviving a Compromise of PyPI: End-to-end signing of packages
+481,2014-11-29,,Withdrawn,2899,0,462 474 512,"Migrate CPython to Git, Github, and Phabricator"
+482,2015-01-08,,Final,658,0,484,Literature Overview for Type Hints
+483,2014-12-19,,Final,4281,0,8 484 3107,The Theory of Type Hints
+484,2014-09-29,,Final,13101,1,333 411 443 482 483 492 526 561 563 3107 3141,Type Hints
+485,2015-01-20,,Final,3844,1,,A Function for testing approximate equality
+486,2015-02-12,,Final,724,0,397,Make the Python Launcher aware of virtual environments
+487,2015-02-27,,Final,2645,1,422 520 3115,Simpler customisation of class creation
+488,2015-02-20,,Final,2168,1,465 3147,Elimination of PYO files
+489,2013-08-11,,Final,4102,0,302 384 451 3121,Multi-phase extension module initialization
+490,2015-03-25,,Rejected,1160,1,409 415 3134,Chain exceptions at C level
+491,2015-04-16,,Deferred,3330,0,376 425 427 566,The Wheel Binary Package Format 1.9
+492,2015-04-09,,Final,6085,1,342 380 479 3152 3156,Coroutines with async and await syntax
+493,2015-05-10,,Final,3183,1,466 476,HTTPS verification migration tools for Python 2.7
+494,2015-05-30,,Final,721,0,468 487 495 498 506 509 515 519 520 523 524 525 526 528 529 530,Python 3.6 Release Schedule
+495,2015-08-02,,Final,5181,1,,Local Time Disambiguation
+496,2015-07-03,,Rejected,648,0,345 426 440 508,Environment Markers
+497,2015-08-04,,Rejected,1949,0,5 236 238 296 387,A standard mechanism for backward compatibility
+498,2015-08-01,,Final,3720,0,215 414 461 3101,Literal String Interpolation
+499,2015-08-07,,Deferred,1259,0,395 451,``python -m foo`` should also bind ``'foo'`` in ``sys.modules``
+500,2015-08-08,,Rejected,830,0,,A protocol for delegating datetime methods to their tzinfo implementations
+501,2015-08-08,,Withdrawn,8613,0,215 292 498 675 701 750 3101,General purpose template literal strings
+502,2015-08-10,,Rejected,3200,1,215 292 498 501 3101 3105,String Interpolation - Extended Discussion
+503,2015-09-04,,Final,777,0,345 426,Simple Repository API
+504,2015-09-15,,Withdrawn,2611,0,506,Using the System RNG by default
+505,2015-09-18,,Deferred,4273,1,531 532,None-aware operators
+506,2015-09-19,,Final,2612,1,504,Adding A Secrets Module To The Standard Library
+507,2015-09-30,,Rejected,2418,0,462 474 481,Migrate CPython to Git and GitLab
+508,2015-11-11,,Final,2661,0,345 426 440,Dependency specification for Python Software Packages
+509,2016-01-04,,Superseded,3042,1,393 412 510,Add a private version to dict
+510,2016-01-04,,Rejected,1876,1,,Specialize functions with guards
+511,2016-01-04,,Rejected,2759,0,335 498 510,API for code transformers
+512,2015-01-17,,Final,6503,1,101 481 507,Migrating from hg.python.org to GitHub
+513,2016-01-19,,Superseded,4054,1,425 427 491,A Platform Tag for Portable Linux Built Distributions
+514,2016-02-02,,Active,2835,0,397,Python registration in the Windows registry
+515,2016-02-10,,Final,885,1,,Underscores in Numeric Literals
+516,2015-10-26,,Rejected,2918,0,314 426 427 508 517,Build system abstraction for pip/conda etc
+517,2015-09-30,,Final,6444,1,345 508 516 518,A build-system independent format for source trees
+518,2016-05-10,,Final,3065,1,508 517,Specifying Minimum Build System Requirements for Python Projects
+519,2016-05-11,,Final,3160,1,383 428,Adding a file system path protocol
+520,2016-06-07,,Final,2327,1,422 487,Preserving Class Attribute Definition Order
+521,2015-04-27,,Withdrawn,2076,1,343 492 567,Managing global context via 'with' blocks in generators and coroutines
+522,2016-06-16,,Rejected,5317,0,476 506 524,Allow BlockingIOError in security sensitive APIs
+523,2016-05-16,,Final,2179,1,,Adding a frame evaluation API to CPython
+524,2016-06-20,,Final,2696,1,456 522,Make os.urandom() blocking on Linux
+525,2016-07-28,,Final,2515,0,255 342 380 492,Asynchronous Generators
+526,2016-08-09,,Final,3594,1,484,Syntax for Variable Annotations
+527,2016-08-23,,Final,1802,0,440,Removing Un(der)used file types/extensions on PyPI
+528,2016-08-27,,Final,976,1,,Change Windows console encoding to UTF-8
+529,2016-08-27,,Final,2831,1,,Change Windows filesystem encoding to UTF-8
+530,2016-09-03,,Final,563,0,492 525,Asynchronous Comprehensions
+531,2016-10-25,,Withdrawn,3902,0,505,Existence checking operators
+532,2016-10-30,,Deferred,5251,0,8 207 335 505 531 535,A circuit breaking protocol and binary operators
+533,2016-10-18,,Deferred,4669,1,325 333 342 525,Deterministic cleanup for iterators
+534,2016-09-05,,Withdrawn,2112,0,,Improved Errors for Missing Standard Library Modules
+535,2016-11-12,,Deferred,886,0,335 532,Rich comparison chaining
+536,2016-12-11,,Withdrawn,943,0,498 701,Final Grammar for Literal String Interpolation
+537,2016-12-23,,Final,705,0,538 539 540 552 553 557 560 562 563 564 565 567,Python 3.7 Release Schedule
+538,2016-12-28,,Final,8690,0,11 528 529 540,Coercing the legacy C locale to a UTF-8 based locale
+539,2016-12-20,,Final,2550,1,11 384,A New C-API for Thread-Local Storage in CPython
+540,2016-01-05,,Final,1718,0,383 528 529 538,Add a new UTF-8 Mode
+541,2017-01-12,,Final,2141,1,,Package Index Name Retention
+542,2017-02-10,,Rejected,444,0,,Dot Notation Assignment In Function Header
+543,2016-10-17,,Withdrawn,9166,0,,A Unified TLS API for Python
+544,2017-03-05,,Final,7387,1,246 483 484 526,Protocols: Structural subtyping (static duck typing)
+545,2017-03-04,,Active,3595,1,3131,Python Documentation Translations
+546,2017-05-30,,Rejected,1202,0,466 543,Backport ssl.MemoryBIO and ssl.SSLObject to Python 2.7
+547,2017-05-25,,Deferred,1033,0,489,Running extension modules using the -m option
+548,2017-09-05,,Rejected,1105,0,315,More Flexible Loop Control
+549,2017-09-04,,Rejected,728,0,,Instance Descriptors
+550,2017-08-11,,Withdrawn,7271,1,521 567,Execution Context
+551,2017-08-23,,Withdrawn,3661,0,578,Security transparency in the Python runtime
+552,2017-09-04,,Final,1057,0,456 3147,Deterministic pycs
+553,2017-09-05,,Final,1395,1,548,Built-in breakpoint()
+554,2017-09-05,,Superseded,9879,1,489 573 683 684 734 3118 3121,Multiple Interpreters in the Stdlib
+555,2017-09-06,,Withdrawn,2966,1,,Context-local variables (contextvars)
+556,2017-09-08,,Deferred,2061,0,,Threaded garbage collection
+557,2017-06-02,,Final,5198,1,8 526,Data Classes
+558,2017-09-08,,Withdrawn,11094,0,227 387 667 3100,Defined semantics for locals()
+559,2017-09-08,,Rejected,352,1,553,Built-in noop()
+560,2017-09-03,,Final,1642,0,484 526 557,Core support for typing module and generic types
+561,2017-09-09,,Final,2017,0,420 426 484 526 3107,Distributing and Packaging Type Information
+562,2017-09-09,,Final,776,0,484 549,Module __getattr__ and __dir__
+563,2017-09-08,,Superseded,3948,1,484 526 544 557 560 649 749 3107,Postponed Evaluation of Annotations
+564,2017-10-16,,Final,2140,1,410 418,Add new time functions with nanosecond resolution
+565,2017-11-12,,Final,2307,0,,Show DeprecationWarning in __main__
+566,2017-12-01,,Final,848,0,241 314 345 426 440 508,Metadata for Python Software Packages 2.1
+567,2017-12-12,,Final,3539,1,550 568,Context Variables
+568,2018-01-04,,Deferred,1974,0,550 567,Generator-sensitivity for Context Variables
+569,2018-01-27,,Final,763,0,570 572 574 578 586 587 589 590 591,Python 3.8 Release Schedule
+570,2018-01-20,,Final,4754,1,399 457 3113,Python Positional-Only Parameters
+571,2018-02-05,,Superseded,2178,0,425 513 3149,The manylinux2010 Platform Tag
+572,2018-02-28,,Final,6720,1,8 3150,Assignment Expressions
+573,2016-06-02,,Final,2392,0,489 567 3121,Module State Access from C Extension Methods
+574,2018-03-23,,Final,2996,1,554 3118,Pickle protocol 5 with out-of-band data
+575,2018-03-27,,Withdrawn,5893,1,384 436 573 579 580,Unifying function/method classes
+576,2018-05-10,,Withdrawn,1035,1,580,Rationalize Built-in function classes
+577,2018-05-14,,Withdrawn,4785,0,8 558 572,Augmented Assignment Expressions
+578,2018-06-16,,Final,3830,1,551,Python Runtime Audit Hooks
+579,2018-06-04,,Final,2175,0,1 384 573 575 576 580 590,Refactoring C functions and methods
+580,2018-06-14,,Rejected,4205,1,384 573 575 576 579 590,The C call protocol
+581,2018-06-20,,Final,1721,1,588,Using GitHub Issues for CPython
+582,2018-05-16,,Rejected,2368,1,,Python local packages directory
+583,2008-03-22,,Withdrawn,4396,0,,A Concurrency Memory Model for Python
+584,2019-03-01,,Final,3898,1,8 448,Add Union Operators To dict
+585,2019-03-03,,Final,1717,1,563,Type Hinting Generics In Standard Collections
+586,2019-03-14,,Final,4108,1,484 591,Literal Types
+587,2019-03-27,,Final,6022,0,432 538 540 552,Python Initialization Configuration
+588,2019-03-27,,Final,1654,0,581,GitHub Issues Migration Plan
+589,2019-03-20,,Final,3735,1,483 484 526 586 591,TypedDict: Type Hints for Dictionaries with a Fixed Set of Keys
+590,2019-03-29,,Final,1977,1,384 576 580,Vectorcall: a fast calling protocol for CPython
+591,2019-03-15,,Final,1290,1,586,Adding a final qualifier to typing
+592,2019-05-07,,Final,1253,1,440,"Adding ""Yank"" Support to the Simple API"
+593,2019-04-26,,Final,1482,1,484 3107,Flexible function and variable annotations
+594,2019-05-20,,Final,3833,1,206 3108,Removing dead batteries from the standard library
+595,2019-05-12,,Withdrawn,2980,0,581 588,Improving bugs.python.org
+596,2019-06-04,,Final,721,0,573 584 585 593 602 614 615 616 617,Python 3.9 Release Schedule
+597,2019-06-05,,Final,1504,0,,Add optional EncodingWarning
+598,2019-06-15,,Withdrawn,6910,1,13 596 602 605,Introducing incremental feature releases
+599,2019-04-29,,Superseded,1450,0,425 513 571 3149,The manylinux2014 Platform Tag
+600,2019-05-03,,Final,3610,1,425 513 571 599,Future 'manylinux' Platform Tags for Portable Linux Built Distributions
+601,2019-08-26,,Rejected,1170,0,8,Forbid return/break/continue breaking out of finally
+602,2019-06-04,,Active,1925,1,13 101 387 596 598 719,Annual Release Cycle for Python
+603,2019-09-12,,Draft,1664,0,567,Adding a frozenmap type to collections
+604,2019-08-28,,Final,908,0,484 526 563 585,Allow writing union types as ``X | Y``
+605,2019-09-20,,Rejected,10878,1,596 598 602 607,A rolling feature release stream for CPython
+606,2019-10-18,,Rejected,3200,1,5 20 236 384 387 411 476 479 497 565 572 598 602 605 3002 3003,Python Compatibility Version
+607,2019-10-11,,Final,1482,0,602 605,Reducing CPython's Feature Delivery Latency
+608,2019-10-25,,Rejected,1487,0,20 565 602 605 606,Coordinated Python release
+609,2019-11-05,,Active,1309,0,,Python Packaging Authority (PyPA) Governance
+610,2019-04-21,,Final,2988,1,376 426 440 517,Recording the Direct URL Origin of installed distributions
+611,2019-12-05,,Withdrawn,2152,1,,The one million limit
+612,2019-12-18,,Final,3825,1,484 544,Parameter Specification Variables
+613,2020-01-21,,Final,990,1,484,Explicit Type Aliases
+614,2020-02-10,,Final,869,0,572,Relaxing Grammar Restrictions On Decorators
+615,2020-02-22,,Final,6167,1,431 453 495 562,Support for the IANA Time Zone Database in the Standard Library
+616,2020-03-19,,Final,1575,1,,String methods to remove prefixes and suffixes
+617,2020-03-24,,Final,4539,1,,New PEG parser for CPython
+618,2020-05-01,,Final,2093,1,,Add Optional Length-Checking To zip
+619,2020-05-25,,Final,654,0,597 602 604 612 613 618 624 626 634 635 636 644,Python 3.10 Release Schedule
+620,2020-06-19,,Withdrawn,3175,0,7 384 442 489 670,Hide implementation details from the C API
+621,2020-06-22,,Final,4200,1,440 503 508 517 518 631 633,Storing project metadata in pyproject.toml
+622,2020-06-23,,Superseded,12915,1,8 484 544 572 584 585 586 589 604 617,Structural Pattern Matching
+623,2020-06-25,,Final,577,0,393,Remove wstr from Unicode
+624,2020-07-06,,Final,1040,1,623,Remove Py_UNICODE encoder APIs
+625,2020-07-08,,Final,1364,1,345 427 440 503 517 518 643,Filename of a Source Distribution
+626,2020-07-15,,Final,1722,1,,Precise line numbers for debugging and other tools.
+627,2020-07-15,,Final,1355,0,376,Recording installed projects
+628,2011-06-28,,Final,431,0,,Add ``math.tau``
+629,2020-07-16,,Final,739,1,440,Versioning PyPI's Simple API
+630,2020-08-25,,Final,3333,0,1 384 489 573,Isolating Extension Modules
+631,2020-08-20,,Superseded,658,0,508 621,Dependency specification in pyproject.toml based on PEP 508
+632,2020-09-03,,Final,1446,1,517,Deprecate distutils module
+633,2020-09-02,,Rejected,2462,1,440 508 610 621 631,Dependency specification in pyproject.toml using an exploded TOML table
+634,2020-09-12,,Final,3041,0,572 622 635 636,Structural Pattern Matching: Specification
+635,2020-09-12,,Final,8838,0,275 505 584 617 634 636 640 3103,Structural Pattern Matching: Motivation and Rationale
+636,2020-09-12,,Final,3737,0,622 634 635,Structural Pattern Matching: Tutorial
+637,2020-08-24,,Rejected,6900,1,1 472 484 560 646,Support for indexing with keyword arguments
+638,2020-09-24,,Draft,2526,0,3107,Syntactic Macros
+639,2019-08-15,,Final,4753,1,,Improving License Clarity with Better Package Metadata
+640,2020-10-04,,Rejected,1189,1,622 634 635 636,Unused variable syntax
+641,2020-10-20,,Rejected,841,1,425 515,Using an underscore in the version portion of Python 3.10 compatibility tags
+642,2020-09-26,,Rejected,12513,1,8 20 534 572 622 634 635 636 640,Explicit Pattern Syntax for Structural Pattern Matching
+643,2020-10-24,,Final,1295,1,517 621,Metadata for Package Source Distributions
+644,2020-10-27,,Final,2102,1,,Require OpenSSL 1.1.1 or newer
+645,2020-08-25,,Withdrawn,758,1,505 604,Allow writing optional types as ``x?``
+646,2020-09-16,,Final,8414,1,484 637,Variadic Generics
+647,2020-10-07,,Final,1918,1,637,User-Defined Type Guards
+648,2020-12-30,,Rejected,3103,1,,Extensible customizations of the interpreter at startup
+649,2021-01-11,2023-05-08,Final,9008,1,484 526 563 3107,Deferred Evaluation Of Annotations Using Descriptors
+650,2020-07-16,,Withdrawn,3496,1,508 517 518,Specifying Installer Requirements for Python Projects
+651,2021-01-18,,Rejected,1252,1,,Robust Stack Overflow Handling
+652,2021-02-09,,Final,2622,0,7 384 387,Maintaining the Stable ABI
+653,2021-02-09,,Draft,3400,1,626 634 636,Precise Semantics for Pattern Matching
+654,2021-02-22,,Final,7836,1,3134,Exception Groups and except*
+655,2021-01-30,,Final,2509,1,589 604,Marking individual TypedDict items as required or potentially-missing
+656,2021-03-17,,Final,973,1,425 427 600,Platform Tag for Linux Distributions Using Musl
+657,2021-05-08,,Final,3084,1,,Include Fine Grained Error Locations in Tracebacks
+658,2021-05-10,,Accepted,951,1,503,Serve Distribution Metadata in the Simple Repository API
+659,2021-04-13,,Final,2264,1,,Specializing Adaptive Interpreter
+660,2021-03-30,,Final,2053,1,427 508 517 610 662,Editable installs for pyproject.toml based builds (wheel based)
+661,2021-06-06,2026-04-23,Final,3404,1,,Sentinel Values
+662,2021-05-28,,Rejected,2748,1,302 427 508 517 518 610 660,Editable installs via virtual wheels
+663,2021-06-30,,Rejected,1082,0,,"Standardizing Enum str(), repr(), and format() behaviors"
+664,2021-07-12,,Active,606,0,602 646 654 655 657 673 675 680 681,Python 3.11 Release Schedule
+665,2021-07-29,,Rejected,5830,1,508 517 518 621 650,A file format to list Python dependencies for reproducibility of an application
+666,2001-12-03,,Rejected,660,0,,Reject Foolish Indentation
+667,2021-07-30,2024-04-25,Final,4224,0,558 709,Consistent views of namespaces
+668,2021-05-18,,Final,8425,1,376 427 517 627,Marking Python base environments as “externally managed”
+669,2021-08-18,,Final,2940,1,380 523 659,Low Impact Monitoring for CPython
+670,2021-10-19,,Final,2851,1,,Convert macros to functions in the Python C API
+671,2021-10-24,,Draft,1984,1,824,Syntax for late-bound function argument defaults
+672,2021-11-01,,Active,2131,0,3131,Unicode-related Security Considerations for Python
+673,2021-11-10,,Final,2893,1,484 544,Self Type
+674,2021-11-30,,Deferred,2680,1,387,Disallow using macros as l-values
+675,2021-11-30,,Final,6244,1,586,Arbitrary Literal String Type
+676,2021-11-01,,Active,1448,1,1 12,PEP Infrastructure Process
+677,2021-12-13,,Rejected,6047,1,484 585 604 612 646,Callable Type Syntax
+678,2021-12-20,,Final,2072,1,654 3134,Enriching Exceptions with Notes
+679,2022-01-07,2025-10-24,Rejected,1632,1,8,New assert statement syntax with parentheses
+680,2022-01-01,,Final,3391,1,8 517 518 621,tomllib: Support for Parsing TOML in the Standard Library
+681,2021-12-02,,Final,3673,1,526 557,Data Class Transforms
+682,2022-01-29,,Final,1178,0,378,Format Specifier for Signed Zero
+683,2022-02-10,,Final,5785,0,659,"Immortal Objects, Using a Fixed Refcount"
+684,2022-03-08,,Final,5121,1,384 432 489 554 573 587 630 683 3121,A Per-Interpreter GIL
+685,2022-03-08,,Final,1160,1,503 508,Comparison of extra names for optional distribution dependencies
+686,2022-03-18,,Final,827,1,387 540 597,Make UTF-8 mode default
+687,2022-04-04,,Final,1039,0,489 630,Isolating modules in the standard library
+688,2022-04-23,2023-03-07,Final,2684,1,544 3118,Making the buffer protocol accessible in Python
+689,2022-04-22,,Final,1524,1,387 523 590,Unstable C API tier
+690,2022-04-29,,Rejected,6173,1,8 563 649,Lazy Imports
+691,2022-05-04,,Final,7211,1,345 458 503 592 629 658,JSON-based Simple API for Python Package Indexes
+692,2022-05-29,,Final,2988,1,589 646 655,Using TypedDict for more precise \*\*kwargs typing
+693,2022-05-24,,Active,484,0,602,Python 3.12 Release Schedule
+694,2022-06-11,,Draft,14761,0,691 740 752,Upload 2.0 API for Python Package Indexes
+695,2022-06-15,,Final,7718,1,483 484 563 612 613 646 649,Type Parameter Syntax
+696,2022-07-14,,Final,2801,1,637 646 695,Type Defaults for Type Parameters
+697,2022-08-23,,Final,2775,1,652,Limited C API for Extending Opaque Types
+698,2022-09-05,,Final,2527,1,591,Override Decorator for Static Typing
+699,2022-10-03,,Final,497,1,387 509 659,Remove private dict version field added in PEP 509
+700,2022-10-21,2022-12-19,Final,1220,1,440 503 691,Additional Fields for the Simple API for Package Indexes
+701,2022-11-15,2023-03-14,Final,4570,1,498 536 617,Syntactic formalization of f-strings
+702,2022-12-30,2023-11-07,Final,2325,1,387 594 698,Marking deprecations using the type system
+703,2023-01-09,2023-10-24,Final,12504,1,489 659 683 684,Making the Global Interpreter Lock Optional in CPython
+704,2023-01-16,,Withdrawn,1478,1,668,Require virtual environments by default for package installers
+705,2022-11-07,2024-02-29,Final,3447,1,544 589 591 655 692 728,TypedDict: Read-only items
+706,2023-02-09,,Final,3964,1,387,Filter for tarfile.extractall
+707,2023-02-18,,Rejected,2543,1,659,A simplified signature for __exit__ and __aexit__
+708,2023-02-20,,Rejected,6549,1,,Extending the Repository API to Mitigate Dependency Confusion Attacks
+709,2023-02-24,,Final,1810,1,,Inlined comprehensions
+710,2023-03-27,,Draft,4324,1,610,Recording the provenance of installed packages
+711,2023-04-06,,Draft,3582,1,427 453 508,PyBI: a standard format for distributing Python Binaries
+712,2023-01-01,,Rejected,1922,1,557 681,"Adding a ""converter"" parameter to dataclasses.field"
+713,2023-04-20,,Rejected,920,1,562,Callable Modules
+714,2023-06-06,2023-06-27,Accepted,1896,1,658 691,Rename dist-info-metadata in the Simple API
+715,2023-06-06,2023-06-24,Final,870,0,427 527,Disabling bdist_egg distribution uploads on PyPI
+718,2023-06-23,,Draft,5107,1,646 695 696 747,Subscriptable functions
+719,2023-05-26,,Active,465,0,602,Python 3.13 Release Schedule
+720,2023-07-01,,Draft,3901,0,393 3149,Cross-compiling Python packages
+721,2023-07-12,2023-08-02,Final,903,1,706,Using tarfile.data_filter for source distribution extraction
+722,2023-07-19,2023-10-21,Rejected,5342,1,508 621 723,Dependency specification for single-file scripts
+723,2023-08-04,2024-01-08,Final,5187,1,8 440 508 518 722,Inline script metadata
+724,2023-07-28,,Withdrawn,1667,1,483 647,Stricter Type Guards
+725,2023-08-17,,Draft,6559,1,440 508 621 735 770 804,Specifying external dependencies in pyproject.toml
+726,2023-08-24,,Rejected,1172,0,562,Module ``__setattr__`` and ``__delattr__``
+727,2023-08-28,,Withdrawn,4063,1,224 484 702,Documentation in Annotated Metadata
+728,2023-09-12,2025-08-15,Final,5295,1,589 692 705,TypedDict with Typed Extra Items
+729,2023-09-19,2023-11-20,Active,3537,1,1 387 484 526 561 647 655 673 675 681 688 695 698 702 718 727 3156,Typing governance process
+730,2023-10-09,,Final,4083,1,11,Adding iOS as a supported platform
+731,2023-10-11,,Active,1101,0,,C API Working Group Charter
+732,2023-10-14,,Active,912,0,,The Python Documentation Editorial Board
+733,2023-10-16,,Final,4924,1,620 689,An Evaluation of Python's Public C API
+734,2023-11-06,2025-06-05,Final,5386,1,554 684,Multiple Interpreters in the Stdlib
+735,2023-11-20,2024-10-10,Final,7773,1,440 508 517 621 660 725,Dependency Groups in pyproject.toml
+736,2023-11-28,2025-03-13,Rejected,3653,1,3102,Shorthand syntax for keyword arguments at invocation
+737,2023-11-29,,Final,2659,1,399 498 3155,C API to format a type fully qualified name
+738,2023-12-12,,Final,2803,1,11 730,Adding Android as a supported platform
+739,2023-12-19,,Accepted,1935,1,421,``build-details.json`` 1.0 — a static description file for Python build details
+740,2024-01-08,2024-07-17,Final,3653,0,376 427 458 480 503 691,Index support for digital attestations
+741,2024-01-18,,Final,3660,1,387 432 587,Python Configuration C API
+742,2024-02-07,2024-04-03,Final,3044,1,647 724,Narrowing types with TypeIs
+743,2024-03-11,2026-02-20,Rejected,1743,0,384 387 606 731,Add Py_OMIT_LEGACY_API to the Python C API
+744,2024-04-11,,Draft,4416,1,11 387 659,JIT Compilation
+745,2024-04-24,,Active,461,0,602,Python 3.14 Release Schedule
+746,2024-05-20,,Draft,859,1,593 695,Type checking Annotated metadata
+747,2024-05-27,2026-02-20,Final,3451,1,589 649,Annotating Type Forms
+748,2024-06-27,,Draft,8796,0,543,A Unified TLS API for Python
+749,2024-05-28,2025-05-05,Final,7796,1,563 649 695 696,Implementing PEP 649
+750,2024-07-08,2025-04-10,Final,7484,1,498 501 701,Template Strings
+751,2024-07-24,2025-03-31,Final,8832,1,345 426 625 665,A file format to record Python dependencies for installation reproducibility
+752,2024-08-13,2026-06-29,Accepted,4995,1,20 541 691 708 740 755,Implicit namespaces for package repositories
+753,2024-08-29,2024-10-10,Final,2159,0,621 658,Uniform project URLs in core metadata
+754,2003-03-28,,Rejected,894,0,,IEEE 754 Floating Point Special Values
+755,2024-09-05,2026-10-02,Withdrawn,1558,1,541 752,Implicit namespace policy for PyPI
+756,2024-09-13,2024-10-29,Withdrawn,1563,1,393,Add PyUnicode_Export() and PyUnicode_Import() C functions
+757,2024-09-13,2024-12-08,Final,2342,1,,C API to import-export Python integers
+758,2024-09-30,2025-03-14,Final,897,1,,Allow ``except`` and ``except*`` expressions without parentheses
+759,2024-10-01,2025-01-31,Withdrawn,4168,1,376 438 470 517 518 541 592 694 708 766,External Wheel Hosting
+760,2024-10-02,,Withdrawn,893,1,8,No More Bare Excepts
+761,2024-10-08,2024-11-06,Active,1748,1,,Deprecating PGP signatures for CPython artifacts
+762,2024-10-11,,Final,2001,1,8,REPL-acing the default REPL
+763,2024-10-24,2025-09-21,Withdrawn,2315,1,517 592 621,Limiting deletions on PyPI
+764,2024-10-25,,Draft,1420,1,584 585 589 604 728,Inline typed dictionaries
+765,2024-11-15,,Final,2338,1,8 601 654,Disallow return/break/continue that exit a finally block
+766,2024-11-18,,Draft,3825,1,708 751 752,Explicit Priority Choices Among Multiple Indexes
+767,2024-11-18,,Draft,2864,1,705,Annotating Read-Only Attributes
+768,2024-11-25,2025-03-17,Final,3821,1,,Safe external debugger interface for CPython
+769,2024-12-22,2025-03-14,Rejected,1532,1,,"Add a 'default' keyword argument to 'attrgetter', 'itemgetter' and 'getitem'"
+770,2025-01-02,2025-04-11,Final,3782,1,639 725,Improving measurability of Python packages with Software Bill-of-Materials
+771,2025-01-13,,Draft,9806,1,508 621 685 723 735 751,Default Extras for Python Software Packages
+772,2025-01-21,2026-04-16,Accepted,3793,1,13 609 8016,Packaging Council governance process
+773,2025-01-21,2025-04-25,Final,13280,1,394 397 486 514 723,A Python Installation Manager for Windows
+774,2025-01-27,2026-10-20,Withdrawn,1876,1,744,Removing the LLVM requirement for JIT builds
+775,2025-02-24,,Withdrawn,655,0,11,Make zlib required to build CPython
+776,2025-03-18,2026-04-04,Active,4586,0,11,Emscripten Support
+777,2024-10-09,,Draft,3457,1,427 491 658 694,How to Re-invent the Wheel
+778,2024-05-18,,Deferred,1984,1,660 777,Supporting Symlinks in Wheels
+779,2025-03-13,2025-06-16,Final,1408,0,387 703,Criteria for supported status for free-threaded Python
+780,2025-03-21,,Draft,5093,1,508 685 703 735 751 779 825,ABI features as environment markers
+781,2025-03-24,,Draft,658,1,484 563 649,Make ``TYPE_CHECKING`` a built-in constant
+782,2025-03-27,2025-09-11,Final,1573,0,,Add PyBytesWriter C API
+783,2025-03-28,2026-04-06,Accepted,1681,1,776,Emscripten Packaging
+784,2025-04-06,2025-04-25,Final,2350,1,775,Adding Zstandard to the standard library
+785,2025-04-08,,Draft,2223,1,654,New methods for easier handling of ``ExceptionGroup``\ s
+786,2025-04-04,,Draft,3924,1,475 682 3101,Precision and modulo-precision flag format specifiers for integer fields
+787,2025-04-13,,Deferred,1481,0,501 750,Safer subprocess usage using t-strings
+788,2025-04-23,2026-04-28,Final,4239,1,731,Protecting the C API from Interpreter Finalization
+789,2024-05-14,,Draft,4170,1,533 550 568,Preventing task-cancellation bugs by limiting yield in async generators
+790,2025-04-26,,Active,451,0,602,Python 3.15 Release Schedule
+791,2025-05-12,2025-10-23,Final,1528,1,,math.integer --- submodule for integer-specific mathematics functions
+792,2025-05-21,2025-07-08,Final,2071,1,301 592,Project status markers in the simple index
+793,2025-05-23,2025-10-23,Final,3965,1,489 803 820,PyModExport: A new entry point for C extension modules
+794,2025-06-05,2025-09-05,Accepted,2729,1,,Import Name Metadata
+797,2025-08-08,2026-07-08,Rejected,1747,1,734,Shared Object Proxies
+798,2025-07-19,2025-11-03,Final,5408,1,448 525 572,Unpacking in Comprehensions
+799,2025-07-21,2025-08-21,Final,973,1,387 659,A dedicated ``profiling`` package for organizing Python profiling tools
+800,2025-07-21,2026-04-15,Final,4239,0,,Disjoint bases in the type system
+801,2018-06-21,,Active,37,0,,Reserved
+802,2025-08-08,,Draft,1823,1,218 448 3100,Display Syntax for the Empty Set
+803,2025-08-19,2026-03-30,Final,6131,1,384 652 697 703 779 793 809 3149,"""abi3t"": Stable ABI for Free-Threaded Builds"
+804,2025-09-03,,Deferred,7937,1,440 725 772,An external dependency registry and name mapping mechanism
+805,2025-09-08,,Draft,6060,1,554 703 734,Safe Parallel Python
+806,2025-09-05,2026-04-23,Rejected,1610,1,533 789,Mixed sync/async context managers with precise async marking
+807,2025-09-19,,Draft,2900,1,740,Index support for Trusted Publishing
+808,2025-09-19,2026-05-19,Accepted,2976,1,621 639 643 770,Including static values in dynamic metadata
+809,2025-09-19,,Withdrawn,2980,1,384 652 703 779 793 803,Stable ABI for the Future
+810,2025-10-02,2025-11-03,Final,12586,1,649 690 749,Explicit lazy imports
+811,2025-10-22,2025-12-04,Active,1915,1,,Defining Python Security Response Team membership and responsibilities
+813,2025-11-07,,Draft,9606,1,8 12 387 661,The Pretty Print Protocol
+814,2025-11-12,2026-02-11,Final,1538,1,351 416 584 603,Add frozendict built-in type
+815,2025-12-04,2026-01-28,Final,368,0,,Deprecate ``RECORD.jws`` and ``RECORD.p7s``
+816,2025-11-05,,Active,1254,0,11,WASI Support
+817,2025-12-10,,Draft,13793,1,517 600 694 766 825 850,Wheel Variants: Beyond Platform Tags
+818,2025-12-10,,Draft,8804,0,776 783,Adding the Core of the Pyodide Foreign Function Interface to Python
+819,2025-12-18,,Draft,2389,1,241 566 658,JSON Package Metadata
+820,2025-12-19,2025-04-23,Final,3787,1,387 465 793,PySlot: Unified slot system for the C API
+821,2026-01-12,,Draft,1755,1,612 646 677 692 728,Support for unpacking TypedDicts in Callable type hints
+822,2026-01-05,,Draft,2428,1,,Dedented Multiline String (d-string)
+823,2026-09-20,,Draft,8186,1,505 661 824,None-aware access operators
+824,2026-09-20,2026-11-24,Final,3654,1,505 661 823,None-coalescing operators
+825,2026-02-17,,Provisional,11385,1,427 694 766 817,Wheel Variants: Package Format
+826,2026-02-23,,Active,309,0,602,Python 3.16 Release Schedule
+827,2026-02-27,,Draft,9100,1,612 646 681 692 764 849,Type Manipulation
+828,2026-03-07,2026-08-03,Accepted,1914,1,380 525,Supporting 'yield from' in asynchronous generators
+829,2026-03-31,2026-04-24,Final,3365,1,578,Package Startup Configuration Files
+830,2026-03-15,,Draft,3932,1,654 669 678,Add timestamps to exceptions and tracebacks
+831,2026-03-14,2026-04-30,Final,8125,1,384 744,Frame Pointers Everywhere: Enabling System-Level Observability for Python
+832,2026-01-19,2026-12-02,Accepted,3909,1,,Virtual environment discovery
+833,2026-04-21,2026-05-20,Final,1555,1,503 629 658 691 700 714 740 792,Freezing the HTML simple repository API
+835,2026-06-12,,Draft,3646,1,387 484 585 593 604 727 746 749,Shorthand syntax for Annotated type metadata
+836,2026-07-02,2026-10-19,Withdrawn,7602,1,11 523 703 744 774,JIT Go Brrr: The Path to a Supported JIT Compiler for CPython
+837,2026-07-12,,Draft,4178,1,,Extensible JSON serialization
+838,2026-07-15,,Draft,1276,0,405,Adding python-version to pyvenv.cfg
+839,2026-07-15,,Draft,1182,1,387 782 814,PyFrozenSetWriter and PyFrozenDictWriter C API
+840,2026-07-15,,Draft,1066,0,227 3104,Name Resolution in Class Namespaces
+841,2026-07-20,,Draft,1780,1,798,Adding Frozen Syntax to Optimize Immutable Types
+842,2026-07-25,,Withdrawn,6580,1,387 810 844,Module Exports
+843,2026-08-05,,Draft,4244,1,810 842 844,Export Statement for DRY Re-exports
+844,2026-08-05,,Draft,8082,1,829 842 843,``public`` and ``private`` builtins
+845,2026-08-25,,Draft,2456,1,622 634 635 661,Leading-Dot Value Patterns for match statements
+846,2026-09-06,,Draft,2298,1,257 695,Docstrings for Type Aliases
+847,2026-08-06,2026-11-23,Accepted,2901,1,694 807,Problem Details for the Simple Repository API
+848,2026-09-16,,Draft,2307,0,,Generational Incremental Garbage Collection
+849,2026-09-20,,Draft,3616,1,586 649 827,More Expressive Type Expressions
+850,2026-10-15,,Draft,4844,0,440 517 817 825,Wheel Variants: Providers
+851,2026-10-27,,Draft,1041,1,,Add list.discard()
+852,2026-11-02,,Draft,5454,1,20 703 788,Asynchronous functions in the C API
+853,2026-12-07,,Draft,2272,0,523 744,An API for JIT compilers in CPython
+2026,2024-06-11,,Rejected,3894,1,387 394 602 641 664 703,Calendar versioning for Python
+3000,2006-04-05,,Final,974,0,361 3100,Python 3000
+3001,2006-04-05,,Withdrawn,669,0,,Procedure for reviewing and improving standard library modules
+3002,2006-03-27,,Final,690,0,,Procedure for Backwards-Incompatible Changes
+3003,2009-10-21,,Final,899,0,382,Python Language Moratorium
+3099,2006-04-04,,Final,1118,0,,Things that will Not Change in Python 3000
+3100,2004-08-20,,Final,2334,0,4 8 238 274 289 308 328 343 352 3000 3001 3099 3105 3107 3110 3137,Miscellaneous Python 3.0 Plans
+3101,2006-04-16,,Final,4946,0,,Advanced String Formatting
+3102,2006-04-22,,Final,953,0,,Keyword-Only Arguments
+3103,2006-06-25,,Rejected,4101,1,275,A Switch/Case Statement
+3104,2006-10-12,,Final,3371,0,227 3099,Access to Names in Outer Scopes
+3105,2006-11-19,,Final,697,0,,Make print a function
+3106,2006-12-19,,Final,1556,0,,"Revamping dict.keys(), .values() and .items()"
+3107,2006-12-02,,Final,1401,1,318 362,Function Annotations
+3108,2007-01-01,,Final,3826,1,4 8 324 360,Standard Library Reorganization
+3109,2006-01-19,,Final,962,0,8 20 342 344 352,Raising Exceptions in Python 3000
+3110,2006-01-16,,Final,1130,0,20 344 352 3100,Catching Exceptions in Python 3000
+3111,2006-09-13,,Final,867,0,3100,Simple input built-in in Python 3000
+3112,2007-02-23,,Final,641,0,358,Bytes literals in Python 3000
+3113,2007-03-02,,Final,1596,0,3102 3107,Removal of Tuple Parameter Unpacking
+3114,2007-03-04,,Final,1158,0,234 3113,Renaming iterator.next() to iterator.__next__()
+3115,2007-03-07,,Final,1849,0,3102,Metaclasses in Python 3000
+3116,2007-02-26,,Final,2893,0,,New I/O
+3117,2007-04-01,,Rejected,1067,0,20,Postfix type declarations
+3118,2006-08-28,,Final,5318,0,,Revising the buffer protocol
+3119,2007-04-18,,Final,5215,1,358 3100 3124 3141,Introducing Abstract Base Classes
+3120,2007-04-15,,Final,542,0,263,Using UTF-8 as the default source encoding
+3121,2007-04-27,,Final,771,0,,Extension Module Initialization and Finalization
+3122,2007-04-27,,Rejected,1616,1,299 328 338,Delineation of the main module
+3123,2007-04-27,,Final,572,0,,Making PyObject_HEAD conform to standard C
+3124,2007-04-28,,Deferred,5562,0,3107 3115 3119,"Overloading, Generic Functions, Interfaces, and Adaptation"
+3125,2007-04-29,,Rejected,981,0,,Remove Backslash Continuation
+3126,2007-04-29,,Rejected,1516,0,3101,Remove Implicit String Concatenation
+3127,2007-03-14,,Final,3143,0,8 306 3101,Integer Literal Support and Syntax
+3128,2007-04-30,,Rejected,2540,0,,BList: A Faster List-like Type
+3129,2007-05-01,,Final,406,0,318,Class Decorators
+3130,2007-04-22,,Rejected,896,0,,Access to Current Module/Class/Function
+3131,2007-05-01,,Final,1648,0,,Supporting Non-ASCII Identifiers
+3132,2007-04-30,,Final,811,0,,Extended Iterable Unpacking
+3133,2007-05-01,,Rejected,2232,0,3115 3119 3129,Introducing Roles
+3134,2005-05-12,,Final,2891,0,340 343 344 3000,Exception Chaining and Embedded Tracebacks
+3135,2007-04-28,,Final,1044,1,367 3130,New Super
+3136,2007-06-30,,Rejected,2088,0,,Labeled break and continue
+3137,2007-09-26,,Final,1759,0,3118 3119,Immutable Bytes and Mutable Buffer
+3138,2008-05-05,,Final,1719,1,,String representation in Python 3000
+3139,2008-04-04,,Rejected,531,0,,"Cleaning out sys and the ""interpreter"" module"
+3140,2008-05-27,,Rejected,898,0,3138,"str(container) should call str(item), not repr(item)"
+3141,2007-04-23,,Final,2191,1,3119,A Type Hierarchy for Numbers
+3142,2009-01-12,,Rejected,503,0,202 255 289,"Add a ""while"" clause to generator expressions"
+3143,2009-01-26,,Deferred,2473,0,,Standard daemon process library
+3144,2012-02-06,,Final,942,0,,IP Address Manipulation Library for the Python Standard Library
+3145,2009-08-04,,Withdrawn,896,0,3156,Asynchronous I/O For subprocess.Popen
+3146,2010-01-01,,Withdrawn,9492,1,7 373,Merging Unladen Swallow into CPython
+3147,2009-12-16,,Final,3484,1,302 304 384 3146,PYC Repository Directories
+3148,2009-10-16,,Final,2264,0,,futures - execute computations asynchronously
+3149,2010-07-09,,Final,1830,1,384 3147,ABI version tagged .so files
+3150,2010-07-09,,Deferred,4383,1,8 359 403,"Statement local namespaces (aka ""given"" clause)"
+3151,2010-07-21,,Final,4643,1,348,Reworking the OS and IO exception hierarchy
+3152,2009-02-13,,Rejected,736,0,380,Cofunctions
+3153,2011-05-29,,Superseded,1817,1,,Asynchronous IO support
+3154,2011-08-11,,Final,1278,1,3155,Pickle protocol version 4
+3155,2011-10-29,,Final,628,0,,Qualified name for classes and functions
+3156,2012-12-12,,Final,13673,0,380 418 492 3148 3153,"Asynchronous IO Support Rebooted: the ""asyncio"" Module"
+3333,2010-09-26,,Final,11774,0,234 325 333 342,Python Web Server Gateway Interface v1.0.1
+8000,2018-08-24,,Final,738,0,13 8001 8002 8010 8011 8012 8013 8014 8015 8016,Python Language Governance Proposal Overview
+8001,2018-08-24,,Final,2267,0,13 8000 8010 8011 8012 8013 8014 8015 8016,Python Governance Voting Process
+8002,2018-08-24,,Final,6989,0,,Open Source Governance Survey
+8010,2018-08-24,,Rejected,2218,0,13 8001 8016,The Technical Leader Governance Model
+8011,2018-08-24,,Rejected,2661,1,13 8001 8010 8016,Python Governance Model Lead by Trio of Pythonistas
+8012,2018-10-03,,Rejected,2953,1,1 13 8001 8002 8016,The Community Governance Model
+8013,2018-09-14,,Rejected,2657,1,13 8001 8010 8011 8016,The External Council Governance Model
+8014,2018-09-16,,Rejected,2619,0,572 8001 8016,The Commons Governance Model
+8015,2018-10-04,,Rejected,3608,0,8001 8016,Organization of the Python community
+8016,2018-11-01,,Accepted,2080,0,13 8001,The Steering Council Model
+8100,2019-01-03,,Final,1020,0,13,January 2019 Steering Council election
+8101,2019-11-16,,Final,925,0,13,2020 Term Steering Council election
+8102,2020-10-29,,Final,945,0,13,2021 Term Steering Council election
+8103,2021-10-04,,Final,904,0,13,2022 Term Steering Council election
+8104,2022-11-08,,Final,882,0,13,2023 Term Steering Council election
+8105,2023-10-23,,Final,1194,0,13,2024 Term Steering Council election
+8106,2024-10-21,,Final,907,0,13,2025 Term Steering Council election
+8107,2025-10-21,,Final,1363,0,13,2026 Term Steering Council election
+8108,2026-11-09,,Final,1353,0,13,2027 Term Steering Council election
