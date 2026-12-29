@@ -920,7 +920,7 @@ The comment about complete questions has a story. Our own first version sent eve
 
 ### Is this a real server?
 
-It is a real one, and it is still not one for real visitors. It does not speak HTTPS or HTTP/2, it refuses bodies in chunks, it has no polite end, and nobody else has examined it. In your projects, you take [Hyper](https://hyper.rs) for the letters, [Tokio](https://tokio.rs) for the loop, and axum for the app. Chapters [6.2](../part-06-backend-engineering-with-rust/02-async-rust.md) and 6.3 build Rides with them. There, you will meet everything again that you have built here, from the waker up to the pool for slow work.
+It is a real one, and it is still not one for real visitors. It does not speak HTTPS or HTTP/2, it refuses bodies in chunks, it has no polite end, and nobody else has examined it. In your projects, you take [Hyper](https://hyper.rs) for the letters, [Tokio](https://tokio.rs) for the loop, and axum for the app. Chapters [6.2](../part-06-backend-engineering-with-rust/02-async-rust.md) and [6.3](../part-06-backend-engineering-with-rust/03-http-service-from-scratch.md) build Rides with them. There, you will meet everything again that you have built here, from the waker up to the pool for slow work.
 
 ## [L4] Guarantees and limits
 

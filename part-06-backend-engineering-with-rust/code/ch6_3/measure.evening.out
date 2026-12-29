@@ -1,0 +1,6 @@
+500 first taps in a second, 10 seconds, and the bank needs 250 ms
+                  half, ms     99 of 100       longest       answers
+by_hand                253           254           256     201: 4999
+with_hyper             253           254           257     201: 5000
+with_axum              253           255           259     201: 5000
+with_actix             253           254           262     201: 5001

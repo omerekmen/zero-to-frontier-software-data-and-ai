@@ -1,0 +1,30 @@
+POST /things/3/bring HTTP/1.1
+host: rides
+authorization: Bearer ana-17
+content-type: application/json
+content-length: 26
+
+{"ring":"Costa","floor":3}GET /things HTTP/1.1
+host: rides
+authorization: Bearer ana-17
+connection: close
+
+----------------------------------------
+HTTP/1.1 201 Created
+date: Tue, 29 Dec 2026 10:38:10 GMT
+server-timing: desk;dur=252.58
+content-length: 51
+content-type: application/json
+
+{"on its way":"black umbrella","home":"7.20 euros"}HTTP/1.1 200 OK
+date: Tue, 29 Dec 2026 10:38:10 GMT
+server-timing: desk;dur=0.02
+content-length: 57
+content-type: application/json
+connection: close
+
+[{"thing":3,"what":"black umbrella","home":"7.20 euros"}]
+----------------------------------------
+she counts 25: 400 this is no JSON    and then 400 I cannot read this
+she counts 26: 201 yes                and then 200 yes
+she counts 27: 400 this is no JSON    and then 405 this is not possible here

@@ -1,0 +1,23 @@
+one core for the crowd and the server; 64 lines; 21 rounds of one second
+
+/              µs a letter     calm half     letters/s
+hyper                 3.67     3.57-4.11       272,266
+axum                  4.66     4.56-5.21       214,615
+axum_alone            4.95     4.57-5.73       201,847
+actix                 4.39     3.97-5.37       227,968
+ntex                  4.28     4.14-5.48       233,706
+salvo                 5.65     5.44-6.60       176,868
+poem                  5.66     5.09-7.38       176,571
+rocket               10.36   10.06-12.32        96,501
+warp                  4.54     3.97-5.73       220,241
+
+/things/3      µs a letter     calm half     letters/s
+hyper                 3.84     3.70-4.15       260,733
+axum                  5.17     4.98-6.12       193,397
+axum_alone            5.25     4.99-5.79       190,447
+actix                 5.00     4.84-6.08       200,197
+ntex                  4.72     4.37-5.43       211,832
+salvo                 7.30     6.90-8.42       136,959
+poem                  6.05     5.72-6.81       165,226
+rocket               12.15   11.23-12.97        82,271
+warp                  4.24     4.18-5.64       235,796

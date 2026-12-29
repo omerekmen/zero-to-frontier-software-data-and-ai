@@ -1,0 +1,10 @@
+'7.20 €': 6 letters for people, 8 signs on the line
+b'5\r\nblack\r\n5\r\n umbr\r\n4\r\nella\r\n0\r\n\r\n'
+
+8 workers, 100 ms of work, 4 times a second, late after 20 ms: 4.0%
+2 workers, 300 ms of work, once a second, late after 50 ms: 12.5%, measured 12.6%
+
+letters in a second, one core for the crowd and the server
+letters ahead              1           4          16
+axum                 129,206     158,585     162,433
+actix                132,289     255,244     265,210

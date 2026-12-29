@@ -1,0 +1,16 @@
+                   never speaks          slow head  one, then silence
+hyper                     never              never              never
+axum                      never              never              never
+axum_alone                never              never              never
+actix                  5 s, 408           5 s, 408                5 s
+ntex                   2 s, 408           2 s, 408                5 s
+salvo                      30 s               30 s               30 s
+poem                      never              never              never
+rocket                    never              never              never
+warp                      never              never              never
+
+                   never speaks          slow head  one, then silence         slow photo    does not listen
+by_hand                    30 s          10 s, 408               30 s          10 s, 408               10 s
+with_hyper                 10 s               10 s               10 s          10 s, 408               10 s
+with_axum                  10 s               10 s               10 s          10 s, 408               11 s
+with_actix            10 s, 408          10 s, 408               30 s          10 s, 408               11 s

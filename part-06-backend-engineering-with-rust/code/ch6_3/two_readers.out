@@ -1,0 +1,14 @@
+POST /things/3/bring HTTP/1.1
+host: rides
+content-length: 48
+transfer-encoding: chunked
+
+0
+
+GET /office/bills HTTP/1.1
+host: rides
+
+
+porter   POST /things/3/bring HTTP/1.1
+house    POST /things/3/bring HTTP/1.1 | GET /office/bills HTTP/1.1
+strict   400: I cannot read this

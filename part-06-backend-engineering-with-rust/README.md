@@ -10,7 +10,7 @@ An app is only a window. Behind it stands a house with many rooms, and most peop
 | --- | --- | --- | --- | --- |
 | 6.1 | [The backend engineer’s job](01-the-backend-engineers-job.md) | What runs behind an app, the life of a request, the Rides backend, a cargo workspace for services | L1–L3 | In review |
 | 6.2 | [Async Rust](02-async-rust.md) | Futures, async and await, the tokio runtime, tasks, channels, cancellation, pinning | L3–L5 | In review |
-| 6.3 | An HTTP service from scratch | HTTP parsed on a TCP socket, then hyper, then axum: routing, extractors, middleware with tower | L2–L4 | Planned |
+| 6.3 | [An HTTP service from scratch](03-http-service-from-scratch.md) | HTTP parsed on a TCP socket, then hyper, then axum and actix-web side by side: routing, extractors, middleware with tower, and which of the two to choose | L2–L4 | In review |
 | 6.4 | REST and gRPC APIs in Rust | Handlers, validation, error types, generated OpenAPI, tonic for gRPC, streaming responses | L2–L4 | Planned |
 | 6.5 | Relational databases in depth | The relational model, normalization, B-tree indexes, query plans, transactions, isolation levels, locks and MVCC in PostgreSQL | L2–L5 | Planned |
 | 6.6 | Data access in Rust | sqlx, connection pools, migrations, the N+1 problem, ORMs (Diesel, SeaORM) against plain SQL | L2–L4 | Planned |

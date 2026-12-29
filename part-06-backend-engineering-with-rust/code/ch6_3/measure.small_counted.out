@@ -1,0 +1,23 @@
+for one letter, on one line, one after the other
+
+/             instructions         calls
+hyper                9,611   epoll_wait 1.0, recvfrom 1.0, writev 1.0
+axum                13,232   epoll_wait 1.0, recvfrom 1.0, writev 1.0
+axum_alone          12,572   epoll_wait 1.0, recvfrom 1.0, writev 1.0
+actix               12,453   epoll_wait 1.0, recvfrom 1.0, sendto 1.0
+ntex                13,882   epoll_wait 1.0, recvfrom 2.0, sendto 1.0
+salvo               18,407   epoll_wait 1.0, recvfrom 1.0, writev 1.0
+poem                17,336   epoll_wait 1.0, recvfrom 1.0, sendto 1.0
+rocket              53,212   epoll_wait 1.0, recvfrom 1.0, writev 1.0
+warp                10,864   epoll_wait 1.0, recvfrom 1.0, writev 1.0
+
+/things/3     instructions         calls
+hyper               10,773   epoll_wait 1.0, recvfrom 1.0, writev 1.0
+axum                16,161   epoll_wait 1.0, recvfrom 1.0, writev 1.0
+axum_alone          15,559   epoll_wait 1.0, recvfrom 1.0, writev 1.0
+actix               16,299   epoll_wait 1.0, recvfrom 1.0, sendto 1.0
+ntex                15,258   epoll_wait 1.0, recvfrom 2.0, sendto 1.0
+salvo               27,692   epoll_wait 1.0, recvfrom 1.0, writev 1.0
+poem                20,462   epoll_wait 1.0, recvfrom 1.0, sendto 1.0
+rocket              59,909   epoll_wait 1.0, recvfrom 1.0, writev 1.0
+warp                12,663   epoll_wait 1.0, recvfrom 1.0, writev 1.0

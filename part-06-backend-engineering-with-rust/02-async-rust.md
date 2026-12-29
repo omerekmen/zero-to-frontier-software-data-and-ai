@@ -1,6 +1,6 @@
 # 6.2 Async Rust
 
-[Contents](../README.md) · [Part VI](README.md) · [← 6.1 The backend engineer’s job](01-the-backend-engineers-job.md) · [Code](code/)
+[Contents](../README.md) · [Part VI](README.md) · [← 6.1 The backend engineer’s job](01-the-backend-engineers-job.md) · [6.3 An HTTP service from scratch →](03-http-service-from-scratch.md) · [Code](code/)
 
 In the mill towns of northern England, work began very early, and hardly anybody had an alarm clock that he could trust. So somebody walked through the dark streets and woke people up. This was a real job, and it had a name: the **knocker-up**.
 
@@ -1039,7 +1039,7 @@ while others do this                          the longest pause of the heart
    2 x a calculation with yield_now().await      10 ms
 ```
 
-A thousand people who sleep disturb nobody. A single one who blocks disturbs nobody either, and this is the mean part of it: your test has a single one. With the second one, both workers are gone. Now nobody goes from bed to bed any more, and nobody stands in the street. The heart does not stop because it is ill. Nobody is awake who could knock.
+A thousand people who sleep disturb nobody. A single one who blocks often disturbs nobody either, and this is the mean part of it: your test has a single one. Only if it is the worker who listens to the lines, one is enough, and chapter [6.3](03-http-service-from-scratch.md) measures this. With the second one, both workers are gone. Now nobody goes from bed to bed any more, and nobody stands in the street. The heart does not stop because it is ill. Nobody is awake who could knock.
 
 The formula from L3 says the same: *r · s / c*. For the heart, two people with 300 milliseconds each stand in front of two workers, and so the knock is 300 milliseconds late.
 
@@ -1272,10 +1272,10 @@ It has become late. 3,400 people are in the house, and Clara looks at the list o
 
 “Nothing”, says Clara. “But now, they sleep.”
 
-Then she looks at the letters that lie on the table. Our reader only understands them if they look as we have expected: one line, a badge, and an empty line at the end. Real phones write in many other ways. Their letters bring photos along, come in pieces, or arrive one after the other on the same line, and some of them are wrong on purpose. In chapter 6.3, we learn to read all of them, first by hand, then with `hyper`, and then with `axum`. And wherever you meet an `await` there, you will know what to ask.
+Then she looks at the letters that lie on the table. Our reader only understands them if they look as we have expected: one line, a badge, and an empty line at the end. Real phones write in many other ways. Their letters bring photos along, come in pieces, or arrive one after the other on the same line, and some of them are wrong on purpose. In chapter [6.3](03-http-service-from-scratch.md), we learn to read all of them, first by hand, then with `hyper`, and then with `axum` and `actix-web`. And wherever you meet an `await` there, you will know what to ask.
 
 ---
 
-[Contents](../README.md) · [Part VI](README.md) · [← 6.1 The backend engineer’s job](01-the-backend-engineers-job.md) · [Code](code/)
+[Contents](../README.md) · [Part VI](README.md) · [← 6.1 The backend engineer’s job](01-the-backend-engineers-job.md) · [6.3 An HTTP service from scratch →](03-http-service-from-scratch.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

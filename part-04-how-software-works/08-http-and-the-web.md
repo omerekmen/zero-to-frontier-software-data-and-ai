@@ -339,7 +339,7 @@ def talk(connection: socket.socket, number: int, handler: Handler) -> None:
 
 The loop is the reason why one connection can carry many questions. This is called **keep-alive**, and it saves a trip for every further question (chapter [4.6](06-networks.md)). The connection ends when the visitor says `Connection: close`, when somebody is silent for ten seconds, or when a question is broken.
 
-The `handler` is the only part that knows something about Rides. It takes a request and returns an answer. Every web framework in every language is built around such a function (chapter 6.3).
+The `handler` is the only part that knows something about Rides. It takes a request and returns an answer. Every web framework in every language is built around such a function (chapter [6.3](../part-06-backend-engineering-with-rust/03-http-service-from-scratch.md)).
 
 ### A real browser comes to visit
 

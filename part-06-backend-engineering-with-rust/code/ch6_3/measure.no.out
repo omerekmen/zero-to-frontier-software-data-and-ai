@@ -1,0 +1,8 @@
+100 photos of 3 MB, 64 KB in half a millisecond: how often is the 413 heard?
+                             hasty phone careful phone
+by_hand                              100           100
+with_hyper                           100           100
+with_hyper           slams             0           100
+with_axum                            100           100
+with_axum            slams             0           100
+with_actix                           100           100

@@ -1,0 +1,40 @@
+200 guests with 2,000 small letters in a second, and one heavy letter; 20 seconds
+                      path          late     99 of 100   longest, ms
+hyper               /heavy         22.6%           291           303
+axum                /heavy         25.2%           293           302
+axum                /aside          0.0%             0             4
+axum_alone          /heavy         12.7%           283           303
+actix               /heavy         12.6%           281           300
+actix               /aside          0.0%             0             4
+ntex                /heavy          8.8%           266           308
+salvo               /heavy         17.6%           287           302
+poem                /heavy         24.1%           293           302
+rocket              /heavy         25.5%           293           303
+warp                /heavy         25.2%           293           302
+
+and if the house is less busy, or busier? 8 seconds each
+                 letters/s          late     99 of 100   longest, ms
+axum                   500         24.8%           291           300
+axum                 2,000         25.0%           291           302
+axum                10,000         16.9%           287           302
+axum                20,000         15.2%           287           302
+axum                40,000         14.5%           285           303
+axum_alone             500         12.5%           285           314
+axum_alone           2,000         13.5%           281           300
+axum_alone          10,000         13.8%           285           304
+axum_alone          20,000         14.9%           285           303
+axum_alone          40,000         13.8%           285           306
+actix                  500         12.5%           281           299
+actix                2,000         12.6%           281           300
+actix               10,000         12.9%           281           300
+actix               20,000         13.3%           283           300
+actix               40,000         14.3%           285           300
+
+and if there are more workers? 2,000 letters in a second, 20 seconds each
+                   workers          late     99 of 100   longest, ms
+axum                     2         25.3%           293           302
+axum                     4         22.7%           291           302
+axum                     8         25.2%           293           302
+actix                    2         12.6%           281           300
+actix                    4          6.3%           260           300
+actix                    8          3.1%           219           298

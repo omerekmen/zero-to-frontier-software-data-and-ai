@@ -1,0 +1,6 @@
+instructions for one letter, if so many envelopes lie around the house
+                          0        1        2        4        8   8, in µs
+axum, one by one     13,165   16,078   18,864   28,529   57,281       9.71
+axum, together       13,153   15,988   17,581   21,679   31,061       6.91
+axum, services       13,161   14,915   15,365   16,246   18,052       5.04
+actix                12,405   13,251   14,006   15,487   18,609       4.97

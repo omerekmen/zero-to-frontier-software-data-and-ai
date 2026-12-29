@@ -1,0 +1,19 @@
+one core for the crowd and the server; 64 lines; 21 rounds of one second
+
+health         µs a letter     calm half     letters/s
+by_hand               4.09     4.00-4.56       244,347
+with_hyper            4.74     4.64-5.64       210,798
+with_axum             6.04     5.58-6.41       165,432
+with_actix            4.80     4.71-5.09       208,438
+
+things         µs a letter     calm half     letters/s
+by_hand               5.04     4.95-5.51       198,452
+with_hyper            5.31     5.11-5.67       188,228
+with_axum             6.34     6.21-6.91       157,736
+with_actix            5.52     5.36-5.78       181,195
+
+bring          µs a letter     calm half     letters/s
+by_hand               6.02     5.93-6.73       165,975
+with_hyper            6.36     6.26-6.72       157,208
+with_axum             8.45     8.26-9.01       118,325
+with_actix            7.17     7.06-8.32       139,482

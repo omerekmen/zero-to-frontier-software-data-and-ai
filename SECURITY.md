@@ -2,23 +2,31 @@
 
 The programs of this guide use packages from other people. Packages can be attacked, so these rules hold for every one that is added. Chapter [0.9](part-00-orientation/09-your-workstation.md) explains them, with the commands.
 
-1. **Our own code first.** 72 of the 98 Rust packages here use nothing from outside. Packages from others are there for comparison, or for work that takes years.
-2. **Old enough.** A new package is at least six months old, its version at least 14 days, and its code is public.
+1. **Our own code first.** 72 of the 115 Rust packages here use nothing from outside. Packages from others are there for comparison, or for work that takes years.
+2. **Old enough.** A new package is at least six months old, its version at least 14 days, and its code is public. There is [one exception](#one-exception-on-december-29-2026).
 3. **Small packages only for comparison.** A package with fewer than 10,000 downloads in 90 days appears only in a crate whose name ends in `-ext`, and only after its source was searched for network access, started programs and build scripts.
 4. **Exact versions.** Every Rust package has a `Cargo.lock` with checksums. The tested Python versions are listed in [`part-00-orientation/code/packages`](part-00-orientation/code/packages). A script with a package of its own has its lock file next to it, such as `vault.py.lock` in chapter 4.9.
-5. **Checked before publishing.** Lock files with `cargo audit`, Python versions with the known problems that PyPI lists. Data that a script downloads are compared with a saved SHA-256.
+5. **Checked before publishing.** Lock files with `cargo audit`, Python versions with the known problems that PyPI lists, and the packages of all languages with the [reviewed list of GitHub](https://github.com/github/advisory-database). Data that a script downloads are compared with a saved SHA-256.
 
-## Known problems on December 23, 2026
+## One exception, on December 29, 2026
+
+`actix-http` 3.23.3 in chapter 6.3 came out on December 19, 2026, and was ten days old when it moved in. Rule 2 would have taken 3.23.0. But the three versions after it repair five known problems, among them one about where a letter ends. Here, a mistake that everybody can read about is worse than a version that is too young.
+
+So the check was done by hand. The package on crates.io is the same as the public code of this version (commit `dff4fa146afd`). The 1,971 lines that have changed since 3.23.0 were searched for network access, started programs, `unsafe` and build scripts, and there were none. The exception holds for this version only, and nothing else in the lock files of chapter 6.3 is younger than 14 days.
+
+## Known problems on December 29, 2026
 
 | Package | Where | What it means here |
 | --- | --- | --- |
 | quick-xml 0.39.4 | Part II, `ch2_9`, through Polars | Slow or hungry on prepared answers of cloud storage; the programs read only local files |
-| zip 0.6.6, zstd-safe 5.0.2 | Part II, `ch2_9`, in `Cargo.lock` | Belong to an optional part of Burn that is switched off, and are never built |
+| zip 0.6.6, zstd-safe 5.0.2 | Part II, `ch2_9`, in `Cargo.lock` | Belong to an optional part of Burn that is switched off, and are never built. The two warnings that GitHub shows for this repository are about zip |
 | LightGBM 4.7.0 (CVE-2026-92786) | 12.9 | A prepared model file can write outside its memory; never load a model file from a stranger |
 | Pillow 13.0.0 (CVE-2026-137940) | 2.5 | A crash in `ImageMath`, which the programs do not use |
 | perpetual 2.6.2 (RUSTSEC-2024-0451) | 12.9 | Concerns programs that call its module `histogram` directly; ours only trains models |
+| backoff 0.4.0, instant 0.1.13 | 6.3, `others/`, through ntex | Nobody looks after them any more (RUSTSEC-2025-0012, RUSTSEC-2024-0384); only in the comparison of nine frameworks |
+| plexus-utils 3.5.1 and 3.6.0, commons-lang3 3.16.0 | 6.3, `stacks/java`, through the plugins of Maven | They only run while the Java house is built, and are not part of it |
 
-For the first four, there is no repaired version yet, or the package that brings them along does not allow it. The repaired perpetual 2.7.1 came out on December 22, 2026, and moves in when it is 14 days old.
+Except for perpetual, there is no repaired version yet, or the package that brings them along does not allow it. The repaired perpetual 2.7.1 came out on December 22, 2026, and moves in when it is 14 days old.
 
 ## Versions from before these rules
 

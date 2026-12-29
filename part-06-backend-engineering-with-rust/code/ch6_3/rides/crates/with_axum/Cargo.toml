@@ -1,0 +1,20 @@
+[package]
+name = "with_axum"
+description = "The third door: axum, and tower around it"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+axum.workspace = true
+desk.workspace = true
+hyper.workspace = true
+hyper-util = { workspace = true, features = ["service"] }
+tokio.workspace = true
+tower.workspace = true
+tower-http = { workspace = true, features = ["timeout"] }
+
+[lints]
+workspace = true

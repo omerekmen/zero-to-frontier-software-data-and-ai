@@ -1,0 +1,3 @@
+# Others go first: cargo passes over every version that is younger than this (chapter 0.9).
+[registry]
+global-min-publish-age = "14 days"

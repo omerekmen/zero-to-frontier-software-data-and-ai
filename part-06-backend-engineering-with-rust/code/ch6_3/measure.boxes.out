@@ -1,0 +1,8 @@
+new pieces of memory for one letter
+by_hand     POST /things/3/bring      22.0
+with_hyper  POST /things/3/bring      17.0
+with_axum   POST /things/3/bring      48.0
+with_actix  POST /things/3/bring      26.0
+hyper       GET /                      7.0
+axum        GET /                     13.0
+actix       GET /                      9.0

@@ -1,0 +1,19 @@
+for one letter, on one line, one after the other
+
+health        instructions         calls
+by_hand             13,764   epoll_wait 1.0, recvfrom 1.0, sendto 1.0
+with_hyper          15,276   epoll_wait 1.0, recvfrom 1.0, writev 1.0
+with_axum           21,406   epoll_wait 1.0, recvfrom 1.0, writev 1.0
+with_actix          16,559   epoll_wait 1.0, recvfrom 1.0, sendto 1.0
+
+things        instructions         calls
+by_hand             20,791   epoll_wait 1.0, recvfrom 1.0, sendto 1.0
+with_hyper          19,407   epoll_wait 1.0, recvfrom 1.0, writev 1.0
+with_axum           26,057   epoll_wait 1.0, recvfrom 1.0, writev 1.0
+with_actix          21,622   epoll_wait 1.0, recvfrom 1.0, sendto 1.0
+
+bring         instructions         calls
+by_hand             29,611   epoll_wait 0.9, recvfrom 1.0, sendto 1.0
+with_hyper          26,617   epoll_wait 1.2, futex 1.0, recvfrom 1.0, write 0.2, writev 1.0
+with_axum           40,064   epoll_wait 1.4, futex 1.4, recvfrom 1.0, write 0.4, writev 1.0
+with_actix          33,552   epoll_wait 1.0, recvfrom 1.0, sendto 1.0

@@ -1,0 +1,9 @@
+the same server, 21 rounds: does the crowd sit on the other core, or on the same one?
+µs a letter        calmest        middle       wildest
+two cores              6.9          10.5          14.5
+one core               4.3           4.4           5.5
+
+instructions for one letter: is cleared memory counted byte by byte, or fairly?
+                   by byte        fairly
+axum                13,228        13,223
+actix               18,239        12,441

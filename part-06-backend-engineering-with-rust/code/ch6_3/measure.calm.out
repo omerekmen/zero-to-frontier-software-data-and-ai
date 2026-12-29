@@ -1,0 +1,6 @@
+5,000 letters in a second on 200 lines, two cores, 21 rounds of two seconds
+things         µs a letter          best      half, ms     99 of 100
+by_hand               21.4          19.2          0.18          0.33
+with_hyper            23.6          19.8          0.18          0.33
+with_axum             24.8          22.4          0.17          0.32
+with_actix            24.9          21.2          0.18          0.33

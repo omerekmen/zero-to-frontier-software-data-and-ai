@@ -1,0 +1,43 @@
+# The house of chapter 6.2 with four new doors. The office behind them has moved in as it is.
+[workspace]
+members = ["crates/*"]
+resolver = "3"
+
+[workspace.package]
+version = "0.3.0"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT"
+publish = false
+
+[workspace.dependencies]
+# from the chapters 6.1 and 6.2, and nothing in them has changed
+city = { path = "../../ch6_2/rides/crates/city" }
+rides = { path = "../../ch6_2/rides/crates/rides" }
+words = { path = "../../ch6_1/rides/crates/words" }
+# new in this chapter
+desk = { path = "crates/desk" }
+letters = { path = "crates/letters" }
+# from outside
+actix-web = { version = "4.23.1", default-features = false, features = ["macros"] }
+axum = { version = "0.8.9", default-features = false, features = ["http1", "json", "tokio"] }
+bytes = "1"
+http-body-util = "0.1"
+hyper = { version = "1.13", features = ["http1", "server"] }
+hyper-util = { version = "0.1", features = ["server", "tokio"] }
+mio = { version = "1", features = ["net", "os-poll"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+socket2 = "0.6"
+tokio = { version = "~1.53", features = ["macros", "net", "rt-multi-thread", "signal", "sync", "time"] }
+tower = { version = "0.5", default-features = false }
+tower-http = { version = "0.7", default-features = false }
+
+[workspace.lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "warn"
+await_holding_lock = "deny"
+large_futures = "warn"

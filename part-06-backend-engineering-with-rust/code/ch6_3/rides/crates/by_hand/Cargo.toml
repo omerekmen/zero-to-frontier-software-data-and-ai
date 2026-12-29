@@ -1,0 +1,19 @@
+[package]
+name = "by_hand"
+description = "The first door: every sign is read by hand"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+bytes.workspace = true
+desk.workspace = true
+letters.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+
+[lints]
+workspace = true

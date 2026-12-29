@@ -1143,7 +1143,7 @@ The guests notice no difference. But in the second order, the crash is missing i
 
 *Two onions of three layers around the program rides, from which a crash comes. On the left, no\_crash catches it, and logged, the outer layer, writes it down. On the right, logged lies inside, and the crash flies past it to no\_crash, the outer layer. In this log, there is not a word about it*
 
-The layer `logged` waits for an answer, but there comes none. The crash flies past it. So on the very day on which you need the log, the important line is not there. In chapter 6.3, you will build such an onion for real. Then ask of every layer: ***what does it see, and what flies past it?***
+The layer `logged` waits for an answer, but there comes none. The crash flies past it. So on the very day on which you need the log, the important line is not there. In chapter [6.3](../part-06-backend-engineering-with-rust/03-http-service-from-scratch.md), you will build such an onion for real. Then ask of every layer: ***what does it see, and what flies past it?***
 
 ### The same patterns between computers
 

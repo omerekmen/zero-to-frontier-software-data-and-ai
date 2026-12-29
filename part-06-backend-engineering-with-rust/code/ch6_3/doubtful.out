@@ -1,0 +1,23 @@
+                              RFC 9112  by_hand    hyper      axum       actix
+two counts, 3 and 5           no        400        400        400        400
+two counts, 3 and 3           free      400        204+200    204+200    400
+a count of +3                 no        400        400        400        400
+a count and pieces            free      400        204        204        400
+pieces of a strange kind      no        400        400        400        400
+pieces in pieces              free      400        204+200    204+200    400
+a space before the colon      no        400        400        400        400
+pieces in HTTP/1.0            no        400        400        400        400
+a piece of 0x3 signs          no        400        400        400        400
+a piece that is too short     no        400        400        400        400
+half a line end in a piece    no        400        400        400        400
+half a line end in the head   free      400        204+200    204+200    204+200
+the other half in a field     no        400        400        400        400
+a field on two lines          free      400        400        400        400
+two houses                    no        400        400+200    400+200    400
+no house                      no        400        400+200    400+200    400
+
+whose no is it?           by_hand        hyper          axum           actix
+GET /nowhere              404 ours       404 ours       404 ours       404 ours
+a photo of 3 MB           413 ours       413 ours       413 ours       413 ours
+two counts, 3 and 5       400 ours       400 not ours   400 not ours   400 not ours
+a head of 800,000 signs   431 ours       431 not ours   431 not ours   431 not ours

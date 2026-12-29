@@ -105,8 +105,66 @@ One package comes from others, [Tokio](https://tokio.rs) 1.53.4, with twelve sma
 `Cargo.toml` stays on a line that is repaired until September 2027, and `.cargo/config.toml` tells cargo to pass over
 everything that is younger than two weeks.
 
+## 6.3 An HTTP service from scratch: `ch6_3/`
+
+Where does the letter end, and where does our own work begin? Begin with two small programs that need nothing but Python:
+
+```bash
+cd ch6_3
+python3.15 pieces.py
+python3.15 two_readers.py
+```
+
+The first one shows that a line brings signs, and no letters. In the second one, a porter and a house read the same row of
+signs, and one of them finds a letter more. Then open one of the four doors of Rides:
+
+```bash
+cd ch6_3/rides
+cp -r ../../ch6_1/evening /tmp/evening
+cargo run --release -p with_axum -- server /tmp/evening 8080 12
+```
+
+Instead of `with_axum`, you can take `by_hand`, `with_hyper` or `with_actix`. All of them lead to the same desk, and the
+office behind it comes from chapter 6.2 without a change. So `ch6_1` and `ch6_2` have to stand next to `ch6_3`.
+
+**This code is for learning, too.** All servers only listen to your own computer (`127.0.0.1`). The badges are words that
+everybody can write, and nothing on the line is encrypted. Do not open them to a network.
+
+| Folder or file | What it is |
+| --- | --- |
+| `rides/` | The house with four doors. 11 tests, and no `unsafe` |
+| `others/` | The same very small house, built with nine frameworks, and twice with more and more envelopes around it. It is only there for the comparison |
+| `stacks/python`, `stacks/dotnet`, `stacks/java` | The house of Rides with FastAPI, ASP.NET Core and Spring Boot, each with tests of its own |
+| `test_doors.py` | Twenty questions for every door. With `DOORS="fastapi aspnet spring"`, the other languages have to answer them, too |
+| `doors.py`, `ways.py` | What the other programs need: build a door, open it, and write letters to it |
+| `pieces.py`, `two_readers.py`, `talk.py` | A line without letters, two readers of one row, and two letters on one line |
+| `doubtful.py`, `strangers.py` | Letters that can be read in two ways, and people who do not finish theirs. Both only talk to servers that they have started themselves |
+| `measure.py` | axum against actix-web. Every word on its command line is one question, for example `python3.15 measure.py envelopes` |
+| `exercises.py` | The programs behind some of the answers |
+
+| Crate in `rides/` | What it is |
+| --- | --- |
+| `letters` | Reads HTTP/1.1 by hand. The tests cut every letter at every place |
+| `desk` | What all doors share: five functions, all limits, the loop at the door, and a line that says goodbye |
+| `by_hand`, `with_hyper`, `with_axum`, `with_actix` | The four doors. In `with_actix`, the example `forgotten` shows what becomes of a task when its worker goes home |
+| `crowd` | Many guests with phones on one thread, and a clock |
+
+`sh run_all.sh python3.15 /tmp/out` repeats everything in about 50 minutes. Most of this time goes into measuring, so leave
+the computer alone meanwhile. It needs `taskset`, `valgrind` and `strace`, and for the other languages `uv`, the .NET SDK 10,
+Java 25 and Maven. The four doors and their tests need only Rust and Python.
+
+These are more packages of others than in any chapter before, because this is what the chapter is about. All of them follow
+the [rules](../../SECURITY.md), with one exception that is explained there: `actix-http` 3.23.3 was younger than 14 days,
+but it repairs known problems. If you make `Cargo.lock` anew, cargo chooses 3.23.0. Then run
+`CARGO_RESOLVER_INCOMPATIBLE_PUBLISH_AGE=allow cargo update -p actix-http --precise 3.23.3`. And in `stacks/java/pom.xml`,
+one line asks for a Tomcat that is newer than the one of Spring Boot 4.2.0, for the same reason.
+
 ## Versions
 
 Rust 1.100.1, Tokio 1.53.4 and Python 3.15.2 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon,
 2.30 GHz). The Python files pass `ruff format`, `ruff check` and `mypy --strict`, and the Rust files pass `cargo fmt` and
 `cargo clippy`. The Python tests come from pytest 9.2.0.
+
+Chapter 6.3 adds hyper 1.13.1, axum 0.8.9 and actix-web 4.23.1, and for the other languages FastAPI 0.168.1, .NET 10.0.16,
+and Spring Boot 4.2.0 with Tomcat 11.0.30 on Java 25. In `ch6_3/others`, Tokio is 1.54.2, because Rocket needs it. Its times come from
+another processor, with 2.10 GHz.
