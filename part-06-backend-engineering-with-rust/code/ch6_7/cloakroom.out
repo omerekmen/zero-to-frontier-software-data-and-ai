@@ -1,0 +1,18 @@
+SET code:471108 guest 17 EX 300 NX           'OK'
+SET code:471108 guest 18 EX 300 NX           None
+TTL code:471108                              300
+GETDEL code:471108                           'guest 17'
+GETDEL code:471108                           None
+
+microseconds for each code             the server works      the guest waits    
+                                         Redis  PostgreSQL     Redis  PostgreSQL
+look at a code                            24.3        26.7        45          67
+the same, a hundred in one letter          0.8         7.2         3          11
+keep a new one                            27.2        63.0        48         169
+
+Redis holds 200000 codes in 19.0 MB of memory
+
+after 5000 codes and a pulled plug
+Redis, as it comes out of its box                0
+Redis, with a log, written every second       5000
+PostgreSQL, as it comes out of its box        5000

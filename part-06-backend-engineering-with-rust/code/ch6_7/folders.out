@@ -1,0 +1,16 @@
+               table     lists           some phones             one thing
+columns       2.6 MB    1.0 MB     218 pages  105 µs       3 pages    4 µs
+rows          5.3 MB    3.6 MB    1600 pages 1278 µs       6 pages   18 µs
+folders       5.1 MB    4.3 MB     284 pages  403 µs       3 pages    8 µs
+The first thing has no mark at all. Its row with 24 empty columns: 47 bytes
+
+phones in a cork case, as folders: 1028
+phones in a cork case, as columns: 1142
+the same slip in columns: column "case" of relation "columns" does not exist
+
+bytes for the disk, for each new sentence of about 29 letters
+ sentences   in one folder   as rows
+       500          10,306       252
+      1000          32,135       235
+      1500          53,293       234
+      2000          84,408       236

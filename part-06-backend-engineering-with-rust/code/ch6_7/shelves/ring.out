@@ -1,0 +1,19 @@
+36083 places and 30401 ways, laid out in 0.3 ms
+
+through everything
+         1 steps       4 people       0 microseconds
+         2 steps      10 people       0 microseconds
+         3 steps     413 people       1 microseconds
+         4 steps     815 people       8 microseconds
+         5 steps     815 people      13 microseconds
+         6 steps     815 people      13 microseconds
+         7 steps     815 people      13 microseconds
+
+not through a place with more than 50 neighbours
+         1 steps       4 people       0 microseconds
+         2 steps      10 people       0 microseconds
+         3 steps      12 people       1 microseconds
+         4 steps      14 people       1 microseconds
+         5 steps      14 people       1 microseconds
+         6 steps      14 people       1 microseconds
+         7 steps      14 people       1 microseconds

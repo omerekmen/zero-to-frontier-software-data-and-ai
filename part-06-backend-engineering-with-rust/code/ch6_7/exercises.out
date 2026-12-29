@@ -1,0 +1,15 @@
+2. yellow 0101, wallet 1001, both 0001, one of them 1101
+3. b'*2\r\n$3\r\nGET\r\n$11\r\ncode:471108\r\n' has 31 signs, and the answer 14
+5. on one of three notes 0.51, on two of them -0.51
+6. 12.9 bits for each key, instead of 10
+8. two keys for the same rows
+first the car, then the moment         first the moment, then the car
+  7   08:00:00                           08:00:00   7
+  7   08:00:10                           08:00:03   9
+  7   08:00:20                           08:00:10   7
+  9   08:00:03                           08:00:20   7
+10. 14 of 24 ends are wrong
+10. 12 of 24 ends are wrong with numbers
+16.  2 times as long: 0.0410 and 0.0284, which is 1.4 times as good
+16.  5 times as long: 0.0410 and 0.0153, which is 2.7 times as good
+16. 10 times as long: 0.0410 and 0.0118, which is 3.5 times as good

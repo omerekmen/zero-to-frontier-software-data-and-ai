@@ -1,0 +1,12 @@
+at                 | east | north | speed
+--------------------+------+-------+-------
+ 08:00:10.000000000 |  484 |   311 |    38
+ 08:00:20.000000000 |  487 |   312 |  12.5
+
+(2 rows)
+InvalidRequest: Error from server: code=2200 [Invalid query] message="Cannot execute this query as it might involve data filtering and thus may have unpredictable performance. If you want to execute this query despite the performance unpredictability, use ALLOW FILTERING"
+
+ work that is over     what Cassandra says to the question for the first piece
+             1,000            Read 1 live rows and 1000 tombstone cells, 13 ms
+            10,000           Read 1 live rows and 10000 tombstone cells, 54 ms
+           100,100                                    READ_TOO_MANY_TOMBSTONES

@@ -320,6 +320,65 @@ real database about all questions, and writes the answers into `rides/.sqlx`.
 Maven. The Python tests alone start with `uv run --frozen pytest`, and the Rust tests with
 `uv run --frozen shelf.py sh -c 'cd rides && cargo test -- --include-ignored'`.
 
+## 6.7 Beyond relational: `ch6_7/`
+
+What do you know when you come, and what do you want to take home? With PostgreSQL 19 on your computer, one command opens
+the shelf of chapter 6.5, makes a card for every word that the drivers have written about the things of the hotel, and finds
+a purse that nobody has called a purse:
+
+```bash
+cd ch6_7
+uv run --frozen cards.py
+```
+
+Six shelves by hand are in `shelves/`, in Rust, without any package from outside. Here, 300 guests are on the phone, and
+each of them has lost something:
+
+```bash
+uv run --frozen notes.py /tmp/notes
+cd shelves
+cargo run --release --example guests /tmp/notes
+```
+
+As in the last two chapters, every PostgreSQL is a new one, opens no port, and is gone afterwards. The folder `ch6_5` has to
+stand next to `ch6_7`, because the shelf and its year come from there.
+
+**Four programs of others.** `cloakroom.py`, `folders.py mongo`, `trails.py cassandra` and `rings.py` need Docker on Linux.
+They open Redis, MongoDB, Cassandra and Neo4j as official images from Docker Hub, about 3.3 gigabytes in all. Each image is
+named by its fingerprint, so that nobody can give us something else. These databases ask for no password here. So no port of
+them is open to the outside, and everything is thrown away at the end. All other programs work without Docker.
+
+**The shelves are for learning.** Only one person can stand in front of each of them, and the sorted one cannot be opened
+again after a fall. Do not keep anything on them that you still need.
+
+| File | What it is |
+| --- | --- |
+| `notes.py` | What the drivers have written about 40,152 things, and what 300 guests say on the phone. All of it is invented, and always the same |
+| `cards.py` | One card for every word, as Horace Taylor did it with birds |
+| `cloakroom.py` | Redis over a line by hand, and PostgreSQL for the same work |
+| `folders.py`, `folders.js` | The marks of a thing as columns, as rows and as folders, in PostgreSQL and in MongoDB |
+| `trails.py`, `trails.cql` | What five million small rows cost, and what Cassandra says to a few questions |
+| `search.py` | Six ways to search for the things of the 300 guests |
+| `clock.py` | Six million points of time, two ways to forget a day, and why the mean of percentiles is wrong |
+| `rings.py` | Fourteen names, the phone of a hotel, PostgreSQL and Neo4j |
+| `two_truths.py` | Two people, two shelves, and all six orders |
+| `six.py` | All six questions for one PostgreSQL, without and with the right list |
+| `shelf.py`, `others.py` | What the other programs need: the shelf of chapter 6.5, and the four databases of others |
+| `exercises.py` | The programs behind some of the answers |
+| `test_shelves.py` | Eight tests. One of them compares our search with the one of SQLite, and one our graph with PostgreSQL |
+
+| Crate in `shelves/` | What it is |
+| --- | --- |
+| `keys` | A book that only grows, and a map that knows the places in it |
+| `sorted` | Sorted runs, with their filters, merges and gravestones |
+| `times` | A strip of time on which only stands what is different |
+| `words` | Cards for words, points for rare ones (BM25), ends of words, and slips |
+| `ways` | Neighbours, and who can be reached in so many steps |
+| `visits` | The programs that measure: `coats`, `trails`, `queue`, `useless`, `curves`, `guests`, `ring` and `points` |
+
+`sh run_all.sh /tmp/out` repeats everything that needs no Docker in about five minutes, and
+`sh run_all.sh /tmp/out others` all of it in about eight. The Python tests alone start with `uv run --frozen pytest`.
+
 ## Versions
 
 Rust 1.100.1, Tokio 1.53.4 and Python 3.15.2 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon,
@@ -342,3 +401,8 @@ Chapter 6.6 adds sqlx 0.9.1, tokio-postgres 0.7.19, Diesel 2.4.1 with diesel-asy
 2.0.4. For the other languages, there are psycopg-pool 3.3.4 and SQLAlchemy 2.1.10, Npgsql 10.0.4 with Dapper 2.1.100 and
 Entity Framework Core 10.0.16, and Spring Boot 4.2.0 with Hibernate 7.4.15, HikariCP 7.1.0 and the PostgreSQL driver
 42.7.14. The licence of psycopg-pool is the one of psycopg, the LGPL.
+
+Chapter 6.7 adds no package at all, neither in Rust nor in Python. It opens Redis 8.12.2, MongoDB 9.0.9, Cassandra 5.0.9 and
+Neo4j 5.26.35 (community edition), with Docker 29.10.2. Each of them has a licence of its own: the AGPL among others for
+Redis, the SSPL for MongoDB, the Apache licence for Cassandra, and the GPL for Neo4j. We only start them, and nothing of
+them stands in this repository. The times of this chapter come from the processor with 2.10 GHz, too.

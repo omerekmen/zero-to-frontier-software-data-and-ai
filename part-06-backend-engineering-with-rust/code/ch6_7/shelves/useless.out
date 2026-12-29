@@ -1,0 +1,12 @@
+keys              the same the best plan
+5000000         10.00 bits     9.17 bits
+1000000         10.00 bits    12.52 bits
+200000          10.00 bits    15.87 bits
+40000           10.00 bits    19.22 bits
+8000            10.00 bits    22.57 bits
+together           7.81 MB       7.81 MB
+
+blocks that were read for nothing, for each question
+calculated          0.0410        0.0153
+counted             0.0410        0.0151
+no filter           5.0000

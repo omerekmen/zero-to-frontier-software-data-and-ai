@@ -1,0 +1,11 @@
+[package]
+name = "sorted"
+description = "Sorted runs that are only written from the beginning to the end, and never changed"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true

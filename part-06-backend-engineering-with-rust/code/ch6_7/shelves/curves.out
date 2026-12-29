@@ -1,0 +1,9 @@
+Bytes for one point: a moment, and a value such as 21.3
+
+                 plain   as text   as in Gorilla   in whole tenths
+battery, %          16      14.9            0.42              0.41
+warmth, °C          16      15.8            2.02              0.55
+speed, km/h         16      15.8            8.05              1.50
+
+To write a point takes 35 nanoseconds, and to read it 24.
+The middle of all 864000 points: 21.0 °C

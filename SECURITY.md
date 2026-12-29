@@ -2,7 +2,7 @@
 
 The programs of this guide use packages from other people. Packages can be attacked, so these rules hold for every one that is added. Chapter [0.9](part-00-orientation/09-your-workstation.md) explains them, with the commands.
 
-1. **Our own code first.** 77 of the 141 Rust packages here use nothing from outside. Packages from others are there for comparison, or for work that takes years.
+1. **Our own code first.** 83 of the 147 Rust packages here use nothing from outside. Packages from others are there for comparison, or for work that takes years.
 2. **Old enough.** A new package is at least six months old, its version at least 14 days, and its code is public. There is [one exception](#one-exception-on-december-29-2026).
 3. **Small packages only for comparison.** A package with fewer than 10,000 downloads in 90 days appears only in a crate whose name ends in `-ext`, and only after its source was searched for network access, started programs and build scripts.
 4. **Exact versions.** Every Rust package has a `Cargo.lock` with checksums. The tested Python versions are listed in [`part-00-orientation/code/packages`](part-00-orientation/code/packages). A script with a package of its own has its lock file next to it, such as `vault.py.lock` in chapter 4.9.
@@ -14,7 +14,11 @@ The programs of this guide use packages from other people. Packages can be attac
 
 So the check was done by hand. The package on crates.io is the same as the public code of this version (commit `dff4fa146afd`). The 1,971 lines that have changed since 3.23.0 were searched for network access, started programs, `unsafe` and build scripts, and there were none. The exception holds for this version only, and nothing else in the lock files of chapter 6.3 is younger than 14 days.
 
-## Known problems on December 29, 2026
+## Whole programs from others
+
+Chapter 6.7 opens four databases of others: Redis, MongoDB, Cassandra and Neo4j. They come as official images from Docker Hub, and [`others.py`](part-06-backend-engineering-with-rust/code/ch6_7/others.py) names each of them by its fingerprint (`@sha256:…`). So nobody can give us something else under the same name. No port of them is open to the outside, because these databases ask for no password here. Everything is thrown away at the end. All other programs of this chapter work without them.
+
+## Known problems on December 30, 2026
 
 | Package | Where | What it means here |
 | --- | --- | --- |
@@ -26,8 +30,9 @@ So the check was done by hand. The package on crates.io is the same as the publi
 | backoff 0.4.0, instant 0.1.13 | 6.3, `others/`, through ntex | Nobody looks after them any more (RUSTSEC-2025-0012, RUSTSEC-2024-0384); only in the comparison of nine frameworks |
 | chrono, chrono-tz, humantime, paste, bincode, fxhash, custom_derive | Parts II, III and XII, nearly always through other packages such as Polars and Arrow. In 6.6, chrono only stands in the `Cargo.lock` of `orms/`, and is never built | Nobody looks after them any more (RUSTSEC-2026-0543, 2026-0555, 2026-0542, 2024-0436, 2025-0141, 2025-0057, 2025-0058). No other problem of these versions is known |
 | plexus-utils 3.5.1 and 3.6.0, commons-lang3 3.16.0 | 6.3 and 6.4, `stacks/java`, through the plugins of Maven | They only run while the Java houses are built, and are not part of them |
+| Neo4j 5.26.35, the image | 6.7, `others.py` | It writes some signs into its log as they come, and somebody who opens this log as a web page could be fooled (GHSA-xr72-g735-4vwp, low). It is repaired in the newer line 2026, and we stay with the line that has long support. Our box lives for a minute, and nobody opens its log |
 
-Except for perpetual, there is no repaired version yet, or the package that brings them along does not allow it. The repaired perpetual 2.7.1 came out on December 22, 2026, and moves in when it is 14 days old.
+Except for perpetual and Neo4j, there is no repaired version yet, or the package that brings them along does not allow it. The repaired perpetual 2.7.1 came out on December 22, 2026, and moves in when it is 14 days old.
 
 If there is a repaired version, we take it, even if another package asks for the old one. In chapter 6.3, this is Tomcat 11.0.30. In chapter 6.4, it is Guava 33.7.2: the library for gRPC in Java brings 33.6.0 along, and a prepared file can make it ask for far too much memory (CVE-2026-102554). In both cases, a few words in `pom.xml` are enough.
 

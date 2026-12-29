@@ -1,6 +1,6 @@
 # 6.6 Data access in Rust
 
-[Contents](../README.md) · [Part VI](README.md) · [← 6.5 Relational databases in depth](05-relational-databases-in-depth.md) · [Code](code/)
+[Contents](../README.md) · [Part VI](README.md) · [← 6.5 Relational databases in depth](05-relational-databases-in-depth.md) · [6.7 Beyond relational →](07-beyond-relational.md) · [Code](code/)
 
 In June 1948, all roads and railways into the western half of Berlin [were closed](https://apps.dtic.mil/sti/pdfs/ADA433271.pdf). One way was left, and this was the air. So everything that a large city needs had to come by plane, hour after hour, for nearly a year.
 
@@ -1300,10 +1300,10 @@ A guest is on the phone. She lost her purse in October, in one of our cars. Nuno
 
 “It has been there all the time”, he says to Clara. “I only had to know what you call it.”
 
-Clara looks at the shelf for a while. It finds everything in four steps, if one knows its name. If one only knows roughly what one is looking for, it finds nothing. And this is not the only question that does not fit into its rows. ***How often do we go, and what do we carry?*** She can answer this now. But perhaps, for some questions, one should go somewhere else. In chapter 6.7, we visit the other shelves: those that only know a key, those that keep whole documents, those that find words, and those that keep an eye on the time.
+Clara looks at the shelf for a while. It finds everything in four steps, if one knows its name. If one only knows roughly what one is looking for, it finds nothing. And this is not the only question that does not fit into its rows. ***How often do we go, and what do we carry?*** She can answer this now. But perhaps, for some questions, one should go somewhere else. In chapter [6.7](07-beyond-relational.md), we visit the other shelves: those that only know a key, those that keep whole documents, those that find words, and those that keep an eye on the time.
 
 ---
 
-[Contents](../README.md) · [Part VI](README.md) · [← 6.5 Relational databases in depth](05-relational-databases-in-depth.md) · [Code](code/)
+[Contents](../README.md) · [Part VI](README.md) · [← 6.5 Relational databases in depth](05-relational-databases-in-depth.md) · [6.7 Beyond relational →](07-beyond-relational.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

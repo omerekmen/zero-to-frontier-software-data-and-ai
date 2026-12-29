@@ -1,0 +1,18 @@
+[package]
+name = "visits"
+description = "Programs that go to the five shelves, and measure what a visit costs"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dev-dependencies]
+keys.workspace = true
+sorted.workspace = true
+times.workspace = true
+ways.workspace = true
+words.workspace = true
+
+[lints]
+workspace = true

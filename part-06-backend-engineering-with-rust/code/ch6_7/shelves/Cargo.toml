@@ -1,0 +1,25 @@
+# Five shelves by hand. None of them needs a package of others.
+[workspace]
+members = ["crates/*"]
+resolver = "3"
+
+[workspace.package]
+version = "0.7.0"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT"
+publish = false
+
+[workspace.dependencies]
+keys = { path = "crates/keys" }
+sorted = { path = "crates/sorted" }
+times = { path = "crates/times" }
+ways = { path = "crates/ways" }
+words = { path = "crates/words" }
+
+[workspace.lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "warn"

@@ -1,0 +1,7 @@
+bytes for each new row of 28            log    first    again      all rows/second
+a thousand cars in turns                 36       36       69      141      599454
+    180 MB in 2 runs
+    ten minutes of one car: 60 rows, 2.5 blocks, 34 microseconds
+    a single row:           1.01 blocks, 13 microseconds
+
+any of a million phones                  36       36       69      141      509509

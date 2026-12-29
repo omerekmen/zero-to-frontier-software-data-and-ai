@@ -1,0 +1,9 @@
+Nuno says box 4, and Ben says box 9. Each of them tells PostgreSQL first, and then the search.
+
+who does the next step?       PostgreSQL    search    with numbers
+Nuno   Nuno   Ben    Ben           box 9     box 9           box 9
+Nuno   Ben    Nuno   Ben           box 9     box 9           box 9
+Nuno   Ben    Ben    Nuno          box 9     box 4           box 9   for ever
+Ben    Nuno   Nuno   Ben           box 4     box 9           box 4   for ever
+Ben    Nuno   Ben    Nuno          box 4     box 4           box 4
+Ben    Ben    Nuno   Nuno          box 4     box 4           box 4

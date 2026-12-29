@@ -1,0 +1,16 @@
+notes            8.2 MB
+notes_words      0.8 MB
+notes_three      4.7 MB
+
+                                               found    milliseconds
+LIKE, the whole sentence                    0 of 300             1.0
+LIKE, colour and name                      54 of 300             0.9
+text search, every word                    23 of 300             0.5
+text search, any word                     156 of 300             2.9
+and other words for the same              242 of 300             5.5
+somebody who understands everything       289 of 300             1.3
+
+“my yellow purse, a cloth one, there are photos of my dog in it”, among 3472 things
+33146, 2026-10-28: Mustard purse, made of cloth, photo of a dog inside. Lay next to the door.
+33012, 2026-10-27: Yellow wallet, made of cloth, closes with a button, photo of a dog inside. Lay in the boot.
+30769, 2026-10-07: Dark billfold, made of cloth, photo of a dog inside. Lay in the boot.

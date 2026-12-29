@@ -1,0 +1,8 @@
+        done     waiting     gravestones      microseconds
+           0          10               0                 0
+         100          10             100                 4
+        1000          10            1000                51
+       10000          10           10000               380
+      100000          10          100000              7344
+after tidying up
+      100000          10               0                 1

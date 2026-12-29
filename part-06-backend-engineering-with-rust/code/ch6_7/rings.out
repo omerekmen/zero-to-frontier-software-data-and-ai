@@ -1,0 +1,19 @@
+30401 times, somebody uses something
+
+through everything        people    PostgreSQL       Neo4j           walks
+         1 steps               4       0.03 ms        4 ms               4
+         2 steps              10       0.05 ms        4 ms              19
+         3 steps             413       0.34 ms        5 ms             497
+         4 steps             815      36.38 ms       11 ms         165,086
+         5 steps             815      80.01 ms       18 ms      after 10 s
+         6 steps             815     120.80 ms       84 ms      after 10 s
+         7 steps             815     159.78 ms      280 ms      after 10 s
+
+not through the hotel     people    PostgreSQL       Neo4j           walks
+         1 steps               4       0.03 ms        3 ms               4
+         2 steps              10       0.05 ms        2 ms              19
+         3 steps              12       0.12 ms        3 ms              96
+         4 steps              14       0.19 ms        3 ms             543
+         5 steps              14       0.28 ms        2 ms           3,208
+         6 steps              14       0.36 ms        2 ms          19,431
+         7 steps              14       0.44 ms        2 ms         118,814

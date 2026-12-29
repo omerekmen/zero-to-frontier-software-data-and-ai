@@ -1,0 +1,10 @@
+40152 notes, 2434296 bytes
+691 cards, 491855 bytes. Without the ends of the words 647 cards
+
+                                                   found    microseconds
+every word gives a point                       84 of 300              42
+small words give nothing                      108 of 300              18
+a rare word gives more (BM25)                 128 of 300              19
+the ends of the words do not matter           166 of 300              21
+other words for the same count, too           236 of 300              27
+a slip is forgiven                            247 of 300              63
