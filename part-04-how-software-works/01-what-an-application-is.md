@@ -240,7 +240,7 @@ Read the code next to the page, and look for these ideas:
 - **The menu has three dishes.** `GET /` brings the page, `GET /rides` brings the last five rides, and `POST /rides` orders a new one. This is the whole API. Everything else gets the famous status 404.
 - **The front end comes from the back end.** Nothing was installed on the phone. The page and its little program travel to the phone with the first answer. This is what makes it a web application, and it is why a new version reaches everybody the next time they load the page.
 - **The server computes the price**, in whole cents, because a computer cannot store most decimal fractions exactly (chapter [1.12](../part-01-mathematical-foundations/12-numerical-computing.md)). The page only turns 724 into “7.24 €”.
-- **The database is a file.** SQLite is a library that runs inside `rides.py`. In the real Rides, PostgreSQL takes its place, a server of its own (chapter 6.5).
+- **The database is a file.** SQLite is a library that runs inside `rides.py`. In the real Rides, PostgreSQL takes its place, a server of its own (chapter [6.5](../part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md)).
 
 It works, but it is a toy. The Python documentation itself [warns](https://docs.python.org/3.15/library/http.server.html) that `http.server` is not made for production. This is what a real application adds, and where this series teaches it:
 
@@ -250,7 +250,7 @@ It works, but it is a toy. The Python documentation itself [warns](https://docs.
 | Encryption | Everybody on the way can read and change the messages | 4.9 |
 | A server for thousands of phones | One slow phone should not block the others | 4.10, 6.3 |
 | A key for every tap | A request that is sent twice should not order two cars | 5.10 |
-| A database for several programs | Reports, backups and a second server need the rides, too | 6.5 |
+| A database for several programs | Reports, backups and a second server need the rides, too | [6.5](../part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md) |
 | Accounts | At the moment, everybody sees everybody’s rides | 6.9 |
 | A watchman | Somebody must notice when the server stops at night | 9.9 |
 

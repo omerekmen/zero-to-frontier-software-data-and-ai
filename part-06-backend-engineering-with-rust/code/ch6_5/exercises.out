@@ -1,0 +1,45 @@
+the tables: ['courier', 'district'] ['courier', 'guest']
+    ['district', 'guest'] -> ['courier']: one table can guard it: False
+    ['courier'] -> ['district']: one table can guard it: True
+    known from guest and courier: ['courier', 'district', 'guest']
+
+how high is the tree?
+         1,000,000 names: 3 steps, [1, 10, 2733]
+       100,000,000 names: 4 steps, [1, 4, 959, 273225]
+     1,000,000,000 names: 4 steps, [1, 34, 9587, 2732241]
+    10,000,000,000 names: 5 steps, [1, 2, 337, 95869, 27322405]
+
+how many pages do scattered rows need?
+       118 rows:    117 pages by hand,    117 in truth
+     4,433 rows:  3,199 pages by hand,  3,189 in truth
+     8,843 rows:  4,791 pages by hand,  4,788 in truth
+    13,656 rows:  5,634 pages by hand,  5,643 in truth
+
+the rides from the harbour in the last week of the year
+    (day)              140 pages   Index Scan mine
+    (day, district)     10 pages   Index Only Scan mine
+    (district, day)      5 pages   Index Only Scan mine
+
+a hundred guests without a ride are deleted
+    no list by guest      3,370 ms
+    a list by guest           3 ms
+
+which deliveries have no courier yet?
+    a list of all deliveries         62 pages, 5 looks
+    a list of only the open ones      2 pages, 3 looks
+
+8 workers, 400 jobs of 2 ms
+    FOR UPDATE               1260 ms,    0 times nothing, although jobs are left
+    FOR UPDATE SKIP LOCKED    221 ms,    2 times nothing, although jobs are left
+
+who keeps old versions alive? 1,000 rows, changed 10 times
+    nobody sleeps                         0 old versions are still there
+    READ COMMITTED, has only read         0 old versions are still there
+    READ COMMITTED, has written      10,000 old versions are still there
+    REPEATABLE READ, has only read   10,000 old versions are still there
+
+how many transactions share one sync?
+      1 writers:   1.0 for each sync,   7,133 a second
+      4 writers:   1.3 for each sync,   9,735 a second
+     16 writers:   2.0 for each sync,   9,980 a second
+     64 writers:   2.0 for each sync,   6,997 a second

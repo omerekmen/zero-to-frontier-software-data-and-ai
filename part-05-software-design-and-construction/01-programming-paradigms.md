@@ -347,7 +347,7 @@ FROM (SELECT IIF(kind = 'airport', 2000, 325 + 95 * km) AS price
       WHERE ending = 'done')
 ```
 
-In which order are the rides read? With how many processors? Is there an index? He does not say, and this is the point. The database may do it today in one way and tomorrow in another, better one, and his question stays the same (chapter 6.5).
+In which order are the rides read? With how many processors? Is there an index? He does not say, and this is the point. The database may do it today in one way and tomorrow in another, better one, and his question stays the same (chapter [6.5](../part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md)).
 
 ### Four ways, one answer
 

@@ -1,0 +1,42 @@
+# Small scenes, and what each person does in one transaction. A box has a number and a value.
+# x=read 1        what is in box 1?
+# x=sum 1 9       how much is in the boxes from 1 to 9?      x=count 1 9   how many boxes are there?
+# write 1 x+30    put this into box 1                        add 1 +30     the box itself adds it
+# put 17 5        a new box                                  ... if x<2    only if this is true
+# say x+y         he tells it to somebody, after his transaction has ended
+
+two bring money
+    1=100
+    Rui: x=read 1 | write 1 x+30
+    Inês: x=read 1 | write 1 x+50
+
+two bring money, in one statement
+    1=100
+    Rui: add 1 +30
+    Inês: add 1 +50
+
+somebody counts while money moves
+    1=100 2=0
+    Marta: x=read 1 | y=read 2 | say x+y
+    Rui: add 1 -50 | add 2 +50
+
+one of them has to stay on duty
+    1=1 2=1
+    Rui: x=sum 1 2 | write 1 0 if x>1
+    Inês: x=sum 1 2 | write 2 0 if x>1
+
+a bag has room for two things
+    10=1
+    Clara: x=count 10 19 | put 11 1 if x<2
+    Nuno: x=count 10 19 | put 12 1 if x<2
+
+each of them holds what the other one needs
+    1=100 2=100
+    Rui: add 1 -10 | add 2 +10
+    Inês: add 2 -10 | add 1 +10
+
+the sum of the day
+    1=110
+    Rui: x=read 1 | put x+1 30
+    Oscar: add 1 +10
+    Marta: y=read 1 | z=sum y-10 y-1 | say y z

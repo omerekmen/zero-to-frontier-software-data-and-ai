@@ -1,0 +1,13 @@
+100,000 new rides, into a table with a million
+lists  seconds  log, MB  lists, MB  table, MB
+    0     0.07        8          0         58
+    1     0.11       14         25         58
+    2     0.35       29         34         58
+    4     0.56       42         50         58
+    6     1.38       81        117         58
+
+a million new rows, and three kinds of names
+name                                  seconds  log, MB  list, MB  full
+1, 2, 3, ...                             1.31      139        22   90%
+uuidv7(), new ones are the largest       2.76      156        32   90%
+uuidv4(), new ones are anywhere          4.96      299        40   71%

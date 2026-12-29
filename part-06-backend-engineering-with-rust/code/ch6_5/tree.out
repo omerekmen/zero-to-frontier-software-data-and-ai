@@ -1,0 +1,19 @@
+CREATE EXTENSION pageinspect;
+SELECT btpo_level AS steps_above_the_leaves, count(*) AS pages, round(avg(live_items)) AS entries
+FROM generate_series(1, pg_relation_size('rides_pkey') / 8192 - 1) AS page,
+     bt_page_stats('rides_pkey', page)
+GROUP BY btpo_level
+ORDER BY btpo_level DESC;
+ steps_above_the_leaves | pages | entries 
+------------------------+-------+---------
+                      2 |     1 |      10
+                      1 |    10 |     274
+                      0 |  2733 |     367
+(3 rows)
+
+SELECT ctid AS place, * FROM rides WHERE ride = 654321;
+   place    |  ride  | guest |    day     | district 
+------------+--------+-------+------------+----------
+ (4167,102) | 654321 |  2618 | 2026-08-27 | Old Town
+(1 row)
+

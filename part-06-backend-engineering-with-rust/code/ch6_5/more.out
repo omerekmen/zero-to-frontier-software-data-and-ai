@@ -1,0 +1,28 @@
+SELECT badge, count(*) AS rides, count(thing) AS things
+FROM guests
+JOIN rides USING (guest)
+LEFT JOIN things USING (ride)
+GROUP BY badge
+ORDER BY things DESC
+LIMIT 3;
+     badge     | rides | things 
+---------------+-------+--------
+ hotel-harbour |  3544 |    148
+ guest-08344   |  2944 |    116
+ guest-02908   |  1979 |     94
+(3 rows)
+
+UPDATE guests SET metres = 3100 WHERE guest = 9;
+SELECT ctid, badge FROM guests WHERE guest = 9;
+   ctid   |     badge     
+----------+---------------
+ (63,110) | hotel-harbour
+(1 row)
+
+REPACK guests USING INDEX guests_pkey;
+SELECT ctid, badge FROM guests WHERE guest = 9;
+ ctid  |     badge     
+-------+---------------
+ (0,9) | hotel-harbour
+(1 row)
+

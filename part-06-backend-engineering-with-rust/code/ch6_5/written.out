@@ -1,0 +1,12 @@
+the first one after a checkpoint
+    Heap         INSERT         67 bytes + 16068 for a whole page
+    Btree        INSERT_LEAF    53 bytes +  3060 for a whole page
+    Heap         HOT_UPDATE     65 bytes +   140 for a whole page
+    Transaction  COMMIT         34 bytes 
+    19,487 bytes
+the next one
+    Heap         INSERT         73 bytes 
+    Btree        INSERT_LEAF    64 bytes 
+    Heap         HOT_UPDATE     71 bytes 
+    Transaction  COMMIT         34 bytes 
+    242 bytes

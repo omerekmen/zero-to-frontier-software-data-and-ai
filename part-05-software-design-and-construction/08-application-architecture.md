@@ -966,7 +966,7 @@ A port hides how something works. It cannot hide everything:
 - **Other people.** Read the promise of the shelf in `needs.py` once more: everything is kept together, or forgotten together. It does not say what happens if two people work at the same moment. But `ask` counts the requests, and takes the next number. With SQLite, this is safe, because our shelf lets in only one at a time. With PostgreSQL in its usual setting, two guests could count to the same number, and one of them would get an error.
 - **New ways to fail.** A dictionary is never full, and nobody ever pulls out its cable.
 
-The second point is the most important one. **A port only promises what its author has thought of.** If the office needs more than that, write it into the port, and write a test for it. How two people can work at the same time without counting to the same number is the subject of chapter 6.5.
+The second point is the most important one. **A port only promises what its author has thought of.** If the office needs more than that, write it into the port, and write a test for it. How two people can work at the same time without counting to the same number is the subject of chapter [6.5](../part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md).
 
 ### Does anybody ever change the database?
 

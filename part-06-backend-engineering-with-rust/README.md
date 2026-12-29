@@ -12,7 +12,7 @@ An app is only a window. Behind it stands a house with many rooms, and most peop
 | 6.2 | [Async Rust](02-async-rust.md) | Futures, async and await, the tokio runtime, tasks, channels, cancellation, pinning | L3–L5 | In review |
 | 6.3 | [An HTTP service from scratch](03-http-service-from-scratch.md) | HTTP parsed on a TCP socket, then hyper, then axum and actix-web side by side: routing, extractors, middleware with tower, and which of the two to choose | L2–L4 | In review |
 | 6.4 | [REST and gRPC APIs in Rust](04-rest-and-grpc-apis-in-rust.md) | Handlers, validation, error types, generated OpenAPI, tonic for gRPC, streaming responses | L2–L4 | In review |
-| 6.5 | Relational databases in depth | The relational model, normalization, B-tree indexes, query plans, transactions, isolation levels, locks and MVCC in PostgreSQL | L2–L5 | Planned |
+| 6.5 | [Relational databases in depth](05-relational-databases-in-depth.md) | The relational model, normalization, B-tree indexes, query plans, transactions, isolation levels, locks and MVCC in PostgreSQL | L2–L5 | In review |
 | 6.6 | Data access in Rust | sqlx, connection pools, migrations, the N+1 problem, ORMs (Diesel, SeaORM) against plain SQL | L2–L4 | Planned |
 | 6.7 | Beyond relational | Key-value, document, wide-column, search, time-series and graph stores; how to choose | L2–L5 | Planned |
 | 6.8 | Caching | Cache-aside, write-through and write-behind, expiry and invalidation, stampedes, Redis from Rust | L2–L5 | Planned |
@@ -53,7 +53,7 @@ The L2 layers assume the first half of Rust (chapter [2.7](../part-02-programmin
 
 The programs are in the folder [`code`](code/), with one folder for each chapter. Every program stands next to its saved output, and every measured number in the text comes from one of these outputs.
 
-The programs were run with Rust 1.100.1, Tokio 1.53.4 and Python 3.15.2 on Linux (Ubuntu 24.04), on a virtual machine with two cores.
+The programs were run with Rust 1.100.1, Tokio 1.53.4 and Python 3.15.2 on Linux (Ubuntu 24.04), on a virtual machine with two cores. From chapter 6.5 on, PostgreSQL 19.0 keeps the data.
 
 ---
 

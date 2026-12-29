@@ -1,0 +1,53 @@
+                                       pages   looks       ms
+only the names of the tables   hotel   6,681   6,935    90.35
+                               Ana     6,644   6,651    90.43
++ things by ride               hotel   6,633  13,867    93.03
+                               Ana     6,449   6,628    86.74
++ rides by guest               hotel   2,976  10,213     5.51
+                               Ana       196     378     0.26
++ rides by guest and ride      hotel     273   7,510     2.95
+                               Ana        79     262     0.16
+
+the rides of Ana, without a list
+Seq Scan on rides  (cost=0.00..18884.00 rows=112 width=19) (actual time=0.370..32.824 rows=118.00 loops=1)
+  Filter: (guest = '1'::smallint)
+  Rows Removed by Filter: 999882
+  Buffers: shared hit=6384
+Planning:
+  Buffers: shared hit=27
+Planning Time: 0.147 ms
+Execution Time: 32.863 ms
+
+the question of the hotel
+Sort  (cost=49.24..49.25 rows=4 width=20) (actual time=4.791..4.801 rows=148.00 loops=1)
+  Sort Key: things.thing
+  Sort Method: quicksort  Memory: 30kB
+  Buffers: shared hit=7309 read=201
+  ->  Nested Loop Left Join  (cost=1.29..49.20 rows=4 width=20) (actual time=0.060..4.757 rows=148.00 loops=1)
+        Buffers: shared hit=7309 read=201
+        ->  Nested Loop  (cost=1.00..47.96 rows=4 width=19) (actual time=0.057..4.399 rows=148.00 loops=1)
+              Buffers: shared hit=7050 read=163
+              ->  Nested Loop  (cost=0.71..16.05 rows=100 width=4) (actual time=0.047..0.709 rows=3544.00 loops=1)
+                    Buffers: shared hit=5 read=11
+                    ->  Index Scan using guests_badge_key on guests  (cost=0.29..8.30 rows=1 width=4) (actual time=0.020..0.022 rows=1.00 loops=1)
+                          Index Cond: (badge = 'hotel-harbour'::text)
+                          Index Searches: 1
+                          Buffers: shared hit=2 read=1
+                    ->  Index Only Scan using rides_guest_ride on rides  (cost=0.42..6.54 rows=121 width=8) (actual time=0.024..0.424 rows=3544.00 loops=1)
+                          Index Cond: (guest = guests.guest)
+                          Heap Fetches: 0
+                          Index Searches: 1
+                          Buffers: shared hit=3 read=10
+              ->  Index Scan using things_ride on things  (cost=0.29..0.31 rows=1 width=23) (actual time=0.001..0.001 rows=0.04 loops=3544)
+                    Index Cond: (ride = rides.ride)
+                    Index Searches: 3544
+                    Buffers: shared hit=7045 read=152
+        ->  Index Only Scan using deliveries_pkey on deliveries  (cost=0.29..0.31 rows=1 width=4) (actual time=0.002..0.002 rows=0.47 loops=148)
+              Index Cond: (thing = things.thing)
+              Heap Fetches: 0
+              Index Searches: 148
+              Buffers: shared hit=259 read=38
+Planning:
+  Buffers: shared hit=40
+Planning Time: 0.400 ms
+Execution Time: 4.835 ms

@@ -1,0 +1,27 @@
+# The scenes of the exercises. The language is the one of orders.txt.
+
+both put in the same box
+    1=0
+    Clara: put 5 1
+    Nuno: put 5 2
+
+both take box 1 first, and then box 2
+    1=100 2=100
+    Rui: add 1 -10 | add 2 +10
+    Inês: add 1 +10 | add 2 -10
+
+on duty, and both have to touch box 3 first
+    1=1 2=1 3=0
+    Rui: add 3 +1 | x=sum 1 2 | write 1 0 if x>1
+    Inês: add 3 +1 | x=sum 1 2 | write 2 0 if x>1
+
+on duty, and both ask for box 3 last
+    1=1 2=1 3=0
+    Rui: x=sum 1 2 | add 3 +1 | write 1 0 if x>1
+    Inês: x=sum 1 2 | add 3 +1 | write 2 0 if x>1
+
+the sum of the day, and Rui holds the day
+    1=110
+    Rui: add 1 +0 | x=read 1 | put x+1 30
+    Oscar: add 1 +10
+    Marta: y=read 1 | z=sum y-10 y-1 | say y z

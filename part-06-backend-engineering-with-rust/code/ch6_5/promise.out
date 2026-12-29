@@ -1,0 +1,7 @@
+1,000 things, 8 servers want each  one yes  more  none  again     ms
+ask, then write                          4   996     0      0   3.01
+the same, REPEATABLE READ                6   994     0      0   3.10
+the same, SERIALIZABLE                1000     0     0  5,114   4.21
+hold it: FOR UPDATE                   1000     0     0      0   6.71
+one statement: UPDATE ... WHERE       1000     0     0      0   3.18
+a key: INSERT ... ON CONFLICT         1000     0     0      0   1.69

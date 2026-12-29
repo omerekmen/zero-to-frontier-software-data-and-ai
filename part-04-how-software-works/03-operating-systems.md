@@ -479,7 +479,7 @@ The program `durable` writes 1,000 orders of 100 bytes and asks more or less oft
 | After every 100 orders | 1.5 to 1.7 µs |
 | Once, at the end | 0.4 to 0.6 µs |
 
-Safety makes a single order 500 times slower, and the virtual disk of our test machine is a quick one. A hard disk with rotating plates needs several milliseconds, because the right place must first come by. The table also shows the way out: let many orders wait for the same confirmation. Databases do this under the name **group commit** (chapter 6.5).
+Safety makes a single order 500 times slower, and the virtual disk of our test machine is a quick one. A hard disk with rotating plates needs several milliseconds, because the right place must first come by. The table also shows the way out: let many orders wait for the same confirmation. Databases do this under the name **group commit** (chapter [6.5](../part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md)).
 
 ### Free memory is wasted memory
 

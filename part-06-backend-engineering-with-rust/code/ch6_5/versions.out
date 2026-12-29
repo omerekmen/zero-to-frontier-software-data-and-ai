@@ -1,0 +1,31 @@
+at the beginning
+     ctid  xmin  xmax  guest          badge  metres
+    (0,9)   664     0      9  hotel-harbour    3000
+
+after two changes, for everybody
+       ctid  xmin  xmax  guest          badge  metres
+    (0,101)   669     0      9  hotel-harbour    3200
+for somebody who has begun before
+     ctid  xmin  xmax  guest          badge  metres
+    (0,9)   664   668      9  hotel-harbour    3000
+what really stands on the page
+    line  born  gone     next
+       9   664   668  (0,100)
+     100   668   669  (0,101)
+     101   669     0  (0,101)
+
+1,000 guests move, 20 times
+    only the two lists for the names    4,196 of 20,000: no list has to know
+    and every page has some room       20,000 of 20,000: no list has to know
+    but there is a list by metres           0 of 20,000: no list has to know
+
+all 10,000 guests move, and VACUUM cleans up after each time
+ moves   pages  with an old reader  looks for one guest
+     0      64                  64                    3
+    10     128                 701                   13
+    20     128                1338                   23
+    30     128                1975                   34
+    40     128                2612                   44
+    50     128                3249                   54
+the reader has gone, and VACUUM: 3249 pages, 3172 of them are empty
+REPACK: 64 pages

@@ -82,7 +82,7 @@ Ana will never see this house. What does she expect from it?
 | --- | --- | --- |
 | **It is right** | The button says 7.20 euros, and the bank takes 14.40 | [6.4](04-rest-and-grpc-apis-in-rust.md) to 6.6, 6.15 |
 | **It is in time** | The wheel turns for nine seconds, and she taps again | 6.2, 6.8 |
-| **Nothing gets lost** | She has read *It is on its way*, and at Rides nobody knows about it | 6.5, 6.11, 6.12 |
+| **Nothing gets lost** | She has read *It is on its way*, and at Rides nobody knows about it | [6.5](05-relational-databases-in-depth.md), 6.11, 6.12 |
 | **It is only for her** | A stranger can see what she has lost, and where she lives | 6.9, 6.10 |
 | **It is there tonight, and next year** | The server has stopped on Saturday, and the first person who notices it is Ana | 6.14 to 6.16 |
 
@@ -435,7 +435,7 @@ and for a phone on the same table 191 µs
 
 The thinking, on which we have worked so carefully, takes about one millionth of a second. Nearly everything else is waiting for the disk. And even all of this together is nothing against the 330 milliseconds that Ana spends on the way and at the bank. If we drew her whole wish in the size of this picture, it would be more than 1,600 times as wide.
 
-On his sheet of paper, Oscar had written down 10 milliseconds for our own four stations. It was a guess, and it was a hundred times too much. Here, everything lies in the memory of one computer. As soon as a database moves in (chapter 6.5), it will be a few milliseconds again. In both cases, it helps to measure before you believe.
+On his sheet of paper, Oscar had written down 10 milliseconds for our own four stations. It was a guess, and it was a hundred times too much. Here, everything lies in the memory of one computer. As soon as a database moves in (chapter [6.5](05-relational-databases-in-depth.md)), it will be a few milliseconds again. In both cases, it helps to measure before you believe.
 
 ## [L2] Code: before, beside, and after
 
@@ -598,7 +598,7 @@ This is the whole truck, from the crate `kept`:
 - **Nobody is a driver by profession.** Whoever comes first and finds the truck at home drives. So there is no program in the background that can fall over.
 - **If the disk says no, nobody gets a receipt any more.** After such a mistake, it is [hard to say](https://www.usenix.org/conference/atc20/presentation/rebello) what stands in the file. An honest archive closes its door then, and waits for a new beginning.
 
-Databases do the same, and call it **group commit**. We will meet it again in chapter 6.5.
+Databases do the same, and call it **group commit**. We will meet it again in chapter [6.5](05-relational-databases-in-depth.md).
 
 ### What does it bring?
 
@@ -902,7 +902,7 @@ What can Ana really rely on, if she only had our small house?
 | A stranger cannot find out what others have lost | The same answer for *not yours* and for *does not exist* | she steals a badge (chapter 6.9) |
 | A strange letter does not stop the server | At most 8,192 bytes, at most five seconds of silence, and no `unwrap` | many strangers come at once, and each of them sends one sign every four seconds. They hold their threads for hours (chapters 6.2 and 6.10) |
 
-The second line is the most important one. Our house stands on one computer, and it decides in its memory. We have started it twice. Both servers said yes to Ana, and two couriers were on their way with one umbrella. This is the reason why nearly every backend gives its memory away, to a database that all servers share. Chapter 6.5 does this.
+The second line is the most important one. Our house stands on one computer, and it decides in its memory. We have started it twice. Both servers said yes to Ana, and two couriers were on their way with one umbrella. This is the reason why nearly every backend gives its memory away, to a database that all servers share. Chapter [6.5](05-relational-databases-in-depth.md) does this.
 
 ### What our tests do not prove
 

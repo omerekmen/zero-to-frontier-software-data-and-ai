@@ -396,7 +396,7 @@ Why should a node be wide? Because a step costs more than a look. Each step lead
 | 127 | 4 | 0.4 to 0.9 µs | 0.2 to 0.5 µs |
 | 2,047 | 2 | 0.9 to 1.3 µs | 0.2 to 0.4 µs |
 
-With wide nodes, the tree is lower, and the search is quicker. But a new number must push others aside, inside of its node. This is why very wide nodes make it slower again to put something in. The `BTreeMap` of Rust takes 11 numbers at most. A database keeps its trees on a disk, where a step is much more expensive, so there a node is a whole page of 8 KB with hundreds of numbers. If each node has 300 ways down, three steps lead to 27 million rows, and four steps to eight billion (chapter 6.5).
+With wide nodes, the tree is lower, and the search is quicker. But a new number must push others aside, inside of its node. This is why very wide nodes make it slower again to put something in. The `BTreeMap` of Rust takes 11 numbers at most. A database keeps its trees on a disk, where a step is much more expensive, so there a node is a whole page of 8 KB with hundreds of numbers. If each node has 300 ways down, three steps lead to 27 million rows, and four steps to eight billion (chapter [6.5](../part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md)).
 
 ### The answer to chapter 4.10
 
@@ -883,7 +883,7 @@ pieces    3.4 s, and   57 MB of memory
 
 With one fifth of the memory, it takes hardly longer. Inside of `heapq.merge`, a heap knows which of the 20 pieces has the smallest line at its top. This is called an **external sort**. Databases work in this way, and also the command `sort` of chapter [4.4](04-linux-and-the-shell.md).
 
-If you do not want to sort a large file, but to *find* something in it, you need a B-tree on the disk. This is the index of a database (chapter 6.5).
+If you do not want to sort a large file, but to *find* something in it, you need a B-tree on the disk. This is the index of a database (chapter [6.5](../part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md)).
 
 ### A small list that is nearly right
 

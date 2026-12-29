@@ -71,7 +71,7 @@ The program `tour.py` runs all nine stations on your computer. Small stand-ins r
 | In the miniature | In Rides | Chapter |
 | --- | --- | --- |
 | Python’s own web server | A service in Rust with axum | 6.3 |
-| SQLite, a database in one file | PostgreSQL | 6.5 |
+| SQLite, a database in one file | PostgreSQL | [6.5](../part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md) |
 | A dictionary with the places of the drivers | Redis | 6.8 |
 | A text file with one event per line | Kafka | 6.11, 11.4 |
 | A Parquet file and DuckDB | Iceberg tables, dbt and ClickHouse | 10.8, 10.9, 11.3 |
@@ -162,7 +162,7 @@ This method of `service.py` is the heart of the service:
 Three ideas in it return in many later parts.
 
 - **The key.** The phone makes up a key for each tap and sends it along. When the connection breaks, the phone cannot know whether its message arrived, so it sends the message again, with the same key. The service finds the key and returns the ride that it already has. Without the key, Ana would get two cars. An operation that can be repeated without harm is called **idempotent** (chapters [5.10](../part-05-software-design-and-construction/10-api-design.md) and 6.12).
-- **The transaction.** Everything under `with self.lock, self.db:` is stored together, or nothing is. One of the tests in `test_tour.py` breaks the last step on purpose, and checks that no ride is left behind (chapter 6.5).
+- **The transaction.** Everything under `with self.lock, self.db:` is stored together, or nothing is. One of the tests in `test_tour.py` breaks the last step on purpose, and checks that no ride is left behind (chapter [6.5](../part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md)).
 - **The model is data.** `self.model` holds two numbers. To use a new model, Rides replaces the numbers, and the program stays as it is (chapter 18.5).
 
 ### The events: at least once
@@ -281,7 +281,7 @@ Every station has a typical mistake, and a remedy that this series comes back to
 | --- | --- | --- | --- |
 | 1 App | The connection breaks, and the app sends the request again | A key for each tap: same key, same ride | 5.10 |
 | 2 Service | It believes the phone: a city that does not exist, or a price that the phone has computed | Check every input, and compute the price on the server | 6.10 |
-| 3 Database | It stores one half of a change | One transaction for everything that belongs together | 6.5 |
+| 3 Database | It stores one half of a change | One transaction for everything that belongs together | [6.5](../part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md) |
 | 4 Events | An event comes twice, late, or not at all | An outbox, numbered events, and readers that skip repeats | 6.12 |
 | 5 Data platform | A join doubles rows, and the income with them | Tests after every load | 10.10 |
 | 6 Analytics | An average looks fine and hides a group for which nothing is fine | Show groups, counts and spreads, not only averages | 3.4 |
@@ -289,7 +289,7 @@ Every station has a typical mistake, and a remedy that this series comes back to
 | 8 Back to the app | The city changes, and the model still lives in last spring | Watch the errors, and train again | 18.6 |
 | 9 Operations | The service looks healthy while its users wait | Measure where the user is, and set a goal for it | 9.10 |
 
-The miniature makes one of these mistakes itself, to stay short: it stores money in floating-point numbers. They cannot hold 0.10 exactly, and over many rides the sums drift. A real service stores whole cents, or uses a type for exact decimals (chapters [1.12](../part-01-mathematical-foundations/12-numerical-computing.md) and 6.5).
+The miniature makes one of these mistakes itself, to stay short: it stores money in floating-point numbers. They cannot hold 0.10 exactly, and over many rides the sums drift. A real service stores whole cents, or uses a type for exact decimals (chapters [1.12](../part-01-mathematical-foundations/12-numerical-computing.md) and [6.5](../part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md)).
 
 ## Summary
 

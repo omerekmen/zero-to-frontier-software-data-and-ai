@@ -1,0 +1,18 @@
+who knows the ride     knows: ride guest metres
+who knows the courier  knows: courier phone
+who knows the thing    knows: thing what ride guest metres courier phone
+key: thing
+
+the tables:
+    courier phone                2 rows
+    guest metres                 2 rows
+    ride guest                   3 rows
+    thing what ride courier      5 rows
+put together again: 5 rows, the same: True
+
+taken apart at the wrong place: 9 rows, 4 are invented
+    for example: grey hat Inês
+
+Rui gets a new phone:
+    in the long list: 3 rows change
+    in the table of the couriers: 1

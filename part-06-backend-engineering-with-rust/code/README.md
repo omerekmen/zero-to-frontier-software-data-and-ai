@@ -218,6 +218,57 @@ But first ask `guard.py` whether you may.
 The small file `Directory.Build.props` next to these folders is for C#. This repository names its commits with SHA-256, and
 .NET 10 cannot read this yet. So it is told not to ask.
 
+## 6.5 Relational databases in depth: `ch6_5/`
+
+Where does it stand, and who has to know? If PostgreSQL 19 is on your computer, one command opens a database with a whole
+year of Rides, and `psql` in front of it:
+
+```bash
+cd ch6_5
+uv run --frozen own.py
+```
+
+It moves into a new folder, opens no port, and never touches a database that is already there. When you leave it, everything
+is gone. If its programs are not found, `PG_BIN` can say where they are. `uv` brings along the only package that the
+programs need, the driver `psycopg`. If you use the container of chapter 0.9, fill the same year into its empty database:
+
+```bash
+uv run --frozen year.py postgresql://postgres:rides@127.0.0.1/postgres
+```
+
+The small database by hand needs no PostgreSQL and no package:
+
+```bash
+cd ch6_5/small
+cargo run --release --example stops
+```
+
+**This code is for learning, too.** The small database keeps everything in memory, and only one program can touch it at a
+time. And `crash.py` kills a database again and again, but only the one that it has opened itself.
+
+| Folder or file | What it is |
+| --- | --- |
+| `shelf.sql`, `lists.sql`, `year.py` | The five tables of Rides, their two lists, and a year with a million rides. It is invented, but it is always the same one |
+| `own.py`, `asks.py` | What the other programs need: a PostgreSQL of their own, and a question together with its plan |
+| `walk.py`, `first.sql`, `hotel.sql` | What has the hotel forgotten? Asked in two ways, and then the row of the hotel moves |
+| `clara.py`, `algebra.py` | One long list is taken apart by its rules, and a question is written as a formula |
+| `plans.py`, `fractions.py`, `guesses.py`, `lists.py` | Better and better lists for one question, how many pages one needs, three wrong guesses, and what a list costs |
+| `crash.py`, `written.py`, `versions.py` | Kills the database in the middle of the work, reads its log, and shows every version of a row |
+| `orders.txt`, `all_orders.py` | Seven small scenes in every possible order, on every level. `orders.exercises.txt` has five more |
+| `promise.py`, `waiting.py`, `gap.py` | One umbrella and eight servers, a change that closes the door, and a bookmark that misses something |
+| `busy.sql`, `tree.sql`, `more.sql`, `exercises.py` | Three settings for the first day, the pages of a list, and the numbers behind the answers |
+| `test_shelf.py` | 20 tests. One of them compares the small database with PostgreSQL, line by line |
+
+| File in `small/` | What it is |
+| --- | --- |
+| `src/tree.rs` | A list that knows the way: a B+ tree, and every node of it is one page |
+| `src/log.rs` | First the log, then the guest: transactions, checksums, and a disk that loses its power |
+| `src/versions.rs` | Versions, pictures, three levels, locks, and a circle of waiting that is noticed |
+| `examples/` | How high is the tree? What is lost if everything stops at any byte? And all scenes in every order |
+
+`sh run_all.sh /tmp/out` repeats everything in about five minutes. The tests alone start with `uv run --frozen pytest`,
+and in the folder `small` with `cargo test`. There are 16 more, and no `unsafe`.
+
 ## Versions
 
 Rust 1.100.1, Tokio 1.53.4 and Python 3.15.2 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon,
@@ -231,3 +282,7 @@ another processor, with 2.10 GHz.
 Chapter 6.4 adds tonic 0.14.10 with prost 0.14.6, utoipa 6.0.0, grpcio 1.86.1 with protobuf 7.37.0, Grpc.AspNetCore 2.85.0,
 and for Spring Boot the gRPC that comes with it (1.84.1) and springdoc 3.3.0. In `ch6_4/stacks/java/pom.xml`, a few
 lines ask for a Guava that is newer than the one of gRPC, because this one has a known problem.
+
+Chapter 6.5 adds PostgreSQL 19.0, from the packages of the PostgreSQL project, and psycopg 3.3.10. This driver has another
+licence than our code, the LGPL. We only call it, and nothing of it stands in this repository. The times of this chapter
+come from the processor with 2.10 GHz, too.

@@ -1,0 +1,13 @@
+[project]
+name = "shelf"
+version = "0.5.0"
+description = "The new shelf of Rides in PostgreSQL, and everything that asks it something"
+requires-python = "==3.15.*"
+dependencies = ["psycopg[binary]>=3.3"]
+
+[dependency-groups]
+dev = ["pytest>=9.0"]
+
+[tool.uv]
+package = false
+exclude-newer = "14 days"

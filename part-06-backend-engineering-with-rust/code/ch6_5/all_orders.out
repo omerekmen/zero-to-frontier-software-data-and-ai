@@ -1,0 +1,9 @@
+                                             orders   ReadCommitted  RepeatableRead  Serializable
+                                                       wrong  again  wrong  again  wrong  again
+two bring money                                  20       18      0      0     18      0     18
+two bring money, in one statement                 6        0      0      0      4      0      4
+somebody counts while money moves                20        3      0      0      0      0      0
+one of them has to stay on duty                  20       18      0     18      0      0     18
+a bag has room for two things                    20       18      0     18      0      0     18
+each of them holds what the other one needs      20        0     12      0     18      0     18
+the sum of the day                              560       20      0     27      0      0    359

@@ -1,0 +1,10 @@
+150 guests                       median ms  longest ms  more than 100 ms
+somebody reads for a second            1.5          21                 0
+and somebody adds a column           203.3         911                83
+with lock_timeout, and again           1.5          22                 0
+
+the longest wait of the ten guests who came in this tenth of a second, in ms
+came at        0.0  0.1  0.2  0.3  0.4  0.5  0.6  0.7  0.8  0.9  1.0  1.1  1.2  1.3  1.4
+reads           19   21    5    2    2    2    2    2    2    2    2    2    3    2    2
+adds a column   30   11    3  911  832  708  584  569  459  329  239  162   62    2    2
+lock_timeout    13   10    3   18   19   17   20   22   15   19   18   20    2    2    2

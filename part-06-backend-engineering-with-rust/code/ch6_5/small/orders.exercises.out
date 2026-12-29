@@ -1,0 +1,7 @@
+                                             orders   ReadCommitted  RepeatableRead  Serializable
+                                                       wrong  again  wrong  again  wrong  again
+both put in the same box                          6        0      6      0      6      0      6
+both take box 1 first, and then box 2            20        0      0      0     18      0     18
+on duty, and both have to touch box 3 first      70        0      0      0     68      0     68
+on duty, and both ask for box 3 last             70       68      0      0     68      0     68
+the sum of the day, and Rui holds the day      1260        0      0      0   1092      0   1092

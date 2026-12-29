@@ -1,0 +1,5 @@
+                                                  stops told, lost  half  strange
+first the disk, then the guest                    13980          0     0        0
+first the guest, then the disk                    17580       3509     0        0
+takes changes without an end                      13980          0 10050        0
+does not look at the checksums                    13980          0     0     1944

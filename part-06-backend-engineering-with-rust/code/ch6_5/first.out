@@ -1,0 +1,58 @@
+SELECT thing, things.day, what, deliveries.thing IS NULL AS nobody_asked
+FROM guests
+JOIN rides USING (guest)
+JOIN things USING (ride)
+LEFT JOIN deliveries USING (thing)
+WHERE badge = 'hotel-harbour'
+ORDER BY thing
+LIMIT 5;
+ thing |    day     |     what     | nobody_asked 
+-------+------------+--------------+--------------
+    58 | 2026-01-01 | brown book   | f
+  1323 | 2026-01-13 | yellow hat   | f
+  1390 | 2026-01-13 | red wallet   | t
+  1552 | 2026-01-14 | yellow scarf | t
+  1561 | 2026-01-15 | brown coat   | f
+(5 rows)
+
+SELECT count(*) AS forgotten, count(*) FILTER (WHERE deliveries.thing IS NULL) AS nobody_asked
+FROM guests
+JOIN rides USING (guest)
+JOIN things USING (ride)
+LEFT JOIN deliveries USING (thing)
+WHERE badge = 'hotel-harbour';
+ forgotten | nobody_asked 
+-----------+--------------
+       148 |           78
+(1 row)
+
+SELECT ctid, * FROM guests WHERE badge = 'hotel-harbour';
+ ctid  | guest |     badge     | metres 
+-------+-------+---------------+--------
+ (0,9) |     9 | hotel-harbour |   3000
+(1 row)
+
+UPDATE guests SET metres = 3100 WHERE badge = 'hotel-harbour' RETURNING guest, metres;
+ guest | metres 
+-------+--------
+     9 |   3100
+(1 row)
+
+SELECT ctid, * FROM guests WHERE badge = 'hotel-harbour';
+   ctid   | guest |     badge     | metres 
+----------+-------+---------------+--------
+ (63,110) |     9 | hotel-harbour |   3100
+(1 row)
+
+SELECT thing, day, ring, floor FROM deliveries ORDER BY thing LIMIT 1;
+ thing |    day     |   ring    | floor 
+-------+------------+-----------+-------
+     6 | 2026-01-06 | Reception |     1
+(1 row)
+
+INSERT INTO deliveries VALUES (6, '2026-12-29', 'Costa', 3, 720, 'Rui');
+ERROR:  duplicate key value violates unique constraint "deliveries_pkey"
+DETAIL:  Key (thing)=(6) already exists.
+INSERT INTO things VALUES (50000, 1000001, '2026-12-29', 'grey hat');
+ERROR:  insert or update on table "things" violates foreign key constraint "things_ride_fkey"
+DETAIL:  Key (ride)=(1000001) is not present in table "rides".

@@ -1,6 +1,6 @@
 # 6.4 REST and gRPC APIs in Rust
 
-[Contents](../README.md) · [Part VI](README.md) · [← 6.3 An HTTP service from scratch](03-http-service-from-scratch.md) · [Code](code/)
+[Contents](../README.md) · [Part VI](README.md) · [← 6.3 An HTTP service from scratch](03-http-service-from-scratch.md) · [6.5 Relational databases in depth →](05-relational-databases-in-depth.md) · [Code](code/)
 
 On May 2, 1889, at Wuchale in the north of Ethiopia, two men sign [a treaty](https://gspi.unipr.it/sites/gspi/files/allegatiparagrafo/17-02-2015/documenti_-_treaty_of_wuchale_1889.pdf). One of them is Menelik II, the king of kings of Ethiopia. The other one is Count Pietro Antonelli, and he signs for Italy. There are two papers, one in Amharic and one in Italian. Article 19 says that “the two versions agree with each other perfectly”.
 
@@ -834,7 +834,7 @@ The office has to know how far its shelf is complete, and may not show anything 
         self.newest.send_replace(shelf.whole);
 ```
 
-Remember this for chapter 6.5. Many programs ask their database again and again for *everything with a larger number than last time*, and most databases hand out their numbers in the same way as we do.
+Remember this for chapter [6.5](05-relational-databases-in-depth.md). Many programs ask their database again and again for *everything with a larger number than last time*, and most databases hand out their numbers in the same way as we do.
 
 ### Somebody falls asleep
 
@@ -1199,7 +1199,7 @@ And packages bring other packages along. When we built the Java house, the libra
 
 - **116 questions are not all questions.** The program goes to every border, but only to one of them at a time. Two strange fields together can still surprise us.
 - **Once is a matter of both sides.** Imagine that the hotel stores the umbrella, and then its computer stops, before it has stored the bookmark. It comes back, and hears about the umbrella for the second time. Only if it stores both together, each thing really comes once.
-- **The name at the bell is not stored on the disk.** If our house falls over, it still knows in the morning that a courier has the hat, but not where he should ring. The paper says so, and the courier calls. In chapter 6.5, we get a better shelf.
+- **The name at the bell is not stored on the disk.** If our house falls over, it still knows in the morning that a courier has the hat, but not where he should ring. The paper says so, and the courier calls. In chapter [6.5](05-relational-databases-in-depth.md), we get a better shelf.
 - **After one *no* from the disk, no find comes in any more**, until somebody opens the house again. This rule is from chapter [6.2](02-async-rust.md), and it protects us from gaps that nobody can explain.
 - **Nobody counts how often a badge asks.** A program with a mistake can ask us a thousand times in a second. Limits for this are a topic of chapter 6.10.
 - **There is no certificate.** On an open line, everybody could read the badge. In front of a real house, there has to be one (chapter [4.9](../part-04-how-software-works/09-cryptography-and-https.md)).
@@ -1345,10 +1345,10 @@ In the same night, Nuno’s program asks for the first time. Early in the mornin
 
 A week later, the hotel would like to know something that stands on no paper. *Which things have our guests forgotten in the whole year, and which of them did nobody ever ask for?* Clara goes to the shelf. It is a list in memory, and next to it lies a file with one line after the other. To answer this question, she has to walk along the whole shelf, every single time. And since the power was gone for a moment last night, nobody knows any more at which bell the couriers should ring.
 
-“We need a better shelf”, she says. In chapter 6.5, we get one. It finds a thing without looking at all the others. And it can keep things together that belong together, even if it stops exactly here.
+“We need a better shelf”, she says. In chapter [6.5](05-relational-databases-in-depth.md), we get one. It finds a thing without looking at all the others. And it can keep things together that belong together, even if it stops exactly here.
 
 ---
 
-[Contents](../README.md) · [Part VI](README.md) · [← 6.3 An HTTP service from scratch](03-http-service-from-scratch.md) · [Code](code/)
+[Contents](../README.md) · [Part VI](README.md) · [← 6.3 An HTTP service from scratch](03-http-service-from-scratch.md) · [6.5 Relational databases in depth →](05-relational-databases-in-depth.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

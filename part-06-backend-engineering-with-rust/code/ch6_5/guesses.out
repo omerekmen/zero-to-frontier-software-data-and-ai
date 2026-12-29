@@ -1,0 +1,12 @@
+                                    expected   found  pages      ms   way
+the hotel                              3,833   3,544  2,719    2.67   Bitmap Heap Scan rides, Bitmap Index Scan rides_guest
+the harbour                           56,700  58,602  6,421   16.27   Bitmap Heap Scan rides, Bitmap Index Scan rides_district
+both of them                             217   3,454  2,718    3.17   Bitmap Heap Scan rides, Bitmap Index Scan rides_guest, Bitmap Index Scan rides_district
+    counted together                   3,067   3,454  2,718    4.83   Bitmap Heap Scan rides, Bitmap Index Scan rides_guest, Bitmap Index Scan rides_district
+
+the badge of the hotel                   100   3,544  2,716    2.28   Index Scan guests_badge_key, Bitmap Heap Scan rides, Bitmap Index Scan rides_guest
+the badge of Ana                         100     118    120    0.10   Index Scan guests_badge_key, Bitmap Heap Scan rides, Bitmap Index Scan rides_guest
+
+the first ride of Ana                    112       1     85    0.92   Index Scan rides_pkey
+the first ride of a new guest            112       1  8,333   75.71   Index Scan rides_pkey
+    with a list in this order            111       1      4    0.01   Index Scan rides_guest_ride

@@ -284,7 +284,7 @@ Between the pure compiler and the pure interpreter there are many mixtures. A **
 | Java, C# | Bytecode | Usually a JIT compiler, on the machine of the user, while the program runs |
 | JavaScript | The source text | The browser or Node.js, with several JIT compilers |
 | Python | The source text | Nobody: an interpreter runs the bytecode. An experimental JIT compiler is part of Python 3.15, but it is switched off by default |
-| SQL | A question | The database chooses a plan first, and some databases compile it (chapter 6.5) |
+| SQL | A question | The database chooses a plan first, and some databases compile it (chapter [6.5](../part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md)) |
 
 ## [L3] How it works inside: a compiler
 

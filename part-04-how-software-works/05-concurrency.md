@@ -459,7 +459,7 @@ Everything that can be used up can lead to a deadlock:
 
 - **Pipes.** Two programs send each other long texts. Both pipes are full, both programs write, and nobody reads (chapter [4.3](03-operating-systems.md)).
 - **Pools.** A pool with four threads gets four jobs. Each of them puts another job into the same pool, and waits for it. No thread is left that could do these new jobs.
-- **Databases.** Two transactions change the same two rows, but in different orders. A good database notices the circle, and ends one of them with an error (chapter 6.5).
+- **Databases.** Two transactions change the same two rows, but in different orders. A good database notices the circle, and ends one of them with an error (chapter [6.5](../part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md)).
 
 ## [L3] How it works inside: the event loop
 

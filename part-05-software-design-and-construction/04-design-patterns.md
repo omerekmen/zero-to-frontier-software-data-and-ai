@@ -1098,7 +1098,7 @@ photo after     entries kept   entries read for one way back
 
 The middle line is a good place, and you can say why. The plan has 1,000 entries, and there is a photo after every 1,000 steps. So all photos together are as large as all steps, and you keep at most twice as much as necessary. And on the way back, you repeat at most as many steps as the photo has entries, so you read at most twice as much as necessary. **Take a photo after as many steps as the thing has entries.** Then you never pay more than double, on either side.
 
-Databases work in this way. They write down every step in a log, and now and then they take a photo, the *checkpoint* (chapter 6.5). A film on your telephone does it, too: a whole picture from time to time, and in between only what has changed.
+Databases work in this way. They write down every step in a log, and now and then they take a photo, the *checkpoint* (chapter [6.5](../part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md)). A film on your telephone does it, too: a whole picture from time to time, and in between only what has changed.
 
 ### How often does pytest ring?
 
@@ -1154,8 +1154,8 @@ The further you get in this guide, the larger the pieces become. The ideas stay 
 | Observer: a list of functions | A service such as Kafka, and whoever wants to know reads along | 6.11, 8.10 |
 | Command: a slip of paper that can wait | A queue of jobs, and workers that take the next one | 6.11 |
 | Command: a way back for every step | A *saga*: for every step, there is a second one that makes up for it | 8.9 |
-| State: one word, and a table | One column in a database, and a rule which change is allowed | 6.5 |
-| Memento and command: photos and steps | A checkpoint and a log | 6.5 |
+| State: one word, and a table | One column in a database, and a rule which change is allowed | [6.5](../part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md) |
+| Memento and command: photos and steps | A checkpoint and a log | [6.5](../part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md) |
 | Proxy: somebody stands in front | A reverse proxy, or copies all over the world | 4.10, 8.3 |
 | Decorator: a box around it | A *sidecar*, a small program next to every service | 8.12 |
 | Adapter: a plug between two shapes | An *anti-corruption layer* in front of an old system | 8.12 |
