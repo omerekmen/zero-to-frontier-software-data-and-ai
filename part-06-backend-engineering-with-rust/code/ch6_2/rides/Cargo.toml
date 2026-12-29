@@ -1,0 +1,35 @@
+# The house of chapter 6.1, now with tasks. Five of its rooms move in as they are.
+[workspace]
+members = ["crates/*"]
+default-members = ["crates/rides"]
+resolver = "3"
+
+[workspace.package]
+version = "0.2.0"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT"
+publish = false
+
+[workspace.dependencies]
+# from chapter 6.1, and nothing in them has changed
+accounts = { path = "../../ch6_1/rides/crates/accounts" }
+door = { path = "../../ch6_1/rides/crates/door" }
+kept = { path = "../../ch6_1/rides/crates/kept" }
+things = { path = "../../ch6_1/rides/crates/things" }
+trips = { path = "../../ch6_1/rides/crates/trips" }
+words = { path = "../../ch6_1/rides/crates/words" }
+# new in this chapter
+archive = { path = "crates/archive" }
+city = { path = "crates/city" }
+# from outside. The tilde says: only this line of versions, which is repaired until September 2027
+tokio = { version = "~1.53", features = ["macros", "rt-multi-thread", "sync", "time"] }
+
+[workspace.lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "warn"
+await_holding_lock = "deny" # nobody goes to bed with the key of the shelf in his hand
+large_futures = "warn"

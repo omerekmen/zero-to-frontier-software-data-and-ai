@@ -1,0 +1,7 @@
+people    a thread for each    all of them in one thread
+     1             250 ms                       250 ms
+    10             250 ms                       250 ms
+   100             252 ms                       250 ms
+  1000             265 ms                       251 ms
+ 10000             369 ms                       261 ms
+100000                  -                       366 ms

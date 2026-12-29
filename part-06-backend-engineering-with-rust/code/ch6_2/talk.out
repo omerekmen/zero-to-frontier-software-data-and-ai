@@ -1,0 +1,18 @@
+Ana, two taps at once      201  after  260 ms  {"on its way":"black umbrella","home":"7.20 euros"}
+Ana, two taps at once      200  after  260 ms  {"on its way":"black umbrella","home":"7.20 euros"}
+João's train is in a tunnel, and the line is dead.
+João, a little later       200  after    0 ms  {"on its way":"a \"red\" wallet","home":"5.55 euros"}
+
+The worker of chapter 6.1 reads the file of the new server:
+To the courier: please bring thing 3 (black umbrella) to guest 1
+To the courier: please bring thing 4 (a "red" wallet) to guest 2
+
+Now the bank needs three seconds.
+Ana                        202  after  500 ms  {"we are":"still working on it"}
+Ana, three seconds later   200  after    0 ms  {"on its way":"black umbrella","home":"7.20 euros"}
+
+Ana taps, and 50 milliseconds later somebody says stop (SIGTERM).
+João comes too late: the door is closed.
+Ana                        201  after  250 ms  {"on its way":"black umbrella","home":"7.20 euros"}
+The server: 'everybody has gone home', code 0
+The last line of day.log: '\nbring 3 1 720 black umbrella\n'

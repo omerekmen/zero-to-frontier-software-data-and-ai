@@ -1,0 +1,18 @@
+[package]
+name = "archive"
+description = "First stored, then told, with a driver by profession"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+tokio.workspace = true
+
+[dev-dependencies]
+kept.workspace = true
+tokio = { workspace = true, features = ["test-util"] }
+
+[lints]
+workspace = true

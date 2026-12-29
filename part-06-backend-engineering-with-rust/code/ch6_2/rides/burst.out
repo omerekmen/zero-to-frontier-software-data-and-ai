@@ -1,0 +1,6 @@
+               room for 128 calls             room for 4,096 calls
+people    half    95 of 100    the last    half    95 of 100    the last
+     1  253 ms       253 ms      253 ms  252 ms       252 ms      252 ms
+   100  255 ms       256 ms      256 ms  256 ms       257 ms      257 ms
+  1000  267 ms      1284 ms     1488 ms  267 ms       275 ms      279 ms
+  3400  270 ms      1261 ms     1286 ms  277 ms       317 ms      321 ms

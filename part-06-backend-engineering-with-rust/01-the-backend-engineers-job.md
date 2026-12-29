@@ -1,6 +1,6 @@
 # 6.1 The backend engineer’s job
 
-[Contents](../README.md) · [Part VI](README.md) · [Code](code/)
+[Contents](../README.md) · [Part VI](README.md) · [6.2 Async Rust →](02-async-rust.md) · [Code](code/)
 
 In 1912, a restaurant without waiters opened in Manhattan. There was only a wall, and in the wall there were many little doors of glass. Behind every door stood something good: a sandwich, a salad, a piece of pie. You put a nickel into a slot and turned a knob, and a few seconds later the pie was yours. Nobody asked what you wanted, and nobody let you wait. The [Automat](https://www.smithsonianmag.com/history/meet-me-at-the-automat-47804151/) came from Philadelphia, and at its best time, the company behind it fed 800,000 people a day. Bankers and poor people sat at the same tables.
 
@@ -1028,10 +1028,10 @@ Behind the wall, Clara looks at the server once more. 3,400 people are in the ho
 
 “This time, it is us”, says Clara.
 
-In a restaurant with waiters, nobody would do it like this. A waiter does not stand next to one table until the guests have chosen, and then until they have eaten. He takes the order, and goes to the next table. In chapter 6.2, our server learns this, too. It is called **async**, and with it, very few waiters are enough for a very full house.
+In a restaurant with waiters, nobody would do it like this. A waiter does not stand next to one table until the guests have chosen, and then until they have eaten. He takes the order, and goes to the next table. In chapter [6.2](02-async-rust.md), our server learns this, too. It is called **async**, and with it, very few waiters are enough for a very full house.
 
 ---
 
-[Contents](../README.md) · [Part VI](README.md) · [Code](code/)
+[Contents](../README.md) · [Part VI](README.md) · [6.2 Async Rust →](02-async-rust.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

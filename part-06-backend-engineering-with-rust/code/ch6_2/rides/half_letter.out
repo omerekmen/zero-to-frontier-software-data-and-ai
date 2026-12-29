@@ -1,0 +1,3 @@
+a new reader after every ring:  "/4/bring\n"
+the text stays on the table:    "POST /things/4/bring"
+the same reader goes on:        "POST /things/4/bring\n"

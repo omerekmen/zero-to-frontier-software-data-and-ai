@@ -1,0 +1,12 @@
+[package]
+name = "street"
+description = "Sleepers, and one who knocks: a runtime for async functions, without any package"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT"
+publish = false
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"

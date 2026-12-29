@@ -1,0 +1,15 @@
+6. Two letters:
+   ask().await; ask().await;                            200 ms
+   let (a, b) = (ask(), ask()); a.await; b.await;       200 ms
+   join!(ask(), ask());                                 100 ms
+   let (a, b) = (spawn(ask()), spawn(ask())); ...       100 ms
+7. The bank needs three seconds, and there are 20,000 hands:
+    5000 wishes a second: all hands are full never
+   10000 wishes a second: all hands are full after 2.0 s
+9. Ten seconds of patience, and a bell that rings every five. Over within an hour?
+   a new sleep(..) in every turn: false
+   the same one, with &mut:       true
+10. The couriers go home by themselves:
+   Maya gets Some("Marta")
+15. The first question is a task of its own:
+   Oscar is ready after 300 ms

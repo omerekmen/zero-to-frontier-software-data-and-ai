@@ -1,0 +1,14 @@
+error: unused implementer of `Future` that must be used
+  --> src/bin/forgotten.rs:11:5
+   |
+11 |     tell_the_courier();
+   |     ^^^^^^^^^^^^^^^^^^
+   |
+   = note: futures do nothing unless you `.await` or poll them
+note: the lint level is defined here
+  --> src/bin/forgotten.rs:3:9
+   |
+ 3 | #![deny(unused_must_use)]
+   |         ^^^^^^^^^^^^^^^
+
+error: could not compile `refused` (bin "forgotten") due to 1 previous error

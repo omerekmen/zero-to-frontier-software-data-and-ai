@@ -1,0 +1,21 @@
+   100 people                                 trips   the last one waits
+       a thread for each, the old truck           2               3.1 ms
+       a task for each, the old truck            74               7.0 ms
+       the same, on threads that may wait         4               2.5 ms
+       a task for each, and a driver              2               0.7 ms
+       a task for each, nobody stores             -               0.1 ms
+
+  1000 people                                 trips   the last one waits
+       a thread for each, the old truck         133              43.2 ms
+       a task for each, the old truck           702              64.1 ms
+       the same, on threads that may wait        42              20.6 ms
+       a task for each, and a driver              2               2.0 ms
+       a task for each, nobody stores             -               0.9 ms
+
+ 10000 people                                 trips   the last one waits
+       a thread for each, the old truck        1041             493.4 ms
+       a task for each, the old truck          6969             677.4 ms
+       the same, on threads that may wait       191             114.4 ms
+       a task for each, and a driver              3              12.4 ms
+       a task for each, nobody stores             -               6.7 ms
+

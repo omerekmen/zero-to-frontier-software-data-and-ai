@@ -52,8 +52,61 @@ it if it is missing.
 The numbers in `real/crates_io.json` are not made anew. For this, you need a clone of crates.io with its history since
 December 2025, and then `python3.15 -I real/measure.py CLONE`. It reads files and the history, and never starts anything.
 
+## 6.2 Async Rust: `ch6_2/`
+
+Who wakes him up, and what does he hold until then? Begin with the street. It is a whole runtime in about 200 lines, and
+needs no package of others:
+
+```bash
+cd ch6_2/street
+cargo run --release --example crowd
+```
+
+Guess first: if ten thousand people each need a quarter of a second, and there is one thread for all of them, when does the
+last one have his answer? Then start the house of Rides, in which everybody has a task instead of a thread:
+
+```bash
+cd ch6_2/rides
+cp -r ../../ch6_1/evening /tmp/evening
+cargo run --release -- server /tmp/evening 8080 12 250
+```
+
+The last number is how many milliseconds the bank needs. Try 3000. With Ctrl+C, the server closes its door, and lets
+everybody inside have his answer first.
+
+**This code is for learning, too.** The server only listens to your own computer (`127.0.0.1`). It has limits for time and
+for guests now, but its badges are still words that everybody can write, and nothing on the line is encrypted. Do not open
+it to a network.
+
+The folder `ch6_1` has to stand next to `ch6_2`. Five of its crates have moved in without a change, and the old truck runs
+in the comparison.
+
+| Folder or file | What it is |
+| --- | --- |
+| `street/` | Sleepers, a slate and one who knocks, without any package. The examples: `crowd`, `knocks`, `trace`, `sizes`, `moved`, `gap`. 7 tests |
+| `refused/` | Four small programs that the compiler does not accept, or warns about, and what it says |
+| `rides/` | The house of Rides with Tokio. 18 tests, and no `unsafe` |
+| `house.py`, `talk.py` | Build and start both servers, and an evening with the new one: two taps, a tunnel, a slow bank, and going home |
+| `strangers.py` | 5,000 strangers who write one sign every four seconds, in the old house and in the new one |
+| `others.py` | The same wish in Python, where a sleeper is woken up once more before he has to go |
+| `exercises.py` | Changes a copy of the server, and looks who notices it |
+| `test_async.py` | 11 tests |
+
+| Crate in `rides/` | What it is |
+| --- | --- |
+| `archive` | The truck, now with a driver by profession. The example `crowd` compares it with the old one, and `amateur` shows what happens without him |
+| `city` | Stand-ins for the bank and the couriers, who need their time. In a test, one of their letters can be late |
+| `rides` | The office and the server. The examples: `stops`, `half_letter`, `clerk`, `locked_out`, `heart`, `greedy`, `beds`, `burst` |
+
+`sh run_all.sh python3.15 /tmp/out` repeats everything in about eight minutes. Most of the times are waiting, and some of
+them measure this computer with its two cores, so they will be others on yours.
+
+One package comes from others, [Tokio](https://tokio.rs) 1.53.4, with twelve small ones behind it. The `~1.53` in
+`Cargo.toml` stays on a line that is repaired until September 2027, and `.cargo/config.toml` tells cargo to pass over
+everything that is younger than two weeks.
+
 ## Versions
 
-Rust 1.100.1 and Python 3.15.2 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon, 2.30 GHz). The
-Python files pass `ruff format`, `ruff check` and `mypy --strict`, and the Rust files pass `cargo fmt` and `cargo clippy`.
-The tests of 6.1 come from pytest 9.2.0.
+Rust 1.100.1, Tokio 1.53.4 and Python 3.15.2 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon,
+2.30 GHz). The Python files pass `ruff format`, `ruff check` and `mypy --strict`, and the Rust files pass `cargo fmt` and
+`cargo clippy`. The Python tests come from pytest 9.2.0.

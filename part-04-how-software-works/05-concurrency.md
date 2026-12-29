@@ -907,7 +907,7 @@ impl Drop for Pool {
 
 What is a task in Rust? The compiler turns an async function into a value that holds everything that it must remember between two `await`s. For a visitor who only waits, this value has 56 bytes. Whoever runs it calls `poll`, which means “go on as far as you can”. The answer is `Ready` or `Pending`. A task that answers `Pending` has left a **waker** with somebody, who calls it when it is worth asking again.
 
-The standard library has only these parts. The loop that runs the tasks is called an **executor**. In real projects it comes from the library Tokio (chapter 6.2). But a small one fits on half a page. This is the one from `tasks.rs`:
+The standard library has only these parts. The loop that runs the tasks is called an **executor**. In real projects it comes from the library Tokio (chapter [6.2](../part-06-backend-engineering-with-rust/02-async-rust.md)). But a small one fits on half a page. This is the one from `tasks.rs`:
 
 ```rust
 /// Waking a task means: put it back into the queue.

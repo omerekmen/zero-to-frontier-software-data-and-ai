@@ -1,0 +1,5 @@
+houses    looks, at the door    looks, at the window    the last one is up after
+    10                    53                      20          20 and   21 ms
+   100                  4632                     200          30 and   30 ms
+  1000                203200                    2000         121 and  121 ms
+ 10000               2306929                   20000        1029 and 1030 ms

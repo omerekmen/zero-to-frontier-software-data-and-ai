@@ -1,0 +1,17 @@
+8. The guard lets go only after the receipt
+   stops after look 0 (  0 ms)   right, and nothing has happened
+   stops after look 1 (  0 ms)   WRONG: money held, courier booked
+   stops after look 2 ( 90 ms)   WRONG: money held
+   stops after look 3 (250 ms)   WRONG: promised, and nobody comes
+   done  after look 4 (253 ms)   right, and he comes
+11. She may try again before the money is back
+   red: a_new_try_does_not_meet_the_old_one
+12a. A letter may take as long as it likes
+   red: one_sign_every_four_seconds_is_too_slow
+12b. Nobody rings the bell in the yard
+   after 60 seconds, the tests are still waiting
+14. The work falls over as soon as it is stored
+   Ana taps: 500 {"error":"please try again later"}
+   Ana taps: 500 {"error":"please try again later"}
+   Ana taps: 500 {"error":"please try again later"}
+   the last line on the disk: bring 3 1 720 black umbrella

@@ -1,0 +1,16 @@
+error[E0373]: async block may outlive the current function, but it borrows `things`, which is owned by the current function
+ --> src/bin/borrowed.rs:6:18
+  |
+6 |     tokio::spawn(async { println!("{} things", things.len()) });
+  |                  ^^^^^                         ------ `things` is borrowed here
+  |                  |
+  |                  may outlive borrowed value `things`
+  |
+  = note: async blocks are not executed immediately and must either take a reference or ownership of outside variables they use
+help: to force the async block to take ownership of `things` (and any other referenced variables), use the `move` keyword
+  |
+6 |     tokio::spawn(async move { println!("{} things", things.len()) });
+  |                        ++++
+
+For more information about this error, try `rustc --explain E0373`.
+error: could not compile `refused` (bin "borrowed") due to 1 previous error

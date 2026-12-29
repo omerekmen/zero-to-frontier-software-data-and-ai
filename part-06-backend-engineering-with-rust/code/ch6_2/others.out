@@ -1,0 +1,9 @@
+nobody has looked at it: right, and nothing has happened
+in_her_hands
+  stops after 10 ms  WRONG: courier booked, money held
+  stops after 70 ms  WRONG: courier booked, money held
+  done               right, and he comes
+tidy
+  stops after 10 ms  right, and nothing has happened
+  stops after 70 ms  right, and nothing has happened
+  done               right, and he comes

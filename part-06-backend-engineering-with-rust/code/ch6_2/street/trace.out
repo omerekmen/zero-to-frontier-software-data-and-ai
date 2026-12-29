@@ -1,0 +1,11 @@
+   0 ms  Ana   Pending
+   0 ms  João  Pending
+  10 ms  João  Pending
+  90 ms  Ana   Pending
+ 100 ms  João  Pending
+ 250 ms  Ana   Pending
+ 253 ms  Ana   Ready
+ 260 ms  João  Pending
+ 263 ms  João  Ready
+
+9 looks in 263 ms, and together they took 152 µs

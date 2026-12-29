@@ -1,0 +1,18 @@
+[package]
+name = "city"
+description = "The bank and the couriers: stand-ins that only take time, and keep books"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+tokio.workspace = true
+words.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["test-util"] }
+
+[lints]
+workspace = true

@@ -1,0 +1,7 @@
+2. 14 looks
+3. counts the lines, and naps        8232 bytes
+   drop(letter) before the nap       8232
+   the letter in a block               40
+   the letter in another function      40
+4. 3288221 looks in 250 ms, and a nap needs 2
+5. one after the other 340 ms, beside each other 250 ms

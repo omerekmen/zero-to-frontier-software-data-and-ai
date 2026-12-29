@@ -1,0 +1,11 @@
+a nap                                             24 bytes
+an async fn that only sleeps                      32
+holds a number                                    40
+holds a letter of 8,192 bytes                   8224
+holds the key of a cupboard                       40
+waits for two letters, one after the other      8240
+waits for two letters at the same time         32992
+the same in a box of its own                       8
+
+bring, from the compiler                          56
+bring, by hand                                    48

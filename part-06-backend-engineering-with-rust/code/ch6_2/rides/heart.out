@@ -1,0 +1,7 @@
+while others do this                          the longest pause of the heart
+1000 x tokio::time::sleep(..).await              10 ms
+   1 x std::thread::sleep(..)                    10 ms
+   2 x std::thread::sleep(..)                   300 ms
+   2 x a calculation                            300 ms
+   2 x a calculation in spawn_blocking(..)       13 ms
+   2 x a calculation with yield_now().await      10 ms

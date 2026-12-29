@@ -9,7 +9,7 @@ An app is only a window. Behind it stands a house with many rooms, and most peop
 | Ch | Chapter | What it covers | Levels | Status |
 | --- | --- | --- | --- | --- |
 | 6.1 | [The backend engineer’s job](01-the-backend-engineers-job.md) | What runs behind an app, the life of a request, the Rides backend, a cargo workspace for services | L1–L3 | In review |
-| 6.2 | Async Rust | Futures, async and await, the tokio runtime, tasks, channels, cancellation, pinning | L3–L5 | Planned |
+| 6.2 | [Async Rust](02-async-rust.md) | Futures, async and await, the tokio runtime, tasks, channels, cancellation, pinning | L3–L5 | In review |
 | 6.3 | An HTTP service from scratch | HTTP parsed on a TCP socket, then hyper, then axum: routing, extractors, middleware with tower | L2–L4 | Planned |
 | 6.4 | REST and gRPC APIs in Rust | Handlers, validation, error types, generated OpenAPI, tonic for gRPC, streaming responses | L2–L4 | Planned |
 | 6.5 | Relational databases in depth | The relational model, normalization, B-tree indexes, query plans, transactions, isolation levels, locks and MVCC in PostgreSQL | L2–L5 | Planned |
@@ -53,7 +53,7 @@ The L2 layers assume the first half of Rust (chapter [2.7](../part-02-programmin
 
 The programs are in the folder [`code`](code/), with one folder for each chapter. Every program stands next to its saved output, and every measured number in the text comes from one of these outputs.
 
-The programs were run with Rust 1.100.1 and Python 3.15.2 on Linux (Ubuntu 24.04), on a virtual machine with two cores.
+The programs were run with Rust 1.100.1, Tokio 1.53.4 and Python 3.15.2 on Linux (Ubuntu 24.04), on a virtual machine with two cores.
 
 ---
 

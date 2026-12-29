@@ -1,0 +1,16 @@
+in her hands
+  stops after look 0 (  0 ms)   right, and nothing has happened
+  stops after look 1 (  0 ms)   WRONG: money held, courier booked
+  stops after look 2 ( 90 ms)   WRONG: money held, courier booked
+  stops after look 3 (250 ms)   right, and he comes
+  done  after look 4 (253 ms)   right, and he comes
+with a guard
+  stops after look 0 (  0 ms)   right, and nothing has happened
+  stops after look 1 (  0 ms)   WRONG: money held, courier booked
+  stops after look 2 ( 90 ms)   WRONG: money held
+  stops after look 3 (250 ms)   right, and he comes
+  done  after look 4 (253 ms)   right, and he comes
+a task of its own
+  stops after look 0 (  0 ms)   right, and nothing has happened
+  stops after look 1 (  0 ms)   right, and he comes
+  done  after look 2 (253 ms)   right, and he comes

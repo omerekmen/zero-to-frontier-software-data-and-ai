@@ -1,0 +1,7 @@
+test a_nap_is_never_too_short ... ok
+test at_the_window_everybody_is_looked_at_twice ... ok
+test by_hand_is_the_same_as_from_the_compiler ... ok
+test if_nobody_knocks_he_sleeps_for_ever ... ok
+test nobody_asks_after_the_answer - should panic ... ok
+test two_naps_beside_each_other_are_one_nap ... ok
+test whoever_moves_away_wipes_his_line_off_the_slate ... ok

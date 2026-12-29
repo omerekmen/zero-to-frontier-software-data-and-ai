@@ -1,0 +1,11 @@
+# Four programs that the compiler does not accept. This is their purpose.
+[package]
+name = "refused"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT"
+publish = false
+
+[dependencies]
+tokio = { version = "~1.53", features = ["macros", "rt-multi-thread", "time"] }
