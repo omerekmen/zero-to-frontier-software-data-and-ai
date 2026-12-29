@@ -1,0 +1,33 @@
+one program alone, and these tables:
+                        1               2               3               4
+program A           right           right           right        an error
+program B        an error           right           right        an error
+program C        an error  a wrong answer           right        an error
+program D        an error  a wrong answer           right           right
+
+all orders of three changes (t) and three new programs (p):
+  tttppp  a wrong answer begins with an error: A on 4
+  ttptpp  a wrong answer begins with an error: B on 4
+  ttpptp  a wrong answer begins with a wrong answer: B and C on 3
+  ttpppt  a wrong answer begins with a wrong answer: B and C on 3
+  tpttpp  an error       begins with an error: B on 4
+  tptptp  an error       begins with an error: C on 4
+  tptppt  right          
+  tppttp  a wrong answer begins with a wrong answer: B and C on 2
+  tpptpt  a wrong answer begins with a wrong answer: B and C on 2
+  tppptt  a wrong answer begins with a wrong answer: B and C on 2
+  ptttpp  an error       begins with an error: A and B on 1
+  pttptp  an error       begins with an error: A and B on 1
+  pttppt  an error       begins with an error: A and B on 1
+  ptpttp  a wrong answer begins with an error: A and B on 1
+  ptptpt  a wrong answer begins with an error: A and B on 1
+  ptpptt  a wrong answer begins with an error: A and B on 1
+  pptttp  a wrong answer begins with an error: A and B on 1
+  ppttpt  a wrong answer begins with an error: A and B on 1
+  pptptt  a wrong answer begins with an error: A and B on 1
+  pppttt  a wrong answer begins with an error: A and B on 1
+   1 orders: right
+   5 orders: an error
+  14 orders: a wrong answer
+
+a second Rui: 1 no 2 no 3 no 4 yes

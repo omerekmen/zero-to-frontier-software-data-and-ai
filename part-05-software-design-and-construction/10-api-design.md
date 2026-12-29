@@ -652,7 +652,7 @@ The simplest way to answer this question is: take the rides, and for every ride,
   collected     2 questions to the database
 ```
 
-Once for the list, and then once for each of the ten rides. This is the famous **N+1 problem** (chapter 6.6). The cure is to wait a little. First collect all the numbers, and then ask once:
+Once for the list, and then once for each of the ten rides. This is the famous **N+1 problem** (chapter [6.6](../part-06-backend-engineering-with-rust/06-data-access-in-rust.md)). The cure is to wait a little. First collect all the numbers, and then ask once:
 
 ```python
 def collected(shelf: Shelf, rides: list[dict[str, Any]]) -> list[Any]:
@@ -729,7 +729,7 @@ Now it has happened. Rides opens in a country with another money, and `"cents": 
 3. Find out who still needs it, and write to them.
 4. Take it away.
 
-Months may lie between these steps. During all this time, both fields are there, and this is not beautiful. But it is the price for a great advantage: every guest chooses the day of his own change. In the kitchen of a database, one does the same (chapter 6.6). It is often called **expand and contract**.
+Months may lie between these steps. During all this time, both fields are there, and this is not beautiful. But it is the price for a great advantage: every guest chooses the day of his own change. In the kitchen of a database, one does the same (chapter [6.6](../part-06-backend-engineering-with-rust/06-data-access-in-rust.md)). It is often called **expand and contract**.
 
 For the second step, the description has a word, `deprecated`. And if a whole address says goodbye, two headers can say so in every answer:
 

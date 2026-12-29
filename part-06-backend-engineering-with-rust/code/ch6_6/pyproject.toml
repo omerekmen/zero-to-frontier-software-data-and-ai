@@ -1,0 +1,16 @@
+[project]
+name = "door"
+version = "0.6.0"
+description = "Opens the shelf of chapter 6.5 for programs in all languages, and asks the house of chapter 6.6"
+requires-python = "==3.15.*"
+dependencies = ["grpcio>=1.80", "grpcio-status>=1.80", "protobuf>=7.30", "psycopg[binary]>=3.3"]
+
+[dependency-groups]
+dev = ["pytest>=9.0", "types-grpcio", "types-grpcio-status", "types-protobuf"]
+
+[tool.uv]
+package = false
+exclude-newer = "14 days"
+
+[tool.pytest.ini_options]
+pythonpath = [".", "../ch6_4"]

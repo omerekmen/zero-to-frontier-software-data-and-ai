@@ -1,0 +1,54 @@
+# The house of chapter 6.4 gets a door to the shelf of chapter 6.5.
+[workspace]
+members = ["crates/*"]
+resolver = "3"
+
+[workspace.package]
+version = "0.6.0"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT"
+publish = false
+
+[workspace.dependencies]
+# from the chapters 6.1 to 6.4, and nothing in them has changed
+accounts = { path = "../../ch6_1/rides/crates/accounts" }
+city = { path = "../../ch6_2/rides/crates/city" }
+desk = { path = "../../ch6_3/rides/crates/desk" }
+paper = { path = "../../ch6_4/rides/crates/paper" }
+proto = { path = "../../ch6_4/rides/crates/proto" }
+rules = { path = "../../ch6_4/rides/crates/rules" }
+things = { path = "../../ch6_1/rides/crates/things" }
+words = { path = "../../ch6_1/rides/crates/words" }
+# from chapter 6.4, and in each of them, a few lines are new
+counter = { path = "crates/counter" }
+rest = { path = "crates/rest" }
+rpc = { path = "crates/rpc" }
+# new in this chapter
+office = { path = "crates/office" }
+shelf = { path = "crates/shelf" }
+# by hand, without a package of others
+line = { path = "crates/line" }
+lines = { path = "crates/lines" }
+tower = { path = "crates/tower" }
+# from outside, as in chapter 6.4
+axum = { version = "0.8.9", default-features = false, features = ["http1", "http2", "json", "tokio"] }
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+http-body-util = "0.1"
+hyper = { version = "1.13", features = ["http1", "http2", "server"] }
+hyper-util = { version = "0.1", features = ["server-auto", "service", "tokio"] }
+serde = { version = "1", features = ["derive"] }
+tonic = { version = "0.14.10", default-features = false, features = ["codegen", "router"] }
+tonic-types = "0.14.10"
+# and new
+sqlx = { version = "0.9.1", default-features = false, features = ["macros", "migrate", "postgres", "runtime-tokio", "time"] }
+tokio = { version = "~1.53", features = ["io-std", "io-util", "macros", "net", "rt-multi-thread", "signal", "sync", "time"] }
+
+[workspace.lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "warn"
+await_holding_lock = "deny"
+large_futures = "warn"

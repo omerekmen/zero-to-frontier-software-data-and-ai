@@ -1,0 +1,22 @@
+how far is it to Ana's door?                         flights   there    back
+tokio-postgres, one line                                   3     125     105
+tokio-postgres, with the type of the value                 1     104      88
+sqlx, from the box                                         3      67      57
+sqlx, and nobody asks whether the line is alive            2      62      51
+SeaORM                                                     3      79      75
+diesel-async, from a box of deadpool                       2     106      85
+diesel-async, and nobody asks whether it is alive          1      59      40
+
+the hotel moves, in a transaction
+sqlx                                                       5      96      77
+diesel-async                                               5     232     142
+SeaORM: first look, then change                            6     163     187
+
+the year of the hotel: 148 things
+sqlx, one after the other                                447    9685   13783
+diesel-async, one after the other                        150    8522   10698
+SeaORM, one after the other                              447   11461   17141
+sqlx, together                                             3      65    6797
+diesel-async, together                                     2      86    6820
+SeaORM, together                                           3      65   12307
+SeaORM, with the loader                                    3      65   17483

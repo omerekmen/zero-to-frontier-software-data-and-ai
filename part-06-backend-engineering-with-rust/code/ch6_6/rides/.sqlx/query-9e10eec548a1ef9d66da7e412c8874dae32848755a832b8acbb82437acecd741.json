@@ -1,0 +1,69 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "SELECT thing, what, things.day, cents AS \"promised?\"\n             FROM rides\n             JOIN things USING (ride)\n             LEFT JOIN deliveries USING (thing)\n             WHERE guest = $1 AND thing > $2\n               AND (things.day > $3 OR deliveries.thing IS NOT NULL)\n               AND ($4::text[] IS NULL OR (split_part(what, ' ', -1) = ANY ($4)) <> $5)\n             ORDER BY thing\n             LIMIT $6",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "thing",
+        "type_info": "Int4",
+        "origin": {
+          "Table": {
+            "table": "things",
+            "name": "thing"
+          }
+        }
+      },
+      {
+        "ordinal": 1,
+        "name": "what",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "things",
+            "name": "what"
+          }
+        }
+      },
+      {
+        "ordinal": 2,
+        "name": "day",
+        "type_info": "Date",
+        "origin": {
+          "Table": {
+            "table": "things",
+            "name": "day"
+          }
+        }
+      },
+      {
+        "ordinal": 3,
+        "name": "promised?",
+        "type_info": "Int4",
+        "origin": {
+          "Table": {
+            "table": "deliveries",
+            "name": "cents"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Int4",
+        "Int4",
+        "Date",
+        "TextArray",
+        "Bool",
+        "Int8"
+      ]
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "hash": "9e10eec548a1ef9d66da7e412c8874dae32848755a832b8acbb82437acecd741"
+}

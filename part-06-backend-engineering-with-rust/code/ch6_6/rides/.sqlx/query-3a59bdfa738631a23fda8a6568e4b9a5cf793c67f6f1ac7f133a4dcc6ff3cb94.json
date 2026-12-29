@@ -1,0 +1,24 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "UPDATE deliveries SET courier = $2 WHERE thing = $1\n             RETURNING pg_notify('brought', thing::text)",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "pg_notify",
+        "type_info": "Void",
+        "origin": "Expression"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Int4",
+        "Text"
+      ]
+    },
+    "nullable": [
+      null
+    ]
+  },
+  "hash": "3a59bdfa738631a23fda8a6568e4b9a5cf793c67f6f1ac7f133a4dcc6ff3cb94"
+}

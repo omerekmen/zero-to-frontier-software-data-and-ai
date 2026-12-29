@@ -702,7 +702,7 @@ For a polite end, a few lines are enough:
     # Python only ends when the last thread has given its answer.
 ```
 
-The last two ways have a price. For some time, the old and the new version work side by side, and both use the same database. So the old one must be able to live with everything that the new one has changed (chapter 6.6).
+The last two ways have a price. For some time, the old and the new version work side by side, and both use the same database. So the old one must be able to live with everything that the new one has changed (chapter [6.6](../part-06-backend-engineering-with-rust/06-data-access-in-rust.md)).
 
 ### What you see, and what it may mean
 

@@ -1,0 +1,77 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "SELECT thing, ring, floor, cents, courier\n             FROM deliveries\n             JOIN things USING (thing)\n             JOIN rides USING (ride)\n             WHERE thing = ANY ($1) AND guest = $2",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "thing",
+        "type_info": "Int4",
+        "origin": {
+          "Table": {
+            "table": "deliveries",
+            "name": "thing"
+          }
+        }
+      },
+      {
+        "ordinal": 1,
+        "name": "ring",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "deliveries",
+            "name": "ring"
+          }
+        }
+      },
+      {
+        "ordinal": 2,
+        "name": "floor",
+        "type_info": "Int4",
+        "origin": {
+          "Table": {
+            "table": "deliveries",
+            "name": "floor"
+          }
+        }
+      },
+      {
+        "ordinal": 3,
+        "name": "cents",
+        "type_info": "Int4",
+        "origin": {
+          "Table": {
+            "table": "deliveries",
+            "name": "cents"
+          }
+        }
+      },
+      {
+        "ordinal": 4,
+        "name": "courier",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "deliveries",
+            "name": "courier"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Int4Array",
+        "Int4"
+      ]
+    },
+    "nullable": [
+      false,
+      false,
+      true,
+      false,
+      true
+    ]
+  },
+  "hash": "bff4d9d0cc08cb98ba5fb2afa6707e938f9b009f7656d9bc9dac00a5f2aadee3"
+}

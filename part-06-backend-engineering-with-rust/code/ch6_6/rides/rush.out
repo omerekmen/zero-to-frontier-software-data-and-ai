@@ -1,0 +1,10 @@
+4 lines can give 736 answers a second. In the rush, 1178 guests come.
+
+the longest wait of all guests who came in each half of a second, in ms
+came at                        0.0   0.5   1.0   1.5   2.0   2.5   3.0   3.5   4.0   4.5   5.0   5.5   6.0   6.5   7.0   7.5   8.0   8.5   9.0   9.5
+everybody may wait              10    13     8    10   327   670  1002  1354  1613  1814  1807  1480  1161   859   568   264     7    11     8    12
+nobody more than 300 ms         11    10    14     7   311   325   321   330   324   331   315    35    11     8    12    11     9    18     7    10
+
+                              guests   answers in 500 ms       later   sent home
+everybody may wait              5594                2356        3238           0
+nobody more than 300 ms         5594                3483           0        2111

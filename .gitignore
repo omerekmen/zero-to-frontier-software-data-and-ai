@@ -21,11 +21,12 @@ venv/
 **/tour/data/
 *.db
 
-# C#, and what the chapters 6.3 and 6.4 build for the other languages
+# C#, and what the chapters 6.3, 6.4 and 6.6 build for the other languages
 **/stacks/dotnet/**/bin/
 **/stacks/dotnet/**/obj/
 part-06-backend-engineering-with-rust/code/ch6_3/out/
 part-06-backend-engineering-with-rust/code/ch6_4/out/
+part-06-backend-engineering-with-rust/code/ch6_6/out/
 
 # Web
 node_modules/

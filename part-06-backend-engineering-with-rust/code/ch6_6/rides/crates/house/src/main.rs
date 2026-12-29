@@ -1,0 +1,75 @@
+//! `house server DATABASE PORT DAY [BANK]` opens the house. While it is open, somebody can type what
+//! was found in a car, such as `21 grey hat`: the number of the ride, and what it is.
+//!
+//! `house tables DATABASE` only brings the tables up to date, and `house paper` shows what we
+//! promise. The database is an address such as `postgres://rides@localhost/postgres`, and the day is
+//! one such as `2026-12-12`.
+
+use city::{Bank, Couriers};
+use office::Office;
+use shelf::{Date, Shelf};
+use std::error::Error;
+use std::sync::Arc;
+use std::time::Duration;
+use std::{env, io, thread};
+use tokio::net::TcpListener;
+use tokio::runtime::Handle;
+use words::{Ride, Thing};
+
+/// So many lines are enough for one house.
+const LINES: u32 = 10;
+
+#[tokio::main]
+async fn main() -> Result<(), Box<dyn Error>> {
+    let args: Vec<String> = env::args().skip(1).collect();
+    let args: Vec<&str> = args.iter().map(String::as_str).collect();
+    let (database, port, day, bank) = match args.as_slice() {
+        ["paper"] => {
+            println!("{:#}", rest::pages().1);
+            return Ok(());
+        }
+        ["tables", database] => return Ok(Shelf::open(database, 1).await?.renew().await?),
+        ["server", database, port, day] => (database, port, day, "250"),
+        ["server", database, port, day, bank] => (database, port, day, *bank),
+        _ => return Err("server DATABASE PORT DAY [BANK], or: tables DATABASE, or: paper".into()),
+    };
+    let bank = Bank::new(Duration::from_millis(bank.parse()?));
+    let couriers = Couriers::new(Duration::from_millis(90), usize::MAX);
+    let shelf = Shelf::open(database, LINES).await?;
+    shelf.renew().await?;
+    let office = Office::open(shelf, day_of(day)?, bank, couriers).await?;
+    let door = TcpListener::bind(("127.0.0.1", port.parse()?)).await?;
+    println!("open at {}", door.local_addr()?);
+    listen_to_the_keys(Arc::clone(&office));
+    house::welcome(&office, door).await;
+    println!("everybody has gone home");
+    Ok(())
+}
+
+/// `2026-12-12` is the twelfth day of December.
+fn day_of(day: &str) -> Result<Date, Box<dyn Error>> {
+    let [year, month, day] = day.split('-').collect::<Vec<_>>()[..] else {
+        return Err("a day such as 2026-12-12, please".into());
+    };
+    Ok(Date::from_calendar_date(year.parse()?, month.parse::<u8>()?.try_into()?, day.parse()?)?)
+}
+
+/// Ben calls, and somebody types it in. The keyboard has a thread of its own, because nobody can
+/// interrupt somebody who waits for a key.
+fn listen_to_the_keys(office: Arc<Office>) {
+    let house = Handle::current();
+    thread::spawn(move || {
+        for line in io::stdin().lines().map_while(Result::ok) {
+            house.block_on(keep(&office, &line));
+        }
+    });
+}
+
+async fn keep(office: &Arc<Office>, line: &str) {
+    let (ride, what) = line.trim().split_once(' ').unwrap_or_default();
+    let Ok(ride) = ride.parse().map(Ride) else { return println!("which ride?") };
+    match office.find(ride, what).await {
+        Ok(Thing(number)) => println!("this is number {number}: {what}"),
+        Err(no) => println!("we cannot keep this: {no:?}"),
+    }
+}

@@ -1,0 +1,26 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "SELECT courier FROM couriers ORDER BY courier",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "courier",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "couriers",
+            "name": "courier"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Left": []
+    },
+    "nullable": [
+      false
+    ]
+  },
+  "hash": "7e69ee6e9ab80d207ff052b2d274e35dfd5c4ebb40987bf07dbfec11b101c6ed"
+}

@@ -13,7 +13,7 @@ An app is only a window. Behind it stands a house with many rooms, and most peop
 | 6.3 | [An HTTP service from scratch](03-http-service-from-scratch.md) | HTTP parsed on a TCP socket, then hyper, then axum and actix-web side by side: routing, extractors, middleware with tower, and which of the two to choose | L2–L4 | In review |
 | 6.4 | [REST and gRPC APIs in Rust](04-rest-and-grpc-apis-in-rust.md) | Handlers, validation, error types, generated OpenAPI, tonic for gRPC, streaming responses | L2–L4 | In review |
 | 6.5 | [Relational databases in depth](05-relational-databases-in-depth.md) | The relational model, normalization, B-tree indexes, query plans, transactions, isolation levels, locks and MVCC in PostgreSQL | L2–L5 | In review |
-| 6.6 | Data access in Rust | sqlx, connection pools, migrations, the N+1 problem, ORMs (Diesel, SeaORM) against plain SQL | L2–L4 | Planned |
+| 6.6 | [Data access in Rust](06-data-access-in-rust.md) | sqlx, connection pools, migrations, the N+1 problem, ORMs (Diesel, SeaORM) against plain SQL | L2–L4 | In review |
 | 6.7 | Beyond relational | Key-value, document, wide-column, search, time-series and graph stores; how to choose | L2–L5 | Planned |
 | 6.8 | Caching | Cache-aside, write-through and write-behind, expiry and invalidation, stampedes, Redis from Rust | L2–L5 | Planned |
 | 6.9 | Authentication and authorization | Sessions and cookies, password hashing (Argon2, bcrypt), JWT, OAuth 2.0 and OpenID Connect, RBAC and ABAC | L2–L5 | Planned |

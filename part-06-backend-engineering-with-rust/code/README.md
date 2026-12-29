@@ -269,6 +269,57 @@ time. And `crash.py` kills a database again and again, but only the one that it 
 `sh run_all.sh /tmp/out` repeats everything in about five minutes. The tests alone start with `uv run --frozen pytest`,
 and in the folder `small` with `cargo test`. There are 16 more, and no `unsafe`.
 
+## 6.6 Data access in Rust: `ch6_6/`
+
+How often do we go, and what do we carry? With PostgreSQL 19 on your computer, one command opens the shelf of chapter 6.5
+with its whole year, and a program in front of it. Here, the hotel asks for its 148 things in five ways:
+
+```bash
+cd ch6_6
+uv run --frozen shelf.py sh -c 'cd rides && cargo run -q --release --example hotel'
+```
+
+In the same way, one opens the house of chapter 6.4 in front of the new shelf. Then
+`curl -H 'authorization: Bearer hotel-harbour' 'localhost:8080/v1/things?limit=2'` asks it for two things:
+
+```bash
+uv run --frozen shelf.py sh -c 'cd rides && cargo run -q --release -p house -- server "postgres://rides@localhost/postgres?host=$SHELF" 8080 2026-12-31'
+```
+
+As in chapter 6.5, every database is a new one, opens no port, and is gone afterwards. The folders `ch6_1` to `ch6_5` have
+to stand next to `ch6_6`, because the house, its rules and its shelf come from there.
+
+**This code is for learning, too.** The line by hand knows no passwords and no encryption, and only talks to your own
+computer. The house still has the badges of chapter 6.4, which are words that everybody can write.
+
+| Folder or file | What it is |
+| --- | --- |
+| `shelf.py`, `homes.py` | What the other programs need: the shelf with its year, and the house with the evening of chapter 6.4 |
+| `rides/` | The house in front of PostgreSQL, the line and the box by hand, and all programs that count. 15 tests, and no `unsafe` |
+| `orms/` | The same questions with tokio-postgres, sqlx, Diesel and SeaORM |
+| `stacks/python`, `stacks/dotnet`, `stacks/java`, `stacks.py` | The same questions with psycopg and SQLAlchemy, Dapper and Entity Framework Core, JdbcClient and Spring Data JPA |
+| `mistakes.py` | Twelve mistakes in four ways, and one line without a mistake. Who notices them, and when? |
+| `rails.py` | What thirteen changes of a table with a million rides cost, and how long the guests have to wait |
+| `wish.py` | The old house against the new one: milliseconds and flights |
+| `test_old_promises.py`, `test_two_houses.py`, `test_flights.py` | The 23 tests of chapter 6.4 for the new house, seven for two houses with one shelf, and one that counts flights |
+| `exercises.py` | The programs behind some of the answers |
+
+| Crate in `rides/` | What it is |
+| --- | --- |
+| `tower` | Stands between a program and its database, counts every flight, and makes the way longer. `tower` is also a program, for other languages |
+| `line`, `lines` | One line to PostgreSQL, and a box of open lines, both by hand |
+| `shelf` | Everything that the house says to its database, with sqlx, and the files that change the tables |
+| `office`, `counter`, `rest`, `rpc`, `house` | The house of chapter 6.4. A few lines in each of them are new, and `office` asks the shelf now |
+| `stairs` | A second Rui: four programs, four states of the tables, and all twenty orders |
+| `flights` | The programs that measure: `signs`, `hotel`, `open`, `middle`, `trust`, `size`, `rush`, `hold`, `bells`, `exercises` |
+
+If you change a question in the crate `shelf`, the compiler wants to see it first. Then call `sh rides/prepare.sh`. It asks a
+real database about all questions, and writes the answers into `rides/.sqlx`.
+
+`sh run_all.sh /tmp/out` repeats everything in about ten minutes. The other languages need the .NET SDK 10, Java 25 and
+Maven. The Python tests alone start with `uv run --frozen pytest`, and the Rust tests with
+`uv run --frozen shelf.py sh -c 'cd rides && cargo test -- --include-ignored'`.
+
 ## Versions
 
 Rust 1.100.1, Tokio 1.53.4 and Python 3.15.2 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon,
@@ -286,3 +337,8 @@ lines ask for a Guava that is newer than the one of gRPC, because this one has a
 Chapter 6.5 adds PostgreSQL 19.0, from the packages of the PostgreSQL project, and psycopg 3.3.10. This driver has another
 licence than our code, the LGPL. We only call it, and nothing of it stands in this repository. The times of this chapter
 come from the processor with 2.10 GHz, too.
+
+Chapter 6.6 adds sqlx 0.9.1, tokio-postgres 0.7.19, Diesel 2.4.1 with diesel-async 0.10.1 and deadpool 0.13.1, and SeaORM
+2.0.4. For the other languages, there are psycopg-pool 3.3.4 and SQLAlchemy 2.1.10, Npgsql 10.0.4 with Dapper 2.1.100 and
+Entity Framework Core 10.0.16, and Spring Boot 4.2.0 with Hibernate 7.4.15, HikariCP 7.1.0 and the PostgreSQL driver
+42.7.14. The licence of psycopg-pool is the one of psycopg, the LGPL.

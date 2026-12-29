@@ -1,0 +1,23 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "DELETE FROM deliveries WHERE thing = $1 AND courier IS NULL\n             RETURNING pg_notify('brought', thing::text)",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "pg_notify",
+        "type_info": "Void",
+        "origin": "Expression"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Int4"
+      ]
+    },
+    "nullable": [
+      null
+    ]
+  },
+  "hash": "520f155fc1a7c4664f8bf28ad38c43eb7a52d399a916cbedf84661e22d8c08d8"
+}

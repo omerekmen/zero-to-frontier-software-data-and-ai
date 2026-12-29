@@ -1,6 +1,6 @@
 # 6.5 Relational databases in depth
 
-[Contents](../README.md) · [Part VI](README.md) · [← 6.4 REST and gRPC APIs in Rust](04-rest-and-grpc-apis-in-rust.md) · [Code](code/)
+[Contents](../README.md) · [Part VI](README.md) · [← 6.4 REST and gRPC APIs in Rust](04-rest-and-grpc-apis-in-rust.md) · [6.6 Data access in Rust →](06-data-access-in-rust.md) · [Code](code/)
 
 The only old copy of *Beowulf* lies in the British Library in London. The poem tells of a hero who fights with monsters, and the book is about a thousand years old. Its name is [Cotton MS Vitellius A XV](https://searcharchives.bl.uk/catalog/040-001102971). Vitellius was a Roman emperor. He ruled for eight months, and he has nothing to do with the poem.
 
@@ -1042,7 +1042,7 @@ The cure is one line in front of the change:
         line.execute("SET lock_timeout = '20ms'")
 ```
 
-Oscar gives up after 20 milliseconds, lets the others pass, and tries it again a little later. Now, no guest waits longer than 22 milliseconds. Do this for every change of a table in a house that is open. We shall need it again in chapter 6.6, when we talk about migrations.
+Oscar gives up after 20 milliseconds, lets the others pass, and tries it again a little later. Now, no guest waits longer than 22 milliseconds. Do this for every change of a table in a house that is open. We shall need it again in chapter [6.6](06-data-access-in-rust.md), when we talk about migrations.
 
 ***Who has to know*** that I am changing something? For a row, only those who want to change the same one. For a table, everybody.
 
@@ -1102,7 +1102,7 @@ ALTER ROLE rides SET lock_timeout = '2s';
 ALTER ROLE rides SET idle_in_transaction_session_timeout = '10s';
 ```
 
-Our house in Rust moves to this shelf in chapter 6.6.
+Our house in Rust moves to this shelf in chapter [6.6](06-data-access-in-rust.md).
 
 ### If something is slow
 
@@ -1118,7 +1118,7 @@ Our house in Rust moves to this shelf in chapter 6.6.
 2. **What does its plan say?** Look for the most looks, for guesses that are far from the truth, and for rows that are thrown away.
 3. **Does it work, or does it wait?** `pg_stat_activity` shows for every line what it is waiting for, and `pg_blocking_pids` for whom.
 4. **Is the table full of old versions?** `pg_stat_user_tables` counts them. Then look for whoever has the oldest picture.
-5. **Is it one question, or are there a thousand?** Often, every single one is fast. Chapter 6.6 calls this the N+1 problem.
+5. **Is it one question, or are there a thousand?** Often, every single one is fast. Chapter [6.6](06-data-access-in-rust.md) calls this the N+1 problem.
 
 ### What goes wrong
 
@@ -1130,7 +1130,7 @@ Our house in Rust moves to this shelf in chapter 6.6.
 | Somebody adds a column, and the whole house stands still | The change waits behind a long reader, and everybody else waits behind the change | `lock_timeout`, and try it again |
 | A table grows and grows, although nothing is added | Somebody sleeps in the middle of a transaction | The last of the three lines in `busy.sql`. It sends him home |
 | *could not serialize access* in the log | This is no mistake. Somebody was faster | Begin again, from the first look on |
-| *too many clients already* | Every line to PostgreSQL is a process of its own | A few lines for all, in a pool (chapter 6.6) |
+| *too many clients already* | Every line to PostgreSQL is a process of its own | A few lines for all, in a pool (chapter [6.6](06-data-access-in-rust.md)) |
 | There is a list, and nobody uses it | It is a list by `badge`, and the question asks for `lower(badge)` | A list by the expression |
 | Writing becomes slower every year | Lists that somebody has made *to be on the safe side* | `pg_stat_user_indexes`, and away with them |
 | A program with a bookmark misses something now and then | Numbers are handed out before the commit | Stop before the oldest one who is still writing |
@@ -1326,10 +1326,10 @@ On this evening, the program of the hotel asks our new shelf for the first time.
 
 “Perhaps nobody knows that they are here”, says Nuno. ***Who has to know?*** In this whole chapter, we have not thought of the people who have lost something. He has a long night in front of him, and a list of all his guests. He begins to dial.
 
-The next morning, Clara opens the code of our house. The office still believes in its own shelf, a list in memory with one lock around it. The new room is ready, but there is no door to it yet. In chapter 6.6, we build this door in Rust. It has a few lines that are always open, it checks our questions before anybody asks them, and one can change the tables while the guests come and go.
+The next morning, Clara opens the code of our house. The office still believes in its own shelf, a list in memory with one lock around it. The new room is ready, but there is no door to it yet. In chapter [6.6](06-data-access-in-rust.md), we build this door in Rust. It has a few lines that are always open, it checks our questions before anybody asks them, and one can change the tables while the guests come and go.
 
 ---
 
-[Contents](../README.md) · [Part VI](README.md) · [← 6.4 REST and gRPC APIs in Rust](04-rest-and-grpc-apis-in-rust.md) · [Code](code/)
+[Contents](../README.md) · [Part VI](README.md) · [← 6.4 REST and gRPC APIs in Rust](04-rest-and-grpc-apis-in-rust.md) · [6.6 Data access in Rust →](06-data-access-in-rust.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

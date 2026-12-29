@@ -1,0 +1,17 @@
+                                             flights   there    back   found
+one: psycopg                                       3      78     107    2000
+year: psycopg, one question                        3      74    7913      70
+one: SQLAlchemy                                    3     182     177    2000
+year: SQLAlchemy, and nobody thinks of it        154    9269   21965      70
+year: SQLAlchemy, selectinload                     4    4322   10260      70
+one: Dapper                                        1     119     100    2000
+year: Dapper, one question                         1     191    2343      70
+one: EF Core                                       1     146     166    2000
+year: EF Core, and nobody thinks of it             1     193    6869       0
+year: EF Core, lazy loading is switched on       149   21949   24665      70
+year: EF Core, Include                             1     257    9010      70
+one: JdbcClient                                    1      45      40    2000
+year: JdbcClient, one question                     1      41    2285      70
+one: JPA                                           1      49      58    2000
+year: JPA, and nobody looks at a delivery        149    6709   12402     148
+year: JPA, join fetch                              1      53    8836      70

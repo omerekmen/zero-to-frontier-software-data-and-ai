@@ -1,0 +1,65 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "SELECT ring, floor, cents, courier\n             FROM deliveries\n             JOIN things USING (thing)\n             JOIN rides USING (ride)\n             WHERE thing = $1 AND guest = $2",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "ring",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "deliveries",
+            "name": "ring"
+          }
+        }
+      },
+      {
+        "ordinal": 1,
+        "name": "floor",
+        "type_info": "Int4",
+        "origin": {
+          "Table": {
+            "table": "deliveries",
+            "name": "floor"
+          }
+        }
+      },
+      {
+        "ordinal": 2,
+        "name": "cents",
+        "type_info": "Int4",
+        "origin": {
+          "Table": {
+            "table": "deliveries",
+            "name": "cents"
+          }
+        }
+      },
+      {
+        "ordinal": 3,
+        "name": "courier",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "deliveries",
+            "name": "courier"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Int4",
+        "Int4"
+      ]
+    },
+    "nullable": [
+      false,
+      true,
+      false,
+      true
+    ]
+  },
+  "hash": "2ee8c830f35d9b7cf9224f688e3a50d28c118d37982b67082afb1eda905b6f18"
+}

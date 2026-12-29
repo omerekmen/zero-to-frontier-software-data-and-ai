@@ -915,7 +915,7 @@ In real services, you nearly always meet two structures that help each other:
 - **Write n beside the time.** A curve that shows only the milliseconds tells you too late. Together with the number of things, it tells you what will happen next year.
 - **Test with the data of the day after tomorrow.** Fill your test database with ten times as many rows as you have today (chapter 6.15).
 - **Give everything a limit.** A table that remembers all answers and never forgets one will fill the memory, some day.
-- **Look for the loop that you cannot see.** One question to the database for each row of a list is a loop in a loop, too (chapter 6.6).
+- **Look for the loop that you cannot see.** One question to the database for each row of a list is a loop in a loop, too (chapter [6.6](../part-06-backend-engineering-with-rust/06-data-access-in-rust.md)).
 - **Count before you become clever.** If there will never be more than fifty things, the simplest way is the right one.
 
 ## [L5] Proofs, and what is still open

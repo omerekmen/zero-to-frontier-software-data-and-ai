@@ -5,8 +5,9 @@ from pathlib import Path
 
 import pytest
 from fastapi.testclient import TestClient
-from house import build
 from office import Office
+
+from house import build
 
 ANA = {"authorization": "Bearer ana-17"}
 NOTE = {"ring": "Costa", "floor": 3}

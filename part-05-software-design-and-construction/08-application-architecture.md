@@ -618,7 +618,7 @@ If every guest has a connection of his own, the database looks after it. Carl ha
 
 With a container, the same accident happens in a quieter way. Something that lives long holds something that should live only for a short time, and so the second one never dies. Mark Seemann calls this a [**captive dependency**](https://blog.ploeh.dk/2014/06/02/captive-dependency/). ASP.NET Core looks for it while you are developing, and [stops with an error](https://learn.microsoft.com/en-us/dotnet/core/extensions/dependency-injection/service-lifetimes). The rule behind it is simple: **nobody may hold on to something that should live shorter than he does.**
 
-(In a large database, it takes some time to open a connection. So there, one keeps a box of open ones, and everybody takes one out and puts it back. This is a *pool*, and you will build one in chapter 6.6.)
+(In a large database, it takes some time to open a connection. So there, one keeps a box of open ones, and everybody takes one out and puts it back. This is a *pool*, and you will build one in chapter [6.6](../part-06-backend-engineering-with-rust/06-data-access-in-rust.md).)
 
 ## [L4] How it works inside: a guard for the arrows
 
@@ -922,7 +922,7 @@ error[E0382]: borrow of moved value: `work`
    |     ^^^^ value borrowed here after move
 ```
 
-You will meet both forms in chapter 6.6. The library Diesel wants a function, as our shelf does. The library sqlx gives you a transaction, and its `commit` takes it away again.
+You will meet both forms in chapter [6.6](../part-06-backend-engineering-with-rust/06-data-access-in-rust.md). The library Diesel wants a function, as our shelf does. The library sqlx gives you a transaction, and its `commit` takes it away again.
 
 ### What it costs
 

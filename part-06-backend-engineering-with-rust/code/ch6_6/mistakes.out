@@ -1,0 +1,72 @@
+                                            sqlx, as a text  sqlx, checked    Diesel           SeaORM           
+no mistake at all                           fine             fine             fine             fine
+a letter is missing in the name of a column first question   compiler         compiler         compiler
+a badge is compared with a number           first question   compiler         compiler         compiler
+a word is read as a number                  first question   compiler         compiler         compiler
+nobody thinks of the empty floor            first time       compiler         compiler         compiler
+nobody thinks of things without a wish      first time       compiler         compiler         compiler
+... and the question ends with LIMIT        first time       first time       compiler         compiler
+one of two values is forgotten              first question   compiler         cannot happen    cannot happen
+GROUP BY is forgotten                       first question   compiler         compiler         first question
+the column has got another name since       first question   first question   first question   first question
+a guest writes a part of the question       compiler         compiler         nobody           nobody
+two numbers that do not belong together     nobody           nobody           nobody           nobody
+nobody asks whose things these are          nobody           nobody           nobody           nobody
+
+compiler                                    1                8                7                6
+first question                              6                1                1                2
+first time                                  3                1                0                0
+nobody                                      2                2                3                3
+fine                                        1                1                1                1
+
+what one can read then:
+no mistake at all | sqlx, as a text | ok 2000
+no mistake at all | sqlx, checked | ok 2000
+no mistake at all | Diesel | ok 2000
+no mistake at all | SeaORM | ok 2000
+a letter is missing in the name of a column | sqlx, as a text | no error returned from database: column "metre" does not exist at line 3852
+a letter is missing in the name of a column | sqlx, checked | error: error returned from database: column "metre" does not exist at line 3852
+a letter is missing in the name of a column | Diesel | error[E0425]: cannot find value `metre` in module `guests`
+a letter is missing in the name of a column | SeaORM | error[E0609]: no field `metre` on type `orms::seaorm_way::tables::guests::Model`
+a badge is compared with a number | sqlx, as a text | no error returned from database: operator does not exist: text = integer at line 648
+a badge is compared with a number | sqlx, checked | error[E0308]: mismatched types
+a badge is compared with a number | Diesel | error[E0277]: the trait bound `{integer}: AsExpression<diesel::sql_types::Text>` is not satisfied
+a badge is compared with a number | SeaORM | error[E0277]: the trait bound `std::string::String: From<{integer}>` is not satisfied
+a word is read as a number | sqlx, as a text | no error occurred while decoding column 0: mismatched types; Rust type `i32` (as SQL type `INT4`) is not compatible with SQL type `TEXT`
+a word is read as a number | sqlx, checked | error[E0308]: `?` operator has incompatible types
+a word is read as a number | Diesel | error[E0277]: the trait bound `i32: FromSqlRow<diesel::sql_types::Text, Pg>` is not satisfied
+a word is read as a number | SeaORM | error[E0308]: mismatched types
+nobody thinks of the empty floor | sqlx, as a text | no error occurred while decoding column 0: unexpected null; try decoding as an `Option`
+nobody thinks of the empty floor | sqlx, checked | error[E0308]: `?` operator has incompatible types
+nobody thinks of the empty floor | Diesel | error[E0277]: the trait bound `i32: FromSqlRow<Nullable<Integer>, Pg>` is not satisfied
+nobody thinks of the empty floor | SeaORM | error[E0308]: mismatched types
+nobody thinks of things without a wish | sqlx, as a text | no error occurred while decoding column 1: unexpected null; try decoding as an `Option`
+nobody thinks of things without a wish | sqlx, checked | error[E0308]: mismatched types
+nobody thinks of things without a wish | Diesel | error[E0271]: type mismatch resolving `<table as AppearsInFromClause<table>>::Count == Never`
+nobody thinks of things without a wish | SeaORM | error[E0609]: no field `cents` on type `Option<orms::seaorm_way::tables::deliveries::Model>`
+... and the question ends with LIMIT | sqlx, as a text | no error occurred while decoding column 1: unexpected null; try decoding as an `Option`
+... and the question ends with LIMIT | sqlx, checked | no error occurred while decoding column 1: unexpected null; try decoding as an `Option`
+... and the question ends with LIMIT | Diesel | error[E0271]: type mismatch resolving `<table as AppearsInFromClause<table>>::Count == Never`
+... and the question ends with LIMIT | SeaORM | error[E0609]: no field `cents` on type `Option<orms::seaorm_way::tables::deliveries::Model>`
+one of two values is forgotten | sqlx, as a text | no error returned from database: bind message supplies 1 parameters, but prepared statement "sqlx_s_1" requires 2 at line 1743
+one of two values is forgotten | sqlx, checked | error: expected 2 parameters, got 1
+GROUP BY is forgotten | sqlx, as a text | no error returned from database: column "rides.guest" must appear in the GROUP BY clause or be used in an aggregate function at line 1551
+GROUP BY is forgotten | sqlx, checked | error: error returned from database: column "rides.guest" must appear in the GROUP BY clause or be used in an aggregate function at line 1551
+GROUP BY is forgotten | Diesel | error[E0277]: mixing aggregate and not aggregate expressions is not allowed in SQL
+GROUP BY is forgotten | SeaORM | no Query Error: error returned from database: column "rides.guest" must appear in the GROUP BY clause or be used in an aggregate function at line 1551
+the column has got another name since | sqlx, as a text | no error returned from database: column "metres" does not exist at line 3845
+the column has got another name since | sqlx, checked | no error returned from database: column "metres" does not exist at line 3845
+the column has got another name since | Diesel | no column guests.metres does not exist
+the column has got another name since | SeaORM | no Query Error: error returned from database: column guests.metres does not exist at line 3845
+a guest writes a part of the question | sqlx, as a text | error[E0277]: dynamic SQL strings should be audited for possible injections
+a guest writes a part of the question | sqlx, checked | error: expected string literal
+a guest writes a part of the question | Diesel | ok joao-04
+a guest writes a part of the question | SeaORM | ok joao-04
+two numbers that do not belong together | sqlx, as a text | ok 0
+two numbers that do not belong together | sqlx, checked | ok 0
+two numbers that do not belong together | Diesel | ok 0
+two numbers that do not belong together | SeaORM | ok 0
+nobody asks whose things these are | sqlx, as a text | ok 12
+nobody asks whose things these are | sqlx, checked | ok 12
+nobody asks whose things these are | Diesel | ok 12
+nobody asks whose things these are | SeaORM | ok 12

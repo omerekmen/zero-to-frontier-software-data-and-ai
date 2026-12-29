@@ -1021,7 +1021,7 @@ closed, but still waiting: 100
 so with all ports: 471 new connections per second
 ```
 
-Four numbers name a connection. If a server always talks to the same database, three of them never change, and only its own port is left. And after the end, a port is not free at once. Whoever says goodbye first keeps the connection for one more minute, in the state `TIME_WAIT`, so that a late packet cannot get into the next connection. So a computer can open at most 471 connections per second to the same door, if it closes each of them again. In a test with few visitors, nobody notices this limit. The repair is an old habit: keep connections open, in a pool (chapter 6.6).
+Four numbers name a connection. If a server always talks to the same database, three of them never change, and only its own port is left. And after the end, a port is not free at once. Whoever says goodbye first keeps the connection for one more minute, in the state `TIME_WAIT`, so that a late packet cannot get into the next connection. So a computer can open at most 471 connections per second to the same door, if it closes each of them again. In a test with few visitors, nobody notices this limit. The repair is an old habit: keep connections open, in a pool (chapter [6.6](../part-06-backend-engineering-with-rust/06-data-access-in-rust.md)).
 
 ### Who tells the routers the way?
 

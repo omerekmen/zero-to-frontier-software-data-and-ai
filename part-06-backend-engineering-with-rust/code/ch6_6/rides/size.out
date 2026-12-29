@@ -1,0 +1,13 @@
+200 guests who always want something
+
+         the database is next to us        one millisecond away
+lines  answers a second  ms for each  answers a second  ms for each
+    1              4026         0.13               198         1.72
+    2              6659         0.15               357         1.57
+    4              8988         0.17              1068         1.44
+    8              9359         0.23              1920         1.53
+   16              9839         0.36              3182         1.74
+   32             10399         0.76              4084         2.59
+   64             10373         1.52              4981         4.11
+  128              9590         3.17              4494         9.04
+  256              8389         7.61              3508        22.03

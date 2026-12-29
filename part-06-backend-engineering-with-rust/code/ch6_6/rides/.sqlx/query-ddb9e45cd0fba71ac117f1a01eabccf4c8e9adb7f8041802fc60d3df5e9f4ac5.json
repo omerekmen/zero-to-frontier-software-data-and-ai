@@ -1,0 +1,41 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "INSERT INTO deliveries (thing, day, ring, floor, cents)\n               SELECT thing, $3, $4, $5, $6\n               FROM things\n               JOIN rides USING (ride)\n               LEFT JOIN deliveries USING (thing)\n               WHERE thing = $1 AND guest = $2\n                 AND (things.day > $7 OR deliveries.thing IS NOT NULL)\n               ON CONFLICT (thing) DO UPDATE SET ring = excluded.ring, floor = excluded.floor\n               RETURNING old.thing IS NULL AS \"first!\", courier",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "first!",
+        "type_info": "Bool",
+        "origin": "Expression"
+      },
+      {
+        "ordinal": 1,
+        "name": "courier",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "deliveries",
+            "name": "courier"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Int4",
+        "Int4",
+        "Date",
+        "Text",
+        "Int4",
+        "Int4",
+        "Date"
+      ]
+    },
+    "nullable": [
+      null,
+      true
+    ]
+  },
+  "hash": "ddb9e45cd0fba71ac117f1a01eabccf4c8e9adb7f8041802fc60d3df5e9f4ac5"
+}

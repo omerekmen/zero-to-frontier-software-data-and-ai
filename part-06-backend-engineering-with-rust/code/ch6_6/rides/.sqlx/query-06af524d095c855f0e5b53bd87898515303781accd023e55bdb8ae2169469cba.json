@@ -1,0 +1,66 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "SELECT thing, what, things.day, cents AS \"promised?\"\n             FROM things\n             JOIN rides USING (ride)\n             LEFT JOIN deliveries USING (thing)\n             WHERE thing = $1 AND guest = $2\n               AND (things.day > $3 OR deliveries.thing IS NOT NULL)",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "thing",
+        "type_info": "Int4",
+        "origin": {
+          "Table": {
+            "table": "things",
+            "name": "thing"
+          }
+        }
+      },
+      {
+        "ordinal": 1,
+        "name": "what",
+        "type_info": "Text",
+        "origin": {
+          "Table": {
+            "table": "things",
+            "name": "what"
+          }
+        }
+      },
+      {
+        "ordinal": 2,
+        "name": "day",
+        "type_info": "Date",
+        "origin": {
+          "Table": {
+            "table": "things",
+            "name": "day"
+          }
+        }
+      },
+      {
+        "ordinal": 3,
+        "name": "promised?",
+        "type_info": "Int4",
+        "origin": {
+          "Table": {
+            "table": "deliveries",
+            "name": "cents"
+          }
+        }
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Int4",
+        "Int4",
+        "Date"
+      ]
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      true
+    ]
+  },
+  "hash": "06af524d095c855f0e5b53bd87898515303781accd023e55bdb8ae2169469cba"
+}

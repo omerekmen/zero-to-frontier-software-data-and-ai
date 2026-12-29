@@ -1,0 +1,11 @@
+[package]
+name = "tower"
+description = "Stands between a program and its database, counts every flight, and makes the way longer"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true

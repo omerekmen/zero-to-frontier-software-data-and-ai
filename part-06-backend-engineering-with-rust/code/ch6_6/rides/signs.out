@@ -1,0 +1,15 @@
+SELECT metres FROM guests WHERE badge = $1
+    $1 = ana-17
+
+P  00 00 00 32 00 SELECT metres FROM guests WHERE badge = $1 00 00 00
+B  00 00 00 16 00 00 00 00 00 01 00 00 00 06 ana-17 00 00
+E  00 00 00 09 00 00 00 00 00
+S  00 00 00 04 
+
+to open a line: Count { lines: 1, flights: 1, there: 38, back: 477 }
+ana-17: [[Some("2000")]]
+one question: Count { lines: 0, flights: 1, there: 89, back: 45 }
+' OR true --: []
+glued together by hand: SELECT metres FROM guests WHERE badge = '' OR true --'
+100 questions, 100 answers
+all at once: Count { lines: 0, flights: 1, there: 8900, back: 4500 }

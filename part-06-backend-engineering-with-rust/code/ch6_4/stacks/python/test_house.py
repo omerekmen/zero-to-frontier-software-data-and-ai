@@ -8,9 +8,9 @@ import grpc
 import pytest
 from door import Door
 from fastapi.testclient import TestClient
-from house import build
 from office import Office, bookmark, number_of
 
+from house import build
 from promise import lost_pb2 as say
 from promise.lost_pb2_grpc import LostThingsStub
 

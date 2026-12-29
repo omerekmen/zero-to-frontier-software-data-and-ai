@@ -1,0 +1,4 @@
+our box: the next one sees Some("2000")
+sqlx, BEGIN by hand: the next one sees 1
+sqlx, begin(): the next one sees 2000
+and everybody else has always seen Some("2000")

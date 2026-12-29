@@ -1,0 +1,5 @@
+10 lines, 60 wishes and 300 lists a second, and a bank that needs 250 ms
+
+                                wishes  no line in the hand   lists  no line    they take
+the bank in the transaction        203       97         9.4     697      803     296.8 ms
+the bank between two pieces        300        0         0.2    1500        0       1.2 ms
