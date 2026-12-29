@@ -403,6 +403,8 @@ Somebody pulls the plug (kill -9), and a new server starts.
 Ana, once more      POST /things/3/bring   200  {"on its way":"black umbrella","home":"7.20 euros"}
 ```
 
+Look at the numbers in the third column. The first tap gets a 201, *created*. The second one gets a 200 with the same words, because nothing new has happened. And João’s wallet looks exactly like a thing that does not exist. Both are a 404, and from outside, nobody can tell one from the other.
+
 The new server has never seen Ana. But in the file `day.log`, the last line says `bring 3 1 720 black umbrella`, and this is enough. A server that can be stopped at any moment and simply started again needs no goodbye. This idea is called [crash-only software](https://www.usenix.org/conference/hotos-ix/crash-only-software).
 
 ### Where does the time go?
@@ -665,6 +667,8 @@ unsafe_code = "forbid"
 unwrap_used = "warn" # a server that stops because of one letter is no server
 ```
 
+The first lines say what belongs to it: every folder in `crates/`. `default-members` says which crate is meant if you name none, so a simple `cargo run` starts `rides`. And `resolver` says how cargo chooses the versions of packages. Normally, it follows from the `edition` of the package. But the root has no package of its own, so it has to say it here.
+
 Three things stand here only once, for all of them: what a crate of ours looks like (`workspace.package`), where the parts lie (`workspace.dependencies`), and what we do not want to see in our code (`workspace.lints`). The file of a single crate becomes short. This is all of `trips`:
 
 ```toml
@@ -694,7 +698,7 @@ The line under `[dependencies]` is the interesting one. It says whom `trips` may
 
 In the lowest row stand four crates that know nobody. `words` holds the common words, such as `Guest` and `Cents`. `door`, `kept` and `watch` do not even know that Rides exists. You could take them into another program tomorrow. In the middle stand three rules of the house, and none of them knows the others. Only `rides` knows everybody. It says how the house fits together.
 
-You know this drawing from chapter [5.8](../part-05-software-design-and-construction/08-application-architecture.md). There, it was an agreement between people, and a test looked after it. Here, the compiler does it.
+You know this drawing from chapter [5.8](../part-05-software-design-and-construction/08-application-architecture.md). There, every ring became a crate of its own, and the compiler looked after the arrows. A whole backend is built in the same way. It only has more rooms.
 
 ### Three mistakes that nobody can make
 
@@ -902,7 +906,7 @@ The second line is the most important one. Our house stands on one computer, and
 
 ### What our tests do not prove
 
-The program `talk.py` pulls the plug with `kill -9`, and nothing gets lost. This sounds like a proof, but it is a weak one. Only our program dies. The operating system lives on, and in peace, it writes to the disk what it already has in its hands. We have tried it: all tests stay green, also this one, if we forget `sync_data`. Only a real power cut would show it. A person who reads the code can see it, too, and this is one of the reasons why people read each other’s code.
+The program `talk.py` pulls the plug with `kill -9`, and nothing gets lost. This sounds like a proof, but it is a weak one. Only our program dies. The operating system lives on, and a moment later, it writes to the disk what it already has in its hands. We have tried it: all tests stay green, also this one, if we forget `sync_data`. Only a real power cut would show it. A person who reads the code can see it, too, and this is one of the reasons why people read each other’s code.
 
 We have also left out a lot: the bank, a database, an encrypted line, and more than one computer. The whole part is about these things. But the four rooms stay where they are.
 
