@@ -1,0 +1,9 @@
+<Project>
+
+  <PropertyGroup>
+    <!-- .NET asks git for the name of the last commit. In this repository, these names are made with
+         SHA-256, and .NET 10 cannot read them yet. Our houses do not need it, so it shall not ask. -->
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+  </PropertyGroup>
+
+</Project>

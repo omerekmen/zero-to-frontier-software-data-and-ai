@@ -1,0 +1,108 @@
+> GET /v1/things?limit=2
+< 200 application/json
+{
+ "things": [
+  {
+   "number": "5",
+   "kind": "clothes",
+   "what": "grey hat",
+   "found_on": "2026-12-11",
+   "price": {"amount": 830, "currency": "EUR"}
+  },
+  {
+   "number": "6",
+   "kind": "clothes",
+   "what": "blue scarf",
+   "found_on": "2026-12-11",
+   "price": {"amount": 830, "currency": "EUR"}
+  }
+ ],
+ "next": "/v1/things?after=05ea8a99e34f&limit=2",
+ "news": "/v1/news?after=05ea8a99e34f"
+}
+
+> GET /v1/things?after=05ea8a99e34f&limit=1
+< 200 application/json
+{
+ "things": [
+  {
+   "number": "7",
+   "kind": "umbrella",
+   "what": "yellow umbrella",
+   "found_on": "2026-12-11",
+   "price": {"amount": 830, "currency": "EUR"}
+  }
+ ],
+ "next": "/v1/things?after=05ea8299db4f&limit=1",
+ "news": "/v1/news?after=05ea8299db4f"
+}
+
+> PUT /v1/things/5/delivery  {"ring": "Reception", "floor": 0}
+< 201 application/json
+{
+ "thing": "5",
+ "state": "on_its_way",
+ "price": {"amount": 830, "currency": "EUR"},
+ "ring": "Reception",
+ "floor": 0
+}
+
+> PUT /v1/things/5/delivery  {"ring": "", "flor": 3}
+< 422 application/problem+json
+{
+ "type": "https://rides.example/problems/question-is-wrong",
+ "title": "Something in your question is wrong",
+ "status": 422,
+ "errors": [
+  {"field": "flor", "code": "unknown", "problem": "nobody here knows this field"},
+  {"field": "ring", "code": "too_short", "problem": "it cannot be empty"}
+ ]
+}
+
+The same house, the same port, and the other language:
+
+> ListThings(limit=1)
+< ListThingsResponse
+things {
+  number: "5"
+  kind: KIND_CLOTHES
+  what: "grey hat"
+  found_on: "2026-12-11"
+  price {
+    amount: 830
+    currency: "EUR"
+  }
+}
+bookmark: "05ea9299eb4f"
+more: true
+
+> BringThing(thing='6', ring='Reception', floor=0)
+< delivery {
+  thing: "6"
+  state: STATE_ON_ITS_WAY
+  price {
+    amount: 830
+    currency: "EUR"
+  }
+  ring: "Reception"
+  floor: 0
+}
+first: true
+
+> BringThing(thing='7', floor=41)
+< ('INVALID_ARGUMENT', 'QUESTION_IS_WRONG', [('ring', 'TOO_SHORT'), ('floor', 'TOO_HIGH')])
+
+Now we listen, and Ben finds something:
+
+< thing {
+  number: "15"
+  kind: KIND_UMBRELLA
+  what: "pink umbrella"
+  found_on: "2026-12-12"
+  price {
+    amount: 830
+    currency: "EUR"
+  }
+}
+bookmark: "05eac2991b5e"
+

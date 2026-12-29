@@ -1,0 +1,16 @@
+[project]
+name = "house"
+version = "0.4.0"
+description = "The house of chapter 6.4 with FastAPI and grpcio, and everything that the clients need"
+requires-python = "==3.15.*"
+dependencies = ["fastapi>=0.160", "grpcio>=1.80", "grpcio-status>=1.80", "httptools>=0.7", "protobuf>=7.30", "uvicorn>=0.50", "uvloop>=0.22"]
+
+[dependency-groups]
+dev = ["grpcio-tools>=1.80", "httpx2>=2.10", "pytest>=9.0", "types-grpcio", "types-grpcio-status", "types-protobuf"]
+
+[tool.uv]
+package = false
+exclude-newer = "14 days"
+
+[tool.pytest.ini_options]
+pythonpath = [".", "../.."]

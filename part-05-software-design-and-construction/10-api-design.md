@@ -529,7 +529,7 @@ It stands where the tests stand, and looks at every change. If it finds a `!`, t
 
 ### What comes first?
 
-Some teams write the description first, and then the code. Others write the code, and a library makes the description out of it (chapter 6.4). Both ways are good, if one thing is clear: the file lies next to the code, a person has read it, and a machine compares it. If a library writes it, and nobody ever looks, it only says what the door *does*. But it should say what you *promise*.
+Some teams write the description first, and then the code. Others write the code, and a library makes the description out of it (chapter [6.4](../part-06-backend-engineering-with-rust/04-rest-and-grpc-apis-in-rust.md)). Both ways are good, if one thing is clear: the file lies next to the code, a person has read it, and a machine compares it. If a library writes it, and nobody ever looks, it only says what the door *does*. But it should say what you *promise*.
 
 ## [L4] Names or numbers
 
@@ -614,7 +614,7 @@ The word `stream` means that the answer does not come at once, but piece by piec
 
 For the programmer, `order_ride(order)` now looks like a function in the next room. This is comfortable, and it is also a trap. Behind this line, there is still the road that loses letters. Everything about keys stays true.
 
-At the front door of a company, you will seldom find gRPC. It needs things of HTTP/2 that [no browser gives to a web page](https://learn.microsoft.com/aspnet/core/grpc/browser). So for browsers, there has to be a translator in between. Behind the front door, between the programs of the same company, it is at home. In chapter 6.4, we build one in Rust.
+At the front door of a company, you will seldom find gRPC. It needs things of HTTP/2 that [no browser gives to a web page](https://learn.microsoft.com/aspnet/core/grpc/browser). So for browsers, there has to be a translator in between. Behind the front door, between the programs of the same company, it is at home. In chapter [6.4](../part-06-backend-engineering-with-rust/04-rest-and-grpc-apis-in-rust.md), we build one in Rust.
 
 ## [L4] Exactly what I need
 

@@ -1,0 +1,23 @@
+[package]
+name = "with_utoipa"
+description = "The REST door with utoipa"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+axum = { version = "0.8.9", default-features = false, features = ["http1", "json", "query", "tokio"] }
+city = { path = "../../../ch6_2/rides/crates/city" }
+counter = { path = "../../rides/crates/counter" }
+office = { path = "../../rides/crates/office" }
+rules = { path = "../../rides/crates/rules" }
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "~1.53", features = ["macros", "net", "rt-multi-thread", "sync"] }
+utoipa = { version = "6", features = ["axum_extras"] }
+utoipa-axum = "0.3"
+words = { path = "../../../ch6_1/rides/crates/words" }
+
+[lints]
+workspace = true

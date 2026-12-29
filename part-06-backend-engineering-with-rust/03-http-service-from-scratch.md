@@ -1,6 +1,6 @@
 # 6.3 An HTTP service from scratch
 
-[Contents](../README.md) · [Part VI](README.md) · [← 6.2 Async Rust](02-async-rust.md) · [Code](code/)
+[Contents](../README.md) · [Part VI](README.md) · [← 6.2 Async Rust](02-async-rust.md) · [6.4 REST and gRPC APIs in Rust →](04-rest-and-grpc-apis-in-rust.md) · [Code](code/)
 
 It is the last night of Troy. The city burns, and outside, on a hill, a crowd of people waits for Aeneas. They want to go away with him. In the second book of the [Aeneid](https://github.com/PerseusDL/canonical-latinLit/blob/master/data/phi0690/phi003/phi0690.phi003.perseus-lat2.xml), Virgil needs only three words to say who they are. In a book without spaces, as people read them for many centuries, these words look like this:
 
@@ -632,7 +632,7 @@ async fn envelope(letter: Request, next: Next) -> Response {
     };
 ```
 
-In `actix-web`, it looks nearly the same. But below the surface, there is a real difference. `axum` has no collection of middleware of its own. It uses [`tower`](https://docs.rs/tower/0.5/tower/), a package that only knows one word: *service*. This is the same service as in `hyper`, a request in and a future out. A middleware is then a service with another service inside. So everything that has ever been written for `tower` fits: limits for time, compression, traces for chapter 6.14. And `tonic`, the package for gRPC in chapter 6.4, is built of the same bricks. `actix-web` has its own word, `Transform`, and its own collection. The two worlds do not fit together.
+In `actix-web`, it looks nearly the same. But below the surface, there is a real difference. `axum` has no collection of middleware of its own. It uses [`tower`](https://docs.rs/tower/0.5/tower/), a package that only knows one word: *service*. This is the same service as in `hyper`, a request in and a future out. A middleware is then a service with another service inside. So everything that has ever been written for `tower` fits: limits for time, compression, traces for chapter 6.14. And `tonic`, the package for gRPC in chapter [6.4](04-rest-and-grpc-apis-in-rust.md), is built of the same bricks. `actix-web` has its own word, `Transform`, and its own collection. The two worlds do not fit together.
 
 In chapter [5.4](../part-05-software-design-and-construction/04-design-patterns.md), such envelopes were the layers of an onion, and we asked of every one of them: what does it see, and what flies past it? Now we can look. Whatever goes through our envelope carries our clock. So the program `doubtful.py` asks for a *no* four times, and then looks whose *no* it was:
 
@@ -778,7 +778,7 @@ This sounds like a contradiction, until one looks at the size of the thing. The 
 
 So something else has to decide, and for us, it is this:
 
-- **The neighbours.** `axum` is made of the same bricks as `hyper`, `tower` and `tonic`. In chapter 6.4, our house learns a second language, and it will come in through the same door.
+- **The neighbours.** `axum` is made of the same bricks as `hyper`, `tower` and `tonic`. In chapter [6.4](04-rest-and-grpc-apis-in-rust.md), our house learns a second language, and it will come in through the same door.
 - **One home for all tasks.** With `axum`, a task lives as long as the house. With `actix-web`, it lives as long as its worker, and this has cost us an umbrella.
 - **Fewer guests.** There are 45 packages of others instead of 112. Somebody has to look after each of them.
 - **More company.** In the last 90 days, `axum` was downloaded [221.6 million times](https://crates.io/crates/axum), also because packages such as `tonic` bring it along, and `actix-web` [14.8 million times](https://crates.io/crates/actix-web). Whatever goes wrong, somebody has probably asked about it before.
@@ -1216,10 +1216,10 @@ Oscar nods. On the table of Rides, there are no heaps any more. Every letter lie
 
 Then the next letter comes. It is from a hotel at the harbour, and it is not from a person, but from a program. Its guests forget umbrellas, too, and it would like to ask our house for them, a hundred times a day. It only wants to know: *What may I ask you? What do your answers look like? And what will you never change?*
 
-Clara looks at Oscar. Our house can read every letter now. But outside, nobody knows what one can write to it, unless he reads our code. In chapter 6.4, the house gets a description that a machine can read. And it learns a second language, in which everything begins with its length, so that nobody ever has to look for a mark again.
+Clara looks at Oscar. Our house can read every letter now. But outside, nobody knows what one can write to it, unless he reads our code. In chapter [6.4](04-rest-and-grpc-apis-in-rust.md), the house gets a description that a machine can read. And it learns a second language, in which everything begins with its length, so that nobody ever has to look for a mark again.
 
 ---
 
-[Contents](../README.md) · [Part VI](README.md) · [← 6.2 Async Rust](02-async-rust.md) · [Code](code/)
+[Contents](../README.md) · [Part VI](README.md) · [← 6.2 Async Rust](02-async-rust.md) · [6.4 REST and gRPC APIs in Rust →](04-rest-and-grpc-apis-in-rust.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

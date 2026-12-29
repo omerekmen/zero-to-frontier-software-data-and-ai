@@ -1,0 +1,8 @@
+JSON                                      signs   protobuf                                    signs
+"number":"5"                                 12   0a 01 35                                        3
+"kind":"clothes"                             16   10 05                                           2
+"what":"grey hat"                            17   1a 08 67 72 65 79 20 68 61 74                  10
+"found_on":"2026-12-11"                      23   22 0a 32 30 32 36 2d 31 32 2d 31 31            12
+"price":{"amount":830,"currency":"EUR"}      39   2a 08 08 be 06 12 03 45 55 52                  10
+and { , , , , }                               6
+                                            113                                                  37

@@ -1,0 +1,901 @@
+{
+  "openapi": "3.2.0",
+  "info": {
+    "title": "Rides, lost and found",
+    "version": "1.0.0",
+    "description": "Everything that was left in the cars of your rides. In every answer, new fields may appear at any time, so ignore the ones that you do not know. If something is broken here, every page can also answer with a number from 500 on. Then ask again later."
+  },
+  "paths": {
+    "/v1/things": {
+      "get": {
+        "operationId": "listThings",
+        "summary": "What you have left behind",
+        "security": [
+          {
+            "badge": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "kind",
+            "in": "query",
+            "required": false,
+            "description": "Only this kind.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "umbrella",
+                "wallet",
+                "phone",
+                "keys",
+                "clothes",
+                "other"
+              ]
+            }
+          },
+          {
+            "name": "after",
+            "in": "query",
+            "required": false,
+            "description": "Do not build this yourself. It is a part of `next` and of `news`.",
+            "schema": {
+              "type": "string",
+              "format": "ours"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "How many on one page? Without it, 20.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Here it is",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Things"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Please show a badge that we know",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Problem"
+                    },
+                    {
+                      "properties": {
+                        "type": {
+                          "enum": [
+                            "https://rides.example/problems/who-are-you"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Something in your question is wrong",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Problem"
+                    },
+                    {
+                      "properties": {
+                        "type": {
+                          "enum": [
+                            "https://rides.example/problems/question-is-wrong"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/things/{thing}": {
+      "get": {
+        "operationId": "getThing",
+        "summary": "One thing",
+        "security": [
+          {
+            "badge": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "thing",
+            "in": "path",
+            "required": true,
+            "description": "The number of the thing",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Here it is",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Thing"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Please show a badge that we know",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Problem"
+                    },
+                    {
+                      "properties": {
+                        "type": {
+                          "enum": [
+                            "https://rides.example/problems/who-are-you"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "There is nothing here, or it is not yours",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Problem"
+                    },
+                    {
+                      "properties": {
+                        "type": {
+                          "enum": [
+                            "https://rides.example/problems/nothing-here"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/things/{thing}/delivery": {
+      "put": {
+        "operationId": "bringThing",
+        "summary": "Please bring it home. Twice is the same as once",
+        "security": [
+          {
+            "badge": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "thing",
+            "in": "path",
+            "required": true,
+            "description": "The number of the thing",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Order"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "You have asked before, and a courier has it",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Delivery"
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "You are the first one who asks, and a courier has it",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Delivery"
+                }
+              }
+            }
+          },
+          "202": {
+            "description": "We are still working on it. Ask again at the same address",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Delivery"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "We cannot read your JSON",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Problem"
+                    },
+                    {
+                      "properties": {
+                        "type": {
+                          "enum": [
+                            "https://rides.example/problems/unreadable"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Please show a badge that we know",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Problem"
+                    },
+                    {
+                      "properties": {
+                        "type": {
+                          "enum": [
+                            "https://rides.example/problems/who-are-you"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "There is nothing here, or it is not yours",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Problem"
+                    },
+                    {
+                      "properties": {
+                        "type": {
+                          "enum": [
+                            "https://rides.example/problems/nothing-here"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "408": {
+            "description": "Your question takes too long to arrive",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Problem"
+                    },
+                    {
+                      "properties": {
+                        "type": {
+                          "enum": [
+                            "https://rides.example/problems/too-slow"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "No courier is free at the moment",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Problem"
+                    },
+                    {
+                      "properties": {
+                        "type": {
+                          "enum": [
+                            "https://rides.example/problems/no-courier"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Your question is longer than 4 KiB",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Problem"
+                    },
+                    {
+                      "properties": {
+                        "type": {
+                          "enum": [
+                            "https://rides.example/problems/too-long"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "415": {
+            "description": "Please send JSON, and say so",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Problem"
+                    },
+                    {
+                      "properties": {
+                        "type": {
+                          "enum": [
+                            "https://rides.example/problems/not-json"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Something in your question is wrong",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Problem"
+                    },
+                    {
+                      "properties": {
+                        "type": {
+                          "enum": [
+                            "https://rides.example/problems/question-is-wrong"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "We could not store it, so it has not happened",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Problem"
+                    },
+                    {
+                      "properties": {
+                        "type": {
+                          "enum": [
+                            "https://rides.example/problems/not-stored"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Too many people are here. Please come back later",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Problem"
+                    },
+                    {
+                      "properties": {
+                        "type": {
+                          "enum": [
+                            "https://rides.example/problems/too-many"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "operationId": "getDelivery",
+        "summary": "What has become of it?",
+        "security": [
+          {
+            "badge": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "thing",
+            "in": "path",
+            "required": true,
+            "description": "The number of the thing",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Here it is",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Delivery"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Please show a badge that we know",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Problem"
+                    },
+                    {
+                      "properties": {
+                        "type": {
+                          "enum": [
+                            "https://rides.example/problems/who-are-you"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "There is nothing here, or it is not yours",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Problem"
+                    },
+                    {
+                      "properties": {
+                        "type": {
+                          "enum": [
+                            "https://rides.example/problems/nothing-here"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/news": {
+      "get": {
+        "operationId": "watchThings",
+        "summary": "Everything new, as soon as it is there",
+        "security": [
+          {
+            "badge": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "after",
+            "in": "query",
+            "required": false,
+            "description": "Do not build this yourself. It is a part of `news`.",
+            "schema": {
+              "type": "string",
+              "format": "ours"
+            }
+          },
+          {
+            "name": "Last-Event-ID",
+            "in": "header",
+            "required": false,
+            "description": "The number of the last letter that you have read",
+            "schema": {
+              "type": "string",
+              "format": "ours"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "First what you have missed, and then everything new",
+            "content": {
+              "text/event-stream": {
+                "itemSchema": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "event",
+                    "data"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "event": {
+                      "type": "string"
+                    },
+                    "data": {
+                      "type": "string",
+                      "contentMediaType": "application/json",
+                      "contentSchema": {
+                        "$ref": "#/components/schemas/Thing"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Please show a badge that we know",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Problem"
+                    },
+                    {
+                      "properties": {
+                        "type": {
+                          "enum": [
+                            "https://rides.example/problems/who-are-you"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Something in your question is wrong",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "allOf": [
+                    {
+                      "$ref": "#/components/schemas/Problem"
+                    },
+                    {
+                      "properties": {
+                        "type": {
+                          "enum": [
+                            "https://rides.example/problems/question-is-wrong"
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "badge": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    },
+    "schemas": {
+      "Delivery": {
+        "type": "object",
+        "description": "Something that is going home.",
+        "required": [
+          "thing",
+          "state",
+          "price",
+          "ring",
+          "floor"
+        ],
+        "properties": {
+          "thing": {
+            "description": "The number of the thing.",
+            "type": "string"
+          },
+          "state": {
+            "description": "How far is it? First `asked`, and then `on_its_way`. One day, there may be more words.",
+            "type": "string"
+          },
+          "price": {
+            "description": "What does it cost?",
+            "$ref": "#/components/schemas/Price"
+          },
+          "ring": {
+            "description": "Where will the courier ring? If we do not know it any more, he calls you.",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "floor": {
+            "description": "The floor. If you have not said it, it is `null`, and the courier asks at the door.",
+            "type": [
+              "integer",
+              "null"
+            ]
+          }
+        }
+      },
+      "FieldProblem": {
+        "type": "object",
+        "description": "Something is wrong with one field.",
+        "required": [
+          "field",
+          "code",
+          "problem"
+        ],
+        "properties": {
+          "field": {
+            "description": "Which field?",
+            "type": "string"
+          },
+          "code": {
+            "description": "What is wrong, in one word for programs. This word never changes.",
+            "type": "string"
+          },
+          "problem": {
+            "description": "What is wrong, in a sentence for people. The sentence may change.",
+            "type": "string"
+          }
+        }
+      },
+      "Order": {
+        "type": "object",
+        "description": "Where shall the courier ring?",
+        "required": [
+          "ring"
+        ],
+        "properties": {
+          "ring": {
+            "description": "The name at the bell.",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40
+          },
+          "floor": {
+            "description": "The floor. 0 is the ground floor. If nobody says it, the courier asks at the door.",
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": -3,
+            "maximum": 40
+          }
+        },
+        "additionalProperties": false
+      },
+      "Price": {
+        "type": "object",
+        "description": "Money.",
+        "required": [
+          "amount",
+          "currency"
+        ],
+        "properties": {
+          "amount": {
+            "description": "In the smallest unit, so 720 are 7.20 euros.",
+            "type": "integer",
+            "minimum": 0
+          },
+          "currency": {
+            "description": "Three letters, such as EUR.",
+            "type": "string"
+          }
+        }
+      },
+      "Problem": {
+        "type": "object",
+        "description": "It did not work.",
+        "required": [
+          "type",
+          "title",
+          "status",
+          "errors"
+        ],
+        "properties": {
+          "type": {
+            "description": "Which problem is it? This address never changes, so your program may rely on it.",
+            "type": "string"
+          },
+          "title": {
+            "description": "The same for people. The words may change.",
+            "type": "string"
+          },
+          "status": {
+            "description": "The number that stands on the envelope, too.",
+            "type": "integer",
+            "minimum": 0
+          },
+          "errors": {
+            "description": "If something is wrong in your question, here is all of it. Otherwise, the list is empty.",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/FieldProblem"
+            }
+          }
+        }
+      },
+      "Thing": {
+        "type": "object",
+        "description": "Something that was left in a car.",
+        "required": [
+          "number",
+          "kind",
+          "what",
+          "found_on",
+          "price"
+        ],
+        "properties": {
+          "number": {
+            "description": "Its number. It is a text, because nobody should calculate with it.",
+            "type": "string"
+          },
+          "kind": {
+            "description": "What kind of thing is it? One day, there will be more kinds than today.",
+            "type": "string",
+            "examples": [
+              "umbrella",
+              "wallet",
+              "phone",
+              "keys",
+              "clothes",
+              "other"
+            ]
+          },
+          "what": {
+            "description": "What is it, in the words of whoever has found it?",
+            "type": "string"
+          },
+          "found_on": {
+            "description": "The day on which we found it.",
+            "type": "string",
+            "format": "date"
+          },
+          "price": {
+            "description": "What does it cost to bring it home?",
+            "$ref": "#/components/schemas/Price"
+          }
+        }
+      },
+      "Things": {
+        "type": "object",
+        "description": "One page of things.",
+        "required": [
+          "things",
+          "next",
+          "news"
+        ],
+        "properties": {
+          "things": {
+            "description": "The things, and the oldest one comes first.",
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Thing"
+            }
+          },
+          "next": {
+            "description": "The address of the next page. On the last page, it is `null`.",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "news": {
+            "description": "Listen here if you want to know what we find from now on. Nothing falls in between.",
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

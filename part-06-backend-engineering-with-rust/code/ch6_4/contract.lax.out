@@ -1,0 +1,16 @@
+fastapi: 110 questions
+     0  the paper says yes, and the house says no
+     2  the paper says no, and the house says yes
+           2 x 200 application/json, such as PUT /v1/things/{thing}/delivery, floor: true
+     0  the answer is not on the paper
+aspnet: 116 questions
+     1  the paper says yes, and the house says no
+           1 x 422 application/problem+json, such as PUT /v1/things/{thing}/delivery, floor: 3.0
+     3  the paper says no, and the house says yes
+           3 x 200 application/json, such as PUT /v1/things/{thing}/delivery, ring: null
+     0  the answer is not on the paper
+spring: 116 questions
+     0  the paper says yes, and the house says no
+     9  the paper says no, and the house says yes
+           9 x 200 application/json, such as PUT /v1/things/{thing}/delivery, ring: true
+     0  the answer is not on the paper

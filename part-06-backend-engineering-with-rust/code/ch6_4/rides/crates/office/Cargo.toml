@@ -1,0 +1,20 @@
+[package]
+name = "office"
+description = "The office of chapter 6.2, which can now take something new, and tell everybody who waits for it"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+accounts.workspace = true
+archive.workspace = true
+city.workspace = true
+things.workspace = true
+tokio.workspace = true
+trips.workspace = true
+words.workspace = true
+
+[lints]
+workspace = true

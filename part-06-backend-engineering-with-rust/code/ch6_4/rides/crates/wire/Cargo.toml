@@ -1,0 +1,15 @@
+[package]
+name = "wire"
+description = "The second language by hand: numbers instead of names, and a length in front of everything"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dev-dependencies]
+prost.workspace = true
+proto.workspace = true
+
+[lints]
+workspace = true

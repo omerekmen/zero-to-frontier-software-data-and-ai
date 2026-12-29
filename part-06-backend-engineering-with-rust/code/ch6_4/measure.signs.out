@@ -1,0 +1,4 @@
+signs, there and back          1 thing       20 things      100 things
+JSON on an old line           93 + 319      94 + 2,551     95 + 11,918
+JSON on a new line            46 + 236      46 + 2,468     47 + 11,835
+gRPC                           85 + 91        85 + 904      85 + 4,269

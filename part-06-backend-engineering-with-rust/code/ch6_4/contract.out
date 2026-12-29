@@ -1,0 +1,17 @@
+rust: 116 questions
+     0  the paper says yes, and the house says no
+     0  the paper says no, and the house says yes
+     0  the answer is not on the paper
+utoipa: 90 questions
+    10  the paper says yes, and the house says no
+           9 x 422 application/problem+json, such as GET /v1/things, after=0
+           1 x 422 text/plain, such as PUT /v1/things/{thing}/delivery, floor: 3.0
+     0  the paper says no, and the house says yes
+    80  the answer is not on the paper
+           8 x 200 application/json, such as PUT /v1/things/{thing}/delivery, floor: null
+          18 x 400 text/plain, such as GET /v1/things, kind=0
+           6 x 401 application/problem+json, such as GET /v1/things, nobody has a badge
+          18 x 404 application/problem+json, such as GET /v1/things/{thing}, another thing
+           1 x 415 text/plain, such as PUT /v1/things/{thing}/delivery, a text
+           9 x 422 application/problem+json, such as GET /v1/things, after=0
+          20 x 422 text/plain, such as PUT /v1/things/{thing}/delivery, floor: true

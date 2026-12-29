@@ -1,0 +1,16 @@
+who        length  kind           about  what
+we              0  SETTINGS              
+we            176  HEADERS            1  :path: /rides.lost.v1.LostThings/GetThing, …
+we              8  DATA               1  00 00000003 (3), 0a 01 35… END
+the house      24  SETTINGS              
+we              0  SETTINGS              I have read it
+the house       0  SETTINGS              
+the house       4  WINDOW_UPDATE         
+the house      38  HEADERS            1  :status: 200, content-type: application/grpc
+the house      44  DATA               1  00 00000027 (39), 0a 25 0a 01 35 10 05 1a…
+the house      12  HEADERS            1  grpc-status: 0 END
+we            176  HEADERS            3  :path: /rides.lost.v1.LostThings/GetThing, …
+we              8  DATA               3  00 00000003 (3), 0a 01 33… END
+the house     207  HEADERS            3  :status: 200, content-type: application/grpc, grpc-status: 5, grpc-message: There%20is%2 END
+
+we ask 1 (slow) and 3 (quick), and the frames come back in this order: 3 3 3 1 1 1

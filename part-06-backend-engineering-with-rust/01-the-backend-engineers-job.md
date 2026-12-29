@@ -80,7 +80,7 @@ Ana will never see this house. What does she expect from it?
 
 | The promise | If nobody keeps it | More about it |
 | --- | --- | --- |
-| **It is right** | The button says 7.20 euros, and the bank takes 14.40 | 6.4 to 6.6, 6.15 |
+| **It is right** | The button says 7.20 euros, and the bank takes 14.40 | [6.4](04-rest-and-grpc-apis-in-rust.md) to 6.6, 6.15 |
 | **It is in time** | The wheel turns for nine seconds, and she taps again | 6.2, 6.8 |
 | **Nothing gets lost** | She has read *It is on its way*, and at Rides nobody knows about it | 6.5, 6.11, 6.12 |
 | **It is only for her** | A stranger can see what she has lost, and where she lives | 6.9, 6.10 |

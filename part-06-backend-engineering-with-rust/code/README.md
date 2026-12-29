@@ -159,6 +159,65 @@ but it repairs known problems. If you make `Cargo.lock` anew, cargo chooses 3.23
 `CARGO_RESOLVER_INCOMPATIBLE_PUBLISH_AGE=allow cargo update -p actix-http --precise 3.23.3`. And in `stacks/java/pom.xml`,
 one line asks for a Tomcat that is newer than the one of Spring Boot 4.2.0, for the same reason.
 
+## 6.4 REST and gRPC APIs in Rust: `ch6_4/`
+
+What have we promised, and does everybody read the same? Open the house. It speaks two languages at one port:
+
+```bash
+cd ch6_4/rides
+cp -r ../evening /tmp/evening
+cargo run --release -p house -- server /tmp/evening 8080 12
+```
+
+In a second window, `curl localhost:8080/v1/openapi.json` shows what the house has promised, and
+`curl -H 'authorization: Bearer hotel-harbour' 'localhost:8080/v1/things?limit=2'` asks for the first two things. If you
+type `21 green hat` into the first window, somebody has found something on ride 21, and everybody who listens to
+`/v1/news` hears about it. The programs in Python open a house of their own, and `uv` gets the packages that they need:
+
+```bash
+cd ch6_4
+uv run --project stacks/python talk.py
+```
+
+**This code is for learning, too.** All servers only listen to your own computer (`127.0.0.1`). The badges are words that
+everybody can write, and nothing on the line is encrypted. Do not open them to a network. The folders `ch6_1`, `ch6_2` and
+`ch6_3` have to stand next to `ch6_4`.
+
+| Folder or file | What it is |
+| --- | --- |
+| `promise/` | What we have handed out: `openapi.json`, which our house writes, and `lost.proto`, from which code is written. The files with `pb2` in their names are made from it |
+| `rides/` | The house with one port and two languages. 27 tests, and no `unsafe` |
+| `others/` | The first door once more, with `utoipa` |
+| `stacks/python`, `stacks/dotnet`, `stacks/java` | The house with FastAPI, ASP.NET Core and Spring Boot, in both languages, each with tests of its own |
+| `contract.py`, `paper.py` | Reads the paper of a house, invents questions around its borders, and asks them |
+| `readers.py` | The same fourteen letters for five houses |
+| `guard.py`, `changes.py` | The old promise against the new one, and what happens if somebody changes a line. The guard needs the one of chapter 5.10 |
+| `test_houses.py`, `test_promise.py` | 23 questions for every house, and 21 tests for the tools. With `HOUSES="fastapi aspnet spring"`, the other languages have to answer, too |
+| `talk.py`, `pieces.py`, `frames.py` | An evening of the hotel in both languages, one thing sign by sign, and HTTP/2 by hand |
+| `strangers.py` | People who do not behave well. It only talks to houses that it has opened itself |
+| `measure.py` | What the two languages cost. Every word on its command line is one question, for example `measure.py signs` |
+| `houses.py`, `phone.py` | What the other programs need: build a house, open it, and ask it something in both languages |
+| `exercises.py` | The programs behind some of the answers |
+
+| Crate in `rides/` | What it is |
+| --- | --- |
+| `rules`, `counter` | What may stand in a field, and everything that one can ask. No language stands in them |
+| `paper`, `rest` | The first door. Its description comes out of the types and out of the signatures |
+| `wire`, `by_hand` | Protocol Buffers and one function of gRPC, without a library for them |
+| `proto`, `scribe`, `rpc` | The second door with `tonic`: what the scribe has written, the scribe himself, and the door |
+| `house`, `office` | One port for both doors, and the office of chapter 6.2, which can now take in a find while it is open |
+| `hotel` | A client that counts every sign on its line |
+
+`sh run_all.sh /tmp/out` repeats everything in about 20 minutes. It needs `taskset`, `uv`, the .NET SDK 10, Java 25 and Maven.
+The house and its tests need only Rust.
+
+If you change `promise/lost.proto`, call the scribe with `cargo run -p scribe`, and for Python
+`uv run --project stacks/python python -m grpc_tools.protoc -I. --python_out=. --pyi_out=. --grpc_python_out=. promise/lost.proto`.
+But first ask `guard.py` whether you may.
+
+The small file `Directory.Build.props` next to these folders is for C#. This repository names its commits with SHA-256, and
+.NET 10 cannot read this yet. So it is told not to ask.
+
 ## Versions
 
 Rust 1.100.1, Tokio 1.53.4 and Python 3.15.2 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon,
@@ -168,3 +227,7 @@ Rust 1.100.1, Tokio 1.53.4 and Python 3.15.2 on Linux (Ubuntu 24.04), on a virtu
 Chapter 6.3 adds hyper 1.13.1, axum 0.8.9 and actix-web 4.23.1, and for the other languages FastAPI 0.168.1, .NET 10.0.16,
 and Spring Boot 4.2.0 with Tomcat 11.0.30 on Java 25. In `ch6_3/others`, Tokio is 1.54.2, because Rocket needs it. Its times come from
 another processor, with 2.10 GHz.
+
+Chapter 6.4 adds tonic 0.14.10 with prost 0.14.6, utoipa 6.0.0, grpcio 1.86.1 with protobuf 7.37.0, Grpc.AspNetCore 2.85.0,
+and for Spring Boot the gRPC that comes with it (1.84.1) and springdoc 3.3.0. In `ch6_4/stacks/java/pom.xml`, a few
+lines ask for a Guava that is newer than the one of gRPC, because this one has a known problem.

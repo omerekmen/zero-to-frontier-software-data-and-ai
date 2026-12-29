@@ -1,0 +1,15 @@
+                                                  rust     utoipa    fastapi     aspnet     spring
+{"ring": "Costa"}                                    -          -          -          -          -
+{"ring": "Costa", "floor": null}                     -          -          -          -          -
+{"ring": "Costa", "floor": 0}                        0          0          0          0          0
+{"ring": "Costa", "floor": 3.0}                      3         no          3         no          3
+{"ring": "Costa", "floor": 3.7}                     no         no         no         no          3
+{"ring": "Costa", "floor": "3"}                     no         no          3          3          3
+{"ring": "Costa", "floor": ""}                      no         no         no         no          -
+{"ring": "Costa", "floor": true}                    no         no          1         no         no
+{"ring": "Costa", "floor": 1, "floor": 2}           no         no          2          2          2
+{"ring": "Costa", "flor": 3}                        no          -          -          -          -
+{"ring": "Costa", "Floor": 3}                       no          -          -          3          -
+{"ring": 7}                                         no         no         no         no     '7', -
+{"ring": null}                                      no         no         no    None, -         no
+{"ring": "Costa",}                                  no         no         no         no         no

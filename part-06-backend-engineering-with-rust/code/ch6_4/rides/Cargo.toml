@@ -1,0 +1,57 @@
+# The house of chapter 6.3 with a counter for programs of other people. It speaks two languages,
+# and both are written down.
+[workspace]
+members = ["crates/*"]
+resolver = "3"
+
+[workspace.package]
+version = "0.4.0"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT"
+publish = false
+
+[workspace.dependencies]
+# from the chapters 6.1 to 6.3, and nothing in them has changed
+accounts = { path = "../../ch6_1/rides/crates/accounts" }
+archive = { path = "../../ch6_2/rides/crates/archive" }
+city = { path = "../../ch6_2/rides/crates/city" }
+desk = { path = "../../ch6_3/rides/crates/desk" }
+things = { path = "../../ch6_1/rides/crates/things" }
+trips = { path = "../../ch6_1/rides/crates/trips" }
+words = { path = "../../ch6_1/rides/crates/words" }
+# new in this chapter
+counter = { path = "crates/counter" }
+office = { path = "crates/office" }
+paper = { path = "crates/paper" }
+proto = { path = "crates/proto" }
+rest = { path = "crates/rest" }
+rpc = { path = "crates/rpc" }
+rules = { path = "crates/rules" }
+wire = { path = "crates/wire" }
+# from outside
+axum = { version = "0.8.9", default-features = false, features = ["http1", "http2", "json", "tokio"] }
+form_urlencoded = "1"
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+http-body-util = "0.1"
+hyper = { version = "1.13", features = ["http1", "http2", "server"] }
+hyper-util = { version = "0.1", features = ["server-auto", "service", "tokio"] }
+prost = "0.14"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+tokio = { version = "~1.53", features = ["io-std", "io-util", "macros", "net", "rt-multi-thread", "signal", "sync", "time"] }
+tonic = { version = "0.14.10", default-features = false, features = ["codegen", "router"] }
+tonic-prost = "0.14.10"
+tonic-prost-build = { version = "0.14.10", default-features = false }
+tonic-types = "0.14.10"
+tower = { version = "0.5", default-features = false }
+protox = "0.10"
+
+[workspace.lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "warn"
+await_holding_lock = "deny"
+large_futures = "warn"

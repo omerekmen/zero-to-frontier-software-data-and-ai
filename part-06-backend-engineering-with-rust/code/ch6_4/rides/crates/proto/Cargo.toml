@@ -1,0 +1,16 @@
+[package]
+name = "proto"
+description = "What we promise to programs that speak gRPC"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+prost.workspace = true
+tonic.workspace = true
+tonic-prost.workspace = true
+
+[lints]
+workspace = true

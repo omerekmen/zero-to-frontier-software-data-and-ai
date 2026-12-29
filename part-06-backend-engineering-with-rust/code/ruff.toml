@@ -1,2 +1,4 @@
 target-version = "py315"
 src = ["ch6_*"]
+# a compiler has written these out of lost.proto
+extend-exclude = ["ch6_4/promise/lost_pb2*"]

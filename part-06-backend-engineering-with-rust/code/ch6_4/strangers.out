@@ -1,0 +1,24 @@
+Somebody says nothing at all
+    our house:    the line ends after 10 seconds
+    axum::serve:  after 45 seconds, he still has his seat
+Somebody says only: PRI *
+    our house:    the line ends after 10 seconds
+    axum::serve:  after 45 seconds, he still has his seat
+Somebody says hello, and asks nothing
+    our house:    the line ends after 40 seconds
+    axum::serve:  after 45 seconds, he still has his seat
+Somebody asks something, and then nothing more
+    our house:    the line ends after 40 seconds
+    axum::serve:  after 45 seconds, he still has his seat
+Somebody asks 300 questions on one line
+    our house:    100 good ones, and 200 refused
+    axum::serve:  200 good ones, and 100 refused
+Somebody says that a message has four gigabytes
+    our house:    grpc-status: 11, at once
+    axum::serve:  grpc-status: 11, at once
+Somebody names two houses
+    our house:    :status: 400, content-length: 0
+    axum::serve:  :status: 400, content-length: 0
+Somebody brings a head of 20,000 signs
+    our house:    :status: 431
+    axum::serve:  :status: 431

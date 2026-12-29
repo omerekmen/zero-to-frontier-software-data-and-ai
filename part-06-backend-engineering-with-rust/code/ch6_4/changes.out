@@ -1,0 +1,24 @@
+The counter has one more reason for a no
+    the compiler: rest and rpc
+An order has one more field: a room
+    the compiler: rest and rpc
+In JSON, nobody has to say a name any more
+    the compiler: rest
+A name at the bell has at most 20 signs, not 40
+    ! PUT /v1/things/{thing}/delivery, ring: maxLength was 40, and now it is 20
+A name at the bell has at most 60 signs, not 40
+    nobody, and nobody has to
+If there is nothing here, we say 410, not 404
+    ! GET /v1/things/{thing}: 404 nothing-here is gone
+    ! GET /v1/things/{thing}/delivery: 404 nothing-here is gone
+    ? GET /v1/things/{thing}: 410 nothing-here is new
+    ? GET /v1/things/{thing}/delivery: 410 nothing-here is new
+    ? PUT /v1/things/{thing}/delivery: 410 nothing-here is new
+In gRPC, a thing has one more field: a colour
+    the compiler: rpc
+In gRPC, a floor is an int32, not a sint32
+    ! BringThingRequest, number 3 (floor): it was optional sint32, and now it is optional int32
+In gRPC, a floor is not optional any more
+    the compiler: rpc
+In gRPC, `ring` is called `bell`
+    the compiler: rpc

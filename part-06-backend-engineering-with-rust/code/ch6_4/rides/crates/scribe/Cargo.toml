@@ -1,0 +1,15 @@
+[package]
+name = "scribe"
+description = "Reads lost.proto, and writes the Rust types and the two ends of the line"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+protox.workspace = true
+tonic-prost-build.workspace = true
+
+[lints]
+workspace = true

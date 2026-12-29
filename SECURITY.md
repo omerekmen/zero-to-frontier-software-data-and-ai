@@ -24,9 +24,11 @@ So the check was done by hand. The package on crates.io is the same as the publi
 | Pillow 13.0.0 (CVE-2026-137940) | 2.5 | A crash in `ImageMath`, which the programs do not use |
 | perpetual 2.6.2 (RUSTSEC-2024-0451) | 12.9 | Concerns programs that call its module `histogram` directly; ours only trains models |
 | backoff 0.4.0, instant 0.1.13 | 6.3, `others/`, through ntex | Nobody looks after them any more (RUSTSEC-2025-0012, RUSTSEC-2024-0384); only in the comparison of nine frameworks |
-| plexus-utils 3.5.1 and 3.6.0, commons-lang3 3.16.0 | 6.3, `stacks/java`, through the plugins of Maven | They only run while the Java house is built, and are not part of it |
+| plexus-utils 3.5.1 and 3.6.0, commons-lang3 3.16.0 | 6.3 and 6.4, `stacks/java`, through the plugins of Maven | They only run while the Java houses are built, and are not part of them |
 
 Except for perpetual, there is no repaired version yet, or the package that brings them along does not allow it. The repaired perpetual 2.7.1 came out on December 22, 2026, and moves in when it is 14 days old.
+
+If there is a repaired version, we take it, even if another package asks for the old one. In chapter 6.3, this is Tomcat 11.0.30. In chapter 6.4, it is Guava 33.7.2: the library for gRPC in Java brings 33.6.0 along, and a prepared file can make it ask for far too much memory (CVE-2026-102554). In both cases, a few words in `pom.xml` are enough.
 
 ## Versions from before these rules
 

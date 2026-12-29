@@ -1,0 +1,138 @@
+// What we promise to programs that speak gRPC. It is the same promise as in JSON.
+//
+// The names in this file are for people and for compilers. On the line, there are only the
+// numbers. So no number ever changes, and no number is ever used again for something else.
+syntax = "proto3";
+
+package rides.lost.v1;
+
+// Everything that was left in the cars of your rides.
+service LostThings {
+  // What you have left behind, page by page.
+  rpc ListThings(ListThingsRequest) returns (ListThingsResponse);
+  // One thing.
+  rpc GetThing(GetThingRequest) returns (GetThingResponse);
+  // Please bring it home. Twice is the same as once.
+  rpc BringThing(BringThingRequest) returns (BringThingResponse);
+  // What has become of it?
+  rpc GetDelivery(GetDeliveryRequest) returns (GetDeliveryResponse);
+  // First what you have missed, and then everything new, as soon as it is there.
+  rpc WatchThings(WatchThingsRequest) returns (stream WatchThingsResponse);
+}
+
+message ListThingsRequest {
+  // Only this kind.
+  optional Kind kind = 1;
+  // Do not build this yourself. It is the bookmark of an answer.
+  optional string after = 2;
+  // How many on one page? From 1 to 100, and without it, 20.
+  optional int32 limit = 3;
+}
+
+message ListThingsResponse {
+  // The things, and the oldest one comes first.
+  repeated Thing things = 1;
+  // Go on from here, or listen from here. Nothing is missing, and nothing comes twice.
+  string bookmark = 2;
+  // Is there one more page?
+  bool more = 3;
+}
+
+message GetThingRequest {
+  // The number of the thing.
+  string thing = 1;
+}
+
+message GetThingResponse {
+  Thing thing = 1;
+}
+
+message BringThingRequest {
+  // The number of the thing.
+  string thing = 1;
+  // The name at the bell. It has to be there, with 1 to 40 signs.
+  string ring = 2;
+  // The floor, from -3 to 40. 0 is the ground floor. If nobody says it, the courier asks at the
+  // door.
+  optional sint32 floor = 3;
+}
+
+message BringThingResponse {
+  Delivery delivery = 1;
+  // Are you the first one who asks?
+  bool first = 2;
+}
+
+message GetDeliveryRequest {
+  // The number of the thing.
+  string thing = 1;
+}
+
+message GetDeliveryResponse {
+  Delivery delivery = 1;
+}
+
+message WatchThingsRequest {
+  // Do not build this yourself. It is the bookmark of an answer.
+  optional string after = 1;
+}
+
+message WatchThingsResponse {
+  Thing thing = 1;
+  // If the line is cut, go on from here.
+  string bookmark = 2;
+}
+
+// Something that was left in a car.
+message Thing {
+  // Its number. It is a text, because nobody should calculate with it.
+  string number = 1;
+  Kind kind = 2;
+  // What is it, in the words of whoever has found it?
+  string what = 3;
+  // The day on which we found it, such as 2026-12-12.
+  string found_on = 4;
+  // What does it cost to bring it home?
+  Price price = 5;
+}
+
+// Something that is going home.
+message Delivery {
+  // The number of the thing.
+  string thing = 1;
+  State state = 2;
+  // What does it cost?
+  Price price = 3;
+  // Where will the courier ring? If we do not know it any more, he calls you.
+  optional string ring = 4;
+  // The floor, if you have said it.
+  optional sint32 floor = 5;
+}
+
+// Money.
+message Price {
+  // In the smallest unit, so 720 are 7.20 euros.
+  uint32 amount = 1;
+  // Three letters, such as EUR.
+  string currency = 2;
+}
+
+// What kind of thing is it? One day, there will be more kinds than today.
+enum Kind {
+  KIND_UNSPECIFIED = 0;
+  KIND_UMBRELLA = 1;
+  KIND_WALLET = 2;
+  KIND_PHONE = 3;
+  KIND_KEYS = 4;
+  KIND_CLOTHES = 5;
+  KIND_OTHER = 6;
+}
+
+// How far is it? One day, there may be more words.
+enum State {
+  STATE_UNSPECIFIED = 0;
+  // We have your wish, and we are still working on it.
+  STATE_ASKED = 1;
+  // A courier has it.
+  STATE_ON_ITS_WAY = 2;
+}

@@ -1,0 +1,20 @@
+[package]
+name = "rest"
+description = "The door for programs that speak HTTP and JSON"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+axum.workspace = true
+counter.workspace = true
+futures-util.workspace = true
+paper.workspace = true
+rules.workspace = true
+serde.workspace = true
+words.workspace = true
+
+[lints]
+workspace = true

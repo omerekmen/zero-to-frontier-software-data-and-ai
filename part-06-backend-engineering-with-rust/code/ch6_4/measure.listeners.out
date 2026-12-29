@@ -1,0 +1,5 @@
+1,000 programs wait for news
+ask every second: 283 signs and 31 µs of work for *nothing new*
+JSON on an old line     18.4 KB for one listener,  160 signs and  23.9 µs for one piece of news; all have heard it after 22 ms
+JSON on a new line       6.9 KB for one listener,  163 signs and  18.4 µs for one piece of news; all have heard it after 18 ms
+gRPC                    11.2 KB for one listener,   70 signs and  12.6 µs for one piece of news; all have heard it after 12 ms
