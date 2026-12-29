@@ -21,7 +21,7 @@ enum Letter {
 
 /// Nobody else touches the list. So it needs no lock.
 async fn clerk(mut letters: mpsc::Receiver<Letter>) {
-    let mut free = VecDeque::from(["Rui", "Marta"]);
+    let mut free = VecDeque::from(["Rui", "Inês"]);
     while let Some(letter) = letters.recv().await {
         match letter {
             Letter::Need(answer) => {

@@ -85,7 +85,7 @@ impl Drop for Courier {
 /// His list is a letter box, too: whoever has come home lies in it.
 async fn clerk(mut letters: mpsc::Receiver<oneshot::Sender<Option<Courier>>>) {
     let (home, mut free) = mpsc::unbounded_channel();
-    for name in ["Rui", "Marta"] {
+    for name in ["Rui", "Inês"] {
         let _ = home.send(name);
     }
     while let Some(answer) = letters.recv().await {
@@ -94,7 +94,7 @@ async fn clerk(mut letters: mpsc::Receiver<oneshot::Sender<Option<Courier>>>) {
     }
 }
 
-/// Rui is with Ana. João goes away when Marta already lies in his box. Who comes to Maya?
+/// Rui is with Ana. João goes away when Inês already lies in his box. Who comes to Maya?
 async fn maya_gets() -> Option<&'static str> {
     let (post, letters) = mpsc::channel(32);
     tokio::spawn(clerk(letters));

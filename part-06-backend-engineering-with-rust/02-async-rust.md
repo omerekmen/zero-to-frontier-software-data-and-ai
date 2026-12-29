@@ -886,7 +886,7 @@ If many people want to change the same thing, chapter [4.5](../part-04-how-softw
 
 ```rust
 async fn clerk(mut letters: mpsc::Receiver<Letter>) {
-    let mut free = VecDeque::from(["Rui", "Marta"]);
+    let mut free = VecDeque::from(["Rui", "Inês"]);
     while let Some(letter) = letters.recv().await {
         match letter {
             Letter::Need(answer) => {
@@ -915,11 +915,11 @@ There is no lock that somebody could hold while he sleeps. When the last `Sender
 Now the second half of our question. João asks for a courier, and then he disappears:
 
 ```text
-João goes away before his letter has been read:       Maya gets Some("Marta")
+João goes away before his letter has been read:       Maya gets Some("Inês")
 João goes away when the answer is already in his box: Maya gets None
 ```
 
-In the first line, the clerk notices it. Nobody waits for this answer any more, so `send` gives him the courier back. In the second line, the answer already lies in the box of João, and nobody will ever open it. Marta is lost, although every single line of the program is right. Exercise 10 brings her home.
+In the first line, the clerk notices it. Nobody waits for this answer any more, so `send` gives him the courier back. In the second line, the answer already lies in the box of João, and nobody will ever open it. Inês is lost, although every single line of the program is right. Exercise 10 brings her home.
 
 ### Seven habits
 
@@ -1196,7 +1196,7 @@ Which way is better? People argue about it with good reasons. Armin Ronacher has
 7. **L4.** The bank needs three seconds, and our office has 20,000 hands. How many new wishes a second can we take for ever? And if 10,000 come in a second, when does the first one hear *too many people are here*?
 8. **L4.** In the example `stops`, the guard lets go of the money and the courier as soon as the line lies on the truck. Somebody finds this careless, and moves both `keep()` behind the receipt. At which stop is it wrong now, and why?
 9. **L4.** These futures stand in a `select!` in a loop, and are made anew in every turn. Which of them may you throw away? (a) `letters.recv()` (b) `phone.read_exact(&mut letter)` (c) `post.send(letter)` (d) `sleep(ten_seconds)`, next to a bell that rings every five seconds.
-10. **L4.** Marta lies in the letter box of João, and he will never open it. Bring her home.
+10. **L4.** Inês lies in the letter box of João, and he will never open it. Bring her home.
 11. **L4.** In `office.rs`, let Ana try again as soon as she has heard *sorry*, and not only when her money is back. Which test becomes red, and what has happened in it?
 12. **L4.** Break the server twice, and guess first which tests notice it. (a) A letter may take as long as it likes. (b) In the yard, nobody rings the bell. What do you learn about tests from (b)?
 13. **L5.** Maya wants to compare the photo of an umbrella with all other photos. This is a calculation of 300 milliseconds, and she calls it in the middle of `route`. There are two workers, and five such letters come in a second. What do all other guests notice? What if seven come? What do you suggest to her?

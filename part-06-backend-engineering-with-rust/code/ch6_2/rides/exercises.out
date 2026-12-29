@@ -10,6 +10,6 @@
    a new sleep(..) in every turn: false
    the same one, with &mut:       true
 10. The couriers go home by themselves:
-   Maya gets Some("Marta")
+   Maya gets Some("Inês")
 15. The first question is a task of its own:
    Oscar is ready after 300 ms
