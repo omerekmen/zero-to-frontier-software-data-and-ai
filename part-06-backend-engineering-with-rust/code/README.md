@@ -379,6 +379,69 @@ again after a fall. Do not keep anything on them that you still need.
 `sh run_all.sh /tmp/out` repeats everything that needs no Docker in about five minutes, and
 `sh run_all.sh /tmp/out others` all of it in about eight. The Python tests alone start with `uv run --frozen pytest`.
 
+## 6.8 Caching: `ch6_8/`
+
+How old may this answer be, and who tells it when it is wrong? The first program needs nothing but Python. It plays one day
+of the hotel, once with a clock, and once with a bell:
+
+```bash
+cd ch6_8
+python3.15 hotel.py
+```
+
+The next one plays every order in which somebody reads while somebody else writes, and counts after how many of them the
+note is wrong:
+
+```bash
+uv run --frozen scenes.py
+```
+
+And here, the whole town comes at the same moment. This needs PostgreSQL 19 on your computer, and Docker on Linux for Redis:
+
+```bash
+uv run --frozen ../ch6_6/shelf.py python board.py sh -c 'cd rides && cargo run --release --example rush'
+```
+
+`shelf.py` opens a PostgreSQL with the year of Rides, and `board.py` a Redis. Both are new ones, open no port, and are gone
+afterwards. The folders `ch6_1` to `ch6_7` have to stand next to `ch6_8`, because the house and its shelf come from there.
+
+**One crate is a mistake.** `talk/src/careless.rs` gives strange pages to people when others hang up. It is there so that one
+can see how this happens. Do not build it into a house.
+
+**Real questions.** `trace.py` fetches one million questions to a cache of Twitter, 38 megabytes, and compares the file with
+a saved SHA-256. The table of 54 caches in `twitter/` comes from the same source. See [DATA.md](../../DATA.md).
+
+| File | What it is |
+| --- | --- |
+| `hotel.py` | How often do we walk, and how often is the answer wrong? One day, for six ways to remember a page |
+| `old.py` | The same by a formula, and by dice |
+| `scenes.py`, `real.py` | All 3,646 orders in which somebody reads and somebody writes, on paper, and with a real PostgreSQL and a real Redis |
+| `forget.py` | How Redis forgets notes that are too old, and who has to go when the room is full |
+| `cars.py` | A thousand cars that say every four seconds where they are, and one that has gone home |
+| `town.py` | Why the most expensive question of our house is so expensive |
+| `full.py` | The hits of a cache by a formula, and the best time for a note |
+| `clusters.py`, `twitter/` | 52 real caches: how long they keep an answer, and how often they find nothing |
+| `trace.py` | Fetches the real questions |
+| `missing.py` | Leaves out a few lines of our house, and looks which test notices it |
+| `board.py`, `homes.py`, `conftest.py` | What the other programs and the tests need |
+| `exercises.py` | The programs behind some of the answers |
+| `test_notes.py`, `test_old_promises.py` | Ten new tests, and 30 from the chapters 6.4 and 6.6. The old ones must not notice that the house remembers something |
+
+| Crate in `rides/` | What it is |
+| --- | --- |
+| `notes` | A small room for notes by hand: who has to go (SIEVE), until when a note is good, and one who goes for all |
+| `talk` | One line to Redis for everybody, by hand, and the mistake |
+| `board` | Redis through the crate `redis`: slips, times that are fresh and usable, and a patience of its own |
+| `shelf` | The shelf of chapter 6.6 with notes in front of it, and the bells that hang on the tables |
+| `town` | The page of the whole town |
+| `office` | The office of chapter 6.6. Only its ears are new |
+| `counter`, `rest`, `rpc` | The files of chapter 6.6, compiled with the new shelf |
+| `house` | The program. It also has a line to Redis now |
+| `rush` | The programs that measure: `room`, `gone`, `price`, `patience`, `rush`, `cold` and `bell` |
+
+`sh run_all.sh /tmp/out` repeats everything in about half an hour. The Python tests alone start with
+`uv run --frozen board.py python -m pytest`.
+
 ## Versions
 
 Rust 1.100.1, Tokio 1.53.4 and Python 3.15.2 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon,
@@ -406,3 +469,6 @@ Chapter 6.7 adds no package at all, neither in Rust nor in Python. It opens Redi
 Neo4j 5.26.35 (community edition), with Docker 29.10.2. Each of them has a licence of its own: the AGPL among others for
 Redis, the SSPL for MongoDB, the Apache licence for Cassandra, and the GPL for Neo4j. We only start them, and nothing of
 them stands in this repository. The times of this chapter come from the processor with 2.10 GHz, too.
+
+Chapter 6.8 adds one package in Rust, redis 1.8.5, with a BSD licence, and none in Python. It opens Redis 8.12.2 with
+Docker, as chapter 6.7 does. The times of this chapter come from the processor with 2.30 GHz.

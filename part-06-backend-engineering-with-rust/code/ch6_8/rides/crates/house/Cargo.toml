@@ -1,0 +1,29 @@
+[package]
+name = "house"
+description = "One port for both languages, and a page for the whole town"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+axum.workspace = true
+board.workspace = true
+city.workspace = true
+counter.workspace = true
+desk.workspace = true
+http-body-util.workspace = true
+hyper.workspace = true
+hyper-util.workspace = true
+office.workspace = true
+rest.workspace = true
+rpc.workspace = true
+shelf.workspace = true
+things.workspace = true
+tokio.workspace = true
+town.workspace = true
+words.workspace = true
+
+[lints]
+workspace = true

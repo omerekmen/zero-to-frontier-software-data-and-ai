@@ -1,0 +1,19 @@
+so many orders, and after so many of them, the note is wrong
+
+whoever changes something ...           one change     two changes     two readers  somebody falls
+says nothing                                2 of 4        14 of 20       62 of 136          2 of 4
+wipes the note, then changes               6 of 10      144 of 210      328 of 538          0 of 4
+changes, then wipes the note               1 of 10       24 of 210       70 of 534          2 of 4
+changes, then writes the note              1 of 10       64 of 188       70 of 476          2 of 4
+line 3, and the reader has a slip          0 of 10        0 of 210        0 of 256          2 of 4
+changes, and the shelf rings               0 of 10        0 of 280        0 of 534         0 of 10
+
+the only bad order of line 3
+1. the reader    looks: no note
+2. the reader    asks the shelf
+3. the colleague changes the shelf
+4. the colleague wipes the note
+5. the reader    writes the note
+the shelf says 1, and the note says 0
+
+PostgreSQL and Redis: 3646 of 3646 orders end as on paper

@@ -1,0 +1,13 @@
+1,000 cars, and 14,991 signs in a minute
+
+for each sign                     the server works  bytes in the log  lost at most
+a row for every sign                       45.4 µs               112       nothing
+a row for every car and minute              1.1 µs                16      a minute
+only the last one, on the board            21.7 µs                 -     the board
+
+GEOSEARCH cars FROMLONLAT -9.136 38.707 BYRADIUS 1 km ASC COUNT 3 WITHDIST
+[['car:796', '0.0122'], ['car:978', '0.0277'], ['car:508', '0.0815']]
+38 µs of work for this question
+
+nothing heard since second 40: ['car:7']
+but the board still knows a place for 1000 cars

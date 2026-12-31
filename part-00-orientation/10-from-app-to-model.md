@@ -35,7 +35,7 @@ All the layers of technology that a product stands on are together called its **
 | --- | --- | --- | --- |
 | 1 App | TypeScript, React, Svelte | Part VII | Front-end engineer |
 | 2 Service | Rust, with axum for the API | Parts IV, V and VI | Backend engineer |
-| 3 Database | PostgreSQL, Redis | 6.5 to 6.8, 8.4, 8.5 | Backend engineer |
+| 3 Database | PostgreSQL, Redis | [6.5](../part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md) to [6.8](../part-06-backend-engineering-with-rust/08-caching.md), 8.4, 8.5 | Backend engineer |
 | 4 Events | An outbox, Kafka, Flink | 6.11, 6.12, 8.10, 11.4, 11.5 | Backend engineer, data engineer |
 | 5 Data platform | Airflow, Iceberg, dbt, DuckDB, ClickHouse | Parts X and XI | Data engineer, analytics engineer |
 | 6 Analytics | SQL, Polars, dashboards, experiments | Part III, 10.11, 12.16 | Data analyst, data scientist |
@@ -72,7 +72,7 @@ The program `tour.py` runs all nine stations on your computer. Small stand-ins r
 | --- | --- | --- |
 | Python’s own web server | A service in Rust with axum | 6.3 |
 | SQLite, a database in one file | PostgreSQL | [6.5](../part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md) |
-| A dictionary with the places of the drivers | Redis | 6.8 |
+| A dictionary with the places of the drivers | Redis | [6.8](../part-06-backend-engineering-with-rust/08-caching.md) |
 | A text file with one event per line | Kafka | 6.11, 11.4 |
 | A Parquet file and DuckDB | Iceberg tables, dbt and ClickHouse | 10.8, 10.9, 11.3 |
 | Two numbers inside the service | An inference service | 18.5 |

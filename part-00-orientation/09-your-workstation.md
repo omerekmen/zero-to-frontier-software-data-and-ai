@@ -196,7 +196,7 @@ Lisbon
 ```
 
 - `--detach` starts the servers in the background, and `--wait` waits until their health checks succeed.
-- `EX 60` tells Redis to forget the value after 60 seconds. This is what a cache is for (chapter 6.8).
+- `EX 60` tells Redis to forget the value after 60 seconds. This is what a cache is for (chapter [6.8](../part-06-backend-engineering-with-rust/08-caching.md)).
 - `docker compose down` deletes the containers and keeps the volume `db` with the data of PostgreSQL. With `--volumes` it deletes the data too.
 - Many older guides mount the volume at `/var/lib/postgresql/data`. Since version 18 the right place is `/var/lib/postgresql`.
 

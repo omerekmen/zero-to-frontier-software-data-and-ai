@@ -1,0 +1,9 @@
+the page of the hotel has 148 things, and its text 15689 bytes
+
+microseconds for one look                          we wait  the server works
+PostgreSQL puts it together                        2193.07            1988.2
+Redis has the text, and we read it                  144.31              34.1
+Redis has the text, and we only hand it on           83.11              35.4
+the same, with our line by hand                      75.41              31.0
+the same, a hundred people on one line                7.03               4.2
+a note on our own desk                                0.05

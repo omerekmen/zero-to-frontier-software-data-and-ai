@@ -1,0 +1,12 @@
+4. 1.20 ms and 1.01 ms
+5. 5.4 of 100 are wrong
+6. LRU abcdDCefdc, with a hand abcdDCefDC
+7. 0.001 degrees: 111 by 87 metres, 10,400 keys, 0.3 hits
+7. 0.01 degrees: 1,110 by 866 metres, 104 keys, 21.1 hits
+9. nobody falls: 3 of 20 orders are wrong
+9. he falls after the change: 6 of 10 orders are wrong
+13. beta = 1: in 8.8 of 100 cases, nobody goes before the end; the formula says 9.1
+13. beta = 2: in 0.9 of 100 cases, nobody goes before the end; the formula says 0.8
+16. 200 questions a second, 10 µs for a wrong answer: 33.9 s
+16. 800 questions a second, 10 µs for a wrong answer: 17.0 s
+16. 200 questions a second, 1000 µs for a wrong answer: 3.4 s

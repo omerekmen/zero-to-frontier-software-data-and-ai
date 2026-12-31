@@ -1,6 +1,6 @@
 # 6.7 Beyond relational
 
-[Contents](../README.md) · [Part VI](README.md) · [← 6.6 Data access in Rust](06-data-access-in-rust.md) · [Code](code/)
+[Contents](../README.md) · [Part VI](README.md) · [← 6.6 Data access in Rust](06-data-access-in-rust.md) · [6.8 Caching →](08-caching.md) · [Code](code/)
 
 You see a bird in the garden, and you want to know what it is called. There is a good book about birds in the house. But its pages stand in the order of the names. So in order to find the bird, you have to know what it is called. And if you knew this, you would not need the book.
 
@@ -1358,10 +1358,10 @@ Clara looks at the program in the corner.
 
 “And who tells it when something has changed?”
 
-***What do you know when you come, and what do you want to take home?*** The hotel wants to take home what it had a moment ago. This is the cheapest wish in the world, and there is hardly another one with which one can make so many mistakes. Chapter 6.8 is about caching: what one may remember, for how long, and who has to know when it is not true any more.
+***What do you know when you come, and what do you want to take home?*** The hotel wants to take home what it had a moment ago. This is the cheapest wish in the world, and there is hardly another one with which one can make so many mistakes. Chapter [6.8](08-caching.md) is about caching: what one may remember, for how long, and who has to know when it is not true any more.
 
 ---
 
-[Contents](../README.md) · [Part VI](README.md) · [← 6.6 Data access in Rust](06-data-access-in-rust.md) · [Code](code/)
+[Contents](../README.md) · [Part VI](README.md) · [← 6.6 Data access in Rust](06-data-access-in-rust.md) · [6.8 Caching →](08-caching.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

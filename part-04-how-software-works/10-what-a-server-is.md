@@ -1076,7 +1076,7 @@ One group stands in none of your logs: those who never came in. They were refuse
 Now you are ready for the evening of the first page. What do you do in the minute when everybody asks at once?
 
 1. **Say no early.** Whoever finds no place in the short queue hears 503 at once, best with a header `Retry-After` that says when it makes sense to come back.
-2. **Hand out what is the same for all.** The page, the pictures and the prices of this minute can come from the reception, without asking the app (chapters [4.8](08-http-and-the-web.md) and 6.8).
+2. **Hand out what is the same for all.** The page, the pictures and the prices of this minute can come from the reception, without asking the app (chapters [4.8](08-http-and-the-web.md) and [6.8](../part-06-backend-engineering-with-rust/08-caching.md)).
 3. **Leave out what is only nice to have**, such as the weather or the list of the last rides (chapter [4.5](05-concurrency.md)).
 4. **Then start more copies.** This is the last step, and not the first one, because a new copy needs minutes, and the rush is here now.
 

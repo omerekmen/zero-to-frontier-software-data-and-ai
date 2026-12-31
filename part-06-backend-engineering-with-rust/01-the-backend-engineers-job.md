@@ -81,7 +81,7 @@ Ana will never see this house. What does she expect from it?
 | The promise | If nobody keeps it | More about it |
 | --- | --- | --- |
 | **It is right** | The button says 7.20 euros, and the bank takes 14.40 | [6.4](04-rest-and-grpc-apis-in-rust.md) to [6.6](06-data-access-in-rust.md), 6.15 |
-| **It is in time** | The wheel turns for nine seconds, and she taps again | 6.2, 6.8 |
+| **It is in time** | The wheel turns for nine seconds, and she taps again | 6.2, [6.8](08-caching.md) |
 | **Nothing gets lost** | She has read *It is on its way*, and at Rides nobody knows about it | [6.5](05-relational-databases-in-depth.md), 6.11, 6.12 |
 | **It is only for her** | A stranger can see what she has lost, and where she lives | 6.9, 6.10 |
 | **It is there tonight, and next year** | The server has stopped on Saturday, and the first person who notices it is Ana | 6.14 to 6.16 |
@@ -138,7 +138,7 @@ What does it cost if at most one of 100 guests may find an empty door?
 
 Nobody has made a mistake at the quiet door. Work that is done before only pays if somebody comes for it in time. This is why the front page of a newspaper is always ready, and why the list of *your* lost things is made when you ask for it.
 
-Keep this picture in mind. In chapter 6.8, it comes back under the name *cache*, and it will be the same two questions: how often does somebody ask, and how quickly does it get old?
+Keep this picture in mind. In chapter [6.8](08-caching.md), it comes back under the name *cache*, and it will be the same two questions: how often does somebody ask, and how quickly does it get old?
 
 ## [L1] What does she do all day?
 

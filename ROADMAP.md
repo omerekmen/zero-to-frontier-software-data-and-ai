@@ -277,7 +277,7 @@ Part VI builds the services of Rides in Rust, from a raw socket to a tested, obs
 | 6.5 | [Relational databases in depth](part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md) | The relational model, normalization, B-tree indexes, query plans, transactions, isolation levels, locks and MVCC in PostgreSQL | L2–L5 |
 | 6.6 | [Data access in Rust](part-06-backend-engineering-with-rust/06-data-access-in-rust.md) | sqlx, connection pools, migrations, the N+1 problem, ORMs (Diesel, SeaORM) against plain SQL | L2–L4 |
 | 6.7 | [Beyond relational](part-06-backend-engineering-with-rust/07-beyond-relational.md) | Key-value, document, wide-column, search, time-series and graph stores; how to choose | L2–L5 |
-| 6.8 | Caching | Cache-aside, write-through and write-behind, expiry and invalidation, stampedes, Redis from Rust | L2–L5 |
+| 6.8 | [Caching](part-06-backend-engineering-with-rust/08-caching.md) | Cache-aside, write-through and write-behind, expiry and invalidation, stampedes, Redis from Rust | L2–L5 |
 | 6.9 | Authentication and authorization | Sessions and cookies, password hashing (Argon2, bcrypt), JWT, OAuth 2.0 and OpenID Connect, RBAC and ABAC | L2–L5 |
 | 6.10 | Web and API security | OWASP Top 10, input validation, CORS and CSP, rate limiting, secrets, dependency audits | L2–L5 |
 | 6.11 | Asynchronous work and messaging | Background jobs, queues against logs, RabbitMQ and Kafka, consumer groups, delivery guarantees | L3–L5 |
@@ -667,11 +667,11 @@ Part IV, the foundation that every new track needs, is complete as well. All twe
 
 Part V, about design and construction, is complete, too. All thirteen chapters are written and in review, in [Part V](part-05-software-design-and-construction/README.md): 5.1, Programming paradigms, 5.2, Clean code, 5.3, Design principles, 5.4, Design patterns, 5.5, Testing software, 5.6, Refactoring and legacy code, 5.7, Domain-driven design, 5.8, Application architecture, 5.9, Architectural styles, 5.10, API design, 5.11, Documenting and deciding, 5.12, Working as a software team, and 5.13, AI-assisted software development.
 
-Part VI, the backend in Rust, has begun. The first seven of its eighteen chapters are written and in review, in [Part VI](part-06-backend-engineering-with-rust/README.md): 6.1, The backend engineer's job, 6.2, Async Rust, 6.3, An HTTP service from scratch, 6.4, REST and gRPC APIs in Rust, 6.5, Relational databases in depth, 6.6, Data access in Rust, and 6.7, Beyond relational.
+Part VI, the backend in Rust, has begun. The first eight of its eighteen chapters are written and in review, in [Part VI](part-06-backend-engineering-with-rust/README.md): 6.1, The backend engineer's job, 6.2, Async Rust, 6.3, An HTTP service from scratch, 6.4, REST and gRPC APIs in Rust, 6.5, Relational databases in depth, 6.6, Data access in Rust, 6.7, Beyond relational, and 6.8, Caching.
 
 Writing continues in this order, the backend before the data parts because their capstones ingest from it:
 
-1. Parts VI and VII: the Rides backend, then its web apps. The next chapter is 6.8, Caching.
+1. Parts VI and VII: the Rides backend, then its web apps. The next chapter is 6.9, Authentication and authorization.
 2. Part X: data engineering on top of the running backend.
 3. Parts XIII to XVI: deep learning and LLMs.
 4. Parts VIII, IX and XI: scale, operations and data platforms.

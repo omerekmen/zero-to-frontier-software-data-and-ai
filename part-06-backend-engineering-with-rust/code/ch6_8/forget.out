@@ -1,0 +1,19 @@
+200,000 notes, and all of them get too old at the same moment
+
+                               notes in the room   megabytes   one note says
+before                                         0         1.6         nothing
+all of them are written                  200,000        40.4      its answer
+a moment after the time                  199,999        38.2         nothing
+0.2 seconds later                        134,338        27.6         nothing
+0.5 seconds later                         66,759        16.7         nothing
+1.0 seconds later                              0         1.7         nothing
+2.0 seconds later                              0         1.7         nothing
+
+1,000 badges for a month, and then 60,000 notes for a minute, in a room of 30 MB
+
+who has to go         badges that are left     notes   Redis said no
+noeviction                           1,000    27,275          32,725
+allkeys-lru                             19    27,111               0
+allkeys-lfu                            367    27,165               0
+volatile-lru                            38    27,098               0
+volatile-ttl                         1,000    27,046               0

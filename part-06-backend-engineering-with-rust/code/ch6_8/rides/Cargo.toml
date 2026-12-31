@@ -1,0 +1,58 @@
+# The house of chapter 6.6 begins to remember something.
+[workspace]
+members = ["crates/*"]
+resolver = "3"
+
+[workspace.package]
+version = "0.8.0"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT"
+publish = false
+
+[workspace.dependencies]
+# from the chapters 6.1 to 6.4, and nothing in them has changed
+accounts = { path = "../../ch6_1/rides/crates/accounts" }
+city = { path = "../../ch6_2/rides/crates/city" }
+desk = { path = "../../ch6_3/rides/crates/desk" }
+proto = { path = "../../ch6_4/rides/crates/proto" }
+paper = { path = "../../ch6_4/rides/crates/paper" }
+rules = { path = "../../ch6_4/rides/crates/rules" }
+things = { path = "../../ch6_1/rides/crates/things" }
+words = { path = "../../ch6_1/rides/crates/words" }
+# from chapter 6.6. Only the shelf is another one, and nobody upstairs notices it
+counter = { path = "crates/counter" }
+office = { path = "crates/office" }
+old = { package = "shelf", path = "../../ch6_6/rides/crates/shelf" }
+rest = { path = "crates/rest" }
+rpc = { path = "crates/rpc" }
+# new in this chapter
+board = { path = "crates/board" }
+shelf = { path = "crates/shelf" }
+town = { path = "crates/town" }
+# by hand, without a package of others
+notes = { path = "crates/notes" }
+talk = { path = "crates/talk" }
+# from outside, as in chapter 6.6
+axum = { version = "0.8.9", default-features = false, features = ["http1", "http2", "json", "tokio"] }
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+http-body-util = "0.1"
+hyper = { version = "1.13", features = ["http1", "http2", "server"] }
+hyper-util = { version = "0.1", features = ["server-auto", "service", "tokio"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sqlx = { version = "0.9.1", default-features = false, features = ["macros", "migrate", "postgres", "runtime-tokio", "time"] }
+tokio = { version = "~1.53", features = ["io-std", "io-util", "macros", "net", "rt-multi-thread", "signal", "sync", "time"] }
+tonic = { version = "0.14.10", default-features = false, features = ["codegen", "router"] }
+tonic-types = "0.14.10"
+# and new
+redis = { version = "1.8.5", default-features = false, features = ["connection-manager", "tokio-comp"] }
+
+[workspace.lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "warn"
+await_holding_lock = "deny"
+large_futures = "warn"

@@ -1,0 +1,17 @@
+what the hotel has lost: 17,280 questions a day, and 9 changes
+  we remember it             walks   wrong answers    oldest mistake
+  not at all                17,280               0               0 s
+  for 10 seconds             8,640               4               5 s
+  for 1 minute               1,440              36              55 s
+  for 10 minutes               144             420             482 s
+  for 1 hour                    24           2,056           2,282 s
+  until the bell rings          10               0               0 s
+
+how many cars are free at the harbour: 40,000 questions a day, and 20,000 changes
+  we remember it             walks   wrong answers    oldest mistake
+  not at all                40,000               0               0 s
+  for 10 seconds             7,093          20,178              10 s
+  for 1 minute               1,391          35,784              60 s
+  for 10 minutes               144          39,635             599 s
+  for 1 hour                    24          39,934           3,599 s
+  until the bell rings      13,395               0               0 s

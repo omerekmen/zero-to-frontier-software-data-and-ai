@@ -1,0 +1,27 @@
+[package]
+name = "rush"
+description = "All measurements of this chapter"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+old.workspace = true
+
+[dev-dependencies]
+board.workspace = true
+notes.workspace = true
+redis.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+shelf.workspace = true
+sqlx.workspace = true
+talk.workspace = true
+tokio.workspace = true
+town.workspace = true
+words.workspace = true
+
+[lints]
+workspace = true

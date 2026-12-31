@@ -1,0 +1,5 @@
+the page has 200 lines and 10,168 bytes
+
+as it comes out of its box          79.5 ms   seq scan on rides and seq scan on things
+one page costs what it really costs  10.7 ms   seq scan on things and index scan on rides_pkey
+and with a list by day              10.2 ms   index scan on things_day_idx and index scan on rides_pkey

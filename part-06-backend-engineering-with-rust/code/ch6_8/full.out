@@ -1,0 +1,22 @@
+the million rides of our year: of 100 questions, so many find no note
+
+                  longest quiet goes (LRU)              first in goes (FIFO)
+  room for            time   formula    played            time   formula    played
+       100           0.9 h      97.2      97.2           0.9 h      97.2      97.3
+     1,000          10.1 h      76.4      76.5          11.2 h      78.2      78.3
+     3,000          40.2 h      45.1      45.4          52.9 h      49.7      50.0
+
+a walk costs 12,000 µs, and a wrong answer 10 µs; 200 questions a second
+what does one second cost?
+
+  good for     the walks     wrong answers    together
+       4 s      2,996 µs             41 µs    3,037 µs
+       9 s      1,333 µs             91 µs    1,423 µs
+      17 s        706 µs            167 µs      873 µs
+      34 s        353 µs            316 µs      669 µs
+      68 s        176 µs            567 µs      743 µs
+     136 s         88 µs            931 µs    1,019 µs
+     272 s         44 µs          1,336 µs    1,380 µs
+     544 s         22 µs          1,648 µs    1,670 µs
+
+the best time: 34 s by the formula, 39 s by trying

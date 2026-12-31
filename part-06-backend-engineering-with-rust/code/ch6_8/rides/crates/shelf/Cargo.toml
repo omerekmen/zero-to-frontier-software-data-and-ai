@@ -1,0 +1,19 @@
+[package]
+name = "shelf"
+description = "The shelf of chapter 6.6, and a few notes in front of it. Upstairs, nobody notices anything"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+accounts.workspace = true
+notes.workspace = true
+old.workspace = true
+sqlx.workspace = true
+tokio.workspace = true
+words.workspace = true
+
+[lints]
+workspace = true

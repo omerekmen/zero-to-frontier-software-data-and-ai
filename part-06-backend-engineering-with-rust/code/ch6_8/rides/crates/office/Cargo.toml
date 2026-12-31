@@ -1,0 +1,20 @@
+[package]
+name = "office"
+description = "The office of chapter 6.6. Only its ears are new"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+accounts.workspace = true
+city.workspace = true
+shelf.workspace = true
+sqlx.workspace = true
+things.workspace = true
+tokio.workspace = true
+words.workspace = true
+
+[lints]
+workspace = true
