@@ -1,0 +1,20 @@
+                                             a   b   c   d   e   f   g   h   i   j
+1 a password                                IN  IN  IN   -   -  IN   -  IN  IN  IN
+2 digits in a message                        -   -  IN  IN  IN  IN   -   -  IN  IN
+3 a password, and digits in a message        -   -  IN  +a  +a  IN   -   -  IN  IN
+4 a password, and a code from an app         -  IN  IN   -   -  IN   -   -  IN  IN
+5 a password, and a tap on the phone         -   -  IN   -   -  IN  +a   -  IN  IN
+6 a password, and a number to type over      -   -  IN   -   -  IN   -   -  IN  IN
+7 a passkey in her phone                     -   -   -   -   -  IN   -  IN  IN  IN
+8 a key on her key ring, and its number      -   -   -   -   -   -   -   -  IN  IN
+
+    a  he knows her password from another house
+    b  he has read our tables
+    c  he has a false door
+    d  he has taken over her number
+    e  he has her phone, locked
+    f  he has her phone, and its number
+    g  he asks until she is tired
+    h  he has taken over the account that copies her keys
+    i  he sits in her browser
+    j  he calls our help desk

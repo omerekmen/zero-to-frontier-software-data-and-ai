@@ -1,0 +1,30 @@
+so many         its                   the owner has           strangers
+   fit       owner  a stranger        to try again          who get in
+     0            0           0          0.0 of 100              1 in 1
+     1            0           3          0.0 of 100              1 in 1
+     2            1       10476          0.0 of 100              1 in 1
+     3            6      308662          0.0 of 100              1 in 1
+     4           28      494799          0.1 of 100              1 in 1
+     5           57      159391          0.3 of 100              1 in 5
+     6          122       23959          0.9 of 100             1 in 37
+     7          217        2463          2.1 of 100            1 in 369
+     8          420         219          4.3 of 100           1 in 4049
+     9          644          28          8.5 of 100          1 in 35714
+    10          949           0         14.9 of 100                none
+    11         1247           0         24.4 of 100                none
+    12         1395           0         36.9 of 100                none
+    13         1291           0         50.9 of 100                none
+    14         1195           0         63.8 of 100                none
+    15          984           0         75.7 of 100                none
+    16          626           0         85.6 of 100                none
+    17          408           0         91.8 of 100                none
+    18          216           0         95.9 of 100                none
+    19          121           0         98.1 of 100                none
+
+9 points are enough. We look for a stranger among so many people. He is one of them:
+         1     0.003 of 100 times
+        10     0.028 of 100 times
+       100     0.280 of 100 times
+      1000     2.761 of 100 times
+     10000    24.422 of 100 times
+    100000    93.919 of 100 times

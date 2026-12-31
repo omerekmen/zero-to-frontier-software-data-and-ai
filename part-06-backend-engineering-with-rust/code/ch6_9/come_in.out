@@ -1,0 +1,9 @@
+Who am I?                               nobody
+Please send me digits                   {}
+Here they are                           {"good_for": 2592000}
+Which cookies does the page see?        [""]
+Please make a key                       guest, digits, 1 key(s)
+I go home                               {}
+Who am I?                               nobody
+I come back, and show my finger         guest, key, 1 key(s)
+Somebody else has my phone              NotAllowedError

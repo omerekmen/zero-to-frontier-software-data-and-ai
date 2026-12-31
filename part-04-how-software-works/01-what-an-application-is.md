@@ -251,7 +251,7 @@ It works, but it is a toy. The Python documentation itself [warns](https://docs.
 | A server for thousands of phones | One slow phone should not block the others | 4.10, 6.3 |
 | A key for every tap | A request that is sent twice should not order two cars | 5.10 |
 | A database for several programs | Reports, backups and a second server need the rides, too | [6.5](../part-06-backend-engineering-with-rust/05-relational-databases-in-depth.md) |
-| Accounts | At the moment, everybody sees everybody’s rides | 6.9 |
+| Accounts | At the moment, everybody sees everybody’s rides | [6.9](../part-06-backend-engineering-with-rust/09-authentication-and-authorization.md) |
 | A watchman | Somebody must notice when the server stops at night | 9.9 |
 
 ## [L2] The same tap from inside

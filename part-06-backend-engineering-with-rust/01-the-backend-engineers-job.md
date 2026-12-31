@@ -83,7 +83,7 @@ Ana will never see this house. What does she expect from it?
 | **It is right** | The button says 7.20 euros, and the bank takes 14.40 | [6.4](04-rest-and-grpc-apis-in-rust.md) to [6.6](06-data-access-in-rust.md), 6.15 |
 | **It is in time** | The wheel turns for nine seconds, and she taps again | 6.2, [6.8](08-caching.md) |
 | **Nothing gets lost** | She has read *It is on its way*, and at Rides nobody knows about it | [6.5](05-relational-databases-in-depth.md), 6.11, 6.12 |
-| **It is only for her** | A stranger can see what she has lost, and where she lives | 6.9, 6.10 |
+| **It is only for her** | A stranger can see what she has lost, and where she lives | [6.9](09-authentication-and-authorization.md), 6.10 |
 | **It is there tonight, and next year** | The server has stopped on Saturday, and the first person who notices it is Ana | 6.14 to 6.16 |
 
 If a page looks wrong, everybody can see it. If one of these promises is broken, nobody sees it, until it hurts. This is the difficult side of this job. So a backend engineer spends much of her time on things that make the invisible visible: tests, logs and numbers.
@@ -340,7 +340,7 @@ connection: close
 [{"thing":4,"what":"a \"red\" wallet","home":"5.55 euros"}]
 ```
 
-Every letter shows a **badge**. Today it is only a word, and everybody who has heard it can use it. Chapter 6.9 makes it safe.
+Every letter shows a **badge**. Today it is only a word, and everybody who has heard it can use it. Chapter [6.9](09-authentication-and-authorization.md) makes it safe.
 
 ### The office decides
 
@@ -899,7 +899,7 @@ What can Ana really rely on, if she only had our small house?
 | If she has read *It is on its way*, it is stored | There is no answer without a receipt, and no receipt without `sync_data` | the disk itself breaks. There is only one (chapter 8.4) |
 | Twenty taps are one wish | Only one can decide at a time, and a test taps twenty times at once | two servers work on the same folder. Each of them has a shelf of its own in its memory |
 | The courier gets every letter at least once | First the letter, and then the new place | somebody deletes the file |
-| A stranger cannot find out what others have lost | The same answer for *not yours* and for *does not exist* | she steals a badge (chapter 6.9) |
+| A stranger cannot find out what others have lost | The same answer for *not yours* and for *does not exist* | she steals a badge (chapter [6.9](09-authentication-and-authorization.md)) |
 | A strange letter does not stop the server | At most 8,192 bytes, at most five seconds of silence, and no `unwrap` | many strangers come at once, and each of them sends one sign every four seconds. They hold their threads for hours (chapters 6.2 and 6.10) |
 
 The second line is the most important one. Our house stands on one computer, and it decides in its memory. We have started it twice. Both servers said yes to Ana, and two couriers were on their way with one umbrella. This is the reason why nearly every backend gives its memory away, to a database that all servers share. Chapter [6.5](05-relational-databases-in-depth.md) does this.

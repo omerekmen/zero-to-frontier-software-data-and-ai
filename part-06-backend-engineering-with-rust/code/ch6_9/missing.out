@@ -1,0 +1,19 @@
+without this line                         tests that say no
+nothing                                   -
+digits: five tries                        five tries and no more, and 1 more
+digits: only once                         the digits are good once, and 1 more
+digits: ten messages a day                no more than ten messages in a day
+a question: only once                     a signed letter opens the door once, and 2 more
+a new key: the question of this person    nobody answers the question of somebody else
+a second key: only with a key             the first key is easy and the second one is not, and 2 more
+a proof: at most five minutes old         the first key is easy and the second one is not, and 1 more
+a letter: for our house                   ten letters and only one opens[for another house]
+a letter: of the right kind               ten letters and only one opens[a letter of another kind]
+a letter: only once                       ten letters and only one opens[the same letter again]
+a badge: the old one goes                 every proof gives a new badge
+a badge: too old if nobody uses it        a badge gets too old
+the bell at the door                      go home everywhere also in the other house, and 5 more
+a browser: only from our own pages        a browser gets a cookie and the page never sees the badge, and 1 more
+a browser: never two badges               a browser gets a cookie and the page never sees the badge
+a visit: only his own ones                only the courier who carries it
+two managers: one after the other         two managers at the same moment

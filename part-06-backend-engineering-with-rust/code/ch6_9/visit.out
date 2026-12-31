@@ -1,0 +1,14 @@
+At the door of rides.localhost
+    Ana makes a key                                           welcome, Ana
+    she comes back, and shows it                              come in, Ana
+    somebody else holds her phone                             Chrome says NotAllowedError
+At the door of rides-help.localhost, which looks exactly the same
+    it asks for her key of rides.localhost                    Chrome says SecurityError
+    it asks for a key of its own                              Chrome says NotAllowedError
+    it even talks her into making one                         the house says no: the door
+    now it asks for this one, and passes it on                the house says no: the door
+
+A new key: a slip of 164 bytes. An old one: 37 bytes,
+a signature of 72 bytes, and this note of the browser:
+    {"type":"webauthn.get", "challenge":"gN3k...", "origin":"http://rides.localhost:PORT", "crossOrigin":false, "other_keys_can_be_added_here":"do not compare clientDataJSON against a template. See https://goo.gl/yabPex"}
+    the marks on the slip: 00011101

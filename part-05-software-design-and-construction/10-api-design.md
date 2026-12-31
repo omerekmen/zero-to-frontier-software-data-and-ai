@@ -802,7 +802,7 @@ If one guest asks a thousand times in a second, all the others have to wait. So 
 
 ### Whose ride is this?
 
-Nuno looks at `/rides/17`. What happens if he tries `/rides/18`? If the door only asks *are you a guest?*, and not *is this your ride?*, he sees where a stranger has gone. This is the [first danger](https://owasp.org/API-Security/editions/2023/en/0xa1-broken-object-level-authorization/) on the list of dangers from above, and it is found very often. An address is not a permission. The door has to ask this question again for every single thing (chapter 6.9).
+Nuno looks at `/rides/17`. What happens if he tries `/rides/18`? If the door only asks *are you a guest?*, and not *is this your ride?*, he sees where a stranger has gone. This is the [first danger](https://owasp.org/API-Security/editions/2023/en/0xa1-broken-object-level-authorization/) on the list of dangers from above, and it is found very often. An address is not a permission. The door has to ask this question again for every single thing (chapter [6.9](../part-06-backend-engineering-with-rust/09-authentication-and-authorization.md)).
 
 ### What goes wrong
 
@@ -950,7 +950,7 @@ So as a guest, you cannot rely on the politeness of a door. Read like the carefu
 
 ### What is missing in our door
 
-It does not ask who you are (chapter 6.9). It has no budget for anybody (chapter 6.10). It never forgets a key, so its shelf grows forever. And it is one single process with one file. It is made for learning, and it must not stand on a street.
+It does not ask who you are (chapter [6.9](../part-06-backend-engineering-with-rust/09-authentication-and-authorization.md)). It has no budget for anybody (chapter 6.10). It never forgets a key, so its shelf grows forever. And it is one single process with one file. It is made for learning, and it must not stand on a street.
 
 ## [L5] A promise to a thousand strangers
 

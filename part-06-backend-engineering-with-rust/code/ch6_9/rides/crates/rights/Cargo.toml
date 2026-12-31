@@ -1,0 +1,15 @@
+[package]
+name = "rights"
+description = "Who may do what? Here is no database, no network and no clock"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+accounts.workspace = true
+words.workspace = true
+
+[lints]
+workspace = true

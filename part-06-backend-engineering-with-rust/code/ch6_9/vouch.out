@@ -1,0 +1,24 @@
+1  Marta's browser -> desk      I want to come in
+2  desk -> Marta's browser      Go to https://accounts.example/authorize
+        response_type = code
+        client_id = desk
+        redirect_uri = https://desk.rides.example/back
+        scope = openid
+        state = kCnyjHzxIL...
+        nonce = Rh8H0ZvUEl...
+        code_challenge = I5LESGVJFh...
+        code_challenge_method = S256
+3  office -> Marta's browser    I know you, Marta. Go to https://desk.rides.example/back
+        code = sN2cgPWWN4...
+        state = kCnyjHzxIL...
+        iss = https://accounts.example
+4  Marta's browser -> desk      Here I am again
+5  desk -> office               the code, and the answer to the riddle
+6  office -> desk               a letter with a seal
+        iss = https://accounts.example
+        sub = marta
+        aud = desk
+        nonce = Rh8H0ZvUEl...
+        iat = 1798822800
+        exp = 1798826400
+7  desk -> Marta's browser      Come in, marta

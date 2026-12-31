@@ -1,0 +1,25 @@
+as it comes                                         fastapi           aspnet           spring
+new password: Ab1!ef                                    yes              yes              yes
+new password: a grey hat and 14 oranges                 yes               no              yes
+what it keeps of a password                 Argon2id 64 MiB   PBKDF2 100,000        bcrypt 10
+two passwords, equal up to sign 72                different        different          refused
+no after ... ms: known, unknown name                 147, 1            85, 3           92, 88
+on the cookie, besides HttpOnly                  Secure Lax              Lax                -
+comes in: a key without a finger                        yes               no              yes
+comes in: a key at another page                          no               no               no
+works: a form on a foreign page                         yes              yes               no
+works: her cookie, after she has left                    no              yes               no
+comes in: her key, after 9 wrong tries                  yes               no              yes
+
+with our settings                                  fastapi           aspnet           spring
+new password: Ab1!ef                                     no               no               no
+new password: a grey hat and 14 oranges                 yes              yes              yes
+what it keeps of a password                 Argon2id 64 MiB   PBKDF2 220,000        bcrypt 10
+two passwords, equal up to sign 72                different        different          refused
+no after ... ms: known, unknown name               146, 141         167, 161           82, 81
+on the cookie, besides HttpOnly                  Secure Lax       Secure Lax       Secure Lax
+comes in: a key without a finger                         no               no               no
+comes in: a key at another page                          no               no               no
+works: a form on a foreign page                          no               no               no
+works: her cookie, after she has left                    no               no               no
+comes in: her key, after 9 wrong tries                  yes              yes              yes

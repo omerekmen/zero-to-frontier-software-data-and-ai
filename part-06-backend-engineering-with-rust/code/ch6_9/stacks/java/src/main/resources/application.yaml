@@ -1,0 +1,9 @@
+spring:
+  main:
+    banner-mode: "off"
+server:
+  address: 127.0.0.1
+logging:
+  level:
+    root: warn
+    house: warn

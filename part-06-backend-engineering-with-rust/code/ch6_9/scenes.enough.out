@@ -1,0 +1,15 @@
+links (he can only send links to Marta):
+    asked + nonce
+    asked + riddle
+    asked + state
+    exact + nonce
+    exact + riddle
+    exact + state
+late (he can also read old addresses, in a log):
+    asked + nonce
+    asked + riddle
+    exact + nonce + once
+    exact + once + riddle
+quick (he reads every address, and he is quicker than she is):
+    asked + nonce
+    asked + riddle

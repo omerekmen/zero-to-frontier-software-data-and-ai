@@ -1,0 +1,19 @@
+Everybody can read it:
+
+head   eyJhbGciOiJFUzI1NiIsImtp... {"alg":"ES256","kid":"h1","typ":"rides-door+jwt"}
+words  eyJpc3MiOiJob3RlbC1oYXJi... {"iss":"hotel-harbour","aud":"https://rides.example","exp":1798822860,"jti":"7Qm2"}
+seal   -3V-RujfULEAXlAAnNqE4Cin... 64 bytes
+
+265 letters in all
+
+somebody shows                the house looks at    and if it forgets this look
+the right one                 come in, hotel-harbour
+without any seal              the kind of seal      come in, hotel-harbour
+sealed with our public key    the kind of seal      come in, hotel-harbour
+with his own key in it        the key               come in, hotel-harbour
+with other words              the seal              come in, hotel-harbour
+from the other hotel          the writer            come in, hotel-harbour
+for another house             the reader            come in, hotel-harbour
+from last month               the clock             come in, hotel-harbour
+a letter of another kind      the kind of letter    come in, hotel-harbour
+the same letter again         only once             come in, hotel-harbour

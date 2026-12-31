@@ -1,0 +1,15 @@
+the two houses have                             links       late        quick
+nothing                                         he she      he she      he she
+state                                           he          he          he she
+riddle                                          he          he          he
+riddle + exact                                  -           he          he
+riddle + exact + once                           -           -           he
+riddle + exact + once + state                   -           he          he
+riddle + asked                                  -           -           -
+riddle + exact + once + state + nonce + asked   -           -           -
+
+    he      he is in as Marta
+    she     Marta is in as him
+    links   he can only send links to Marta
+    late    he can also read old addresses, in a log
+    quick   he reads every address, and he is quicker than she is

@@ -999,7 +999,7 @@ And what can it still not do? The first four lines of this list are serious.
 | Somebody pulls the plug between the bank and the disk | Her money is held, a courier waits, and nobody knows why | 6.11 and 6.12 |
 | Two servers work with the same folder | Two couriers come, as in chapter [6.1](01-the-backend-engineers-job.md). Each of them keeps the shelf in its own memory | [6.5](05-relational-databases-in-depth.md) |
 | The work itself falls over, because of a mistake of ours | The line may already be stored. Still, Ana hears *please try again later* for ever, up to the next morning | Exercise 14, and 6.12 |
-| Somebody finds out her badge | He gets everything that is hers | 6.9 |
+| Somebody finds out her badge | He gets everything that is hers | [6.9](09-authentication-and-authorization.md) |
 | The house is full | Whoever comes now waits in front of the door, and does not know why | 6.10 and 8.11 |
 
 The first line is the real price of asking the bank and the couriers. As long as we only wrote to our own disk, there was one single point of no return. Now there are three houses with books of their own, and no `await` in the world can close them in the same moment. Async helps you to wait for others. It does not help you to agree with them.

@@ -1,0 +1,7 @@
+                              one guess       a million words    room for       of them fit
+                            on one core    against 214 people   one guess       into 24 GiB
+SHA-256, no salt                0.10 µs           0.1 seconds           -                 -
+PBKDF2, 600,000 times             80 ms            197.9 days           -                 -
+bcrypt, cost 10                   69 ms            170.4 days       4 KiB           6291456
+scrypt, 2^17                     296 ms             2.0 years     128 MiB               192
+Argon2id, 19 MiB, 2 times         20 ms             49.4 days      19 MiB              1293

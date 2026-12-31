@@ -1,0 +1,6 @@
+                                                    one look    if we take the badge back
+a badge, and a note on our own desk                   0.3 µs    gone when the bell has rung
+a badge, and a note on the board (Redis)             70.4 µs    gone at once
+a badge, and our table (PostgreSQL)                 612.1 µs    gone at once
+a letter with a seal, and a shared secret             1.1 µs    good until its end
+a letter with a seal, and a pair of keys            180.0 µs    good until its end

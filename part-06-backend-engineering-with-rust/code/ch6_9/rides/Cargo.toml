@@ -1,0 +1,65 @@
+# The house of chapter 6.8 gets a real door.
+[workspace]
+members = ["crates/*"]
+resolver = "3"
+
+[workspace.package]
+version = "0.9.0"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT"
+publish = false
+
+[workspace.dependencies]
+# from older chapters, and nothing in them has changed
+accounts = { path = "../../ch6_1/rides/crates/accounts" }
+board = { path = "../../ch6_8/rides/crates/board" }
+city = { path = "../../ch6_2/rides/crates/city" }
+desk = { path = "../../ch6_3/rides/crates/desk" }
+notes = { path = "../../ch6_8/rides/crates/notes" }
+paper = { path = "../../ch6_4/rides/crates/paper" }
+proto = { path = "../../ch6_4/rides/crates/proto" }
+rules = { path = "../../ch6_4/rides/crates/rules" }
+things = { path = "../../ch6_1/rides/crates/things" }
+town = { path = "../../ch6_8/rides/crates/town" }
+words = { path = "../../ch6_1/rides/crates/words" }
+# from the chapters 6.6 and 6.8. Only the shelf is another one, and nobody upstairs notices it
+counter = { path = "crates/counter" }
+office = { path = "crates/office" }
+old = { package = "shelf", path = "../../ch6_8/rides/crates/shelf" }
+rest = { path = "crates/rest" }
+rpc = { path = "crates/rpc" }
+# new in this chapter
+gate = { path = "crates/gate" }
+porter = { path = "crates/porter" }
+rights = { path = "crates/rights" }
+shelf = { path = "crates/shelf" }
+# from outside, as in chapter 6.8
+axum = { version = "0.8.9", default-features = false, features = ["http1", "http2", "json", "tokio"] }
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+http-body-util = "0.1"
+hyper = { version = "1.13", features = ["http1", "http2", "server"] }
+hyper-util = { version = "0.1", features = ["server-auto", "service", "tokio"] }
+redis = { version = "1.8.5", default-features = false, features = ["connection-manager", "tokio-comp"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sqlx = { version = "0.9.1", default-features = false, features = ["json", "macros", "migrate", "postgres", "runtime-tokio", "time"] }
+tokio = { version = "~1.53", features = ["io-std", "io-util", "macros", "net", "rt-multi-thread", "signal", "sync", "time"] }
+tonic = { version = "0.14.10", default-features = false, features = ["codegen", "router"] }
+tonic-types = "0.14.10"
+# and new: everything that has to do with secrets
+argon2 = { version = "0.6.0", default-features = false, features = ["alloc", "getrandom", "password-hash", "zeroize"] }
+getrandom = "0.4"
+hmac = "0.13"
+jsonwebtoken = { version = "12.0.0", default-features = false, features = ["rust_crypto"] }
+sha2 = "0.11"
+webauthn-rs = { version = "0.6.3", default-features = false, features = ["conditional-ui", "danger-allow-state-serialisation"] }
+
+[workspace.lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "warn"
+await_holding_lock = "deny"
+large_futures = "warn"

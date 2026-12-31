@@ -791,7 +791,7 @@ The same word, *check*, means four different things:
 | Where | The question | Example |
 | --- | --- | --- |
 | Door | Can I read this at all? | *Is this a number? Is something missing?* |
-| Office | Does it exist, and may this person do it? | *Do we know request 7?* Who may do what is the subject of chapter 6.9 |
+| Office | Does it exist, and may this person do it? | *Do we know request 7?* Who may do what is the subject of chapter [6.9](../part-06-backend-engineering-with-rust/09-authentication-and-authorization.md) |
 | Model | Is it allowed, here and now? | *Is there still a seat in the car?* |
 | Database | The last guard, if everybody else has slept | *Only one open trip for each driver* |
 

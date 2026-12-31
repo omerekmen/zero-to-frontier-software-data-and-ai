@@ -267,7 +267,7 @@ One look for each question, so *R* = 1. It hardly gets better than this. The pri
 
 ### Six digits at the door
 
-What could Rides need this for? In chapter 6.9, a guest will log in with her phone number. We send her six digits. They are good for five minutes, and only once. Nobody will ever want to see a list of all codes, and after five minutes, nobody wants to see this one, either. This is a coat.
+What could Rides need this for? In chapter [6.9](09-authentication-and-authorization.md), a guest will log in with her phone number. We send her six digits. They are good for five minutes, and only once. Nobody will ever want to see a list of all codes, and after five minutes, nobody wants to see this one, either. This is a coat.
 
 [Redis](https://redis.io) keeps its coats in memory. We talk to it over a line of our own. Its language is so simple that one can write it by hand. A command says first how many parts it has, and in front of each part stands how long it is:
 

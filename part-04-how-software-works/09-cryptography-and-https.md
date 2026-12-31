@@ -927,7 +927,7 @@ But never put the root certificate of a stranger into the list of your computer,
 | Check a file from somebody else | A signature, or a fingerprint from another place | MD5, SHA-1, a fingerprint from the same page |
 | Close a file or a value in a database | AES-256-GCM or ChaCha20-Poly1305 from a tested library | A cipher without a seal |
 | Sign something | Ed25519 | A method of your own |
-| Remember a password | A slow recipe that is made for passwords, such as Argon2id (chapter 6.9) | SHA-256. It is much too quick, so a thief can try billions of passwords per second |
+| Remember a password | A slow recipe that is made for passwords, such as Argon2id (chapter [6.9](../part-06-backend-engineering-with-rust/09-authentication-and-authorization.md)) | SHA-256. It is much too quick, so a thief can try billions of passwords per second |
 
 ### How a comparison gives a secret away
 
@@ -1368,7 +1368,7 @@ def read_ticket(secret: bytes, ticket: str, now: int) -> str | None:
     return visitor if now < int(until) else None
 ```
 
-Such a ticket has one weakness: you cannot take it back. If a visitor logs out, a copy of his ticket stays good until its time ends. Chapter 6.9 looks at both kinds.
+Such a ticket has one weakness: you cannot take it back. If a visitor logs out, a copy of his ticket stays good until its time ends. Chapter [6.9](../part-06-backend-engineering-with-rust/09-authentication-and-authorization.md) looks at both kinds.
 
 10. Probably, your server sends only its own passport, and not the one of the office in the middle. Look at it with `openssl s_client`, and give the server the file with the whole chain. Never advise the partner to switch off the check.
 11. Every letter carries its number. The receiver remembers the highest one, and 64 bits say which of the last 64 numbers it has already seen. Whatever is older is refused. It is important to check the seal first, and only then to change the list. `seal/src/window.rs` contains a solution, and its test compares it with a complete list.

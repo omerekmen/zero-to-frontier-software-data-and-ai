@@ -442,6 +442,75 @@ a saved SHA-256. The table of 54 caches in `twitter/` comes from the same source
 `sh run_all.sh /tmp/out` repeats everything in about half an hour. The Python tests alone start with
 `uv run --frozen board.py python -m pytest`.
 
+## 6.9 Authentication and authorization: `ch6_9/`
+
+Who is standing at the door, how do we know it, and what may he do? The first programs need nothing but Python. This one is
+the app that shows six digits every thirty seconds, and the house that believes them:
+
+```bash
+cd ch6_9
+python3.15 digits.py
+```
+
+The next one lets ten kinds of thieves walk through eight kinds of doors, by rules in plain words. With a number and a
+letter behind it, it tells how one of them comes in:
+
+```bash
+python3.15 thief.py
+python3.15 thief.py 4 c
+```
+
+And here you come in yourself, with your own finger, your face or your number. This opens the whole house on your computer,
+and prints the address for your browser. It needs PostgreSQL 19, Rust, and Docker on Linux for Redis:
+
+```bash
+uv run --frozen ../ch6_8/board.py env PYTHONPATH=../ch6_6:../ch6_4 python come_in.py
+```
+
+The folders `ch6_1` to `ch6_8` have to stand next to `ch6_9`, and so has `part-04-how-software-works`: the curve of our
+passkeys comes from chapter 4.9, and the browser from 4.8. All houses, databases and stores are new ones, and are gone
+afterwards.
+
+**What is made by hand is there to understand it.** `passkey.py`, `sealed.py`, `vouch.py`, `argon.py` and `finger/` follow
+the standards, and their results are the same as those of the libraries. But nobody has looked for holes in them. In a real
+house, take the libraries that `rides/` uses.
+
+**The thieves only work here.** `mistakes.py`, `sealed.py`, `scenes.py` and `visit.py` write wrong letters to houses that
+they open themselves on this computer. They know no other address.
+
+| File | What it is |
+| --- | --- |
+| `digits.py` | Six digits out of a secret and a clock (TOTP). With `new`, it works with the app on your phone |
+| `thief.py` | Eight doors and ten thieves, by rules that you can change |
+| `passkey.py`, `pocket.py` | WebAuthn by hand: what the house does, and what the phone and the browser do |
+| `mistakes.py` | Ten wrong letters. For each look that a house forgets, one of them comes in |
+| `visit.py` | A real Chrome at our house, and at a false one that looks the same |
+| `sealed.py` | JSON Web Tokens by hand, and ten letters that a careless reader believes |
+| `vouch.py` | One house vouches for another: OAuth 2.0 with PKCE, and OpenID Connect |
+| `scenes.py` | The same dance in all orders, with a thief who tries everything |
+| `argon.py` | Argon2id by hand, and a thief who has too little paper |
+| `rows.py` | PostgreSQL looks at every row itself, and two holes in this net |
+| `w3c.json` | Examples from the standard for passkeys. See [DATA.md](../../DATA.md) |
+| `come_in.py`, `apps.py` | The whole house for you, or for a Chrome without a screen. An app with our own phone in it |
+| `evening.py`, `homes.py`, `conftest.py` | What the other programs and the tests need |
+| `missing.py` | Leaves out one lock of our house after the other, and looks which test notices it |
+| `boxes.py`, `test_boxes.py` | The small door in three other stacks: as it comes out of the box, and with our settings |
+| `exercises.py` | The programs behind some of the answers |
+| `test_by_hand.py`, `test_passkey.py`, `test_porter.py`, `test_old_promises.py` | 125 tests. 30 of them are those of the chapters 6.4 and 6.6, and they must not notice that there is a porter now |
+
+| Folder | What it is |
+| --- | --- |
+| `finger/` | A sensor for invented fingers, without any package: 10,000 owners, and a million strangers |
+| `rides/crates/secret` | The kitchen for passwords: Argon2id with salt and pepper, two stoves and a short queue. Its example `guess` measures five ways to stir |
+| `rides/crates/rights` | Who may do what, without a database. `cargo run -p rights` prints the whole table |
+| `rides/crates/porter` | The five doors, the badges, the keys and the way back. Its example `price` measures one look at a badge and at a letter |
+| `rides/crates/gate` | The pages of the door, and the cookie for browsers |
+| `rides/crates/shelf`, `office`, `counter`, `rest`, `rpc`, `house` | The house of chapter 6.8, with a porter in front of it |
+| `stacks/` | The small door with FastAPI, with ASP.NET Core Identity and with Spring Security |
+
+`sh run_all.sh /tmp/out` repeats everything in about forty minutes. The Python tests alone start with
+`uv run --frozen ../ch6_8/board.py python -m pytest --ignore test_boxes.py`.
+
 ## Versions
 
 Rust 1.100.1, Tokio 1.53.4 and Python 3.15.2 on Linux (Ubuntu 24.04), on a virtual machine with two cores (Intel Xeon,
@@ -472,3 +541,9 @@ them stands in this repository. The times of this chapter come from the processo
 
 Chapter 6.8 adds one package in Rust, redis 1.8.5, with a BSD licence, and none in Python. It opens Redis 8.12.2 with
 Docker, as chapter 6.7 does. The times of this chapter come from the processor with 2.30 GHz.
+
+Chapter 6.9 adds argon2 0.6.0, webauthn-rs 0.6.3 and jsonwebtoken 12.0.0 in Rust, and only for one measurement bcrypt 0.19.3,
+scrypt 0.12.0 and pbkdf2 0.13.0. webauthn-rs has another licence than our code, the MPL 2.0. We only call it. The programs in
+Python that are made by hand need no package. For the other languages, there are argon2-cffi 25.1.0 and webauthn 3.0.1 with
+FastAPI, ASP.NET Core Identity 10.0.16 with Entity Framework Core and SQLite, and Spring Security 7.2.1 with webauthn4j
+0.31.11. `visit.py` and `come_in.py chrome` open Chrome 159. The times come from the processor with 2.10 GHz.

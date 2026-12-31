@@ -14,6 +14,7 @@ Most programs create their data themselves, or download them from their source o
 | Numbers from the histories of ten programs, in `history/`: no code, and no names of people | 5.13 | The six of chapter 5.12, and [CPython](https://github.com/python/cpython), [Linux](https://github.com/torvalds/linux), [PyTorch](https://github.com/pytorch/pytorch) and [ruff](https://github.com/astral-sh/ruff) | PSF License 2.0 (CPython), GPL 2.0 (Linux), BSD 3-Clause (PyTorch), MIT (ruff), the others as above |
 | Numbers from the code of a real backend and from one year of its changes, in `real/`: no code, and no names of people | 6.1 | [crates.io](https://github.com/rust-lang/crates.io), December 28, 2026 | MIT or Apache 2.0 |
 | Numbers about 54 caches of Twitter, in `twitter/` | 6.8 | [twitter/cache-trace](https://github.com/twitter/cache-trace), March 2020, by Juncheng Yang, Yao Yue and K. V. Rashmi (OSDI 2020) | CC BY 4.0 |
+| Examples of keys and signatures for passkeys, in `w3c.json` | 6.9 | [Web Authentication, Level 3](https://www.w3.org/TR/webauthn-3/), chapter 16, W3C, 2026 | [W3C Software and Document License](https://www.w3.org/copyright/software-license-2023/) |
 | Flights from New York in 2013, an excerpt | 12.9 | nycflights13 | CC0 |
 | Penguins of the Palmer Archipelago | 12.10 | Horst, Hill and Gorman, palmerpenguins, 2020 | CC0 |
 | An electrocardiogram, an excerpt of record 208 | 12.11 | Moody and Mark, MIT-BIH Arrhythmia Database, PhysioNet, through SciPy | ODC-BY 1.0 |

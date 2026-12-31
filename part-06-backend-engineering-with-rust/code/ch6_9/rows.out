@@ -1,0 +1,15 @@
+the right question                                        100 rides of 1 guests
+somebody forgets WHERE guest = 5                          1,000,000 rides of 10,000 guests
+
+Now the table has a rule of its own.
+nobody has said for whom we ask                           no: unrecognized configuration parameter "rides.guest"
+for guest 5, and WHERE is forgotten                       100 rides of 1 guests
+for guest 5, and somebody asks for guest 6                0 rides of 0 guests
+he writes a ride for guest 6                              no: new row violates row-level security policy for table "rides"
+the next one on the same line                             no: invalid input syntax for type integer: ""
+
+Two holes in this net.
+with SET instead of SET LOCAL, the next one on the line   100 rides of 1 guests
+the owner of the table                                    1,000,000 rides of 10,000 guests
+
+One question for 100 rides: 119 µs before, 114 µs with the rule

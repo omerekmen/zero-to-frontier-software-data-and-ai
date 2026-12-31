@@ -1,6 +1,6 @@
 # 6.8 Caching
 
-[Contents](../README.md) · [Part VI](README.md) · [← 6.7 Beyond relational](07-beyond-relational.md) · [Code](code/)
+[Contents](../README.md) · [Part VI](README.md) · [← 6.7 Beyond relational](07-beyond-relational.md) · [6.9 Authentication and authorization →](09-authentication-and-authorization.md) · [Code](code/)
 
 In October 2012, the research ship *Southern Surveyor* was on its way through the Coral Sea, between Australia and New Caledonia. The scientists on board wanted to know how the sea floor had come into being there. In front of them lay Sandy Island. It is 25 kilometres long and five wide, about as large as Manhattan. It stood in the data with which they worked, and in Google Earth, everybody could see it as a black spot. Only the chart beside the wheel knew nothing about it. There was water, and more than a thousand metres of it.
 
@@ -1378,10 +1378,10 @@ For a while, there is silence on the line.
 
 “And who knows it?”
 
-***How old may this answer be, and who tells it when it is wrong?*** For everything that we remember, we can say this now. But there is a question that comes before all of our notes, and we have never really asked it: who is standing at the door? Chapter 6.9 is about this. How does somebody prove who he is? How does a house remember it? And what may he do, once he is inside?
+***How old may this answer be, and who tells it when it is wrong?*** For everything that we remember, we can say this now. But there is a question that comes before all of our notes, and we have never really asked it: who is standing at the door? Chapter [6.9](09-authentication-and-authorization.md) is about this. How does somebody prove who he is? How does a house remember it? And what may he do, once he is inside?
 
 ---
 
-[Contents](../README.md) · [Part VI](README.md) · [← 6.7 Beyond relational](07-beyond-relational.md) · [Code](code/)
+[Contents](../README.md) · [Part VI](README.md) · [← 6.7 Beyond relational](07-beyond-relational.md) · [6.9 Authentication and authorization →](09-authentication-and-authorization.md) · [Code](code/)
 
 <sub>© 2026 Ömer Ekmen · Text and pictures: [CC BY-NC-SA 4.0](../LICENSE) · Code: [MIT](../LICENSE-CODE)</sub>

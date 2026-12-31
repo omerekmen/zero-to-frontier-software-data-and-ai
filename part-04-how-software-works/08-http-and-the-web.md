@@ -454,7 +454,7 @@ Whoever has the ticket is Ana. So it needs the same care as her password:
 | `Path=/` and the beginning `__Host-` | The browser accepts such a name only with all these rules, and only from exactly this host |
 | `Max-Age` | After thirty days, the browser throws it away |
 
-How passwords are kept, and what to do with many servers and many roles, is a topic of chapter 6.9.
+How passwords are kept, and what to do with many servers and many roles, is a topic of chapter [6.9](../part-06-backend-engineering-with-rust/09-authentication-and-authorization.md).
 
 ## [L3] How it works inside: the question that nobody asks
 

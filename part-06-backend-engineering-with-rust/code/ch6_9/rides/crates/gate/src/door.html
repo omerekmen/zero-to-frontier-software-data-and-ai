@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>The door of Rides</title>
+<style>
+  body { font: 1.1rem/1.5 system-ui; max-width: 30rem; margin: 3rem auto; padding: 0 1rem }
+  input, button { font: inherit; padding: .5rem; margin: .25rem 0; width: 100%; box-sizing: border-box }
+  output { display: block; margin-top: 1rem; white-space: pre-wrap }
+</style>
+<h1>The door of Rides</h1>
+<button id="key">Come in with a key: a finger, a face, or a number</button>
+<form id="digits">
+  <label>Or with your phone <input name="phone" type="tel" autocomplete="tel" placeholder="+351 912 345 678" required></label>
+  <button>Send me six digits</button>
+</form>
+<form id="said" hidden>
+  <label>The six digits <input name="digits" inputmode="numeric" autocomplete="one-time-code" required></label>
+  <button>Come in</button>
+</form>
+<div id="inside" hidden>
+  <button id="new">Make a key for this device</button>
+  <button id="leave">Go home</button>
+</div>
+<output id="says"></output>
+<script type="module">
+  const $ = (id) => document.getElementById(id);
+  const say = (words) => { $("says").textContent = words; };
+
+  async function ask(method, page, letter) {
+    const answer = await fetch(page, {
+      method,
+      headers: letter ? { "content-type": "application/json" } : {},
+      body: letter && JSON.stringify(letter),
+    });
+    const text = await answer.text();
+    const said = text ? JSON.parse(text) : {};
+    if (!answer.ok) throw new Error(said.title);
+    return said;
+  }
+
+  async function whoAmI() {
+    const me = await ask("GET", "/v1/me").catch(() => null);
+    $("inside").hidden = !me;
+    const lost = me?.new_key_from ? "\n\nSomebody says that you have lost all your keys. If this is wrong, show us your key now!" : "";
+    const one = me?.keys === 1 ? "\n\nIf you lose this one, it is gone. Do you have a second device? Then come in there, too, and make a key for it." : "";
+    say(me ? `You are inside. We know it because of: ${me.proof}. You have ${me.keys} key(s).${lost || one}` : "Who are you?");
+    return me;
+  }
+
+  // The browser itself writes down on which page this has happened. We could not lie about it.
+  async function comeIn() {
+    const { question, publicKey } = await ask("POST", "/v1/door/question");
+    const options = PublicKeyCredential.parseRequestOptionsFromJSON(publicKey);
+    const signed = await navigator.credentials.get({ publicKey: options });
+    await ask("POST", "/v1/door/badge", { key: { question, signed: signed.toJSON() } });
+    return whoAmI();
+  }
+
+  async function newKey(label = navigator.platform) {
+    const { question, publicKey } = await ask("POST", "/v1/me/keys/question");
+    const options = PublicKeyCredential.parseCreationOptionsFromJSON(publicKey);
+    const made = await navigator.credentials.create({ publicKey: options });
+    await ask("POST", "/v1/me/keys", { question, label, made: made.toJSON() });
+    return whoAmI();
+  }
+
+  const on = (id, event, work) => $(id).addEventListener(event, async (e) => {
+    e.preventDefault();
+    try { await work(new FormData(e.target instanceof HTMLFormElement ? e.target : undefined)); }
+    catch (why) { say(why.message); }
+  });
+  let phone = "";
+  on("key", "click", comeIn);
+  on("new", "click", () => newKey());
+  on("leave", "click", async () => { await ask("DELETE", "/v1/door/badge"); await whoAmI(); });
+  on("digits", "submit", async (form) => {
+    phone = form.get("phone");
+    await ask("POST", "/v1/door/digits", { phone });
+    $("said").hidden = false;
+    say("We have sent them.");
+  });
+  on("said", "submit", async (form) => {
+    await ask("POST", "/v1/door/badge", { digits: { phone, digits: form.get("digits") } });
+    $("said").hidden = true;
+    await whoAmI();
+  });
+  Object.assign(window, { ask, comeIn, newKey, whoAmI });
+  await whoAmI();
+</script>
+</html>
